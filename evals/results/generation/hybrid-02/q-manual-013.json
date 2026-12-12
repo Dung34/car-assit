@@ -1,0 +1,137 @@
+{
+  "qid": "q-manual-013",
+  "generated_at": "2026-11-04T03:36:17.497393+00:00",
+  "answer": {
+    "question": "Theo bảng thông số kỹ thuật, áp suất lốp trước và sau của Theon lần lượt là bao nhiêu?",
+    "answer": "Áp suất lốp trước của xe VinFast Theon là 190 kPa và áp suất lốp sau là 210 kPa [1].",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 1,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00124",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 76,
+        "page_end": 76,
+        "section_path": [],
+        "quote": "THÔNG SỐ KỸ THUẬT \n \n70 \n \nKHỐI LƯỢNG \nKhối lượng bản thân \n(xe và 2 ắc-quy Li-ion) \n143 kg \nPhân bố bánh trước 60 kg \nPhân bố bánh sau 83 kg \nKhối lượng cho phép chở \n(người lái, ngư ời ng ồi sau và các v ật d ụng kèm \ntheo) \n130 kg \nSố người cho phép chở \n(người lái và người ngồi sau) \n02 người \nK",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00124",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 124,
+          "text": "THÔNG SỐ KỸ THUẬT \n \n70 \n \nKHỐI LƯỢNG \nKhối lượng bản thân \n(xe và 2 ắc-quy Li-ion) \n143 kg \nPhân bố bánh trước 60 kg \nPhân bố bánh sau 83 kg \nKhối lượng cho phép chở \n(người lái, ngư ời ng ồi sau và các v ật d ụng kèm \ntheo) \n130 kg \nSố người cho phép chở \n(người lái và người ngồi sau) \n02 người \nKhối lượng toàn bộ 273 kg \nPhân bố bánh trước 93 kg \nPhân bố bánh sau 180 kg \nBÁNH XE \nBánh trước (kích cỡ, tải trọng, tốc độ, áp suất) 100/80-16; 50P; 190 kPa \nBánh sau (kích cỡ, tải trọng, tốc độ, áp suất) 120/80-16; 60P; 210 kPa \n \n ",
+          "page_start": 76,
+          "page_end": 76,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.0315136476426799,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00098",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 98,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n52 \n \n6.2.10. Lốp xe \nLốp xe và áp suất lốp \nLốp xe là bộ phận tiếp xúc duy nhất giữa xe và mặt đường. Sự an toàn ở mọi điều kiện lái xe phụ thuộc vào \ndiện tích tiếp xúc với mặt đường. Do đó, cần đặc biệt chú ý đến tình trạng lốp khi cần thiết. \nÁp suất bơm lốp: Áp suất bơm lốp cần phải được kiểm tra và điều chỉnh trước khi lái. \n⚠ CẢNH BÁO! \nVận hành xe với lốp xe không đúng tiêu chuẩn sẽ gây ra nguy cơ mất an toàn cho người sử dụng do mất \nkiểm soát. \nÁp suất bơm lốp xe cần phải được kiểm tra và điều chỉnh khi lốp xe nguội (ví dụ: khi nhiệt độ của lốp xe \nbằng với nhiệt độ của môi trường bên ngoài). \nÁp suất bơm lốp xe phải được điều chỉnh theo tốc độ vận hành và tải trọng của người điều khiển, người \nngồi sau, hàng hóa và phụ kiện được cung cấp theo x",
+          "page_start": 58,
+          "page_end": 58,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.030886196246139225,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00100",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 100,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n53 \n \nKiểm tra lốp xe \nNên kiểm tra kỹ lốp xe trước mỗi lần vận \nhành. N ếu rãnh ta -lông xu ất hi ện các \nđường chéo ngang (độ sâu tối thiểu rãnh \nta-lông), nếu đinh hay mảnh vỡ sắc nhọn \nđâm vào lốp xe, hãy đến NPP của VinFast \nđể thay lốp xe mới ngay lập tức. \nĐộ sâu t ối thi ểu rãnh ta lông (trư ớc và \nsau): 0,8 mm \n1. Thành lốp \n2. Vị trí chỉ thị độ mòn của lốp \n3. Độ sâu rãnh ta-lông \n \n⚠ CẢNH BÁO! \nHãy đến NPP của VinFast để thay lốp xe đã bị mòn quá mức. Sử dụng lốp mòn quá mức sẽ làm giảm tính \nổn định của xe và dễ dẫn đến mất kiểm soát. \nViệc thay toàn bộ bánh xe và các chi tiết liên quan đến phanh nên do NPP của VinFast thực hiện vì chúng \ntôi có kỹ năng và kinh nghiệm chuyên môn để thực hiện việc đó. \nLái xe ở tốc độ vừa phải sau khi thay l ốp",
+          "page_start": 59,
+          "page_end": 59,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.029910714285714284,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00120",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 120,
+          "text": "THÔNG SỐ KỸ THUẬT \n \n66 \n \n9. THÔNG SỐ KỸ THUẬT \n9.1. Mã số nhận dạng phương tiện \nHãy ghi chép lại và cất cẩn thận các mã số nhận dạng phương tiện quan trọng. Các mã này đặc biệt hữu \ních khi bạn cần đặt phụ tùng ở các NPP của VinFast hay c ần tham khảo trong các trường hợp xe bị mất \ncắp. \nSỐ KHUNG  \nSỐ ĐỘNG CƠ  \n9.1.1. Số khung \nSố khung được đóng vào khung xe ở vị trí (A) như hình mô tả. \n \nA",
+          "page_start": 72,
+          "page_end": 72,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.029709507042253523,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00087",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 87,
+          "text": "c trước KT KT KT KT KT KT KT KT KT KT KT \n14 Phanh sau KT KT KT KT KT KT KT KT KT KT KT \n15 Ống dầu phanh sau KT KT KT KT KT KT KT KT KT KT KT \n16 Vành xe sau \nHình dạng bên ngoài KT KT KT KT KT KT KT KT KT KT KT \nBu-lông bắt KT KT KT KT KT KT KT KT KT KT KT \nBi trục sau KT KT KT KT KT KT KT KT KT KT KT \n17 Lốp xe sau Độ sâu hoa lốp - KT KT KT KT KT KT KT KT KT KT \nÁp suất hơi KT KT KT KT KT KT KT KT KT KT KT ",
+          "page_start": 51,
+          "page_end": 51,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.028588564574170333,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1439,
+      "output_tokens": 33,
+      "cost_usd": null
+    },
+    "latency_ms": 1268
+  }
+}

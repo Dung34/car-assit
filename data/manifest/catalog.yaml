@@ -1,0 +1,1082 @@
+# Danh mục nguồn cần khảo sát. Đây là danh sách công việc, KHÔNG phải manifest ingest.
+# Brochure: brochures.yaml; hướng dẫn sử dụng: manuals.yaml; các nhóm khác: sources.yaml.
+# status: discovered | reviewed | approved | excluded
+catalog_version: 1
+scope:
+  market: VN
+  language: vi
+  allowed_domains:
+    - vinfastauto.com
+    - shop.vinfastauto.com
+    - static-cms-prod.vinfastauto.com
+    - storage.googleapis.com
+    - om.vinfastauto.com
+    - omapi.vinfastauto.com
+sources:
+  - source_id: vinfast-product-cars
+    category: product
+    title: Trang giới thiệu ô tô điện VinFast
+    entry_url: https://vinfastauto.com/vn_vi/mua-xe-o-to-dien-truc-tuyen
+    content_types: [model_overview, specifications, trim]
+    vehicle_scope: [cars]
+    discovery_method: manual_review
+    check_frequency: monthly
+    status: discovered
+    documents:
+      - title: Brochure thông số kỹ thuật VinFast VF 2
+        doc_id: vf2-brochure-vi
+        url: https://static-cms-prod.vinfastauto.com/brochure_vf_2.pdf
+        format: pdf
+        model: VF 2
+        content_types: [model_overview, specifications]
+        pages: 2
+        status: reviewed
+        notes: PDF có bảng thông số kỹ thuật; chưa thấy ngày/phiên bản trong phần văn bản trích xuất.
+      - title: Brochure VinFast VF 3
+        doc_id: vf3-brochure-vi-2026
+        url: https://static-cms-prod.vinfastauto.com/statics/shared/16062026-Brochure-VF-3.pdf
+        format: pdf
+        model: VF 3
+        content_types: [model_overview, specifications]
+        pages: 10
+        status: reviewed
+        notes: PDF tải được, nhưng 10 trang không có lớp văn bản trích xuất; cần OCR/đối chiếu trực quan trước khi dùng RAG. Metadata PDF ghi tạo ngày 2026-06-10; chưa xác nhận đây là ngày hiệu lực.
+      - title: Brochure VinFast VF 5
+        doc_id: vf5-brochure-vi-2026
+        url: https://static-cms-prod.vinfastauto.com/09042026-brochure-vf-5.pdf
+        format: pdf
+        model: VF 5
+        content_types: [model_overview, specifications, trim]
+        pages: 12
+        status: reviewed
+        notes: PDF có văn bản trích xuất được. Metadata PDF ghi tạo ngày 2026-01-29; chưa xác nhận đây là ngày ban hành hoặc hiệu lực.
+      - title: Brochure VinFast VF 6
+        doc_id: vf6-brochure-vi-2026
+        url: https://storage.googleapis.com/vinfast-data-01/brochure/14052026/VF%206_Brochure_Final_130526%20%2812AM%29_compressed.pdf
+        format: pdf
+        model: VF 6
+        content_types: [model_overview, specifications, trim]
+        pages: 13
+        status: reviewed
+        notes: PDF có văn bản trích xuất được. Metadata PDF ghi tạo ngày 2026-05-14; chưa xác nhận đây là ngày ban hành hoặc hiệu lực.
+      - title: Brochure VinFast VF 7
+        doc_id: vf7-brochure-vi-2026
+        product_page_url: https://vinfastauto.com/vn_vi/dat-coc-xe-dien-vf7
+        url: https://static-cms-prod.vinfastauto.com/statics/shared/10042026-Brochur-%20VF-7.pdf
+        format: pdf
+        model: VF 7
+        trims: [Eco, Plus, Plus AWD]
+        content_types: [model_overview, specifications, trim]
+        pages: 15
+        status: reviewed
+        notes: Brochure có thông số riêng cho các phiên bản VF 7; cần giữ nhãn phiên bản khi trích xuất bảng.
+      - title: Brochure VinFast VF MPV 7
+        doc_id: vf-mpv7-brochure-vi-2026
+        product_page_url: https://vinfastauto.com/vn_vi/dat-coc-xe-vf-mpv7
+        url: https://static-cms-prod.vinfastauto.com/statics/shared/05022026-Brochure-VF-MPV-7.pdf
+        format: pdf
+        model: VF MPV 7
+        content_types: [model_overview, specifications]
+        pages: 9
+        status: reviewed
+        notes: PDF tải được và có văn bản trích xuất, gồm phần thông số kỹ thuật VF MPV 7.
+      - title: Brochure VinFast VF 8 — Eco và Plus
+        doc_id: vf8-brochure-vi-2026
+        product_page_url: https://vinfastauto.com/vn_vi/dat-coc-xe-vf8
+        url: https://storage.googleapis.com/vinfast-data-01/brochure/VF8_Brochure_03022026.pdf
+        format: pdf
+        model: VF 8
+        trims: [Eco, Plus]
+        content_types: [model_overview, specifications, trim]
+        pages: 23
+        status: reviewed
+        notes: Một brochure chung có các bảng thông số riêng cho VF 8 Eco và VF 8 Plus. Metadata PDF ghi tạo ngày 2026-01-30; chưa xác nhận đây là ngày hiệu lực.
+      - title: Brochure VinFast VF 8 Thế hệ mới
+        doc_id: vf8-new-brochure-vi-2026
+        product_page_url: https://vinfastauto.com/vn_vi/dat-coc-xe-vf8-the-all-new-2026
+        url: https://static-cms-prod.vinfastauto.com/brochure/26052026/VF%208%20The%20he%20moi_Brochure_final%2020.05.pdf
+        format: pdf
+        model: VF 8
+        generation: Thế hệ mới
+        content_types: [model_overview, specifications]
+        pages: 9
+        status: reviewed
+        notes: PDF tải được và có văn bản trích xuất, gồm phần thông số kỹ thuật VF 8 thế hệ mới.
+      - title: Brochure VinFast VF 9
+        doc_id: vf9-brochure-vi-2026
+        product_page_url: https://vinfastauto.com/vn_vi/dat-coc-xe-vf9
+        url: https://storage.googleapis.com/vinfast-data-01/brochure/VF%209_%20Brochure.pdf
+        format: pdf
+        model: VF 9
+        trims: [Eco, Plus]
+        content_types: [model_overview, specifications, trim]
+        pages: 24
+        status: reviewed
+        notes: PDF tải được và có văn bản trích xuất; bảng thông số có cột riêng cho VF 9 Eco và VF 9 Plus.
+      - title: Trang sản phẩm VinFast VF Wild
+        product_page_url: https://vinfastauto.com/vn_vi/dat-coc-xe-vf-wild
+        url: https://vinfastauto.com/vn_vi/dat-coc-xe-vf-wild
+        format: html
+        model: VF Wild
+        content_types: [model_overview, specifications, current_price]
+        status: reviewed
+        notes: Chưa thấy brochure PDF; cần thu thập nội dung từ trang sản phẩm và kiểm tra lại thông tin theo thời điểm.
+    notes: Trang đầu mối dẫn tới tài liệu cụ thể; ghi mỗi brochure/tệp thành mục riêng trong documents.
+
+  - source_id: vinfast-om-manuals
+    category: after_sales
+    title: Hướng dẫn sử dụng xe VinFast
+    entry_url: https://om.vinfastauto.com/vi_vn/
+    content_types: [manual]
+    vehicle_scope: [cars, buses, vans, pickups]
+    discovery_method: om_api
+    check_frequency: monthly
+    status: reviewed
+    documents:
+      - title: Hướng dẫn sử dụng VinFast Fadil (mục 2019)
+        doc_id: fadil-2019-caec6dfd
+        url: https://om.vinfastauto.com/vfom/c4/4ca4/ca423/210305_HDSDFADIL(182x130).pdf?c=6ae0867b08bb3
+        format: pdf
+        model: Fadil
+        model_year: 2019
+        content_types: [manual]
+        pages: 214
+        local_file: raw/manuals/pdf/fadil-2019-caec6dfd.pdf
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast Lux A2.0 (mục 2019)
+        doc_id: lux-a2-0-2019-f7c8429f
+        url: https://om.vinfastauto.com/vfom/10/09f9/9f912/260603_HDSD_LuxA2.0.pdf?c=6ae08696db831
+        format: pdf
+        model: Lux A2.0
+        model_year: 2019
+        content_types: [manual]
+        pages: 108
+        local_file: raw/manuals/pdf/lux-a2-0-2019-f7c8429f.pdf
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast Lux SA2.0 (mục 2019)
+        doc_id: lux-sa2-0-2019-459e41a8
+        url: https://om.vinfastauto.com/vfom/d7/714d/14d2c/260603_HDSD_LuxSA2.0.pdf?c=6ae0869945416
+        format: pdf
+        model: Lux SA2.0
+        model_year: 2019
+        content_types: [manual]
+        pages: 218
+        local_file: raw/manuals/pdf/lux-sa2-0-2019-459e41a8.pdf
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast President (mục 2020)
+        doc_id: president-2020-f51c35b5
+        url: https://om.vinfastauto.com/vfom/a8/87ff/7ff67/HDSDV8_PresidentINMARKET.pdf?c=6ae0867d37e57
+        format: pdf
+        model: President
+        model_year: 2020
+        content_types: [manual]
+        pages: 184
+        local_file: raw/manuals/pdf/president-2020-f51c35b5.pdf
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast EB 10 (mục 2021, xe buýt)
+        doc_id: eb-10-2021-423fe099
+        url: https://om.vinfastauto.com/vfom/1e/e8ca/8ca83/260811_OwnerManualEBUS10MVN.pdf?c=6ae0868f7ea1b
+        format: pdf
+        model: EB 10
+        model_year: 2021
+        content_types: [manual]
+        pages: 104
+        local_file: raw/manuals/pdf/eb-10-2021-423fe099.pdf
+        status: reviewed
+      # 20 tài liệu hướng dẫn sử dụng lấy từ API HTML; bản Markdown ở raw/manuals/html/.
+      - title: Hướng dẫn sử dụng VinFast EB 8 (mục 2025, HTML)
+        doc_id: eb-8-2025-461b1cbe
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=EB+8&version=2025&lang=vi&country=vn&content=chapter
+        format: html
+        model: EB 8
+        model_year: 2025
+        content_types:
+        - manual
+        sections: 74
+        extracted_file: raw/manuals/html/eb-8-2025-461b1cbe.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast Herio Green (mục 2026, HTML)
+        doc_id: herio-green-2026-bbdb3c21
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=Herio+Green&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: Herio Green
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 48
+        extracted_file: raw/manuals/html/herio-green-2026-bbdb3c21.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast VF5 BCO3 (mục 2026, HTML)
+        doc_id: vf5-bco3-2026-f4384f1c
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF5+BCO3&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: VF5 BCO3
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 47
+        extracted_file: raw/manuals/html/vf5-bco3-2026-f4384f1c.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast Nerio Green (mục 2026, HTML)
+        doc_id: nerio-green-2026-a60cd6b7
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=Nerio+Green&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: Nerio Green
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 46
+        extracted_file: raw/manuals/html/nerio-green-2026-a60cd6b7.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast VF e34 (mục 2024, HTML)
+        doc_id: vf-e34-2024-ade14de4
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF+e34&version=2024&lang=vi&country=vn&content=chapter
+        format: html
+        model: VF e34
+        model_year: 2024
+        content_types:
+        - manual
+        sections: 48
+        extracted_file: raw/manuals/html/vf-e34-2024-ade14de4.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast LacHong900LX (mục 2026, HTML)
+        doc_id: lachong900lx-2026-f5fe296a
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=LacHong900LX&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: LacHong900LX
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 50
+        extracted_file: raw/manuals/html/lachong900lx-2026-f5fe296a.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast VF6 (mục 2026, HTML)
+        doc_id: vf6-2026-9f841fe5
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF6&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: VF6
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 59
+        extracted_file: raw/manuals/html/vf6-2026-9f841fe5.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast VF7 (mục 2026, HTML)
+        doc_id: vf7-2026-1af0368f
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF7&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: VF7
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 59
+        extracted_file: raw/manuals/html/vf7-2026-1af0368f.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast VF5 (mục 2026, HTML)
+        doc_id: vf5-2026-35158ee8
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF5&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: VF5
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 51
+        extracted_file: raw/manuals/html/vf5-2026-35158ee8.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast VF8NP (mục 2026, HTML)
+        doc_id: vf8np-2026-651d464f
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF8NP&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: VF8NP
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 59
+        extracted_file: raw/manuals/html/vf8np-2026-651d464f.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast VF9 (mục 2026, HTML)
+        doc_id: vf9-2026-b2010b9a
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF9&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: VF9
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 61
+        extracted_file: raw/manuals/html/vf9-2026-b2010b9a.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast VF8 (mục 2026, HTML)
+        doc_id: vf8-2026-994ff936
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF8&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: VF8
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 56
+        extracted_file: raw/manuals/html/vf8-2026-994ff936.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast Minio Green (mục 2026, HTML)
+        doc_id: minio-green-2026-5658d489
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=Minio+Green&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: Minio Green
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 42
+        extracted_file: raw/manuals/html/minio-green-2026-5658d489.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast VF3 (mục 2026, HTML)
+        doc_id: vf3-2026-6c18b5f1
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF3&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: VF3
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 45
+        extracted_file: raw/manuals/html/vf3-2026-6c18b5f1.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast VF2 (mục 2026, HTML)
+        doc_id: vf2-2026-a9c9c96c
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF2&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: VF2
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 42
+        extracted_file: raw/manuals/html/vf2-2026-a9c9c96c.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast EB 6 (mục 2025, HTML)
+        doc_id: eb-6-2025-37544c92
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=EB+6&version=2025&lang=vi&country=vn&content=chapter
+        format: html
+        model: EB 6
+        model_year: 2025
+        content_types:
+        - manual
+        sections: 70
+        extracted_file: raw/manuals/html/eb-6-2025-37544c92.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast Limo Green (mục 2026, HTML)
+        doc_id: limo-green-2026-3196d63d
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=Limo+Green&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: Limo Green
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 48
+        extracted_file: raw/manuals/html/limo-green-2026-3196d63d.md
+        status: reviewed
+        notes: API không cung cấp nội dung cho 1 mục trong menu; xem manual_survey.yaml.
+      - title: Hướng dẫn sử dụng VinFast VF MPV 7 (mục 2026, HTML)
+        doc_id: vf-mpv-7-2026-65986ea7
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF+MPV+7&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: VF MPV 7
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 50
+        extracted_file: raw/manuals/html/vf-mpv-7-2026-65986ea7.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast EC VAN (mục 2026, HTML)
+        doc_id: ec-van-2026-8893a9eb
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=EC+VAN&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: EC VAN
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 37
+        extracted_file: raw/manuals/html/ec-van-2026-8893a9eb.md
+        status: reviewed
+      - title: Hướng dẫn sử dụng VinFast VF WILD (mục 2026, HTML)
+        doc_id: vf-wild-2026-13f04120
+        url: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF+WILD&version=2026&lang=vi&country=vn&content=chapter
+        format: html
+        model: VF WILD
+        model_year: 2026
+        content_types:
+        - manual
+        sections: 50
+        extracted_file: raw/manuals/html/vf-wild-2026-13f04120.md
+        status: reviewed
+    notes: Năm xe là mục chọn trên cổng OM, không suy ra ngày ban hành. Khảo sát và tiến độ theo manual_survey.yaml; tài liệu ingestion theo manuals.yaml.
+
+  - source_id: vinfast-warranty-cars
+    category: after_sales
+    title: Sổ bảo hành ô tô
+    entry_url: https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+    content_types:
+    - warranty_policy
+    vehicle_scope:
+    - cars
+    discovery_method: warranty_pdf_anchor_discovery
+    check_frequency: monthly
+    status: discovered
+    documents:
+    - title: Sổ bảo hành VF 3
+      doc_id: vinfast-vf3-warranty-policy-vi-v1-5
+      url: https://static-cms-prod.vinfastauto.com/250618_vf3_vn_vi_1.5_svc69000164aa.pdf
+      format: pdf
+      model: VF 3
+      local_file: raw/warranty/vinfast-vf3-warranty-policy-vi-v1-5.pdf
+      status: discovered
+    - title: Sổ bảo hành VF 5
+      doc_id: vf5-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/250618_vf5_vn_vn_2.2_svc73000155aa.pdf
+      format: pdf
+      model: VF 5
+      local_file: raw/warranty/vf5-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành VF 6
+      doc_id: vf6-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/250618_vf6_vn_vi_1.5_svc70001295aa.pdf
+      format: pdf
+      model: VF 6
+      local_file: raw/warranty/vf6-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành VF 8
+      doc_id: vf8-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/brochure/260309_VF8_VN_1.6.pdf
+      format: pdf
+      model: VF 8
+      local_file: raw/warranty/vf8-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành VF 7
+      doc_id: vf7-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/260613_vf7_vn_vn_1.6_260810.pdf
+      format: pdf
+      model: VF 7
+      local_file: raw/warranty/vf7-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành VF 9
+      doc_id: vf9-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/brochure/260309_VF9_VN_VI_2.0.pdf
+      format: pdf
+      model: VF 9
+      local_file: raw/warranty/vf9-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành Lạc Hồng 900LX
+      doc_id: lac-hong-900lx-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/250924_wb_lh-900lx_vn_vi_v1.pdf
+      format: pdf
+      model: Lạc Hồng 900LX
+      local_file: raw/warranty/lac-hong-900lx-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành Minio Green
+      doc_id: minio-green-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/250312_wb_mgreen_vn_vi_250618.pdf
+      format: pdf
+      model: Minio Green
+      local_file: raw/warranty/minio-green-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành Nerio Green
+      doc_id: nerio-green-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/250618_nerio-green_vn_vi_1.1_svc20000368aa.pdf
+      format: pdf
+      model: Nerio Green
+      local_file: raw/warranty/nerio-green-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành Herio Green
+      doc_id: herio-green-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/250618_herio_vn_vn_1.2_svc73000217aa.pdf
+      format: pdf
+      model: Herio Green
+      local_file: raw/warranty/herio-green-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành Limo Green
+      doc_id: limo-green-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/250312_wb_limogreen_vn_vi_250618.pdf
+      format: pdf
+      model: Limo Green
+      local_file: raw/warranty/limo-green-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành EC Van
+      doc_id: ec-van-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/260115_ecvan-wb_vn_vi_v2.pdf
+      format: pdf
+      model: EC Van
+      local_file: raw/warranty/ec-van-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành Fadil
+      doc_id: fadil-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/So%20bao%20Hanh%20-%20Fadil%20%28FINAL%29_1644573657.pdf
+      format: pdf
+      model: Fadil
+      local_file: raw/warranty/fadil-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành LUX A2.0
+      doc_id: lux-a2-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/So%20bao%20Hanh%20-%20LUX%20A%20%28FINAL%29_1644573676.pdf
+      format: pdf
+      model: LUX A2.0
+      local_file: raw/warranty/lux-a2-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành LUX SA2.0
+      doc_id: lux-sa2-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/So%20bao%20Hanh%20-%20LUX%20SA%20%28FINAL%29_1644573699.pdf
+      format: pdf
+      model: LUX SA2.0
+      local_file: raw/warranty/lux-sa2-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành President V8
+      doc_id: president-v8-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/So%20bao%20Hanh%20-%20PRESIDENT%20%28FINAL%29_1644573719.pdf
+      format: pdf
+      model: President V8
+      local_file: raw/warranty/president-v8-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành VF MPV 7
+      doc_id: vf-mpv7-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/260325_wb_mpv7_vn_vi_1.0.pdf
+      format: pdf
+      model: VF MPV 7
+      local_file: raw/warranty/vf-mpv7-warranty-book-vi.pdf
+      status: discovered
+    notes: Thu thập PDF nguyên bản vào raw/warranty/. Nguồn và metadata trong warranty_books.yaml; chưa suy ra ngày hiệu lực.
+  - source_id: vinfast-warranty-motorcycles
+    category: after_sales
+    title: Sổ bảo hành xe máy điện
+    entry_url: https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-xe-may-dien
+    content_types:
+    - warranty_policy
+    vehicle_scope:
+    - motorcycles
+    discovery_method: warranty_pdf_anchor_discovery
+    check_frequency: monthly
+    status: discovered
+    documents:
+    - title: Sổ bảo hành Xe máy điện pin LFP (đối với xe xuất hóa đơn trước 15/08/2025)
+      doc_id: escooter-lfp-before-20250815-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/sbh-xmd-lfp-5-nam.pdf
+      format: pdf
+      model: null
+      local_file: raw/warranty/escooter-lfp-before-20250815-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành Xe máy điện pin LFP (đối với xe xuất hóa đơn sau 15/08/2025)
+      doc_id: escooter-lfp-after-20250815-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/statics/e-scooter/sbh/SBH_XM%C4%90_LFP_6_n%C4%83m_t%E1%BB%AB_15-8-2025.pdf
+      format: pdf
+      model: null
+      local_file: raw/warranty/escooter-lfp-after-20250815-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành Xe máy điện pin khác
+      doc_id: escooter-other-battery-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/250528-xmd-pin-khac.pdf
+      format: pdf
+      model: null
+      local_file: raw/warranty/escooter-other-battery-warranty-book-vi.pdf
+      status: discovered
+    notes: Thu thập PDF nguyên bản vào raw/warranty/. Nguồn và metadata trong warranty_books.yaml; chưa suy ra ngày hiệu lực.
+  - source_id: vinfast-warranty-buses
+    category: after_sales
+    title: Sổ bảo hành EBus
+    entry_url: https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-ebus
+    content_types:
+    - warranty_policy
+    vehicle_scope:
+    - buses
+    discovery_method: warranty_pdf_anchor_discovery
+    check_frequency: monthly
+    status: discovered
+    documents:
+    - title: Sổ bảo hành EB 6
+      doc_id: eb-6-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/250909_wb_ebus6m_vi_v1-svc43000000aa.pdf
+      format: pdf
+      model: EB 6
+      local_file: raw/warranty/eb-6-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành EB 8
+      doc_id: eb-8-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/251015_wb_ebus8m_vi_svc42000001ab-wip.pdf
+      format: pdf
+      model: EB 8
+      local_file: raw/warranty/eb-8-warranty-book-vi.pdf
+      status: discovered
+    - title: Sổ bảo hành EB 10
+      doc_id: eb-10-warranty-book-vi
+      url: https://static-cms-prod.vinfastauto.com/251015_wb_ebus10_vi_svc40000017aa-wip.pdf
+      format: pdf
+      model: EB 10
+      local_file: raw/warranty/eb-10-warranty-book-vi.pdf
+      status: discovered
+    notes: Thu thập PDF nguyên bản vào raw/warranty/. Nguồn và metadata trong warranty_books.yaml; chưa suy ra ngày hiệu lực.
+
+  - source_id: vinfast-after-sales-faq-cars
+    category: after_sales
+    title: Câu hỏi thường gặp về chính sách hậu mãi ô tô
+    entry_url: https://vinfastauto.com/vn_vi/cau-hoi-thuong-gap/cau-hoi-xe-o-to/chinh-sach-hau-mai
+    content_types: [faq, service_support]
+    vehicle_scope: [cars]
+    discovery_method: manual_review
+    check_frequency: monthly
+    status: discovered
+    notes: Ghi nhận liên kết tới hướng dẫn bảo hành, bảo dưỡng và đặt lịch.
+
+# BEGIN AUTO-GENERATED SALES POLICIES
+  - source_id: vinfast-sales-policy
+    category: sales
+    title: Chính sách bán hàng VinFast — ô tô và xe máy điện (phạm vi 2026)
+    entry_url: https://vinfastauto.com/vn_vi/hop-dong-va-chinh-sach/chinh-sach
+    content_types:
+    - price_list
+    - sales_policy
+    - promotion
+    - eligibility
+    vehicle_scope:
+    - cars
+    - motorcycles
+    discovery_method: contextual_group_year_discovery
+    check_frequency: weekly
+    status: reviewed
+    documents:
+    - title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 10/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-4cd0333adb
+      url: https://static-cms-prod.vinfastauto.com/20261013_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-10.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 6
+      effective_periods_reviewed: 18
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 09/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-b4a57a88e1
+      url: https://static-cms-prod.vinfastauto.com/20260919_thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinfast-thang-09.2026_0.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 8
+      effective_periods_reviewed: 2
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 09/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-916e630a3d
+      url: https://static-cms-prod.vinfastauto.com/20260930_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-09.2026_0.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 6
+      effective_periods_reviewed: 21
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách Khách hàng thân thiết VinClub Tháng 09/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-khach-hang-than-thiet-vi-bf24bc1508
+      url: https://static-cms-prod.vinfastauto.com/20260904_thong-bao-chinh-sach-khach-hang-than-thiet-vinclub-thang-09.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 4
+      effective_periods_reviewed: 3
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 09/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-0f34b78655
+      url: https://static-cms-prod.vinfastauto.com/20260919_thong-bao-chinh-sach-uu-dai-sac-pin-cac-dong-xe-o-to-dien-vinfast-thang-09.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 3
+      effective_periods_reviewed: 11
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách Khách hàng thân thiết VinClub Tháng 08/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-khach-hang-than-thiet-vi-d28142778a
+      url: https://static-cms-prod.vinfastauto.com/20260801_thong-bao-cs-khach-hang-than-thiet-vinclub-thang-08.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 4
+      effective_periods_reviewed: 2
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 08/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-39d07131ec
+      url: https://static-cms-prod.vinfastauto.com/20260805_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-08.2026_0.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 5
+      effective_periods_reviewed: 17
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách bán hàng cho các dòng xe điện VinFast đã dừng sản xuất Tháng 07/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-a15e3c1799
+      url: https://static-cms-prod.vinfastauto.com/20260718_thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-dien-vinfast-da-dung-san-xuat-thang-07.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 2
+      effective_periods_reviewed: 0
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 07/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-3f69ca713b
+      url: https://static-cms-prod.vinfastauto.com/202607015_thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinfast-thang-07.2026_0.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 8
+      effective_periods_reviewed: 2
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 07/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-53039682d1
+      url: https://static-cms-prod.vinfastauto.com/20260718_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-07.2026_1.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 6
+      effective_periods_reviewed: 22
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách Giá bán Phần mềm VF eStore VinFast Tháng 07/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-gia-ban-phan-mem-vf-esto-c0a398fda7
+      url: https://static-cms-prod.vinfastauto.com/20260701_thong-bao-chinh-sach-gia-ban-phan-mem-vf-estore-tai-viet-nam-thang-07.2026_2.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 4
+      effective_periods_reviewed: 1
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 06/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-be26498873
+      url: https://static-cms-prod.vinfastauto.com/20260616_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-06.2026_1.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 5
+      effective_periods_reviewed: 23
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 05/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-236a5af441
+      url: https://static-cms-prod.vinfastauto.com/202600522_thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinfast-thang-05.2026_1.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 7
+      effective_periods_reviewed: 1
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 05/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-4c0a5ec50e
+      url: https://static-cms-prod.vinfastauto.com/20260530_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-05.2026_0.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 5
+      effective_periods_reviewed: 22
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 04/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-a8016a4bc7
+      url: https://static-cms-prod.vinfastauto.com/20260518_thong-bao-chinh-sach-uu-dai-sac-pin-cho-cac-dong-xe-o-to-dien-vinfast-tai-thi-truong-viet-nam-thang-04.2026-update_3.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 2
+      effective_periods_reviewed: 7
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 04/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-c305c05b3a
+      url: https://static-cms-prod.vinfastauto.com/20260415_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-04.2026_0.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 3
+      effective_periods_reviewed: 15
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 03/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-0e24678fa3
+      url: https://static-cms-prod.vinfastauto.com/20260326_thong-bao-chinh-sach-uu-dai-sac-pin-cho-cac-dong-xe-o-to-dien-vinfast-tai-thi-truong-viet-nam-thang-03.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 2
+      effective_periods_reviewed: 6
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 03/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-59c51b6a36
+      url: https://static-cms-prod.vinfastauto.com/20262603_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-03.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 3
+      effective_periods_reviewed: 16
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách bán hàng cho các dòng xe điện VinFast đã dừng sản xuất Tháng 03/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-6b8ce77e00
+      url: https://static-cms-prod.vinfastauto.com/20260316_thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-dien-vinfast-da-dung-san-xuat-thang-03.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 3
+      effective_periods_reviewed: 4
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách hỗ trợ Khách hàng chuyển đổi xe xăng sang xe điện VinFast Tháng 03/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-ho-tro-khach-hang-chuyen-0a7f032861
+      url: https://static-cms-prod.vinfastauto.com/20260316_thong-bao-chinh-sach-ho-tro-kh-chuyen-doi-tu-xe-xang-sang-xe-dien-thang-03.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 1
+      effective_periods_reviewed: 1
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách hỗ trợ Khách hàng chuyển đổi pin thuê sang pin mua các dòng ô tô VinFast Tháng 03/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-ho-tro-khach-hang-chuyen-488850a649
+      url: https://static-cms-prod.vinfastauto.com/20260316_thong-bao-chinh-sach-ho-tro-kh-chuyen-doi-pin-thue-sang-pin-mua-cac-dong-o-to-dien-vf-thang-03.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 2
+      effective_periods_reviewed: 1
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 02/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-716883200d
+      url: https://static-cms-prod.vinfastauto.com/202600212_thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinfast-thang-02.2026_0.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 7
+      effective_periods_reviewed: 1
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 02/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-388780c1a3
+      url: https://static-cms-prod.vinfastauto.com/20260210_thong-bao-chinh-sach-uu-dai-sac-pin-cho-cac-dong-xe-o-to-dien-vinfast-thang-02.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 2
+      effective_periods_reviewed: 5
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 02/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-88a6cc8fc8
+      url: https://static-cms-prod.vinfastauto.com/20261202_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-02.2026_0.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 3
+      effective_periods_reviewed: 16
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 01/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-026d5d85fd
+      url: https://static-cms-prod.vinfastauto.com/20260119_thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinfast-thang-01.2026_2.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 6
+      effective_periods_reviewed: 1
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách bán hàng cho các dòng xe điện VinFast đã dừng sản xuất Tháng 01/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-547676f47c
+      url: https://static-cms-prod.vinfastauto.com/20260119_thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-dien-vinfast-da-dung-san-xuat-thang-01.2026_2.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 3
+      effective_periods_reviewed: 3
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 01/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-877e77e029
+      url: https://static-cms-prod.vinfastauto.com/20260127_thong-bao-chinh-sach-uu-dai-sac-pin-cho-cac-dong-xe-o-to-dien-vinfast-tai-thi-truong-viet-nam-thang-01.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 2
+      effective_periods_reviewed: 2
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 01/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-c95ed9f8f0
+      url: https://static-cms-prod.vinfastauto.com/20260119_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-01.2026_0.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 3
+      effective_periods_reviewed: 17
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách ưu đãi Vì Thủ Đô trong xanh và Sài Gòn Xanh dành cho ô tô điện Tháng 01/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-uu-ai-vi-thu-o-trong-xan-50af14fc65
+      url: https://static-cms-prod.vinfastauto.com/20260105_thong-bao-chinh-sach-uu-dai-vi-thu-do-trong-xanh-va-sai-gon-xanh-danh-cho-o-to-dien-thang-01.2026_0.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 2
+      effective_periods_reviewed: 3
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    - title: Thông báo Chính sách hỗ trợ cho Khách hàng chuyển đổi xe xăng sang xe điện VinFast Tháng 01/2026
+      doc_id: sales-2026-thong-bao-chinh-sach-ho-tro-cho-khach-hang-ch-16ddd008b2
+      url: https://static-cms-prod.vinfastauto.com/20260105_thong-bao-chinh-sach-ho-tro-cho-khach-hang-chuyen-doi-xe-xang-sang-xe-dien-thang-01.2026.pdf
+      format: pdf
+      content_types:
+      - sales_policy
+      - price
+      - promotion
+      - eligibility
+      - validity
+      pages: 5
+      effective_periods_reviewed: 6
+      status: reviewed
+      notes: PDF và checksum đã xác minh; thời hạn chi tiết nằm trong sales_policies.yaml.
+    notes: Mỗi PDF được lưu nguyên bản. Thời hạn theo từng điều kiện được quản lý trong sales_policies.yaml; không suy diễn một ngày hiệu lực chung cho toàn PDF.
+# END AUTO-GENERATED SALES POLICIES
+
+  - source_id: vinfast-maintenance-cars
+    category: after_sales
+    title: Dịch vụ bảo dưỡng ô tô
+    entry_url: https://vinfastauto.com/vn_vi/dich-vu-bao-duong-oto
+    content_types: [maintenance_schedule, service_support]
+    vehicle_scope: [cars]
+    discovery_method: manual_review
+    check_frequency: monthly
+    status: discovered
+    notes: Kiểm tra bảng/lịch bảo dưỡng theo từng mẫu xe và các tài liệu tải kèm.
+
+  - source_id: vinfast-ev-car-shop
+    category: sales
+    title: Trang mua ô tô trực tuyến
+    entry_url: https://shop.vinfastauto.com/vn_vi/
+    content_types: [vehicle_listing, current_price, sales_tool]
+    vehicle_scope: [cars]
+    discovery_method: manual_review
+    check_frequency: weekly
+    status: discovered
+    notes: Giá hiển thị có thể thay đổi; dùng làm nguồn tham khảo hiện tại, đối chiếu chính sách có ngày hiệu lực.

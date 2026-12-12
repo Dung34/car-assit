@@ -1,0 +1,1187 @@
+{
+  "evaluated_at": "2026-11-04T03:26:27.498952+00:00",
+  "evaluation_commit": "350f3e69b00384da4a9df5cd279b58d45923bc40",
+  "working_tree_dirty": true,
+  "retrieval_run_commit": null,
+  "provenance_note": "RunRecord không lưu commit/model của lúc chạy; không suy ra từ HEAD hiện tại.",
+  "dataset": "../../evals/team-4.1/datasets/snap-20261102-e41ee057.jsonl",
+  "dataset_sha256": "a74cc9ee55e1470391b8145292382ebf2b59f9d1174d22e9fe0d519436da2c88",
+  "split_counts": {
+    "dev": 24
+  },
+  "dedup_policy": "Reject duplicate chunk IDs; count each evidence unit once.",
+  "runs": [
+    {
+      "path": "../../evals/team-4.1/results/runs/snap-20261102-e41ee057__bm25__b78f0058.jsonl",
+      "sha256": "a9e11a372bb1ccb77c2e404105ef332d8376a1ca18d86eaef4dccba00d0f0e45",
+      "method": "bm25",
+      "snapshot_id": "snap-20261102-e41ee057",
+      "config_hash": "b78f0058",
+      "total_run_records": 24,
+      "excluded_behavior_qids": [
+        "q-missing_info-001",
+        "q-out_of_scope-001",
+        "q-manual-015"
+      ],
+      "overall": {
+        "count": 21,
+        "recall_at_5": 0.9285714285714286,
+        "mrr_at_5": 0.7103174603174603,
+        "all_evidence_found_count": 19,
+        "mean_latency_ms": 0.047619047619047616
+      },
+      "by_task_group": {
+        "maintenance": {
+          "count": 3,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "all_evidence_found_count": 3,
+          "mean_latency_ms": 0
+        },
+        "manual": {
+          "count": 15,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 0.7055555555555556,
+          "all_evidence_found_count": 15,
+          "mean_latency_ms": 0.06666666666666667
+        },
+        "multi_hop": {
+          "count": 3,
+          "recall_at_5": 0.5,
+          "mrr_at_5": 0.4444444444444444,
+          "all_evidence_found_count": 1,
+          "mean_latency_ms": 0
+        }
+      },
+      "per_question": [
+        {
+          "qid": "q-manual-001",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.3333333333333333,
+          "first_relevant_rank": 3,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p8"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p8"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-002",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p22"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p22"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1
+        },
+        {
+          "qid": "q-manual-003",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p35"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p35"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-multi_hop-001",
+          "task_group": "multi_hop",
+          "recall_at_5": 0.0,
+          "rr_at_5": 0.0,
+          "first_relevant_rank": null,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p34",
+            "vinfast-theon-2021-manual-vi@p35",
+            "vinfast-theon-2021-manual-vi@p36"
+          ],
+          "found_units": [],
+          "missing_units": [
+            "vinfast-theon-2021-manual-vi@p34",
+            "vinfast-theon-2021-manual-vi@p35",
+            "vinfast-theon-2021-manual-vi@p36"
+          ],
+          "all_evidence_found": false,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-004",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p36"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p36"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-005",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p29"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p29"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-006",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p44"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p44"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-007",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p45"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p45"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-multi_hop-002",
+          "task_group": "multi_hop",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p45",
+            "vinfast-theon-2021-manual-vi@p46"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p45",
+            "vinfast-theon-2021-manual-vi@p46"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-maintenance-001",
+          "task_group": "maintenance",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p54"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p54"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-maintenance-002",
+          "task_group": "maintenance",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p64"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p64"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-maintenance-003",
+          "task_group": "maintenance",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p66"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p66"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-008",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p68"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p68"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-009",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.25,
+          "first_relevant_rank": 4,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p69"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p69"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-010",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p69"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p69"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-011",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p71"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p71"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-012",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p71"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p71"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-013",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-014",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-multi_hop-003",
+          "task_group": "multi_hop",
+          "recall_at_5": 0.5,
+          "rr_at_5": 0.3333333333333333,
+          "first_relevant_rank": 3,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p73",
+            "vinfast-theon-2021-manual-vi@p74"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p74"
+          ],
+          "missing_units": [
+            "vinfast-theon-2021-manual-vi@p73"
+          ],
+          "all_evidence_found": false,
+          "latency_ms": 0
+        },
+        {
+          "qid": "q-manual-016",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 0
+        }
+      ]
+    },
+    {
+      "path": "../../evals/team-4.1/results/runs/snap-20261102-e41ee057__dense__b78f0058.jsonl",
+      "sha256": "a548b7e6618defd38cfc0b4af3304bd6043df9f259eff2a3265a9b6fd4b77c47",
+      "method": "dense",
+      "snapshot_id": "snap-20261102-e41ee057",
+      "config_hash": "b78f0058",
+      "total_run_records": 24,
+      "excluded_behavior_qids": [
+        "q-missing_info-001",
+        "q-out_of_scope-001",
+        "q-manual-015"
+      ],
+      "overall": {
+        "count": 21,
+        "recall_at_5": 0.8650793650793651,
+        "mrr_at_5": 0.65,
+        "all_evidence_found_count": 17,
+        "mean_latency_ms": 1391.857142857143
+      },
+      "by_task_group": {
+        "maintenance": {
+          "count": 3,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "all_evidence_found_count": 3,
+          "mean_latency_ms": 1290.6666666666667
+        },
+        "manual": {
+          "count": 15,
+          "recall_at_5": 0.8666666666666667,
+          "mrr_at_5": 0.5877777777777777,
+          "all_evidence_found_count": 13,
+          "mean_latency_ms": 1408.3333333333333
+        },
+        "multi_hop": {
+          "count": 3,
+          "recall_at_5": 0.7222222222222222,
+          "mrr_at_5": 0.6111111111111112,
+          "all_evidence_found_count": 1,
+          "mean_latency_ms": 1410.6666666666667
+        }
+      },
+      "per_question": [
+        {
+          "qid": "q-manual-001",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p8"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p8"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 2564
+        },
+        {
+          "qid": "q-manual-002",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p22"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p22"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1457
+        },
+        {
+          "qid": "q-manual-003",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.3333333333333333,
+          "first_relevant_rank": 3,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p35"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p35"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1451
+        },
+        {
+          "qid": "q-multi_hop-001",
+          "task_group": "multi_hop",
+          "recall_at_5": 0.6666666666666666,
+          "rr_at_5": 0.3333333333333333,
+          "first_relevant_rank": 3,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p34",
+            "vinfast-theon-2021-manual-vi@p35",
+            "vinfast-theon-2021-manual-vi@p36"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p35",
+            "vinfast-theon-2021-manual-vi@p36"
+          ],
+          "missing_units": [
+            "vinfast-theon-2021-manual-vi@p34"
+          ],
+          "all_evidence_found": false,
+          "latency_ms": 1615
+        },
+        {
+          "qid": "q-manual-004",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p36"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p36"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1467
+        },
+        {
+          "qid": "q-manual-005",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p29"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p29"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1188
+        },
+        {
+          "qid": "q-manual-006",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.25,
+          "first_relevant_rank": 4,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p44"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p44"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1368
+        },
+        {
+          "qid": "q-manual-007",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p45"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p45"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1218
+        },
+        {
+          "qid": "q-multi_hop-002",
+          "task_group": "multi_hop",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p45",
+            "vinfast-theon-2021-manual-vi@p46"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p45",
+            "vinfast-theon-2021-manual-vi@p46"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1253
+        },
+        {
+          "qid": "q-maintenance-001",
+          "task_group": "maintenance",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p54"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p54"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1392
+        },
+        {
+          "qid": "q-maintenance-002",
+          "task_group": "maintenance",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p64"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p64"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1228
+        },
+        {
+          "qid": "q-maintenance-003",
+          "task_group": "maintenance",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p66"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p66"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1252
+        },
+        {
+          "qid": "q-manual-008",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p68"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p68"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1167
+        },
+        {
+          "qid": "q-manual-009",
+          "task_group": "manual",
+          "recall_at_5": 0.0,
+          "rr_at_5": 0.0,
+          "first_relevant_rank": null,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p69"
+          ],
+          "found_units": [],
+          "missing_units": [
+            "vinfast-theon-2021-manual-vi@p69"
+          ],
+          "all_evidence_found": false,
+          "latency_ms": 1135
+        },
+        {
+          "qid": "q-manual-010",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.3333333333333333,
+          "first_relevant_rank": 3,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p69"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p69"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1589
+        },
+        {
+          "qid": "q-manual-011",
+          "task_group": "manual",
+          "recall_at_5": 0.0,
+          "rr_at_5": 0.0,
+          "first_relevant_rank": null,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p71"
+          ],
+          "found_units": [],
+          "missing_units": [
+            "vinfast-theon-2021-manual-vi@p71"
+          ],
+          "all_evidence_found": false,
+          "latency_ms": 1227
+        },
+        {
+          "qid": "q-manual-012",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p71"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p71"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1233
+        },
+        {
+          "qid": "q-manual-013",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.2,
+          "first_relevant_rank": 5,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1359
+        },
+        {
+          "qid": "q-manual-014",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1274
+        },
+        {
+          "qid": "q-multi_hop-003",
+          "task_group": "multi_hop",
+          "recall_at_5": 0.5,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p73",
+            "vinfast-theon-2021-manual-vi@p74"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p74"
+          ],
+          "missing_units": [
+            "vinfast-theon-2021-manual-vi@p73"
+          ],
+          "all_evidence_found": false,
+          "latency_ms": 1364
+        },
+        {
+          "qid": "q-manual-016",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.2,
+          "first_relevant_rank": 5,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 1428
+        }
+      ]
+    },
+    {
+      "path": "../../evals/team-4.1/results/runs/snap-20261102-e41ee057__hybrid_rrf__b78f0058.jsonl",
+      "sha256": "26bd3d6594459af11f1f2263699fd044fb5be11f99755fd9b0842ed1604f6d9d",
+      "method": "hybrid_rrf",
+      "snapshot_id": "snap-20261102-e41ee057",
+      "config_hash": "b78f0058",
+      "total_run_records": 24,
+      "excluded_behavior_qids": [
+        "q-missing_info-001",
+        "q-out_of_scope-001",
+        "q-manual-015"
+      ],
+      "overall": {
+        "count": 21,
+        "recall_at_5": 0.8968253968253969,
+        "mrr_at_5": 0.7714285714285715,
+        "all_evidence_found_count": 18,
+        "mean_latency_ms": 4.857142857142857
+      },
+      "by_task_group": {
+        "maintenance": {
+          "count": 3,
+          "recall_at_5": 1.0,
+          "mrr_at_5": 1.0,
+          "all_evidence_found_count": 3,
+          "mean_latency_ms": 4.333333333333333
+        },
+        "manual": {
+          "count": 15,
+          "recall_at_5": 0.9333333333333333,
+          "mrr_at_5": 0.7466666666666667,
+          "all_evidence_found_count": 14,
+          "mean_latency_ms": 4.866666666666666
+        },
+        "multi_hop": {
+          "count": 3,
+          "recall_at_5": 0.6111111111111112,
+          "mrr_at_5": 0.6666666666666666,
+          "all_evidence_found_count": 1,
+          "mean_latency_ms": 5.333333333333333
+        }
+      },
+      "per_question": [
+        {
+          "qid": "q-manual-001",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p8"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p8"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 6
+        },
+        {
+          "qid": "q-manual-002",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p22"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p22"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 5
+        },
+        {
+          "qid": "q-manual-003",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p35"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p35"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 4
+        },
+        {
+          "qid": "q-multi_hop-001",
+          "task_group": "multi_hop",
+          "recall_at_5": 0.3333333333333333,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p34",
+            "vinfast-theon-2021-manual-vi@p35",
+            "vinfast-theon-2021-manual-vi@p36"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p36"
+          ],
+          "missing_units": [
+            "vinfast-theon-2021-manual-vi@p34",
+            "vinfast-theon-2021-manual-vi@p35"
+          ],
+          "all_evidence_found": false,
+          "latency_ms": 4
+        },
+        {
+          "qid": "q-manual-004",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p36"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p36"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 4
+        },
+        {
+          "qid": "q-manual-005",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p29"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p29"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 4
+        },
+        {
+          "qid": "q-manual-006",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p44"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p44"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 4
+        },
+        {
+          "qid": "q-manual-007",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p45"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p45"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 4
+        },
+        {
+          "qid": "q-multi_hop-002",
+          "task_group": "multi_hop",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p45",
+            "vinfast-theon-2021-manual-vi@p46"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p45",
+            "vinfast-theon-2021-manual-vi@p46"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 6
+        },
+        {
+          "qid": "q-maintenance-001",
+          "task_group": "maintenance",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p54"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p54"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 5
+        },
+        {
+          "qid": "q-maintenance-002",
+          "task_group": "maintenance",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p64"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p64"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 3
+        },
+        {
+          "qid": "q-maintenance-003",
+          "task_group": "maintenance",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p66"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p66"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 5
+        },
+        {
+          "qid": "q-manual-008",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p68"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p68"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 5
+        },
+        {
+          "qid": "q-manual-009",
+          "task_group": "manual",
+          "recall_at_5": 0.0,
+          "rr_at_5": 0.0,
+          "first_relevant_rank": null,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p69"
+          ],
+          "found_units": [],
+          "missing_units": [
+            "vinfast-theon-2021-manual-vi@p69"
+          ],
+          "all_evidence_found": false,
+          "latency_ms": 5
+        },
+        {
+          "qid": "q-manual-010",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p69"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p69"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 4
+        },
+        {
+          "qid": "q-manual-011",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.2,
+          "first_relevant_rank": 5,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p71"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p71"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 5
+        },
+        {
+          "qid": "q-manual-012",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p71"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p71"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 7
+        },
+        {
+          "qid": "q-manual-013",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 5
+        },
+        {
+          "qid": "q-manual-014",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 1.0,
+          "first_relevant_rank": 1,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 5
+        },
+        {
+          "qid": "q-multi_hop-003",
+          "task_group": "multi_hop",
+          "recall_at_5": 0.5,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p73",
+            "vinfast-theon-2021-manual-vi@p74"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p74"
+          ],
+          "missing_units": [
+            "vinfast-theon-2021-manual-vi@p73"
+          ],
+          "all_evidence_found": false,
+          "latency_ms": 6
+        },
+        {
+          "qid": "q-manual-016",
+          "task_group": "manual",
+          "recall_at_5": 1.0,
+          "rr_at_5": 0.5,
+          "first_relevant_rank": 2,
+          "relevant_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "found_units": [
+            "vinfast-theon-2021-manual-vi@p76"
+          ],
+          "missing_units": [],
+          "all_evidence_found": true,
+          "latency_ms": 6
+        }
+      ]
+    }
+  ]
+}

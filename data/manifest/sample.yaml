@@ -1,0 +1,17 @@
+# Bộ tài liệu mẫu để cả team dựng cùng một snapshot khi phát triển Generation, UI và Eval.
+# Xem docs/QUICKSTART.md. Không thay cho sources.yaml (nguồn chính thức).
+# Giữ nguyên checksum_sha256 và retrieved_at: hai trường này quyết định snapshot_id.
+sources:
+  - doc_id: vinfast-theon-2021-manual-vi
+    title: Hướng dẫn sử dụng xe máy điện VinFast Theon
+    source_uri: https://static-cms-prod.vinfastauto.com/theon-2021.pdf
+    format: pdf
+    doc_type: manual
+    brand: VinFast
+    model: Theon
+    model_year: 2021
+    language: vi
+    version: BOL00004723-08
+    checksum_sha256: 224362b84b6a3c8cb404fe89faae3781f50bd1c07fea68e752bef9b011949577
+    retrieved_at: "2026-11-02T21:27:00+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

@@ -1,0 +1,148 @@
+{
+  "qid": "q-manual-003",
+  "generated_at": "2026-11-04T03:35:46.939236+00:00",
+  "answer": {
+    "question": "Khi xe đang Tắt hoặc Parking, dùng nút trên tay lái để mở yên như thế nào và xe xác nhận ra sao?",
+    "answer": "Để mở yên xe khi xe đang ở chế độ Tắt hoặc Parking, bạn thực hiện các bước sau:\n\n1. Đặt Smart Key trong bán kính cách đầu xe khoảng 1 mét.\n2. Nhấn một lần nút đa chức năng trên cụm tay lái bên phải.\n\nXe sẽ phản hồi lại bằng hiệu lệnh âm thanh và nháy đèn xi-nhan hai lần để xác nhận việc mở yên xe thành công [2][4].",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 2,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00055",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 35,
+        "page_end": 35,
+        "section_path": [],
+        "quote": "KHỞI ĐỘNG VÀ VẬN HÀNH \n \n29 \n \n3. Nhấn nút khởi động xe một lần để bật xe lên. \n4. Xe bật lên, cụm đồng hồ đa chức năng bật sáng. Khi đó, khóa cổ sẽ tự động mở. \n4.3.3. Mở khóa cổ \n1. Khi xe đang trong chế độ Tắt hoặc Parking. \n2. Đặt Smart Key trong bán kính cách đầu xe khoảng 1 mét. \n3. Nhấn giữ n",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      },
+      {
+        "marker": 4,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00056",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 35,
+        "page_end": 35,
+        "section_path": [],
+        "quote": "bán kính cách đầu xe khoảng 1 mét. \n3. Nhấn một lần nút đa chức năng trên cụm tay lái bên phải. \n4. Xe mở khóa yên xe và phản hồi lại bằng hiệu lệnh âm thanh và nháy đèn xi-nhan hai lần. \nMở bằng Smart Key \nXem chi tiết ở mục 3.6. Khóa thông minh Smart Key. \n4.3.5. Khóa cổ lái \n1. Khi xe đang trong ",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00042",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 42,
+          "text": "TÌM HIỂU CÁC TÍNH NĂNG CỦA XE \n \n20 \n \n \nTắt xe Khi xe đang đứng yên, nháy đúp để tắt xe. \nKích hoạt tay ga Khi xe đang ở chế độ Parking, bóp phanh sau đó nhấn 1 lần \nhoặc nhấn giữ để thoát chế độ Parking và kích hoạt tay ga. \nVô hiệu hóa tay ga Khi xe đang đ ứng yên, nhấn 1 lần hoặc nhấn giữ để vào chế \nđộ Parking và vô hiệu hóa tay ga. \nG. Nút đa chức năng \n \nMở khóa yên điện \nXem cách sử dụng ở mục 4.3. Khóa/mở khóa hệ thống điện Khóa khóa cổ điện \nMở khóa cổ điện \n \n  \n",
+          "page_start": 26,
+          "page_end": 26,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.03278688524590164,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00055",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 55,
+          "text": "KHỞI ĐỘNG VÀ VẬN HÀNH \n \n29 \n \n3. Nhấn nút khởi động xe một lần để bật xe lên. \n4. Xe bật lên, cụm đồng hồ đa chức năng bật sáng. Khi đó, khóa cổ sẽ tự động mở. \n4.3.3. Mở khóa cổ \n1. Khi xe đang trong chế độ Tắt hoặc Parking. \n2. Đặt Smart Key trong bán kính cách đầu xe khoảng 1 mét. \n3. Nhấn giữ nút đa chức năng trên cụm tay lái bên phải khoảng 1,5 giây. \n4. Khóa cổ tự động mở ra. Nếu không mở được, xe phản hồi lại bằng hiệu lệnh âm thanh và nháy đèn xi -\nnhan hai lần, đồng thời hiện mã lỗi để cảnh báo. \n5. Kiểm tra lại cổ lái xem đã mở khóa thành công chưa. \n4.3.4. Mở khóa yên xe \nMở bằng nút trên cụm tay lái bên phải \n1. Khi xe đang trong chế độ Tắt hoặc Parking. \n2. Đặt Smart Key trong bán kính cách đầu xe khoảng 1 mét. \n3. Nhấn một lần nút đa chức năng trên cụm tay lái bên phải. \n4. ",
+          "page_start": 35,
+          "page_end": 35,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.03200204813108039,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00034",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 34,
+          "text": "TÌM HIỂU CÁC TÍNH NĂNG CỦA XE \n \n16 \n \nC. Phím  Tìm xe \nKhi xe ở chế độ Tắt hoặc Parking, nhấn phím một lần để tìm xe, xe sẽ phản \nhồi lại bằng hiệu lệnh âm thanh và nháy đèn xi-nhan ba lần. \nKhi xe ở chế độ Tắt hoặc Parking, nháy đúp phím đ ể mở cốp, xe sẽ phản \nhồi lại bằng hiệu lệnh âm thanh và nháy đèn xi-nhan hai lần. \nD. Đèn chỉ thị \nĐèn chỉ thị nháy sáng mỗi khi người dùng nhấn vào bất kỳ phím nào trên \nkhóa Smart Key. \nCHÚ Ý: \n• Chức năng chống trộm mặc định bị tắt đi, người dùng phải chủ động bật lên mỗi khi tắt xe. \n• Người dùng chỉ có thể bật/tắt chế độ chống trộm sau khi tắt xe. \n• Khi khóa Smart Key bị thất lạc hoặc hỏng hóc, người dùng có thể vô hiệu hóa, thay thế và đăng ký lại \nbằng ứng dụng điện thoại. \n• Bất kỳ ai sở hữu Smart Key đều có thể thực hiện mở khóa yên điện, mở",
+          "page_start": 22,
+          "page_end": 22,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.03125763125763126,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00056",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 56,
+          "text": "bán kính cách đầu xe khoảng 1 mét. \n3. Nhấn một lần nút đa chức năng trên cụm tay lái bên phải. \n4. Xe mở khóa yên xe và phản hồi lại bằng hiệu lệnh âm thanh và nháy đèn xi-nhan hai lần. \nMở bằng Smart Key \nXem chi tiết ở mục 3.6. Khóa thông minh Smart Key. \n4.3.5. Khóa cổ lái \n1. Khi xe đang trong chế độ Tắt. \n2. Đặt Smart Key trong bán kính cách đầu xe khoảng 1 mét. ",
+          "page_start": 35,
+          "page_end": 35,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.03125,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00058",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 58,
+          "text": "an đầu. \n4.4.3. Dừng xe \nSau khi dừng xe: \n• Nhấn nút khởi động xe một lần để đưa xe vào chế độ Parking. \n• Nhấn đúp nút khởi động xe để tắt xe. ",
+          "page_start": 36,
+          "page_end": 36,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.030834914611005692,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1238,
+      "output_tokens": 98,
+      "cost_usd": null
+    },
+    "latency_ms": 3812
+  }
+}

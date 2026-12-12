@@ -1,0 +1,12 @@
+# Metadata cho: python -m scripts.ingest --file ... --metadata <file-nay>
+# Chỉnh lại các giá trị theo tài liệu thật trước khi chạy.
+doc_type: manual
+brand: VinFast
+model: null
+model_year: null
+language: vi
+effective_date: null #YYYY-MM-DD
+# Có thể bổ sung title, source_uri, version, license_note, doc_id.
+# Nếu bỏ trống: title lấy từ tên file; doc_id = upload-<sha256[:12]>;
+# source_uri = upload://<filename>; retrieved_at là thời điểm chạy có timezone.
+# Không tự điền effective_date bằng ngày tải.

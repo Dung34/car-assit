@@ -1,0 +1,125 @@
+{
+  "qid": "q-manual-009",
+  "generated_at": "2026-11-04T03:36:10.776853+00:00",
+  "answer": {
+    "question": "Tôi xoay tay ga nhưng xe đứng im. Theo hướng dẫn, cần kiểm tra những gì trước?",
+    "answer": "Bạn có thể cho biết mẫu xe và đời xe của bạn không?",
+    "behavior": "clarify",
+    "citations": [],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00104",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 104,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n55 \n \n6.2.12. Kiểm tra vòng bi bánh xe \nỔ bi bánh xe trước và sau phải được kiểm tra định kỳ theo lịch \nbảo dưỡng và bôi trơn quy định. Nếu thấy moay-ơ bánh xe bị \nrơ lỏng hay quay bánh xe không trơn tru, hãy mang xe đ ến \nNPP của VinFast để kiểm tra ổ bi. \n \n6.2.13. Kiểm tra và bôi trơn chân chống đứng và chân chống cạnh \nHoạt động của chân chống chính và chân chống cạnh phải được kiểm tra mỗi lần vận hành xe. Các chốt \nxoay (A) và (B), bề mặt tiếp xúc phải được bôi trơn nếu cần thiết. \n",
+          "page_start": 61,
+          "page_end": 61,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.031054405392392875,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00053",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 53,
+          "text": "nh. Phải đảm \nbảo phanh hoạt động tốt. \n• Tay ga điện: Tắt xe đi, th ử vặn và thả tay ga để kiểm tra khả năng vận hành mượt mà và t ự trả về vị trí \nban đầu của tay ga. \n• Lốp xe: Kiểm tra áp suất và độ mòn của cả hai lốp xe. Xem mục 6.2.10. Lốp xe để biết thêm chi tiết. \nKiểm tra\ntrước khi vận hành\nMở khóa\nhệ thống điện\nVận hành\nxe điện của bạn",
+          "page_start": 33,
+          "page_end": 33,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.030798389007344232,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00096",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 96,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n51 \n \n6.2.8. Kiểm tra giảm xóc trước \nTình trạng hoạt động của giảm xóc trước cần phải được kiểm tra định kỳ như quy định trong lịch hướng \ndẫn bảo dưỡng định kỳ. \nKiểm tra tình trạng: \n• Kiểm tra b ề mặt ống nhún xem có b ị hư h ỏng \nkhông, có rò rỉ dầu giảm chấn không. \nKiểm tra hoạt động: \n• Dựng xe trên b ề mặt bằng phẳng và gi ữ xe thẳng \nđứng. Lưu ý gi ữ xe chắc chắn để tránh nguy hi ểm \ndo xe bị đổ. \n• Trong khi bóp phanh trư ớc, nhún gi ảm xóc lên \nxuống vài lần để xem hoạt động nhún và hồi có trơn \ntru, êm ái không. \nCHÚ Ý: Nếu phát hiện có sự hư hỏng hay hoạt động \nbất thư ờng nào c ủa gi ảm xóc trư ớc, hãy đ ến NPP \ncủa VinFast để kiểm tra. \n \n6.2.9. Bánh trước \n⚠ CẢNH BÁO! \nGiữ chắc chắn để tránh nguy hiểm do xe đổ. \nKiểm tra lực siết tiêu chu",
+          "page_start": 57,
+          "page_end": 57,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.030536130536130537,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00093",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 93,
+          "text": " trơn tay phanh trái-phải \nHoạt động của tay phanh (trái/ph ải) phải được kiểm \ntra trư ớc mỗi lần v ận hành xe và nên bôi trơn ch ốt \nxoay (A) nếu cần thiết. \n \nA",
+          "page_start": 55,
+          "page_end": 55,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.0288981288981289,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00043",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 43,
+          "text": "TÌM HIỂU CÁC TÍNH NĂNG CỦA XE \n \n21 \n \nH. Tay ga điện \n \n• Vặn tay ga điện theo chiều (A) sẽ cấp năng lượng ra động \ncơ đi ện đ ể xe ti ến v ề phía trư ớc. Năng lư ợng c ấp cho \nđộng cơ điện tỉ lệ thuận với góc vặn tay ga điện. \n• Thả tay ga về vị trí tự do (N) để thả trôi xe. \n• Vặn tay ga đi ện theo chi ều (B) để phanh tái sinh. Dùng \ntay phanh để điều khiển lực phanh theo ý muốn. \n• Khi xe đang ch ạy và tay ga đi ện được thả về vị trí tự do \n(N), xe sẽ không tiêu thụ năng lượng và tiếp tục chạy do \nquán tính. \n3.7. Tay phanh \nKhi tay phanh trái hoặc phải được bóp, nó đồng thời tác động vào công tắc phanh điện. Khi đó: \n• Đèn phanh được bật sáng. \n• Chỉ thị phanh  hiển thị trên HMI. \n3.8. Chân chống cạnh \nChân chống cạnh được bố trí ở bên trái xe. Dùng chân để nâng hoặc hạ chân chống cạn",
+          "page_start": 27,
+          "page_end": 27,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.028665028665028666,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1299,
+      "output_tokens": 18,
+      "cost_usd": null
+    },
+    "latency_ms": 2338
+  }
+}

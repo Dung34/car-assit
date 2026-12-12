@@ -1,0 +1,29 @@
+# Secrets / local settings
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+coverage/
+*.log
+*.sqlite
+*.sqlite3
+
+# Local data and large artifacts (not committed)
+data/raw/
+data/derived/
+data/processed/
+data/indexes/
+*.mp4
+*.mov

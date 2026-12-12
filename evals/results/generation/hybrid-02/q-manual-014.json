@@ -1,0 +1,137 @@
+{
+  "qid": "q-manual-014",
+  "generated_at": "2026-11-04T03:36:19.796072+00:00",
+  "answer": {
+    "question": "143 kg, 130 kg và 273 kg trong bảng thông số Theon lần lượt chỉ những khối lượng nào?",
+    "answer": "143 kg là khối lượng bản thân của xe và 2 ắc-quy Li-ion, 130 kg là khối lượng cho phép chở (bao gồm người lái, người ngồi sau và các vật dụng kèm theo), và 273 kg là khối lượng toàn bộ (bao gồm xe, người lái, người ngồi sau và các vật dụng kèm theo) [1].",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 1,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00124",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 76,
+        "page_end": 76,
+        "section_path": [],
+        "quote": "THÔNG SỐ KỸ THUẬT \n \n70 \n \nKHỐI LƯỢNG \nKhối lượng bản thân \n(xe và 2 ắc-quy Li-ion) \n143 kg \nPhân bố bánh trước 60 kg \nPhân bố bánh sau 83 kg \nKhối lượng cho phép chở \n(người lái, ngư ời ng ồi sau và các v ật d ụng kèm \ntheo) \n130 kg \nSố người cho phép chở \n(người lái và người ngồi sau) \n02 người \nK",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00124",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 124,
+          "text": "THÔNG SỐ KỸ THUẬT \n \n70 \n \nKHỐI LƯỢNG \nKhối lượng bản thân \n(xe và 2 ắc-quy Li-ion) \n143 kg \nPhân bố bánh trước 60 kg \nPhân bố bánh sau 83 kg \nKhối lượng cho phép chở \n(người lái, ngư ời ng ồi sau và các v ật d ụng kèm \ntheo) \n130 kg \nSố người cho phép chở \n(người lái và người ngồi sau) \n02 người \nKhối lượng toàn bộ 273 kg \nPhân bố bánh trước 93 kg \nPhân bố bánh sau 180 kg \nBÁNH XE \nBánh trước (kích cỡ, tải trọng, tốc độ, áp suất) 100/80-16; 50P; 190 kPa \nBánh sau (kích cỡ, tải trọng, tốc độ, áp suất) 120/80-16; 60P; 210 kPa \n \n ",
+          "page_start": 76,
+          "page_end": 76,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.03278688524590164,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00016",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 16,
+          "text": "THÔNG TIN AN TOÀN \n \n3 \n \n2. THÔNG TIN AN TOÀN \n2.1. Vị trí các nhãn mác quan trọng \nĐọc và hiểu tất cả các nhãn mác trên xe. Những nhãn mác này chứa các thông tin quan trọng để bạn vận \nhành xe an toàn và đúng cách. Không đư ợc bóc bất kỳ một nhãn mác nào trên xe. Nếu những nhãn mác \nnày khó đọc hoặc bị bong ra, hãy đến NPP của VinFast để thay thế. \n \nA. Tem nhãn hàng hóa \n \nB. Tem thông số lốp \n \nB A\n",
+          "page_start": 9,
+          "page_end": 9,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.03149801587301587,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00122",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 122,
+          "text": "THÔNG SỐ KỸ THUẬT \n \n68 \n \n9.1.3. Mã khóa Smart Key \nLưu lại tem trên túi đựng Smart Key để sử dụng khi ghép đôi Smart Key với xe. \n9.2. Thông số kỹ thuật \nĐỘNG CƠ \nLoại động cơ Động cơ điện một chiều không chổi than \nBộ điều khiển Bộ điều khi ển đ ộng cơ hi ệu su ất cao, phanh tái \nsinh \nVận tốc lớn nhất 90 km/h \nHỆ THỐNG ẮC-QUY ĐỘNG LỰC \nLoại ắc-quy Ắc-quy Lithium-ion \nDung lượng danh định 24,8 Ah \nKhối lượng trung bình 19,6 kg (2 ắc-quy Li-ion) \nĐiện áp danh định 50,4 V \nẮC-QUY CHÌ A-XÍT \nDung lượng danh định 3,5 Ah \nĐiện áp danh định 12 V \n  ",
+          "page_start": 74,
+          "page_end": 74,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.0304147465437788,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00012",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 12,
+          "text": "GIỚI THIỆU \n \n1 \n \n1. GIỚI THIỆU \n1.1. Thông điệp từ VinFast \nXin chúc mừng và cảm ơn bạn đã chọn mua xe máy điện THEON. Sự lựa chọn của bạn đã góp phần giúp \ncho môi trường sống của chúng ta trở nên xanh và sạch hơn. \nCuốn hướng dẫn sử dụng này cung c ấp cho bạn những kiến thức hữu ích đ ể làm quen và hi ểu sự hoạt \nđộng của xe điện THEON cũng như bảo trì, bảo dưỡng chiếc xe của bạn đúng cách. \nTất cả các thông tin trong tài li ệu này ch ỉ mới nhất tại thời điểm in. Do chính sách liên t ục cải tiến sản \nphẩm, nên VinFast giữ lại quyền thay đổi nội dung mà không c ần báo trước. Các thông tin v ề sản phẩm \ncủa VinFast được chia sẻ tại: www.vinfastauto.com. \nCHÚ Ý: Tài liệu hướng dẫn sử dụng này nên được xem như là một phần không thể thiếu của chiếc xe. Bạn \nnên cất trên xe để tiện tham khảo",
+          "page_start": 7,
+          "page_end": 7,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.03007688828584351,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00000",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 0,
+          "text": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nNHÃN HIỆU: VINFAST \nSỐ LOẠI: THEON \nHƯỚNG DẪN SỬ DỤNG BOL00004723-08 ",
+          "page_start": 1,
+          "page_end": 1,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.029411764705882353,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1208,
+      "output_tokens": 84,
+      "cost_usd": null
+    },
+    "latency_ms": 2297
+  }
+}

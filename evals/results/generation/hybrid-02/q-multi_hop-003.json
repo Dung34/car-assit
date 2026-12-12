@@ -1,0 +1,148 @@
+{
+  "qid": "q-multi_hop-003",
+  "generated_at": "2026-11-04T03:36:22.694910+00:00",
+  "answer": {
+    "question": "Khi ghi lại thông tin nhận dạng và chuẩn bị ghép đôi Smart Key, số động cơ có bao nhiêu ký tự, nằm ở đâu và cần giữ lại tem nào?",
+    "answer": "Số động cơ có 15 ký tự và nằm ở vị trí được ghi trên nhãn mác của xe. Bạn cần giữ lại tem trên túi đựng Smart Key để sử dụng khi ghép đôi Smart Key với xe [4][2].",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 4,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00011",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 5,
+        "page_end": 5,
+        "section_path": [],
+        "quote": "..................... 66 \n9.1.1. Số khung .............................................................. 66 \n9.1.2. Số động cơ .......................................................... 67 \n9.1.3. Mã khóa Smart Key ....................................... 68 \n9.2. Thông số kỹ thuật ..................",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      },
+      {
+        "marker": 2,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00122",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 74,
+        "page_end": 74,
+        "section_path": [],
+        "quote": "THÔNG SỐ KỸ THUẬT \n \n68 \n \n9.1.3. Mã khóa Smart Key \nLưu lại tem trên túi đựng Smart Key để sử dụng khi ghép đôi Smart Key với xe. \n9.2. Thông số kỹ thuật \nĐỘNG CƠ \nLoại động cơ Động cơ điện một chiều không chổi than \nBộ điều khiển Bộ điều khi ển đ ộng cơ hi ệu su ất cao, phanh tái \nsinh \nVận tốc lớ",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00032",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 32,
+          "text": "TÌM HIỂU CÁC TÍNH NĂNG CỦA XE \n \n15 \n \n3.5. Khóa thông minh Smart Key \nMỗi xe được trang bị 2 khóa Smart Key có chức năng tương tự nhau. Khóa đã được ghép đôi với xe khi giao \ncho khách hàng. Xe xác nhận 2 chiều với khóa Smart Key để xác nhận xem Smart Key có được đăng ký với \nxe hay không. Smart Key sử dụng sóng vô tuyến tần số thấp (LF) để xác thực với xe và tần số cực cao (UHF) \nđể điều khiển xe. \nCác phím bấm và chức năng \nA. Phím  Bật/Tắt chức năng tầm gần \nChức năng tầm gần sử dụng sóng vô tuyến tần số thấp. \nKhi nhấn phím m ột lần, Smart Key nh ấp nháy đèn xanh nghĩa là ch ức \nnăng tầm gần đang bật, Smart Key nhấp nháy đèn đỏ nghĩa là chức năng \ntầm gần đang tắt. \nKhi nhấn giữ phím, Smart Key nh ấp nháy đèn ch ỉ thị. Nếu lần cuối, đèn \nchỉ thị nháy đỏ, chức năng tầm gần bị tắt đi. N",
+          "page_start": 21,
+          "page_end": 21,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.032266458495966696,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00122",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 122,
+          "text": "THÔNG SỐ KỸ THUẬT \n \n68 \n \n9.1.3. Mã khóa Smart Key \nLưu lại tem trên túi đựng Smart Key để sử dụng khi ghép đôi Smart Key với xe. \n9.2. Thông số kỹ thuật \nĐỘNG CƠ \nLoại động cơ Động cơ điện một chiều không chổi than \nBộ điều khiển Bộ điều khi ển đ ộng cơ hi ệu su ất cao, phanh tái \nsinh \nVận tốc lớn nhất 90 km/h \nHỆ THỐNG ẮC-QUY ĐỘNG LỰC \nLoại ắc-quy Ắc-quy Lithium-ion \nDung lượng danh định 24,8 Ah \nKhối lượng trung bình 19,6 kg (2 ắc-quy Li-ion) \nĐiện áp danh định 50,4 V \nẮC-QUY CHÌ A-XÍT \nDung lượng danh định 3,5 Ah \nĐiện áp danh định 12 V \n  ",
+          "page_start": 74,
+          "page_end": 74,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.03200204813108039,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00034",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 34,
+          "text": "TÌM HIỂU CÁC TÍNH NĂNG CỦA XE \n \n16 \n \nC. Phím  Tìm xe \nKhi xe ở chế độ Tắt hoặc Parking, nhấn phím một lần để tìm xe, xe sẽ phản \nhồi lại bằng hiệu lệnh âm thanh và nháy đèn xi-nhan ba lần. \nKhi xe ở chế độ Tắt hoặc Parking, nháy đúp phím đ ể mở cốp, xe sẽ phản \nhồi lại bằng hiệu lệnh âm thanh và nháy đèn xi-nhan hai lần. \nD. Đèn chỉ thị \nĐèn chỉ thị nháy sáng mỗi khi người dùng nhấn vào bất kỳ phím nào trên \nkhóa Smart Key. \nCHÚ Ý: \n• Chức năng chống trộm mặc định bị tắt đi, người dùng phải chủ động bật lên mỗi khi tắt xe. \n• Người dùng chỉ có thể bật/tắt chế độ chống trộm sau khi tắt xe. \n• Khi khóa Smart Key bị thất lạc hoặc hỏng hóc, người dùng có thể vô hiệu hóa, thay thế và đăng ký lại \nbằng ứng dụng điện thoại. \n• Bất kỳ ai sở hữu Smart Key đều có thể thực hiện mở khóa yên điện, mở",
+          "page_start": 22,
+          "page_end": 22,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.031009615384615385,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00011",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 11,
+          "text": "..................... 66 \n9.1.1. Số khung .............................................................. 66 \n9.1.2. Số động cơ .......................................................... 67 \n9.1.3. Mã khóa Smart Key ....................................... 68 \n9.2. Thông số kỹ thuật ................................................. 68 \n ",
+          "page_start": 5,
+          "page_end": 5,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.03009207275993712,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00016",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 16,
+          "text": "THÔNG TIN AN TOÀN \n \n3 \n \n2. THÔNG TIN AN TOÀN \n2.1. Vị trí các nhãn mác quan trọng \nĐọc và hiểu tất cả các nhãn mác trên xe. Những nhãn mác này chứa các thông tin quan trọng để bạn vận \nhành xe an toàn và đúng cách. Không đư ợc bóc bất kỳ một nhãn mác nào trên xe. Nếu những nhãn mác \nnày khó đọc hoặc bị bong ra, hãy đến NPP của VinFast để thay thế. \n \nA. Tem nhãn hàng hóa \n \nB. Tem thông số lốp \n \nB A\n",
+          "page_start": 9,
+          "page_end": 9,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.029273504273504274,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1325,
+      "output_tokens": 53,
+      "cost_usd": null
+    },
+    "latency_ms": 2898
+  }
+}

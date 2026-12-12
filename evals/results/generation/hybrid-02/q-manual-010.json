@@ -1,0 +1,137 @@
+{
+  "qid": "q-manual-010",
+  "generated_at": "2026-11-04T03:36:12.472551+00:00",
+  "answer": {
+    "question": "Bật điện xe mà không có phản hồi thì nên kiểm tra nguồn nào, và làm gì nếu thử lại vẫn không được?",
+    "answer": "Khi bật điện xe mà không có phản hồi, bạn nên kiểm tra nguồn điện ắc-quy chì a-xít. Nếu sau khi kiểm tra mà vẫn không khởi động được, bạn hãy liên hệ hỗ trợ kỹ thuật [1].",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 1,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00115",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 69,
+        "page_end": 69,
+        "section_path": [],
+        "quote": "XỬ LÝ SỰ CỐ \n \n63 \n \nMã lỗi Mô tả Mã lỗi Mô tả \n52 Lỗi mô-đun BLE của HMI 100 Lỗi chức năng ABS-Phanh chống bó cứng \n53 Lỗi cảm biến gia tốc VCU 110 Khóa cổ điện bị kẹt \n54 Điện áp ắc-quy chì a-xít quá thấp   \n7.2. Vặn ga xe không chạy \n• Kiểm tra chỉ thị chế độ Parking và chỉ thị phanh trên HMI. \n•",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00115",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 115,
+          "text": "XỬ LÝ SỰ CỐ \n \n63 \n \nMã lỗi Mô tả Mã lỗi Mô tả \n52 Lỗi mô-đun BLE của HMI 100 Lỗi chức năng ABS-Phanh chống bó cứng \n53 Lỗi cảm biến gia tốc VCU 110 Khóa cổ điện bị kẹt \n54 Điện áp ắc-quy chì a-xít quá thấp   \n7.2. Vặn ga xe không chạy \n• Kiểm tra chỉ thị chế độ Parking và chỉ thị phanh trên HMI. \n• Kiểm tra xem đã rút sạc khỏi xe chưa. \n7.3. Xe liên tục báo chống trộm \n• Đặt Smart Key lại gần đầu xe khoảng 1 mét. \n• Dùng Smart Key tạm dừng hoặc tắt cảnh báo chống trộm. \n7.4. Không khởi động được xe \nBật điện xe nhưng xe không có phản hồi gì: \n• Kiểm tra nguồn điện ắc-quy chì a-xít sau đó thử khởi động lại. \n• Nếu không thành công, bạn hãy liên hệ hỗ trợ kỹ thuật. \n \n ",
+          "page_start": 69,
+          "page_end": 69,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.032266458495966696,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00071",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 71,
+          "text": " chốt \nan toàn trên đầu cáp nguồn. \n4. Kiểm tra lại để chắc chắn rằng cáp nguồn đã được cắm hoàn toàn vào ắc-quy Li-ion. \n⚠ CẢNH BÁO! \nPhải tuân thủ các bước tháo lắp ắc-quy Li-ion đã nêu ở trên. Trường hợp không tuân thủ có thể dẫn đến \ncác hư hỏng trong hệ thống điện của xe. \n5.2. Ắc-quy chì a-xít \nẮc-quy chì a-xít được đặt trong khoang chứa trên sàn đề chân và có thể được tháo khỏi xe khi cần thiết. ",
+          "page_start": 42,
+          "page_end": 42,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.028588564574170333,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00105",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 105,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n56 \n \n \n⚠ CẢNH BÁO! \nNếu chân chống chính hoặc chân chống cạnh gập lên, hạ xuống không trơn tru, hãy đem xe đến NPP \ncủa \nVinFast để được kiểm tra, sửa chữa. Nếu chân chống chính hoặc chân chống cạnh không được gập lên \nvà vẫn tiếp xúc với mặt đất sẽ làm cho người điều khiển xe bị chi phối và mất kiểm soát. \nChất bôi trơn khuyến cáo: Mỡ bôi trơn. \nA B",
+          "page_start": 62,
+          "page_end": 62,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.028083267871170464,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00078",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 78,
+          "text": "gian sạc trên xe sẽ dài hơn với sạc trực tiếp vào ắc-quy do sạc vừa phải cấp nguồn cho ắc-quy và các \nthiết bị khác. \n• Nếu màn hình không sáng sau 45 giây kể từ khi bật khóa điện và hiện tượng này lặp đi lặp lại nhiều lần, \nhãy tháo ắc-quy khỏi xe và cắm ắc-quy trực tiếp với sạc. Chờ ít nhất 1 phút, sau đó tháo ắc-quy khỏi sạc \nvà cắm lại lên xe. \n5.4.4. Chỉ thị trên cụm đồng hồ đa chức năng HMI \nKhi cắm sạc vào xe, biểu tượng  hiện lên trên HMI và xe sẽ không thể vận hành động cơ để đảm bảo an \ntoàn. \n5.4.5. Chỉ thị trên sạc điện \nSạc điện sử dụng hai màu đèn chỉ thị để thể hiện trạng thái sạc. \n",
+          "page_start": 46,
+          "page_end": 46,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.02797067901234568,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00053",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 53,
+          "text": "nh. Phải đảm \nbảo phanh hoạt động tốt. \n• Tay ga điện: Tắt xe đi, th ử vặn và thả tay ga để kiểm tra khả năng vận hành mượt mà và t ự trả về vị trí \nban đầu của tay ga. \n• Lốp xe: Kiểm tra áp suất và độ mòn của cả hai lốp xe. Xem mục 6.2.10. Lốp xe để biết thêm chi tiết. \nKiểm tra\ntrước khi vận hành\nMở khóa\nhệ thống điện\nVận hành\nxe điện của bạn",
+          "page_start": 33,
+          "page_end": 33,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.02719970792259949,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1187,
+      "output_tokens": 50,
+      "cost_usd": null
+    },
+    "latency_ms": 1694
+  }
+}

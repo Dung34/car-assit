@@ -1,0 +1,148 @@
+{
+  "qid": "q-multi_hop-002",
+  "generated_at": "2026-11-04T03:35:59.332884+00:00",
+  "answer": {
+    "question": "Nếu rút sạc đột ngột khi đang sạc, thời gian chờ để cắm lại khi sạc trên xe và khi sạc trực tiếp ắc-quy ngoài xe khác nhau ra sao?",
+    "answer": "Thời gian chờ để cắm lại khi rút sạc đột ngột là khác nhau giữa sạc trên xe và sạc trực tiếp ắc-quy ngoài xe. Cụ thể:\n\n- Khi sạc trên xe, nếu rút sạc đột ngột, bạn cần đợi ít nhất 10 giây trước khi cắm sạc trở lại [2].\n- Khi sạc trực tiếp vào ắc-quy, bạn cần đợi ít nhất 1 phút trước khi cắm sạc trở lại [1].\n\nDo đó, thời gian chờ khi sạc trực tiếp vào ắc-quy lâu hơn so với khi sạc trên xe.",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 2,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00076",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 45,
+        "page_end": 45,
+        "section_path": [],
+        "quote": "ột ngột khi đang sạc, \nvui lòng đợi ít nhất 10 giây và cắm sạc trở lại. \n5.4.2. Sạc điện ắc-quy Li-ion bên ngoài xe \nQuy trình sạc ắc-quy Li-ion bên ngoài xe: \n1. Tháo ắc-quy Li-ion khỏi xe theo hướng dẫn 5.1.3. Tháo và lắp đặt ắc-quy Li-ion vào xe. \n2. Kết nối đầu ra DC của bộ sạc với cổng kết nối ",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      },
+      {
+        "marker": 1,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00077",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 46,
+        "page_end": 46,
+        "section_path": [],
+        "quote": "THÔNG TIN VỀ ẮC-QUY VÀ SẠC ĐIỆN \n \n40 \n \nCHÚ Ý: \n• Khi sạc trực tiếp vào ắc-quy, bạn nên cắm sạc dứt khoát. Nếu kết nối bị chập chờn, hãy rút phích nguồn \ncủa sạc và cắm trở lại \n• Không nên sạc ắc-quy ngay sau khi lấy ắc-quy ra khỏi xe. Đợi ít nhất 1 phút trước khi cắm sạc. \n• Nếu rút sạc đột ngột ",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00077",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 77,
+          "text": "THÔNG TIN VỀ ẮC-QUY VÀ SẠC ĐIỆN \n \n40 \n \nCHÚ Ý: \n• Khi sạc trực tiếp vào ắc-quy, bạn nên cắm sạc dứt khoát. Nếu kết nối bị chập chờn, hãy rút phích nguồn \ncủa sạc và cắm trở lại \n• Không nên sạc ắc-quy ngay sau khi lấy ắc-quy ra khỏi xe. Đợi ít nhất 1 phút trước khi cắm sạc. \n• Nếu rút sạc đột ngột khi đang sạc, vui lòng đợi ít nhất 1 phút và cắm sạc trở lại. \n5.4.3. Gợi ý khi sử dụng \n• Trong trường hợp đèn xanh sáng hoặc đèn đỏ nhấp nháy sau khi cắm sạc, hãy rút phích nguồn AC của \nsạc và cắm trở lại. \n• Sau khi ắc-quy được sạc đầy 100%, ắc-quy vẫn được sạc với dòng điện nhỏ đến khi đèn chuyển sang màu \nxanh để giúp ắc-quy đạt được tối đa dung lượng và kéo dài tuổi thọ của ắc-quy. \n• Thời gian sạc trên xe sẽ dài hơn với sạc trực tiếp vào ắc-quy do sạc vừa phải cấp nguồn cho ắc-quy và các",
+          "page_start": 46,
+          "page_end": 46,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.03252247488101534,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00076",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 76,
+          "text": "ột ngột khi đang sạc, \nvui lòng đợi ít nhất 10 giây và cắm sạc trở lại. \n5.4.2. Sạc điện ắc-quy Li-ion bên ngoài xe \nQuy trình sạc ắc-quy Li-ion bên ngoài xe: \n1. Tháo ắc-quy Li-ion khỏi xe theo hướng dẫn 5.1.3. Tháo và lắp đặt ắc-quy Li-ion vào xe. \n2. Kết nối đầu ra DC của bộ sạc với cổng kết nối trên ắc-quy Li-ion. \n3. Để bộ sạc ở nơi thoáng mát. \n4. Cắm đầu AC của bộ sạc vào ổ điện. ",
+          "page_start": 45,
+          "page_end": 45,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.032018442622950824,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00078",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 78,
+          "text": "gian sạc trên xe sẽ dài hơn với sạc trực tiếp vào ắc-quy do sạc vừa phải cấp nguồn cho ắc-quy và các \nthiết bị khác. \n• Nếu màn hình không sáng sau 45 giây kể từ khi bật khóa điện và hiện tượng này lặp đi lặp lại nhiều lần, \nhãy tháo ắc-quy khỏi xe và cắm ắc-quy trực tiếp với sạc. Chờ ít nhất 1 phút, sau đó tháo ắc-quy khỏi sạc \nvà cắm lại lên xe. \n5.4.4. Chỉ thị trên cụm đồng hồ đa chức năng HMI \nKhi cắm sạc vào xe, biểu tượng  hiện lên trên HMI và xe sẽ không thể vận hành động cơ để đảm bảo an \ntoàn. \n5.4.5. Chỉ thị trên sạc điện \nSạc điện sử dụng hai màu đèn chỉ thị để thể hiện trạng thái sạc. \n",
+          "page_start": 46,
+          "page_end": 46,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.031754032258064516,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00075",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 75,
+          "text": "THÔNG TIN VỀ ẮC-QUY VÀ SẠC ĐIỆN \n \n39 \n \n5.4.1. Sạc điện ắc-quy Li-ion trên xe \nQuy trình sạc ắc-quy Li-ion trên xe: \n1. Tắt điện xe. \n2. Mở nắp cổng sạc bên trong khoang đựng đồ dưới yên xe. \n3. Kết nối đầu DC (A) của sạc vào cổng sạc trên xe. \n4. Cắm đầu AC (C) của sạc vào ổ điện. \n5. Đóng yên lại. \nCHÚ Ý: \n• Bạn nên cắm đầu sạc vào xe, rồi cắm phích nguồn vào ổ điện. Lưu ý cắm sạc dứt khoát để tránh việc \nkết nối bị chập chờn, sạc tự bảo vệ. Trong trường hợp kết nối bị chập chờn, hãy rút sạc và cắm trở lại để \nđảm bảo kết nối ổn định \n• Để rút sạc: Nên tắt xe trước, sau đó rút phích điện rồi giắc sạc. \n•  Sau khi cắm sạc, vui lòng đợi ít nhất 30 giây trước khi bật khóa điện. Nếu rút sạc đột ngột khi đang sạc, \nvui lòng đợi ít nhất 10 giây và cắm sạc trở lại. \n5.4.2. Sạc điện ắc-quy Li-i",
+          "page_start": 45,
+          "page_end": 45,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.031024531024531024,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00048",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 48,
+          "text": "TÌM HIỂU CÁC TÍNH NĂNG CỦA XE \n \n24 \n \n \nCổng sạc \nCổng sạc đi kèm nắp đậy nhằm ngăn vật thể lạ \nrơi vào gây s ự cố điện không mong mu ốn cho \nhệ thống. Hãy đóng n ắp đậy cổng sạc lại sau \nkhi sử dụng. \n \nRãnh dành cho dây sạc \nKhi cắm sạc trên xe, lưu ý chạy dây sạc qua rãnh \nđể tránh làm hỏng dây sạc khi yên đư ợc đóng \nlại. Tham khảo hình minh họa. \n",
+          "page_start": 30,
+          "page_end": 30,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.029957522915269395,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1487,
+      "output_tokens": 139,
+      "cost_usd": null
+    },
+    "latency_ms": 2188
+  }
+}

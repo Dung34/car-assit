@@ -1,0 +1,148 @@
+{
+  "qid": "q-manual-006",
+  "generated_at": "2026-11-04T03:35:54.701873+00:00",
+  "answer": {
+    "question": "Tài liệu phân biệt ngưỡng từ chối sạc và khuyến nghị không nên sạc khi pin nóng như thế nào?",
+    "answer": "Tài liệu phân biệt ngưỡng từ chối sạc và khuyến nghị không nên sạc khi pin nóng như sau: \n\n- Ắc-quy Li-ion sẽ từ chối sạc nếu nhiệt độ bên trong ắc-quy vượt quá 55°C. Khi đó, ắc-quy sẽ không cho phép sạc cho đến khi nhiệt độ giảm xuống dưới ngưỡng này [2][3].\n- Ngoài ra, tài liệu cũng khuyến nghị không nên sạc ắc-quy khi nhiệt độ của ắc-quy đạt 45°C hoặc cao hơn, vì sạc ở nhiệt độ cao sẽ làm giảm tuổi thọ của ắc-quy Li-ion [3].",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 2,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00073",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 44,
+        "page_end": 44,
+        "section_path": [],
+        "quote": "THÔNG TIN VỀ ẮC-QUY VÀ SẠC ĐIỆN \n \n38 \n \nB. Thân sạc \nC. Phích cắm vào điện lưới xoay chiều (220V-AC) \n5.4. Sạc ắc-quy Li-ion \n⚠ CẢNH BÁO! \nLuôn sạc điện ở nơi thoáng mát và tránh xa các vật liệu dễ cháy. Không sạc xe dưới trời mưa. \nChỉ sử dụng bộ sạc được cung cấp kèm theo xe hoặc bộ sạc tương đươ",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      },
+      {
+        "marker": 3,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00074",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 44,
+        "page_end": 44,
+        "section_path": [],
+        "quote": "ạc cho đến khi nhiệt độ được hạ xuống. Nhiệt độ bên trong ắc-quy Li-\nion có thể lên đến 70°C sau khi hoạt động do tải nặng mặc dù nhiệt độ môi trường đang thấp hơn. \nẮc-quy Li-ion từ chối sạc là một tính năng tự bảo vệ của ắc-quy Li-ion nhằm kéo dài tuổi thọ. Sạc ở nhiệt \nđộ cao sẽ làm giảm tuổi thọ",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00046",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 46,
+          "text": "TÌM HIỂU CÁC TÍNH NĂNG CỦA XE \n \n23 \n \n3.9. Khoang chứa đồ dưới yên xe \nXe có m ột khoang ch ứa đồ dưới yên xe. Khi đ ể tài liệu hướng \ndẫn này hay các tài li ệu khác trong khoang ch ứa đồ, phải bọc \nkín lại bằng các túi ni-lông để tránh bị ẩm ướt. Khi rửa xe, phải \ncẩn thận tránh nước lọt vào khoang chứa đồ. \nTrong khoang ch ứa đồ của xe có c ổng sạc điện (A) và đèn soi \nkhoang ch ứa đ ồ (B). Khi m ở khoang ch ứa đ ồ, đèn (B) s ẽ bật \nsáng. Đèn (B) sẽ tự động tắt sau 2 phút. \n \n⚠ CẢNH BÁO! \n• Không đặt các vật dụng có nhiệt độ cao, vật dụng ướt, vật sắc nhọn vào trong khoang chứa đồ. \n• Khi để bộ sạc trong khoang chứa đồ cần gói bộ sạc bằng vật liệu chống sốc. \n• Không để bộ sạc trong cốp xe khi đang kết nối với ắc-quy Li-ion hoặc nguồn điện xoay chiều (AC) vì bộ \nsạc có thể bị quá nhiệt ",
+          "page_start": 29,
+          "page_end": 29,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.0315136476426799,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00073",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 73,
+          "text": "THÔNG TIN VỀ ẮC-QUY VÀ SẠC ĐIỆN \n \n38 \n \nB. Thân sạc \nC. Phích cắm vào điện lưới xoay chiều (220V-AC) \n5.4. Sạc ắc-quy Li-ion \n⚠ CẢNH BÁO! \nLuôn sạc điện ở nơi thoáng mát và tránh xa các vật liệu dễ cháy. Không sạc xe dưới trời mưa. \nChỉ sử dụng bộ sạc được cung cấp kèm theo xe hoặc bộ sạc tương đương được cung cấp bởi VinFast khi \nsạc điện. Sử dụng sai bộ sạc có thể gây hỏng hóc ắc-quy Li-ion và sự cố cháy nổ không mong muốn. \nBộ sạc 57,75V/12,2A được cung c ấp kèm theo xe tiêu th ụ công suất điện tối đa kho ảng 700W t ừ nguồn \nđiện AC 220V/50Hz. \nNhiệt độ tối đa bên trong ắc-quy Li-ion trong khi s ạc là 55°C. N ếu nhiệt độ bên trong ắc-quy Li-ion vượt \nngưỡng đó, ắc-quy Li-ion sẽ từ chối sạc cho đến khi nhiệt độ được hạ xuống. Nhiệt độ bên trong ắc-quy Li-\nion có thể lên đến 70°C sau khi",
+          "page_start": 44,
+          "page_end": 44,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.0315136476426799,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00074",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 74,
+          "text": "ạc cho đến khi nhiệt độ được hạ xuống. Nhiệt độ bên trong ắc-quy Li-\nion có thể lên đến 70°C sau khi hoạt động do tải nặng mặc dù nhiệt độ môi trường đang thấp hơn. \nẮc-quy Li-ion từ chối sạc là một tính năng tự bảo vệ của ắc-quy Li-ion nhằm kéo dài tuổi thọ. Sạc ở nhiệt \nđộ cao sẽ làm giảm tuổi thọ ắc-quy Li-ion. \nẮc-quy Li-ion sẽ hoạt động tốt nhất khi ở dải nhiệt độ 10⁰C đến 45⁰C. Khách hàng lưu ý không nên sạc khi \nnhiệt độ ắc-quy ≥ 45⁰C. \nCHÚ Ý: Duy trì dung lư ợng ở mức từ 20% đến 80% sẽ tốt hơn cho tuổi thọ của ắc-quy Li-ion. Đừng ngần \nngại sạc ắc-quy Li-ion ngay khi có thể. \n• Thông tin về trạng thái sạc được cập nhật lên HMI và ứng dụng điện thoại nếu có kết nối. \n• Trong quá trình sạc điện, tay ga và động cơ sẽ không hoạt động. ",
+          "page_start": 44,
+          "page_end": 44,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.03125,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00077",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 77,
+          "text": "THÔNG TIN VỀ ẮC-QUY VÀ SẠC ĐIỆN \n \n40 \n \nCHÚ Ý: \n• Khi sạc trực tiếp vào ắc-quy, bạn nên cắm sạc dứt khoát. Nếu kết nối bị chập chờn, hãy rút phích nguồn \ncủa sạc và cắm trở lại \n• Không nên sạc ắc-quy ngay sau khi lấy ắc-quy ra khỏi xe. Đợi ít nhất 1 phút trước khi cắm sạc. \n• Nếu rút sạc đột ngột khi đang sạc, vui lòng đợi ít nhất 1 phút và cắm sạc trở lại. \n5.4.3. Gợi ý khi sử dụng \n• Trong trường hợp đèn xanh sáng hoặc đèn đỏ nhấp nháy sau khi cắm sạc, hãy rút phích nguồn AC của \nsạc và cắm trở lại. \n• Sau khi ắc-quy được sạc đầy 100%, ắc-quy vẫn được sạc với dòng điện nhỏ đến khi đèn chuyển sang màu \nxanh để giúp ắc-quy đạt được tối đa dung lượng và kéo dài tuổi thọ của ắc-quy. \n• Thời gian sạc trên xe sẽ dài hơn với sạc trực tiếp vào ắc-quy do sạc vừa phải cấp nguồn cho ắc-quy và các",
+          "page_start": 46,
+          "page_end": 46,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.029437229437229435,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00081",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 81,
+          "text": "n, thì ắc-quy Li-\nion sẽ không sạc được qua cổng Slave. Chỉ sạc được một ắc-quy Li-ion nếu ắc-quy Li-ion đó được nối \nvào cổng Master. \n+ Trong trường hợp không sạc được thì cần thực hiện ngắt kết nối Master và Slave ra khỏi ắc-quy Li-ion. \nSau đó thực hiện các bước kết nối từ đầu. Nếu vẫn không thực hiện sạc được ắc-quy Li-ion qua bộ dây \nsạc mở rộng thì liên hệ NPP của VinFast để được hỗ trợ. \nCHÚ Ý: Khi sử dụng \n• Chỉ sử dụng bộ dây sạc mở rộng với bộ sạc và ắc-quy Li-ion theo xe. \n• Không tự ý tháo hay sửa chữa bộ dây sạc mở rộng \n• Ngắt kết nối bộ dây sạc mở rộng với ắc-quy Li-ion và bộ sạc khi không sử dụng. \n• Bộ dây sạc mở rộng được thiết kế để sử dụng trong nhà. Không lưu tr ữ hay sử dụng ở nơi ẩm ướt, dễ \ncháy nổ, nơi có ánh nắng trực tiếp hay nhiệt độ cao. Trong khi đang sạc ắc-",
+          "page_start": 48,
+          "page_end": 48,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.029030910609857977,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1763,
+      "output_tokens": 145,
+      "cost_usd": null
+    },
+    "latency_ms": 2376
+  }
+}

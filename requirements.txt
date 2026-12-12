@@ -1,0 +1,21 @@
+# Runtime dependencies — pin chính xác (==) để bảo đảm reproducibility.
+# Cập nhật version khi chốt stack ở ADR-0001.
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+python-dotenv==1.2.4
+python-multipart==0.0.20
+PyYAML==6.0.2
+SQLAlchemy==2.0.36
+psycopg[binary]==3.2.3
+pgvector==0.3.6
+alembic==1.14.0
+pypdf==5.1.0
+markdown-it-py==3.0.0
+rank-bm25==0.2.2
+numpy==2.4.6
+openai==3.42.1
+streamlit==1.41.1   # UI; >=1.42 cần starlette mới, xung đột với fastapi đã pin
+httpx==0.28.1
+playwright==1.64.1  # Thu thập liên kết PDF chính sách qua Chrome đã cài trên máy

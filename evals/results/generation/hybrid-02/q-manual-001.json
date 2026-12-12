@@ -1,0 +1,148 @@
+{
+  "qid": "q-manual-001",
+  "generated_at": "2026-11-04T03:35:41.520383+00:00",
+  "answer": {
+    "question": "Trong hướng dẫn Theon, SOC và BMS có nghĩa là gì?",
+    "answer": "SOC là viết tắt của \"Dung lượng ắc-quy Li-ion còn lại\", trong khi BMS là viết tắt của \"Hệ thống quản lý ắc-quy Li-ion\" [1][3].",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 1,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00015",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 8,
+        "page_end": 8,
+        "section_path": [],
+        "quote": "GIỚI THIỆU \n \n2 \n \nTrong tài liệu có một số nội dung được đặc biệt nhấn mạnh mà bạn cần chú ý: \n⚠ \nNGUY HIỂM!: Chỉ ra những điểm có thể gây thương tích cho bạn hoặc người khác. \nCẢNH BÁO!: Chỉ ra những điểm có thể gây hỏng hóc cho xe điện của bạn. \nCHÚ Ý: Chỉ rõ những thao tác đặc biệt cần phải tuân",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      },
+      {
+        "marker": 3,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00061",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 38,
+        "page_end": 38,
+        "section_path": [],
+        "quote": "THÔNG TIN VỀ ẮC-QUY VÀ SẠC ĐIỆN \n \n32 \n \n5. THÔNG TIN VỀ ẮC-QUY VÀ SẠC ĐIỆN \n5.1. Ắc-quy Li-ion \n5.1.1. Tổng quan về ắc-quy Li-ion \nẮc-quy Li-ion được đặt trong khoang chứa đồ bên dưới yên xe và có thể được tháo khỏi xe khi cần thiết. \nA. Van điều tiết áp suất \nB. Cổng kết nối \nBao gồm kết nối điện ",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00015",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 15,
+          "text": "GIỚI THIỆU \n \n2 \n \nTrong tài liệu có một số nội dung được đặc biệt nhấn mạnh mà bạn cần chú ý: \n⚠ \nNGUY HIỂM!: Chỉ ra những điểm có thể gây thương tích cho bạn hoặc người khác. \nCẢNH BÁO!: Chỉ ra những điểm có thể gây hỏng hóc cho xe điện của bạn. \nCHÚ Ý: Chỉ rõ những thao tác đặc biệt cần phải tuân thủ để tránh hư hỏng cho xe hoặc \ntài sản khác. \n \nViết tắt Giải nghĩa \nHMI Cụm đồng hồ đa chức năng \nMCU Hộp điều khiển động cơ \nFOB Smart Key Chìa khóa thông minh \nSOC Dung lượng ắc-quy Li-ion còn lại \nBMS Hệ thống quản lý ắc-quy Li-ion \nChế độ Parking Chế độ vô hiệu hóa tay ga \nBT Bluetooth \nCAN Mạng giao tiếp \n ",
+          "page_start": 8,
+          "page_end": 8,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.03200204813108039,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00012",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 12,
+          "text": "GIỚI THIỆU \n \n1 \n \n1. GIỚI THIỆU \n1.1. Thông điệp từ VinFast \nXin chúc mừng và cảm ơn bạn đã chọn mua xe máy điện THEON. Sự lựa chọn của bạn đã góp phần giúp \ncho môi trường sống của chúng ta trở nên xanh và sạch hơn. \nCuốn hướng dẫn sử dụng này cung c ấp cho bạn những kiến thức hữu ích đ ể làm quen và hi ểu sự hoạt \nđộng của xe điện THEON cũng như bảo trì, bảo dưỡng chiếc xe của bạn đúng cách. \nTất cả các thông tin trong tài li ệu này ch ỉ mới nhất tại thời điểm in. Do chính sách liên t ục cải tiến sản \nphẩm, nên VinFast giữ lại quyền thay đổi nội dung mà không c ần báo trước. Các thông tin v ề sản phẩm \ncủa VinFast được chia sẻ tại: www.vinfastauto.com. \nCHÚ Ý: Tài liệu hướng dẫn sử dụng này nên được xem như là một phần không thể thiếu của chiếc xe. Bạn \nnên cất trên xe để tiện tham khảo",
+          "page_start": 7,
+          "page_end": 7,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.0315136476426799,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00061",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 61,
+          "text": "THÔNG TIN VỀ ẮC-QUY VÀ SẠC ĐIỆN \n \n32 \n \n5. THÔNG TIN VỀ ẮC-QUY VÀ SẠC ĐIỆN \n5.1. Ắc-quy Li-ion \n5.1.1. Tổng quan về ắc-quy Li-ion \nẮc-quy Li-ion được đặt trong khoang chứa đồ bên dưới yên xe và có thể được tháo khỏi xe khi cần thiết. \nA. Van điều tiết áp suất \nB. Cổng kết nối \nBao gồm kết nối điện áp cao cung cấp năng lượng cho xe điện và kết nối \ngiao tiếp với các thiết bị khác trên xe. \nC. Nút kiểm tra SOC \nNút được thiết kế để kiểm tra nhanh dung lượng còn lại của ắc-quy Li-ion. \nKhi nhấn nút, dãy đèn chỉ thị SOC sẽ bật sáng. \nD. Dãy đèn chỉ thị SOC \nDãy đèn gồm 5 đèn chỉ thị. Số đèn sáng tương ứng với dung lượng ắc-quy \nLi-ion. Một đèn tương ứng với 20%SOC. Bảng thông số khi nhấn nút SOC: \nSOC LED chỉ thị \nLED 1 LED 2 LED 3 LED 4 LED 5 \n0% Tắt Tắt Tắt Tắt Tắt \n0~5% Nháy Tắt Tắt Tắt Tắ",
+          "page_start": 38,
+          "page_end": 38,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.03007688828584351,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00031",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 31,
+          "text": "SPORT \n P. Thông tin hệ thống ắc-quy \nBao gồm: Dung lượng còn lại, nhiệt độ ắc-quy \nLi-ion, trạng thái sạc điện. \nThanh hi ển th ị dung lư ợng còn l ại b ắt đ ầu \nnhấp nháy khi SOC < 20%. \nBiểu tượng ắc-quy Li-ion bắt đầu nhấp nháy \nkhi SOC < 10%. \nQ. Tổng quãng đường xe đã đi được \nR. Đèn chỉ thị lỗi hệ thống Phanh ABS \nĐèn chỉ thị nhấp nháy liên t ục khi khởi động \nxe và tốc độ dưới 5 km/h. Đèn t ắt đi khi xe di \nchuyển trên 5 km/h, đèn v ẫn tắt nếu xe đang \ndi chuyển rồi giảm tốc độ xuống dưới 5 km/h. \nKhi có lỗi trong hệ thống Phanh ABS, đèn chỉ \nthị luôn sáng. \nS. Đèn chỉ thị chế độ Parking \nKhi xe ở trong chế độ Parking, đèn chỉ thị bật \nsáng. \nT. Đồng hồ thời gian \nU. Đèn chỉ thị xi-nhan trái ",
+          "page_start": 20,
+          "page_end": 20,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.029910714285714284,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00066",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 66,
+          "text": "ion ngay trong \nvòng 3 ngày. Sạc đầy ắc-quy Li-ion 100% cho xe ít nhất một lần mỗi tháng. \nCHÚ Ý: Không c ất giữ ắc-quy Li-ion khi dung lư ợng ắc-quy nhỏ hơn 5%. C ất giữ ắc-quy Li-ion khi dung \nlượng nhỏ hơn 5% trong thời gian dài có thể khiến ắc-quy Li-ion bị hư hỏng hoàn toàn và bị từ chối bảo \nhành. \n• Trong trường hợp ắc-quy Li-ion nhấp nháy đèn LED báo điện áp thấp, sau khi cắm ắc-quy Li-ion vào sạc, \ncần nhấn nút nguồn  trên cả hai khối ắc-quy Li-ion để bắt đầu quá trình sạc. \n5.1.2. Hệ thống ắc-quy Li-ion \nHệ thống quản lý ắc-quy Li-ion BMS \nMỗi ắc-quy Li-ion được tích hợp một hệ thống quản lý ắc-quy Li-ion BMS để giám sát tình trạng hoạt động \ncủa ắc-quy Li-ion và tối ưu quá trình sạc nhằm cung cấp hiệu năng tốt nhất, duy trì tối đa tuổi thọ của ắc-\nquy Li-ion. \nBMS có nhi ều chức",
+          "page_start": 40,
+          "page_end": 40,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.02964426877470356,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1629,
+      "output_tokens": 45,
+      "cost_usd": null
+    },
+    "latency_ms": 2568
+  }
+}

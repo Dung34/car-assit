@@ -1,0 +1,379 @@
+# Hướng dẫn sử dụng VinFast; manifest ingestion riêng cho nhóm manuals.
+# PDF: raw/manuals/pdf/<doc_id>.pdf. HTML đã xử lý: raw/manuals/html/<doc_id>.md.
+# Collector chỉ đăng ký tài liệu hoàn tất; checksum là của chính artifact được ingest.
+sources:
+  - doc_id: fadil-2019-caec6dfd
+    title: Hướng dẫn sử dụng VinFast Fadil (mục 2019)
+    source_uri: https://om.vinfastauto.com/vfom/c4/4ca4/ca423/210305_HDSDFADIL(182x130).pdf?c=6ae0867b08bb3
+    format: pdf
+    doc_type: manual
+    brand: VinFast
+    model: Fadil
+    model_year: 2019
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: e7ac8170742df7a1ec48d9d1c8721d0ec631da25502d747f46b64ae52d569b94
+    retrieved_at: "2026-11-05T22:48:02+07:00"
+    license_note: PDF hướng dẫn sử dụng công khai trên cổng VinFast OM; dùng cho dự án nội bộ.
+  - doc_id: lux-a2-0-2019-f7c8429f
+    title: Hướng dẫn sử dụng VinFast Lux A2.0 (mục 2019)
+    source_uri: https://om.vinfastauto.com/vfom/10/09f9/9f912/260603_HDSD_LuxA2.0.pdf?c=6ae08696db831
+    format: pdf
+    doc_type: manual
+    brand: VinFast
+    model: Lux A2.0
+    model_year: 2019
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: efa0d5f4629810fc376571c66e45ae6357e0f8ab4f58997344cae2182439487d
+    retrieved_at: "2026-11-05T22:48:05+07:00"
+    license_note: PDF hướng dẫn sử dụng công khai trên cổng VinFast OM; dùng cho dự án nội bộ.
+  - doc_id: lux-sa2-0-2019-459e41a8
+    title: Hướng dẫn sử dụng VinFast Lux SA2.0 (mục 2019)
+    source_uri: https://om.vinfastauto.com/vfom/d7/714d/14d2c/260603_HDSD_LuxSA2.0.pdf?c=6ae0869945416
+    format: pdf
+    doc_type: manual
+    brand: VinFast
+    model: Lux SA2.0
+    model_year: 2019
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 87e06729b75fa3db3c464e6ea203d61eefd81d2ce190facc6003595b5c4b643c
+    retrieved_at: "2026-11-05T22:48:11+07:00"
+    license_note: PDF hướng dẫn sử dụng công khai trên cổng VinFast OM; dùng cho dự án nội bộ.
+  - doc_id: president-2020-f51c35b5
+    title: Hướng dẫn sử dụng VinFast President (mục 2020)
+    source_uri: https://om.vinfastauto.com/vfom/a8/87ff/7ff67/HDSDV8_PresidentINMARKET.pdf?c=6ae0867d37e57
+    format: pdf
+    doc_type: manual
+    brand: VinFast
+    model: President
+    model_year: 2020
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 6534868da8f6d3cdee83d524a77239ff0f8392dc21be677188099c01f532586f
+    retrieved_at: "2026-11-05T22:48:08+07:00"
+    license_note: PDF hướng dẫn sử dụng công khai trên cổng VinFast OM; dùng cho dự án nội bộ.
+  - doc_id: eb-10-2021-423fe099
+    title: Hướng dẫn sử dụng VinFast EB 10 (mục 2021, xe buýt)
+    source_uri: https://om.vinfastauto.com/vfom/1e/e8ca/8ca83/260811_OwnerManualEBUS10MVN.pdf?c=6ae0868f7ea1b
+    format: pdf
+    doc_type: manual
+    brand: VinFast
+    model: EB 10
+    model_year: 2021
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 10537af5f3899e7a766bbcbf3eb174f112939c3a4b853167769aa8839cf7f4df
+    retrieved_at: "2026-11-05T22:48:12+07:00"
+    license_note: PDF hướng dẫn sử dụng xe buýt công khai trên cổng VinFast OM; dùng cho dự án nội bộ.
+  - doc_id: eb-8-2025-461b1cbe
+    title: "Hướng dẫn sử dụng VinFast EB 8 (mục 2025, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=EB+8&version=2025&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "EB 8"
+    model_year: 2025
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 5a357019d036f992d0d0693daf55b4628daa4e28af4a274a94d1d271b72dbf12
+    retrieved_at: "2026-11-05T23:08:37+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: herio-green-2026-bbdb3c21
+    title: "Hướng dẫn sử dụng VinFast Herio Green (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=Herio+Green&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "Herio Green"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: a36e81bb538f95ed231beb30bc8d8ab8a266df9ab3108db54530e8b698212bea
+    retrieved_at: "2026-11-05T23:06:47+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: vf5-bco3-2026-f4384f1c
+    title: "Hướng dẫn sử dụng VinFast VF5 BCO3 (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF5+BCO3&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "VF5 BCO3"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 4c8b771fb90c32b675517f091d05f656ee08fa5f0cc00b0db7e3fcbe0d7375a8
+    retrieved_at: "2026-11-05T23:06:47+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: nerio-green-2026-a60cd6b7
+    title: "Hướng dẫn sử dụng VinFast Nerio Green (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=Nerio+Green&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "Nerio Green"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: ffade33a9e88b5815a5e6455be87b0f6493d6d5e47ab0f44245524543c8c7042
+    retrieved_at: "2026-11-05T23:06:46+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: vf-e34-2024-ade14de4
+    title: "Hướng dẫn sử dụng VinFast VF e34 (mục 2024, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF+e34&version=2024&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "VF e34"
+    model_year: 2024
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: f76e344cfa09edaadf7f688af1a0a911b92f12bd21d0324ccf1a04d0b8a85bf0
+    retrieved_at: "2026-11-05T23:07:15+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: lachong900lx-2026-f5fe296a
+    title: "Hướng dẫn sử dụng VinFast LacHong900LX (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=LacHong900LX&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "LacHong900LX"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: f9c02766b85470666e5579e8b02bc1ac46f923253fa7c5442b2fdf91f8e098dd
+    retrieved_at: "2026-11-05T23:07:17+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: vf6-2026-9f841fe5
+    title: "Hướng dẫn sử dụng VinFast VF6 (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF6&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "VF6"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: ac9a5d00d121196fd44b495485b4ce2869210b14fef845811edae47c5bc37ea2
+    retrieved_at: "2026-11-05T23:07:23+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: vf7-2026-1af0368f
+    title: "Hướng dẫn sử dụng VinFast VF7 (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF7&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "VF7"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 457b467e4061b75dfc613233757e8b6c35fe3684a818d353d5d2c505ee79cbbf
+    retrieved_at: "2026-11-05T23:07:51+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: vf5-2026-35158ee8
+    title: "Hướng dẫn sử dụng VinFast VF5 (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF5&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "VF5"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 06e5895538e0c392613913092741b703f2b7f4d0547a2cba164cc8254efff5d3
+    retrieved_at: "2026-11-05T23:07:48+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: vf8np-2026-651d464f
+    title: "Hướng dẫn sử dụng VinFast VF8NP (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF8NP&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "VF8NP"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 2ee04bb6e494116534608cc88d42cdf4426c88bc059cdafd9dbab39db5bcd9b8
+    retrieved_at: "2026-11-05T23:07:57+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: vf9-2026-b2010b9a
+    title: "Hướng dẫn sử dụng VinFast VF9 (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF9&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "VF9"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 2d96e7eac5d7cbcdab70bc1c1a3da3abcea9deb787b760f91e1869d37e7de30c
+    retrieved_at: "2026-11-05T23:08:17+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: vf8-2026-994ff936
+    title: "Hướng dẫn sử dụng VinFast VF8 (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF8&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "VF8"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 15f223fdeccd1257bf5a82ac8be3dae263b5224b07b20b54e5c3c9164df8584f
+    retrieved_at: "2026-11-05T23:11:50+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: minio-green-2026-5658d489
+    title: "Hướng dẫn sử dụng VinFast Minio Green (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=Minio+Green&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "Minio Green"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: f14bbe3b6f75dea32ca0fcf071c3db60ede9b45ad418421170ef295fd0c81350
+    retrieved_at: "2026-11-05T23:08:16+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: vf3-2026-6c18b5f1
+    title: "Hướng dẫn sử dụng VinFast VF3 (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF3&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "VF3"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: cc6be7226a3a7220a6a75ee5f000de51343bdbcaaaa77dcdcf4794e294860733
+    retrieved_at: "2026-11-05T23:08:36+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: vf2-2026-a9c9c96c
+    title: "Hướng dẫn sử dụng VinFast VF2 (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF2&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "VF2"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 4b420461c7a7e6b9193a8055ee158c52a8b233631d46c2570a8b6274664b0c61
+    retrieved_at: "2026-11-05T23:08:35+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: eb-6-2025-37544c92
+    title: "Hướng dẫn sử dụng VinFast EB 6 (mục 2025, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=EB+6&version=2025&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "EB 6"
+    model_year: 2025
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: ce56c52da44e8291368326188d92d2ebf65c2bdfe86acdbfc91ed67afe44ae58
+    retrieved_at: "2026-11-05T23:09:07+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: limo-green-2026-3196d63d
+    title: "Hướng dẫn sử dụng VinFast Limo Green (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=Limo+Green&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "Limo Green"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 3be07fc44047885408641e7c66276ff9768a499b2ce862461fbc8df1d7715362
+    retrieved_at: "2026-11-05T23:13:26+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/. API có một mục rỗng, xem manual_survey.yaml."
+  - doc_id: vf-mpv-7-2026-65986ea7
+    title: "Hướng dẫn sử dụng VinFast VF MPV 7 (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF+MPV+7&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "VF MPV 7"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 6eb80c3519c2d8c174c009238c0902e406bb786f4d9bf1dde17d6166c9313026
+    retrieved_at: "2026-11-05T23:09:20+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: ec-van-2026-8893a9eb
+    title: "Hướng dẫn sử dụng VinFast EC VAN (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=EC+VAN&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "EC VAN"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: ab6b11aa97af965206361e1bf4d82e86557d64f2800f3b795934d2781fc64d53
+    retrieved_at: "2026-11-05T23:09:23+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."
+  - doc_id: vf-wild-2026-13f04120
+    title: "Hướng dẫn sử dụng VinFast VF WILD (mục 2026, trích HTML)"
+    source_uri: https://omapi.vinfastauto.com/fe/v1/menu?carModel=VF+WILD&version=2026&lang=vi&country=vn&content=chapter
+    format: markdown
+    doc_type: manual
+    brand: VinFast
+    model: "VF WILD"
+    model_year: 2026
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 7d7f15ed270ca9a070f086ef65d235afc28dc67313a688bf32b7ffa33665467f
+    retrieved_at: "2026-11-05T23:13:11+07:00"
+    license_note: "Bản Markdown trích từ HTML công khai trên cổng VinFast OM; phản hồi gốc và từng mục lưu trong processed/manuals/cache/."

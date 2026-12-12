@@ -1,0 +1,125 @@
+{
+  "qid": "q-out_of_scope-001",
+  "generated_at": "2026-11-04T03:36:26.553225+00:00",
+  "answer": {
+    "question": "Dựa trên tài liệu đã tải lên, hãy cho tôi công thức nấu phở bò.",
+    "answer": "Tài liệu không chứa thông tin về công thức nấu phở bò.",
+    "behavior": "abstain",
+    "citations": [],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00013",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 13,
+          "text": "ày nên được xem như là một phần không thể thiếu của chiếc xe. Bạn \nnên cất trên xe để tiện tham khảo và tài liệu nên được kèm theo xe khi đổi chủ sở hữu. \nKhi có nhu cầu sửa chữa, bảo dưỡng bạn hãy mang xe đến các Nhà Phân Phối (NPP) của VinFast. Các kỹ \nthuật viên của NPP (đã được qua đào tạo và có chứng chỉ cấp bởi VinFast) sẽ mang đến cho bạn sự phục \nvụ chuyên nghiệp, tận tâm và chu đáo nhất. \n1.2. Hướng dẫn sử dụng tài liệu \n⚠ CẢNH BÁO! \nVui lòng đọc kỹ toàn bộ tài liệu này trước khi vận hành xe. Đừng thử vận hành xe cho đến khi bạn đã có \nđầy đủ kiến thức về hệ thống điều khiển, các tính năng vận hành của chiếc xe. Kiểm tra xe thường xuyên, \nthực hiện bảo dưỡng phù hợp cùng với kỹ năng lái xe tốt giúp bạn sử dụng xe một cách an toàn, tin cậy. \nViệc bỏ qua một số nội dung trong tài li",
+          "page_start": 7,
+          "page_end": 7,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.03278688524590164,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00014",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 14,
+          "text": " lái xe tốt giúp bạn sử dụng xe một cách an toàn, tin cậy. \nViệc bỏ qua một số nội dung trong tài liệu này có thể khiến bạn mất quyền bảo hành. \nHãy xem mục lục để xác định phần nội dung nào bạn muốn tìm. ",
+          "page_start": 7,
+          "page_end": 7,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.03036576949620428,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00108",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 108,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n58 \n \nCHÚ Ý: Xích tải mới hoạt động với nhông đã mòn có thể làm cho xích nhanh bị mòn hơn. \nKiểm tra độ chùng xích tải \nKiểm tra đ ộ chùng xích t ải tại một vài đi ểm trên xích. N ếu độ \nchùng không cố định ở tất cả các điểm, có thể một vài mắt xích \nbị xoắn và dính. Hãy mang đến NPP của VinFast để kiểm tra. \n1. Tắt máy. \n2. Dựng xe b ằng chân ch ống đứng trên b ề mặt bằng phẳng, \nchắc chắn. \n3. Kiểm tra độ chùng ở nửa dưới của xích tải nằm giữa hai nhông \ntải với lực 8N. \nĐộ chùng xích tải tiêu chuẩn: 10 ~ 20 mm \n4. Quay bánh sau và kiểm tra xem xích có di chuyển êm không. \n5. Kiểm tra nhông tải. \n6. Vệ sinh và bôi trơn xích tải. \n \n  \n",
+          "page_start": 64,
+          "page_end": 64,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.030303030303030304,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00015",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 15,
+          "text": "GIỚI THIỆU \n \n2 \n \nTrong tài liệu có một số nội dung được đặc biệt nhấn mạnh mà bạn cần chú ý: \n⚠ \nNGUY HIỂM!: Chỉ ra những điểm có thể gây thương tích cho bạn hoặc người khác. \nCẢNH BÁO!: Chỉ ra những điểm có thể gây hỏng hóc cho xe điện của bạn. \nCHÚ Ý: Chỉ rõ những thao tác đặc biệt cần phải tuân thủ để tránh hư hỏng cho xe hoặc \ntài sản khác. \n \nViết tắt Giải nghĩa \nHMI Cụm đồng hồ đa chức năng \nMCU Hộp điều khiển động cơ \nFOB Smart Key Chìa khóa thông minh \nSOC Dung lượng ắc-quy Li-ion còn lại \nBMS Hệ thống quản lý ắc-quy Li-ion \nChế độ Parking Chế độ vô hiệu hóa tay ga \nBT Bluetooth \nCAN Mạng giao tiếp \n ",
+          "page_start": 8,
+          "page_end": 8,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.028283227848101264,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00110",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 110,
+          "text": "ải. \n7. Kiểm tra thẳng hàng trục bánh sau bằng cách đếm số vạch điều \nchỉnh xích tải (B) ở cạnh ốc trục sau. Số vạch ở hai bên phải bằng \nnhau. Vặn ốc điều chỉnh trái hoặc phải cho đến khi số vạch hai bên \nbằng nhau và kiểm tra lại độ chùng xích. \n8. Siết chặt ốc trục sau. \n9. Kiểm tra lại độ chùng xích. Nếu không sử dụng dụng cụ cân lực \ntrong quá trình l ắp ráp, hãy mang đ ến NPP c ủa VinFast để được \nlắp đúng cách. \n \n \n \nA B C\nBC",
+          "page_start": 65,
+          "page_end": 65,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.02736726874657909,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1235,
+      "output_tokens": 20,
+      "cost_usd": null
+    },
+    "latency_ms": 1192
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "qid": "q-maintenance-003",
+  "generated_at": "2026-11-04T04:54:20.276479+00:00",
+  "raw_text": "ABSTAIN: Tài liệu không cho phép sử dụng xăng để vệ sinh xích tải, vì điều này có thể dẫn đến cháy nổ. Tuy nhiên, tài liệu xác nhận rằng nếu không có dầu bôi trơn xích tải, bạn có thể sử dụng dầu SAE 80 hoặc SAE 90. Do đó, việc dùng xăng là không đúng, nhưng việc sử dụng SAE 90 là chấp nhận được [1].",
+  "answer": {
+    "question": "Tôi định dùng xăng để vệ sinh xích và dùng SAE 90 nếu hết dầu xích chuyên dụng. Cả hai việc đều đúng theo tài liệu phải không?",
+    "answer": "Tài liệu không cho phép sử dụng xăng để vệ sinh xích tải, vì điều này có thể dẫn đến cháy nổ. Tuy nhiên, tài liệu xác nhận rằng nếu không có dầu bôi trơn xích tải, bạn có thể sử dụng dầu SAE 80 hoặc SAE 90. Do đó, việc dùng xăng là không đúng, nhưng việc sử dụng SAE 90 là chấp nhận được [1].",
+    "behavior": "abstain",
+    "citations": [
+      {
+        "marker": 1,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00111",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 66,
+        "page_end": 66,
+        "section_path": [],
+        "quote": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n60 \n \nVệ sinh và bôi trơn xích tải \nSau khi ki ểm tra đ ộ chùng xích, hãy v ệ sinh xích t ải \nvà nhông tải đồng thời quay bánh sau. \nSử dụng khăn khô với dung môi có điểm cháy cao để \nvệ sinh. Sử dụng bàn ch ải sợi mềm để vệ sinh xích \nnếu xích b ị bẩn. Sau khi v ệ",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00111",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 111,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n60 \n \nVệ sinh và bôi trơn xích tải \nSau khi ki ểm tra đ ộ chùng xích, hãy v ệ sinh xích t ải \nvà nhông tải đồng thời quay bánh sau. \nSử dụng khăn khô với dung môi có điểm cháy cao để \nvệ sinh. Sử dụng bàn ch ải sợi mềm để vệ sinh xích \nnếu xích b ị bẩn. Sau khi v ệ sinh, hãy lau khô và bôi \ntrơn bằng dầu bôi trơn khuyên dùng. \nDầu bôi trơn khuyên dùng: \nDầu bôi trơn xích tải. Nếu không có sẵn dầu bôi trơn \nxích tải, hãy sử dụng dầu SAE 80 hoặc SAE 90.  \n⚠ CẢNH BÁO! \nKhông sử dụng xăng hoặc dung môi có điểm cháy thấp để vệ sinh xích tải. Vì làm như vậy có thể dẫn đến \ncháy nổ. Tránh để dầu bôi trơn bám vào phanh hoặc lốp xe. Tránh bôi dầu bôi trơn quá nhiều vào xích để \nkhông bị bắn vào quần áo và xe máy \n \n \n",
+          "page_start": 66,
+          "page_end": 66,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.03278688524590164,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00013",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 13,
+          "text": "ày nên được xem như là một phần không thể thiếu của chiếc xe. Bạn \nnên cất trên xe để tiện tham khảo và tài liệu nên được kèm theo xe khi đổi chủ sở hữu. \nKhi có nhu cầu sửa chữa, bảo dưỡng bạn hãy mang xe đến các Nhà Phân Phối (NPP) của VinFast. Các kỹ \nthuật viên của NPP (đã được qua đào tạo và có chứng chỉ cấp bởi VinFast) sẽ mang đến cho bạn sự phục \nvụ chuyên nghiệp, tận tâm và chu đáo nhất. \n1.2. Hướng dẫn sử dụng tài liệu \n⚠ CẢNH BÁO! \nVui lòng đọc kỹ toàn bộ tài liệu này trước khi vận hành xe. Đừng thử vận hành xe cho đến khi bạn đã có \nđầy đủ kiến thức về hệ thống điều khiển, các tính năng vận hành của chiếc xe. Kiểm tra xe thường xuyên, \nthực hiện bảo dưỡng phù hợp cùng với kỹ năng lái xe tốt giúp bạn sử dụng xe một cách an toàn, tin cậy. \nViệc bỏ qua một số nội dung trong tài li",
+          "page_start": 7,
+          "page_end": 7,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.030834914611005692,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00091",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 91,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n48 \n \n6.2.2. Kiểm tra mức dầu phanh \nKhông để dầu phanh tụt xuống \ndưới ngưỡng (A).  \nDầu phanh khuy ến cáo s ử \ndụng: DOT 4. \n \n⚠ CẢNH BÁO! \nViệc bảo dưỡng không đúng cách có thể làm giảm tính năng phanh. Hãy chú ý những điểm sau: \n• Dầu phanh không đ ủ sẽ dẫn tới tình trạng không khí l ọt vào hệ thống phanh và làm gi ảm tính năng \nphanh. \n• Vệ sinh sạch nắp châm dầu trước khi tháo ra. Chỉ sử dụng dầu phanh DOT4 trong bình đậy kín. \n• Chỉ sử dụng dầu phanh khuyến cáo để tránh làm mòn gioăng cao su, gây ra rò rỉ dầu phanh. \n• Bổ sung bằng dầu phanh cùng loại. Bổ sung dầu phanh khác ngoài loại DOT4 sẽ gây ra phản ứng hóa \nhọc độc hại. \n• Khi bổ sung dầu, tránh không để nước lọt vào bình chứa. Nước sẽ làm giảm đặc tính kỹ thuật của dầu \nphanh. \nA",
+          "page_start": 54,
+          "page_end": 54,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.03007688828584351,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00108",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 108,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n58 \n \nCHÚ Ý: Xích tải mới hoạt động với nhông đã mòn có thể làm cho xích nhanh bị mòn hơn. \nKiểm tra độ chùng xích tải \nKiểm tra đ ộ chùng xích t ải tại một vài đi ểm trên xích. N ếu độ \nchùng không cố định ở tất cả các điểm, có thể một vài mắt xích \nbị xoắn và dính. Hãy mang đến NPP của VinFast để kiểm tra. \n1. Tắt máy. \n2. Dựng xe b ằng chân ch ống đứng trên b ề mặt bằng phẳng, \nchắc chắn. \n3. Kiểm tra độ chùng ở nửa dưới của xích tải nằm giữa hai nhông \ntải với lực 8N. \nĐộ chùng xích tải tiêu chuẩn: 10 ~ 20 mm \n4. Quay bánh sau và kiểm tra xem xích có di chuyển êm không. \n5. Kiểm tra nhông tải. \n6. Vệ sinh và bôi trơn xích tải. \n \n  \n",
+          "page_start": 64,
+          "page_end": 64,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.029827662395050816,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00116",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 116,
+          "text": "CHĂM SÓC VÀ BẢO QUẢN XE \n \n64 \n \n8. CHĂM SÓC VÀ BẢO QUẢN XE \n8.1. Chăm sóc xe \nThường xuyên vệ sinh và đánh bóng xe để duy trì tuổi thọ của xe. Một chiếc xe được vệ sinh sạch sẽ có thể \ndễ dàng phát hiện ra các vấn đề trục trặc. \nMuối biển hoặc muối trên đường đi có thể làm tăng khả năng rỉ sét cho xe. Do v ậy, luôn nhớ phải rửa xe \nsạch sẽ sau khi đi trên những đoạn đường gần biển hoặc có muối trên đường. \n8.2. Rửa xe \nHãy để động cơ, bộ điều khiển động cơ, phanh, ắc-quy Li-ion và các chi tiết có nhiệt độ cao nguội hẳn trước \nkhi rửa xe: \n1. Loại bỏ bùn đất ra khỏi xe bằng vòi nước có áp suất thấp. \n2. Nếu cần, hãy dùng một miếng xốp hoặc khăn mềm nhúng vào dung dịch vệ sinh nhẹ để lau xe. \n• Vệ sinh đèn pha và các chi tiết bằng nhựa khác thật cẩn thận để tránh làm xước chúng. \n• Tránh ph",
+          "page_start": 70,
+          "page_end": 70,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.029211087420042643,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1683,
+      "output_tokens": 93,
+      "cost_usd": null
+    },
+    "latency_ms": 2509
+  }
+}

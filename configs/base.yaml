@@ -1,0 +1,14 @@
+# Config mặc định. Mỗi lần chạy evaluation ghi lại file config cùng commit và snapshot.
+ingestion:
+  chunker: fixed
+  chunk_size: 800        # ký tự
+  chunk_overlap: 100
+
+retrieval:
+  top_k: 5
+  methods: [bm25, dense, hybrid_rrf]
+  rrf_k: 60
+
+generation:
+  prompt: prompts/answer.v2.md
+  max_context_chunks: 5

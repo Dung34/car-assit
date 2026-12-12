@@ -1,0 +1,137 @@
+{
+  "qid": "q-maintenance-001",
+  "generated_at": "2026-11-04T03:36:01.961191+00:00",
+  "answer": {
+    "question": "Theon được khuyến cáo dùng dầu phanh loại nào; có nên bổ sung dầu loại khác không?",
+    "answer": "Theon được khuyến cáo sử dụng dầu phanh loại DOT 4. Không nên bổ sung dầu phanh loại khác ngoài loại DOT 4, vì điều này có thể gây ra phản ứng hóa học độc hại và làm mòn gioăng cao su, dẫn đến rò rỉ dầu phanh [1].",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 1,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00091",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 54,
+        "page_end": 54,
+        "section_path": [],
+        "quote": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n48 \n \n6.2.2. Kiểm tra mức dầu phanh \nKhông để dầu phanh tụt xuống \ndưới ngưỡng (A).  \nDầu phanh khuy ến cáo s ử \ndụng: DOT 4. \n \n⚠ CẢNH BÁO! \nViệc bảo dưỡng không đúng cách có thể làm giảm tính năng phanh. Hãy chú ý những điểm sau: \n• Dầu phanh không đ ủ sẽ dẫn tới",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00091",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 91,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n48 \n \n6.2.2. Kiểm tra mức dầu phanh \nKhông để dầu phanh tụt xuống \ndưới ngưỡng (A).  \nDầu phanh khuy ến cáo s ử \ndụng: DOT 4. \n \n⚠ CẢNH BÁO! \nViệc bảo dưỡng không đúng cách có thể làm giảm tính năng phanh. Hãy chú ý những điểm sau: \n• Dầu phanh không đ ủ sẽ dẫn tới tình trạng không khí l ọt vào hệ thống phanh và làm gi ảm tính năng \nphanh. \n• Vệ sinh sạch nắp châm dầu trước khi tháo ra. Chỉ sử dụng dầu phanh DOT4 trong bình đậy kín. \n• Chỉ sử dụng dầu phanh khuyến cáo để tránh làm mòn gioăng cao su, gây ra rò rỉ dầu phanh. \n• Bổ sung bằng dầu phanh cùng loại. Bổ sung dầu phanh khác ngoài loại DOT4 sẽ gây ra phản ứng hóa \nhọc độc hại. \n• Khi bổ sung dầu, tránh không để nước lọt vào bình chứa. Nước sẽ làm giảm đặc tính kỹ thuật của dầu \nphanh. \nA",
+          "page_start": 54,
+          "page_end": 54,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.03278688524590164,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00092",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 92,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n49 \n \nCHÚ Ý: Dầu phanh có thể ăn mòn bề mặt được sơn và chi tiết nhựa. Lau sạch ngay những chỗ dầu phanh \ntràn ra. \nKhi má phanh bị mòn, thông thường dầu phanh sẽ dần dần giảm. Mức dầu phanh thấp sẽ chỉ báo cho biết \nmá phanh bị mòn và/hoặc rò rỉ hệ thống phanh, do đó hãy ki ểm tra kỹ tình trạng mòn má phanh và rò r ỉ \nhệ thống phanh. Nếu mức dầu phanh giảm đột ngột, hãy đến NPP của VinFast để kiểm tra nguyên nhân \ntrước khi lái xe. \nKhi thay bộ má phanh mới, cần kiểm tra lại mực dầu phanh và điều chỉnh lại mực dầu phanh. \n6.2.3. Thay dầu phanh \nNên đến NPP của VinFast để kiểm tra dầu phanh theo lịch trình bảo dưỡng đã được quy định. \n6.2.4. Kiểm tra và bôi trơn tay phanh trái-phải \nHoạt động của tay phanh (trái/ph ải) phải được kiểm \ntra trư ớc mỗi lần v",
+          "page_start": 55,
+          "page_end": 55,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.031754032258064516,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00000",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 0,
+          "text": " \n \n \n \n \n \n \n \n \n \n \n \n \n \n \n \nNHÃN HIỆU: VINFAST \nSỐ LOẠI: THEON \nHƯỚNG DẪN SỬ DỤNG BOL00004723-08 ",
+          "page_start": 1,
+          "page_end": 1,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.03149801587301587,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00117",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 117,
+          "text": "\n• Vệ sinh đèn pha và các chi tiết bằng nhựa khác thật cẩn thận để tránh làm xước chúng. \n• Tránh phun nước trực tiếp vào các chi tiết của hệ thống điện. \n3. Xả sạch xe bằng nhiều nước và dùng giẻ mềm lau khô xe. \n4. Sau khi xe đã được lau khô, hãy bôi trơn các chi tiết chuyển động trên xe. \n• Chắc chắn rằng dầu bôi trơn không bám vào phanh ho ặc lốp xe. Đĩa phanh, má phanh b ị bám dầu bôi \ntrơn sẽ làm giảm đáng kể hiệu quả phanh và có thể gây ra tai nạn. \n5. Bôi một lớp dầu bảo quản để chống rỉ sét cho xe. \n• Không sử dụng dầu bảo quản có chứa hóa chất hoặc chất tẩy rửa mạnh. Vì những chất này có thể làm \như hỏng các chi tiết kim loại và sơn nhựa trên xe. Không để dầu bảo quản bắn vào lốp xe và phanh. ",
+          "page_start": 70,
+          "page_end": 70,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.03128054740957967,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00007",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 7,
+          "text": "iện lên xe .......................... 43 \n6. Bảo dưỡng và điều chỉnh định kỳ ......................  44 \n6.1. Thông tin cơ bản .....................................................44 \n6.1.1. Khuyến nghị .......................................................44 \n6.1.2. Lịch trình bảo dưỡng ....................................44 \n6.2. Những nguyên tắc bảo dưỡng cơ bản...... 47 \n6.2.1. Kiểm tra phanh trước và sau ................... 47 \n6.2.2. Kiểm tra mức dầu phanh .......................... 48 \n6.2.3. Thay dầu phanh.............................................. 49 \n6.2.4. Kiểm tra và bôi trơn tay phanh trái-phải\n .............................................................................................. 49 \n6.2.5. Kiểm tra độ rơ của tay phanh ................. 50 \n6.2.6. Công tắc đèn pha",
+          "page_start": 4,
+          "page_end": 4,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.030536130536130537,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1372,
+      "output_tokens": 66,
+      "cost_usd": null
+    },
+    "latency_ms": 2627
+  }
+}

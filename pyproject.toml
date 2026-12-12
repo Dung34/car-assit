@@ -1,0 +1,22 @@
+[project]
+name = "team-4-1"
+version = "0.1.0"
+description = "Car Buying & Ownership Assistant"
+requires-python = ">=3.11"
+# Dependencies quản lý trong requirements.txt / requirements-dev.txt.
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+markers = [
+    "integration: requires TEST_DATABASE_URL pointing to PostgreSQL + pgvector",
+    "smoke: ingest → retrieval safety net for refactors (docs/REFACTOR-ROADMAP.md)",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["."]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

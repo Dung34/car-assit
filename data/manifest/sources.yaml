@@ -1,0 +1,18 @@
+# Nguồn đã xác minh ngoài các catalog collector; giữ ERG VF 3 từ nhánh gốc.
+# File local theo resolver: raw/manuals/pdf/<doc_id>.pdf.
+sources:
+- doc_id: vinfast-vf3-emergency-response-vi-v4
+  title: Hướng dẫn ứng phó khẩn cấp VinFast VF 3 EV
+  source_uri: https://static-cms-prod.vinfastauto.com/VF3-ERG_VN_V4.pdf
+  format: pdf
+  doc_type: manual
+  brand: VinFast
+  model: VF 3
+  model_year: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: V4
+  checksum_sha256: 25720c345c53aa83e90ea2ba3f7004b070698287e52f0ff47efb16d33154d004
+  retrieved_at: '2026-11-04T18:17:54+07:00'
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ. Hướng dẫn dành cho nhân viên cứu hộ và ứng phó khẩn cấp đã qua đào tạo.

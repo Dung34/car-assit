@@ -1,0 +1,148 @@
+{
+  "qid": "q-manual-004",
+  "generated_at": "2026-11-04T03:35:50.506311+00:00",
+  "answer": {
+    "question": "Sau khi dừng xe, thao tác đưa xe về Parking khác thao tác tắt xe thế nào?",
+    "answer": "Sau khi dừng xe, để đưa xe vào chế độ Parking, bạn nhấn nút khởi động xe một lần. Còn để tắt xe, bạn nhấn đúp nút khởi động xe [1][3].",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 1,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00058",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 36,
+        "page_end": 36,
+        "section_path": [],
+        "quote": "an đầu. \n4.4.3. Dừng xe \nSau khi dừng xe: \n• Nhấn nút khởi động xe một lần để đưa xe vào chế độ Parking. \n• Nhấn đúp nút khởi động xe để tắt xe. ",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      },
+      {
+        "marker": 3,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00057",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 36,
+        "page_end": 36,
+        "section_path": [],
+        "quote": "KHỞI ĐỘNG VÀ VẬN HÀNH \n \n30 \n \n3. Quay cổ lái sang bên trái đến hết hành trình. \n4. Nhấn giữ nút đa chức năng trên cụm tay lái bên phải khoảng 1,5 giây. \n5. Khóa cổ tự động chốt vào \n6. Kiểm tra lại cổ lái xem đã khóa thành công chưa. \n4.4. Vận hành xe điện của bạn \n4.4.1. Khởi động xe \n1. Bật điện ",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00058",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 58,
+          "text": "an đầu. \n4.4.3. Dừng xe \nSau khi dừng xe: \n• Nhấn nút khởi động xe một lần để đưa xe vào chế độ Parking. \n• Nhấn đúp nút khởi động xe để tắt xe. ",
+          "page_start": 36,
+          "page_end": 36,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.03252247488101534,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00042",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 42,
+          "text": "TÌM HIỂU CÁC TÍNH NĂNG CỦA XE \n \n20 \n \n \nTắt xe Khi xe đang đứng yên, nháy đúp để tắt xe. \nKích hoạt tay ga Khi xe đang ở chế độ Parking, bóp phanh sau đó nhấn 1 lần \nhoặc nhấn giữ để thoát chế độ Parking và kích hoạt tay ga. \nVô hiệu hóa tay ga Khi xe đang đ ứng yên, nhấn 1 lần hoặc nhấn giữ để vào chế \nđộ Parking và vô hiệu hóa tay ga. \nG. Nút đa chức năng \n \nMở khóa yên điện \nXem cách sử dụng ở mục 4.3. Khóa/mở khóa hệ thống điện Khóa khóa cổ điện \nMở khóa cổ điện \n \n  \n",
+          "page_start": 26,
+          "page_end": 26,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.031054405392392875,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00057",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 57,
+          "text": "KHỞI ĐỘNG VÀ VẬN HÀNH \n \n30 \n \n3. Quay cổ lái sang bên trái đến hết hành trình. \n4. Nhấn giữ nút đa chức năng trên cụm tay lái bên phải khoảng 1,5 giây. \n5. Khóa cổ tự động chốt vào \n6. Kiểm tra lại cổ lái xem đã khóa thành công chưa. \n4.4. Vận hành xe điện của bạn \n4.4.1. Khởi động xe \n1. Bật điện xe \n2. Gạt chân chống cạnh lên. \n3. Bóp phanh và nhấn giữ nút khởi động xe khoảng 1 giây. \n4. Từ từ vặn tay ga điện để tăng tốc xe. \n4.4.2. Phanh xe \nTrên cụm tay lái trái và phải là tay phanh. Bóp rà tay phanh và gia tăng lực bóp để giảm tốc hoặc dừng xe.  \nTay phanh bên phải điều khiển phanh bánh trước, tay phanh bên trái điều khiển phanh bánh sau. \nKhi bóp phanh, nên thả tay ga điện về vị trí ban đầu. \n4.4.3. Dừng xe \nSau khi dừng xe: \n• Nhấn nút khởi động xe một lần để đưa xe vào chế độ Park",
+          "page_start": 36,
+          "page_end": 36,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.031024531024531024,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00034",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 34,
+          "text": "TÌM HIỂU CÁC TÍNH NĂNG CỦA XE \n \n16 \n \nC. Phím  Tìm xe \nKhi xe ở chế độ Tắt hoặc Parking, nhấn phím một lần để tìm xe, xe sẽ phản \nhồi lại bằng hiệu lệnh âm thanh và nháy đèn xi-nhan ba lần. \nKhi xe ở chế độ Tắt hoặc Parking, nháy đúp phím đ ể mở cốp, xe sẽ phản \nhồi lại bằng hiệu lệnh âm thanh và nháy đèn xi-nhan hai lần. \nD. Đèn chỉ thị \nĐèn chỉ thị nháy sáng mỗi khi người dùng nhấn vào bất kỳ phím nào trên \nkhóa Smart Key. \nCHÚ Ý: \n• Chức năng chống trộm mặc định bị tắt đi, người dùng phải chủ động bật lên mỗi khi tắt xe. \n• Người dùng chỉ có thể bật/tắt chế độ chống trộm sau khi tắt xe. \n• Khi khóa Smart Key bị thất lạc hoặc hỏng hóc, người dùng có thể vô hiệu hóa, thay thế và đăng ký lại \nbằng ứng dụng điện thoại. \n• Bất kỳ ai sở hữu Smart Key đều có thể thực hiện mở khóa yên điện, mở",
+          "page_start": 22,
+          "page_end": 22,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.030536130536130537,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00055",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 55,
+          "text": "KHỞI ĐỘNG VÀ VẬN HÀNH \n \n29 \n \n3. Nhấn nút khởi động xe một lần để bật xe lên. \n4. Xe bật lên, cụm đồng hồ đa chức năng bật sáng. Khi đó, khóa cổ sẽ tự động mở. \n4.3.3. Mở khóa cổ \n1. Khi xe đang trong chế độ Tắt hoặc Parking. \n2. Đặt Smart Key trong bán kính cách đầu xe khoảng 1 mét. \n3. Nhấn giữ nút đa chức năng trên cụm tay lái bên phải khoảng 1,5 giây. \n4. Khóa cổ tự động mở ra. Nếu không mở được, xe phản hồi lại bằng hiệu lệnh âm thanh và nháy đèn xi -\nnhan hai lần, đồng thời hiện mã lỗi để cảnh báo. \n5. Kiểm tra lại cổ lái xem đã mở khóa thành công chưa. \n4.3.4. Mở khóa yên xe \nMở bằng nút trên cụm tay lái bên phải \n1. Khi xe đang trong chế độ Tắt hoặc Parking. \n2. Đặt Smart Key trong bán kính cách đầu xe khoảng 1 mét. \n3. Nhấn một lần nút đa chức năng trên cụm tay lái bên phải. \n4. ",
+          "page_start": 35,
+          "page_end": 35,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.02862400327131466,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1396,
+      "output_tokens": 49,
+      "cost_usd": null
+    },
+    "latency_ms": 2025
+  }
+}

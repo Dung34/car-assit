@@ -1,0 +1,71 @@
+[
+  {
+    "chunk": {
+      "chunk_id": "fx-vf8-2024-manual-vi#a1b2c3d4#00000",
+      "doc_id": "fx-vf8-2024-manual-vi",
+      "seq": 0,
+      "text": "Đèn cảnh báo áp suất lốp sáng màu vàng khi áp suất của ít nhất một lốp thấp hơn mức khuyến nghị. Hãy giảm tốc độ và kiểm tra áp suất lốp sớm nhất có thể.",
+      "page_start": 42,
+      "page_end": 42,
+      "section_path": [
+        "An toàn",
+        "Giám sát áp suất lốp"
+      ],
+      "chunker": "fixed",
+      "chunk_config_hash": "a1b2c3d4",
+      "doc_type": "manual",
+      "model": "VF 8",
+      "model_year": 2024,
+      "language": "vi"
+    },
+    "rank": 1,
+    "score": 0.0328,
+    "method": "hybrid_rrf"
+  },
+  {
+    "chunk": {
+      "chunk_id": "fx-vf8-2024-manual-vi#a1b2c3d4#00001",
+      "doc_id": "fx-vf8-2024-manual-vi",
+      "seq": 1,
+      "text": "Áp suất lốp khuyến nghị được ghi trên nhãn dán ở khung cửa phía người lái. Kiểm tra khi lốp nguội, ít nhất mỗi tháng một lần.",
+      "page_start": 42,
+      "page_end": 43,
+      "section_path": [
+        "An toàn",
+        "Giám sát áp suất lốp"
+      ],
+      "chunker": "fixed",
+      "chunk_config_hash": "a1b2c3d4",
+      "doc_type": "manual",
+      "model": "VF 8",
+      "model_year": 2024,
+      "language": "vi"
+    },
+    "rank": 2,
+    "score": 0.0323,
+    "method": "hybrid_rrf"
+  },
+  {
+    "chunk": {
+      "chunk_id": "fx-vf8-2024-manual-vi#a1b2c3d4#00002",
+      "doc_id": "fx-vf8-2024-manual-vi",
+      "seq": 2,
+      "text": "Để bật chế độ giữ phanh tự động, nhấn nút AUTO HOLD trên bảng điều khiển trung tâm khi xe đang đứng yên và đã thắt dây an toàn.",
+      "page_start": 57,
+      "page_end": 57,
+      "section_path": [
+        "Vận hành",
+        "Phanh"
+      ],
+      "chunker": "fixed",
+      "chunk_config_hash": "a1b2c3d4",
+      "doc_type": "manual",
+      "model": "VF 8",
+      "model_year": 2024,
+      "language": "vi"
+    },
+    "rank": 3,
+    "score": 0.0161,
+    "method": "hybrid_rrf"
+  }
+]

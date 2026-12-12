@@ -1,0 +1,27 @@
+{
+  "identity": {
+    "dataset_sha256": "a74cc9ee55e1470391b8145292382ebf2b59f9d1174d22e9fe0d519436da2c88",
+    "run_sha256": "26bd3d6594459af11f1f2263699fd044fb5be11f99755fd9b0842ed1604f6d9d",
+    "snapshot_id": "snap-20261102-e41ee057",
+    "method": "hybrid_rrf",
+    "provider": "openrouter",
+    "requested_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "prompt_sha256": "1369148c324f0395f073a5b5275fcb3e69e48df861c16a44ec1c6059acaed65f",
+    "max_context_chunks": 5,
+    "commit": "350f3e69b00384da4a9df5cd279b58d45923bc40",
+    "code_sha256": {
+      "/home/tts/agentic-batch-4/app/team-4.1/scripts/run_generation_eval.py": "a1d534199cf66923ab172dd4bc448271841b91c355a4f7bf0b5f6b4fe3cd41e5",
+      "src/generation/__init__.py": "bbd0ddfc49da8f6097f692679dc7f8cdc05b7266f569a072b32b35f4092934ac",
+      "src/generation/answer.py": "c923b4431b124a87e2dccb1134f49801aa553ed5e875b99c58df07c94094035c",
+      "src/generation/citation.py": "11d1be97fe5cc5438272081b727b6b6f5d799cc8a5e8113a611094ba914fe520",
+      "src/generation/llm/__init__.py": "67690e3ee4c2bdd24520dc4d1794fe832447243c774e14eb9beeee21953a35bb",
+      "src/generation/llm/openai_compat.py": "f35279055ea7b46c99d6143a999259ccf2500c19b8fa42ac092ca6e75fe132b7",
+      "src/generation/prompts.py": "53f8f3faabcd6674b38e156e33d1816f839442c79c78afba549f7a470d52d840"
+    }
+  },
+  "created_at": "2026-11-04T03:35:17.511342+00:00",
+  "temperature": 0.0,
+  "max_tokens": 1024,
+  "cost_usd": null
+}

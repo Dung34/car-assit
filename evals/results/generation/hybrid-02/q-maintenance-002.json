@@ -1,0 +1,137 @@
+{
+  "qid": "q-maintenance-002",
+  "generated_at": "2026-11-04T03:36:03.295013+00:00",
+  "answer": {
+    "question": "Kiểm tra độ chùng xích tải Theon với lực bao nhiêu và khoảng tiêu chuẩn là bao nhiêu?",
+    "answer": "Kiểm tra độ chùng xích tải Theon với lực 8N. Khoảng tiêu chuẩn cho độ chùng xích tải là 10 ~ 20 mm [1].",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 1,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00108",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 64,
+        "page_end": 64,
+        "section_path": [],
+        "quote": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n58 \n \nCHÚ Ý: Xích tải mới hoạt động với nhông đã mòn có thể làm cho xích nhanh bị mòn hơn. \nKiểm tra độ chùng xích tải \nKiểm tra đ ộ chùng xích t ải tại một vài đi ểm trên xích. N ếu độ \nchùng không cố định ở tất cả các điểm, có thể một vài mắt xích \nbị xoắn và dín",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00108",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 108,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n58 \n \nCHÚ Ý: Xích tải mới hoạt động với nhông đã mòn có thể làm cho xích nhanh bị mòn hơn. \nKiểm tra độ chùng xích tải \nKiểm tra đ ộ chùng xích t ải tại một vài đi ểm trên xích. N ếu độ \nchùng không cố định ở tất cả các điểm, có thể một vài mắt xích \nbị xoắn và dính. Hãy mang đến NPP của VinFast để kiểm tra. \n1. Tắt máy. \n2. Dựng xe b ằng chân ch ống đứng trên b ề mặt bằng phẳng, \nchắc chắn. \n3. Kiểm tra độ chùng ở nửa dưới của xích tải nằm giữa hai nhông \ntải với lực 8N. \nĐộ chùng xích tải tiêu chuẩn: 10 ~ 20 mm \n4. Quay bánh sau và kiểm tra xem xích có di chuyển êm không. \n5. Kiểm tra nhông tải. \n6. Vệ sinh và bôi trơn xích tải. \n \n  \n",
+          "page_start": 64,
+          "page_end": 64,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.03278688524590164,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00109",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 109,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n59 \n \nĐiều chỉnh độ chùng xích tải \nĐiều chỉnh xích đòi h ỏi phải có d ụng cụ đặc biệt. Hãy mang đ ến \nNPP của VinFast để điều chỉnh xích. \n1. Tắt máy. \n2. Dựng xe bằng chân chống đứng trên bề mặt bằng phẳng, chắc \nchắn. \n3. Tháo nhựa ốp càng 2 bên. \n4. Nới lỏng ốc trục sau (A). \n5. Nới lỏng ốc điều chỉnh (C) ở cả hai bên càng sau. \n6. Vặn cả hai ốc điều chỉnh xích tải với số vòng như nhau cho đ ến \nkhi đạt được độ chùng xích tải tiêu chuẩn. Vặn ốc điều chỉnh cùng \nchiều kim đ ồng hồ để căng xích. V ặn ốc điều chỉnh ngược chiều \nkim đồng hồ để tạo thêm độ chùng. Điều chỉnh độ chùng tại điểm \ngiữa nhông d ẫn động và nhông b ị động. Kiểm tra đ ộ chùng xích \ntải. \n7. Kiểm tra thẳng hàng trục bánh sau bằng cách đếm số vạch điều \nchỉnh xích tải (B) ở cạnh ốc t",
+          "page_start": 65,
+          "page_end": 65,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.031054405392392875,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00110",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 110,
+          "text": "ải. \n7. Kiểm tra thẳng hàng trục bánh sau bằng cách đếm số vạch điều \nchỉnh xích tải (B) ở cạnh ốc trục sau. Số vạch ở hai bên phải bằng \nnhau. Vặn ốc điều chỉnh trái hoặc phải cho đến khi số vạch hai bên \nbằng nhau và kiểm tra lại độ chùng xích. \n8. Siết chặt ốc trục sau. \n9. Kiểm tra lại độ chùng xích. Nếu không sử dụng dụng cụ cân lực \ntrong quá trình l ắp ráp, hãy mang đ ến NPP c ủa VinFast để được \nlắp đúng cách. \n \n \n \nA B C\nBC",
+          "page_start": 65,
+          "page_end": 65,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.031024531024531024,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00107",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 107,
+          "text": "của VinFast để \nkiểm tra hệ thống ắc-quy. \n6.2.16. Xích tải \nXích tải phải được kiểm tra và bôi trơn đều đặn. Kiểm tra xích tải thường xuyên hơn nếu lái xe trên đường \nxấu, lái xe với tốc độ cao hoặc khi tăng tốc liên tục. \nNếu xích t ải không di chuy ển êm, gây ra ti ếng ồn, \nbị hỏng con lăn, l ỏng chốt nối hoặc mắt xích, hãy \nmang đến NPP của VinFast để kiểm tra. Đồng thời \nhãy ki ểm tra nhông d ẫn động và nhông b ị động. \nNếu một trong hai b ị mòn hoặc hỏng răng nhông, \nhãy mang đến NPP của VinFast để thay thế. \n   \nBình thường \n(Tốt) \nMòn \n(Thay thế) \nHỏng \n(Thay thế) \n \n",
+          "page_start": 63,
+          "page_end": 63,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.030834914611005692,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00097",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 97,
+          "text": "2.9. Bánh trước \n⚠ CẢNH BÁO! \nGiữ chắc chắn để tránh nguy hiểm do xe đổ. \nKiểm tra lực siết tiêu chuẩn: \nĐai ốc trục: 40 ~ 45 N.m. \n",
+          "page_start": 57,
+          "page_end": 57,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.030330882352941176,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1317,
+      "output_tokens": 38,
+      "cost_usd": null
+    },
+    "latency_ms": 1333
+  }
+}

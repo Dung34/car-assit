@@ -1,0 +1,20 @@
+# Tùy chọn: Postgres 16 + pgvector chạy local thay cho Supabase (offline, test integration).
+# Credentials chỉ dùng cho local.
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: carassist
+      POSTGRES_PASSWORD: carassist
+      POSTGRES_DB: carassist
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U carassist"]
+      interval: 5s
+      retries: 10
+
+volumes:
+  pgdata:

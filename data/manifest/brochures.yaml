@@ -1,0 +1,136 @@
+# Brochure PDF chính thức VinFast. Đây là manifest riêng cho scripts.scrape brochures.
+# Mỗi mục theo schema Document; checksum_sha256/retrieved_at có thể null trước lần tải đầu.
+# Raw: raw/brochures/<doc_id>.pdf và <doc_id>.meta.json.
+# Ingest trực tiếp manifest này sau khi đã tải và kiểm tra tài liệu.
+# Brochure nhiều phiên bản giữ trim: null; giữ nhãn phiên bản khi trích bảng cho RAG.
+sources:
+  - doc_id: vf2-brochure-vi
+    title: Brochure thông số kỹ thuật VinFast VF 2
+    source_uri: https://static-cms-prod.vinfastauto.com/brochure_vf_2.pdf
+    format: pdf
+    doc_type: spec_sheet
+    brand: VinFast
+    model: VF 2
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: e349fe44934406547076b9cb80e93d8c90f25bb4dd95f0e2b1b9645325850225
+    retrieved_at: "2026-11-05T15:31:20+07:00"
+    license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  - doc_id: vf3-brochure-vi-2026
+    title: Brochure VinFast VF 3
+    source_uri: https://static-cms-prod.vinfastauto.com/statics/shared/16062026-Brochure-VF-3.pdf
+    format: pdf
+    doc_type: spec_sheet
+    brand: VinFast
+    model: VF 3
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: f2d6407ec62e052b14bcfadde89c1ad18e2c39bf00fc317ca4b56a61dcf789d9
+    retrieved_at: "2026-11-05T15:37:30+07:00"
+    license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  - doc_id: vf5-brochure-vi-2026
+    title: Brochure VinFast VF 5
+    source_uri: https://static-cms-prod.vinfastauto.com/09042026-brochure-vf-5.pdf
+    format: pdf
+    doc_type: spec_sheet
+    brand: VinFast
+    model: VF 5
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 4692fdbe560368522dc7b19db03129ea33d9e0d7dbfb337e2acea121475684ca
+    retrieved_at: "2026-11-05T15:40:34+07:00"
+    license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  - doc_id: vf6-brochure-vi-2026
+    title: Brochure VinFast VF 6 — Eco và Plus
+    source_uri: https://storage.googleapis.com/vinfast-data-01/brochure/14052026/VF%206_Brochure_Final_130526%20%2812AM%29_compressed.pdf
+    format: pdf
+    doc_type: spec_sheet
+    brand: VinFast
+    model: VF 6
+    trim: null
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: c0d32299e68489b9c74427c877beb3bbc4826732e8b29fa3cda2b23538343fba
+    retrieved_at: "2026-11-05T15:54:07+07:00"
+    license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  - doc_id: vf-mpv7-brochure-vi-2026
+    title: Brochure VinFast VF MPV 7
+    source_uri: https://static-cms-prod.vinfastauto.com/statics/shared/05022026-Brochure-VF-MPV-7.pdf
+    format: pdf
+    doc_type: spec_sheet
+    brand: VinFast
+    model: VF MPV 7
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 38a3130bea83400a55d74360dbedaa4ebb6e27e4b378cfc976974096a4c02da7
+    retrieved_at: "2026-11-05T15:50:00+07:00"
+    license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  - doc_id: vf7-brochure-vi-2026
+    title: Brochure VinFast VF 7
+    source_uri: https://static-cms-prod.vinfastauto.com/statics/shared/10042026-Brochur-%20VF-7.pdf
+    format: pdf
+    doc_type: spec_sheet
+    brand: VinFast
+    model: VF 7
+    trim: null
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 40cda76a4af50e87b29693cec9e8e6a315502851ae510b0e8ee53e819f63f3fc
+    retrieved_at: "2026-11-05T16:40:26+07:00"
+    license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  - doc_id: vf8-brochure-vi-2026
+    title: Brochure VinFast VF 8 — Eco và Plus
+    source_uri: https://storage.googleapis.com/vinfast-data-01/brochure/VF8_Brochure_03022026.pdf
+    format: pdf
+    doc_type: spec_sheet
+    brand: VinFast
+    model: VF 8
+    trim: null
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: b7736a7c1705b7e6a98de67f161e30c10301565e3d42926bc4a5804b58e75737
+    retrieved_at: "2026-11-05T16:11:52+07:00"
+    license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  - doc_id: vf8-new-brochure-vi-2026
+    title: Brochure VinFast VF 8 Thế hệ mới
+    source_uri: https://static-cms-prod.vinfastauto.com/brochure/26052026/VF%208%20The%20he%20moi_Brochure_final%2020.05.pdf
+    format: pdf
+    doc_type: spec_sheet
+    brand: VinFast
+    model: VF 8
+    market: VN
+    language: vi
+    effective_date: null
+    version: Thế hệ mới
+    checksum_sha256: aea323d56530112205a74ad58e07c7d47b08c30a0620e91640592cf949e07ff2
+    retrieved_at: "2026-11-05T16:40:34+07:00"
+    license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  - doc_id: vf9-brochure-vi-2026
+    title: Brochure VinFast VF 9
+    source_uri: https://storage.googleapis.com/vinfast-data-01/brochure/VF%209_%20Brochure.pdf
+    format: pdf
+    doc_type: spec_sheet
+    brand: VinFast
+    model: VF 9
+    trim: null
+    market: VN
+    language: vi
+    effective_date: null
+    version: null
+    checksum_sha256: 9b720899fe5df5df3f2bc97b17f1a14d8bb382d4b83573ae10c6900cf739fc8f
+    retrieved_at: "2026-11-05T16:40:35+07:00"
+    license_note: Tài liệu công khai qua trang sản phẩm VinFast; dùng cho dự án nội bộ.

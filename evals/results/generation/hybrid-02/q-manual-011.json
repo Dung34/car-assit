@@ -1,0 +1,137 @@
+{
+  "qid": "q-manual-011",
+  "generated_at": "2026-11-04T03:36:14.335475+00:00",
+  "answer": {
+    "question": "Có được dùng vòi nước áp lực cao để rửa Theon không, và cần làm gì với phanh sau khi rửa?",
+    "answer": "Không được sử dụng vòi nước có áp lực cao để rửa xe Theon [5]. Sau khi rửa xe, cần làm khô phanh để đảm bảo an toàn khi sử dụng [5].",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 5,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00118",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 71,
+        "page_end": 71,
+        "section_path": [],
+        "quote": "CHĂM SÓC VÀ BẢO QUẢN XE \n \n65 \n \n• Nếu trên xe có các chi tiết sơn mờ, tránh không để dầu bảo quản bám vào các chi tiết đó. \nCHÚ Ý: \n• Không phun trực tiếp vào các vị trí có phớt cao su như phớt trục bánh trước. \n• Không sử dụng vòi nước có áp lực cao để rửa xe. \n• Làm khô phanh sau khi rửa xe. \n• K",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00117",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 117,
+          "text": "\n• Vệ sinh đèn pha và các chi tiết bằng nhựa khác thật cẩn thận để tránh làm xước chúng. \n• Tránh phun nước trực tiếp vào các chi tiết của hệ thống điện. \n3. Xả sạch xe bằng nhiều nước và dùng giẻ mềm lau khô xe. \n4. Sau khi xe đã được lau khô, hãy bôi trơn các chi tiết chuyển động trên xe. \n• Chắc chắn rằng dầu bôi trơn không bám vào phanh ho ặc lốp xe. Đĩa phanh, má phanh b ị bám dầu bôi \ntrơn sẽ làm giảm đáng kể hiệu quả phanh và có thể gây ra tai nạn. \n5. Bôi một lớp dầu bảo quản để chống rỉ sét cho xe. \n• Không sử dụng dầu bảo quản có chứa hóa chất hoặc chất tẩy rửa mạnh. Vì những chất này có thể làm \như hỏng các chi tiết kim loại và sơn nhựa trên xe. Không để dầu bảo quản bắn vào lốp xe và phanh. ",
+          "page_start": 70,
+          "page_end": 70,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.031746031746031744,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00111",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 111,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n60 \n \nVệ sinh và bôi trơn xích tải \nSau khi ki ểm tra đ ộ chùng xích, hãy v ệ sinh xích t ải \nvà nhông tải đồng thời quay bánh sau. \nSử dụng khăn khô với dung môi có điểm cháy cao để \nvệ sinh. Sử dụng bàn ch ải sợi mềm để vệ sinh xích \nnếu xích b ị bẩn. Sau khi v ệ sinh, hãy lau khô và bôi \ntrơn bằng dầu bôi trơn khuyên dùng. \nDầu bôi trơn khuyên dùng: \nDầu bôi trơn xích tải. Nếu không có sẵn dầu bôi trơn \nxích tải, hãy sử dụng dầu SAE 80 hoặc SAE 90.  \n⚠ CẢNH BÁO! \nKhông sử dụng xăng hoặc dung môi có điểm cháy thấp để vệ sinh xích tải. Vì làm như vậy có thể dẫn đến \ncháy nổ. Tránh để dầu bôi trơn bám vào phanh hoặc lốp xe. Tránh bôi dầu bôi trơn quá nhiều vào xích để \nkhông bị bắn vào quần áo và xe máy \n \n \n",
+          "page_start": 66,
+          "page_end": 66,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.03131881575727918,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00091",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 91,
+          "text": "BẢO DƯỠNG VÀ ĐIỀU CHỈNH ĐỊNH KỲ \n \n48 \n \n6.2.2. Kiểm tra mức dầu phanh \nKhông để dầu phanh tụt xuống \ndưới ngưỡng (A).  \nDầu phanh khuy ến cáo s ử \ndụng: DOT 4. \n \n⚠ CẢNH BÁO! \nViệc bảo dưỡng không đúng cách có thể làm giảm tính năng phanh. Hãy chú ý những điểm sau: \n• Dầu phanh không đ ủ sẽ dẫn tới tình trạng không khí l ọt vào hệ thống phanh và làm gi ảm tính năng \nphanh. \n• Vệ sinh sạch nắp châm dầu trước khi tháo ra. Chỉ sử dụng dầu phanh DOT4 trong bình đậy kín. \n• Chỉ sử dụng dầu phanh khuyến cáo để tránh làm mòn gioăng cao su, gây ra rò rỉ dầu phanh. \n• Bổ sung bằng dầu phanh cùng loại. Bổ sung dầu phanh khác ngoài loại DOT4 sẽ gây ra phản ứng hóa \nhọc độc hại. \n• Khi bổ sung dầu, tránh không để nước lọt vào bình chứa. Nước sẽ làm giảm đặc tính kỹ thuật của dầu \nphanh. \nA",
+          "page_start": 54,
+          "page_end": 54,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.031009615384615385,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00116",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 116,
+          "text": "CHĂM SÓC VÀ BẢO QUẢN XE \n \n64 \n \n8. CHĂM SÓC VÀ BẢO QUẢN XE \n8.1. Chăm sóc xe \nThường xuyên vệ sinh và đánh bóng xe để duy trì tuổi thọ của xe. Một chiếc xe được vệ sinh sạch sẽ có thể \ndễ dàng phát hiện ra các vấn đề trục trặc. \nMuối biển hoặc muối trên đường đi có thể làm tăng khả năng rỉ sét cho xe. Do v ậy, luôn nhớ phải rửa xe \nsạch sẽ sau khi đi trên những đoạn đường gần biển hoặc có muối trên đường. \n8.2. Rửa xe \nHãy để động cơ, bộ điều khiển động cơ, phanh, ắc-quy Li-ion và các chi tiết có nhiệt độ cao nguội hẳn trước \nkhi rửa xe: \n1. Loại bỏ bùn đất ra khỏi xe bằng vòi nước có áp suất thấp. \n2. Nếu cần, hãy dùng một miếng xốp hoặc khăn mềm nhúng vào dung dịch vệ sinh nhẹ để lau xe. \n• Vệ sinh đèn pha và các chi tiết bằng nhựa khác thật cẩn thận để tránh làm xước chúng. \n• Tránh ph",
+          "page_start": 70,
+          "page_end": 70,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.03021353930031804,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00118",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 118,
+          "text": "CHĂM SÓC VÀ BẢO QUẢN XE \n \n65 \n \n• Nếu trên xe có các chi tiết sơn mờ, tránh không để dầu bảo quản bám vào các chi tiết đó. \nCHÚ Ý: \n• Không phun trực tiếp vào các vị trí có phớt cao su như phớt trục bánh trước. \n• Không sử dụng vòi nước có áp lực cao để rửa xe. \n• Làm khô phanh sau khi rửa xe. \n• Không phun nước trực tiếp vào dưới yên xe. \n• Không phun nước trực tiếp vào khu vực xung quanh đèn pha, đèn trang trí, cụm đèn hậu, cụm công tắc \ntrên tay lái, cảm biến chân chống cạnh. \n• Không được bôi dầu bảo quản hoặc dầu làm bóng lên bề mặt các chi tiết sơn mờ. \n8.3. Vận chuyển xe \nNếu cần phải vận chuyển xe, nên s ử dụng ô tô chuyên ch ở hoặc ô tô t ải có sàn ph ẳng, ô tô có trang b ị \nthang tải hoặc thang nâng xe và có dây chằng chắc chắn. Không được kéo rê xe một bánh hoặc hai bánh \ntrên ",
+          "page_start": 71,
+          "page_end": 71,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.028588564574170333,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1673,
+      "output_tokens": 43,
+      "cost_usd": null
+    },
+    "latency_ms": 1862
+  }
+}

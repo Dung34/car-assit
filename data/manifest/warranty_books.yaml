@@ -1,0 +1,519 @@
+# Catalog duy nhất cho discovery và thu thập sổ bảo hành PDF nguyên bản.
+# sources: metadata Document; checksum/retrieved_at có thể null trước khi tải.
+# discovery: trang đầu mối, nhãn áp dụng và trạng thái; không đưa vào model Document.
+# Raw chỉ chứa PDF tại raw/warranty/<doc_id>.pdf; không trích Markdown.
+# 17 checksum PDF cũ được giữ; ngày tải chưa có để null; VF 3 giữ metadata PDF đã xác minh từ nhánh gốc.
+sources:
+- doc_id: vinfast-vf3-warranty-policy-vi-v1-5
+  title: Sổ bảo hành VinFast VF 3
+  source_uri: https://static-cms-prod.vinfastauto.com/250618_vf3_vn_vi_1.5_svc69000164aa.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: VF 3
+  model_year: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: '1.5'
+  checksum_sha256: dcd1e2b912608650c5480e0d3340c60c376e9ee449379c18bcd91ab3512553d8
+  retrieved_at: '2026-11-04T18:17:55+07:00'
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ. Mã tài liệu SVC69000164AA.
+- doc_id: vf5-warranty-book-vi
+  title: Sổ bảo hành VF 5
+  source_uri: https://static-cms-prod.vinfastauto.com/250618_vf5_vn_vn_2.2_svc73000155aa.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: VF 5
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 6f2ce600ee6f8d67d42de31448193854f9318b58eb2bce375225053c7f388f41
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: vf6-warranty-book-vi
+  title: Sổ bảo hành VF 6
+  source_uri: https://static-cms-prod.vinfastauto.com/250618_vf6_vn_vi_1.5_svc70001295aa.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: VF 6
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 30373eaf1b50ae3e7fec210b113d600677a8bb2cdfa9180a8cd77cc0b62d7178
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: vf8-warranty-book-vi
+  title: Sổ bảo hành VF 8
+  source_uri: https://static-cms-prod.vinfastauto.com/brochure/260309_VF8_VN_1.6.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: VF 8
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: a598f00438052ac8afb9383382f72e29d5bfa5689a7605651ad598521da65ff4
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: vf7-warranty-book-vi
+  title: Sổ bảo hành VF 7
+  source_uri: https://static-cms-prod.vinfastauto.com/260613_vf7_vn_vn_1.6_260810.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: VF 7
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: b9ef20ab83a9e7b42c3017f46bd427ad5541dbd88a1f3d8ec83a99594554d264
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: vf9-warranty-book-vi
+  title: Sổ bảo hành VF 9
+  source_uri: https://static-cms-prod.vinfastauto.com/brochure/260309_VF9_VN_VI_2.0.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: VF 9
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 107a49cc536e163a77c13fb15b3e895616f849d22cd57afa62f5526f514b9ba9
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: lac-hong-900lx-warranty-book-vi
+  title: Sổ bảo hành Lạc Hồng 900LX
+  source_uri: https://static-cms-prod.vinfastauto.com/250924_wb_lh-900lx_vn_vi_v1.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: Lạc Hồng 900LX
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 0a69c965aa73926c11c2caa372f51dc46a8d07c814404390f7062e15c94c4659
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: minio-green-warranty-book-vi
+  title: Sổ bảo hành Minio Green
+  source_uri: https://static-cms-prod.vinfastauto.com/250312_wb_mgreen_vn_vi_250618.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: Minio Green
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: a56b0555040a2accfc5de2ca044e43543b0487c5ad4468c5eb49718818c379d0
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: nerio-green-warranty-book-vi
+  title: Sổ bảo hành Nerio Green
+  source_uri: https://static-cms-prod.vinfastauto.com/250618_nerio-green_vn_vi_1.1_svc20000368aa.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: Nerio Green
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 0d93c8e5d3ede046c7945d3758ebb5414806bec2f5ac2360dacfaa4961256794
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: herio-green-warranty-book-vi
+  title: Sổ bảo hành Herio Green
+  source_uri: https://static-cms-prod.vinfastauto.com/250618_herio_vn_vn_1.2_svc73000217aa.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: Herio Green
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: f26f7857c890bf68cfe0b550da96969eeb098f76d33031954c2b11e6aa581ac7
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: limo-green-warranty-book-vi
+  title: Sổ bảo hành Limo Green
+  source_uri: https://static-cms-prod.vinfastauto.com/250312_wb_limogreen_vn_vi_250618.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: Limo Green
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: d9b9a45c76e307de05de63092d8036cdc1b7bdc789fc7c1c7b8b85c8ee159920
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: ec-van-warranty-book-vi
+  title: Sổ bảo hành EC Van
+  source_uri: https://static-cms-prod.vinfastauto.com/260115_ecvan-wb_vn_vi_v2.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: EC Van
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: b42d01d0176d9fcc387b304657390bf3f78dfb68ad76942d364c1ff7f448c373
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: fadil-warranty-book-vi
+  title: Sổ bảo hành Fadil
+  source_uri: https://static-cms-prod.vinfastauto.com/So%20bao%20Hanh%20-%20Fadil%20%28FINAL%29_1644573657.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: Fadil
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 9ab9875d007564d1f8f0791020537956b4294cafb90e7348eecb0a7b35b9c52a
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: lux-a2-warranty-book-vi
+  title: Sổ bảo hành LUX A2.0
+  source_uri: https://static-cms-prod.vinfastauto.com/So%20bao%20Hanh%20-%20LUX%20A%20%28FINAL%29_1644573676.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: LUX A2.0
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: e4e209e4e5fce47810c1587459c81714be74e1dfeb6b1c2bb100ad03631f36b6
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: lux-sa2-warranty-book-vi
+  title: Sổ bảo hành LUX SA2.0
+  source_uri: https://static-cms-prod.vinfastauto.com/So%20bao%20Hanh%20-%20LUX%20SA%20%28FINAL%29_1644573699.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: LUX SA2.0
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: e2d507f5db9d48e760ebdeab51e566a779fdcf6b3ac34993f038034529c4e248
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: president-v8-warranty-book-vi
+  title: Sổ bảo hành President V8
+  source_uri: https://static-cms-prod.vinfastauto.com/So%20bao%20Hanh%20-%20PRESIDENT%20%28FINAL%29_1644573719.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: President V8
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 72b36657e0f787ef89c19d1a62bd9dd86522ab7bcfda51bc4e57b996b110ad38
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: vf-mpv7-warranty-book-vi
+  title: Sổ bảo hành VF MPV 7
+  source_uri: https://static-cms-prod.vinfastauto.com/260325_wb_mpv7_vn_vi_1.0.pdf
+  format: pdf
+  doc_type: warranty_policy
+  brand: VinFast
+  model: VF MPV 7
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 853caa324de890f0c96042bae46255a4db782570052efbf3f9ac4cd5f76af2dd
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: escooter-lfp-before-20250815-warranty-book-vi
+  title: Sổ bảo hành Xe máy điện pin LFP (đối với xe xuất hóa đơn trước 15/08/2025)
+  source_uri: https://static-cms-prod.vinfastauto.com/sbh-xmd-lfp-5-nam.pdf
+  format: pdf
+  doc_type: warranty_policy
+  model: null
+  language: vi
+  effective_date: null
+  checksum_sha256: null
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: escooter-lfp-after-20250815-warranty-book-vi
+  title: Sổ bảo hành Xe máy điện pin LFP (đối với xe xuất hóa đơn sau 15/08/2025)
+  source_uri: https://static-cms-prod.vinfastauto.com/statics/e-scooter/sbh/SBH_XM%C4%90_LFP_6_n%C4%83m_t%E1%BB%AB_15-8-2025.pdf
+  format: pdf
+  doc_type: warranty_policy
+  model: null
+  language: vi
+  effective_date: null
+  checksum_sha256: null
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: escooter-other-battery-warranty-book-vi
+  title: Sổ bảo hành Xe máy điện pin khác
+  source_uri: https://static-cms-prod.vinfastauto.com/250528-xmd-pin-khac.pdf
+  format: pdf
+  doc_type: warranty_policy
+  model: null
+  language: vi
+  effective_date: null
+  checksum_sha256: null
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: eb-6-warranty-book-vi
+  title: Sổ bảo hành EB 6
+  source_uri: https://static-cms-prod.vinfastauto.com/250909_wb_ebus6m_vi_v1-svc43000000aa.pdf
+  format: pdf
+  doc_type: warranty_policy
+  model: EB 6
+  language: vi
+  effective_date: null
+  checksum_sha256: null
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: eb-8-warranty-book-vi
+  title: Sổ bảo hành EB 8
+  source_uri: https://static-cms-prod.vinfastauto.com/251015_wb_ebus8m_vi_svc42000001ab-wip.pdf
+  format: pdf
+  doc_type: warranty_policy
+  model: EB 8
+  language: vi
+  effective_date: null
+  checksum_sha256: null
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+- doc_id: eb-10-warranty-book-vi
+  title: Sổ bảo hành EB 10
+  source_uri: https://static-cms-prod.vinfastauto.com/251015_wb_ebus10_vi_svc40000017aa-wip.pdf
+  format: pdf
+  doc_type: warranty_policy
+  model: EB 10
+  language: vi
+  effective_date: null
+  checksum_sha256: null
+  retrieved_at: null
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+discovery:
+  pages:
+  - vehicle_group: cars
+    url: https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+  - vehicle_group: motorcycles
+    url: https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-xe-may-dien
+  - vehicle_group: buses
+    url: https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-ebus
+  documents:
+    vf5-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành VF 5
+      listed: true
+      status: discovered
+      legacy_slug: vf5
+      legacy_policy_doc_id: vf5-warranty-policy-vi
+    vf6-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành VF 6
+      listed: true
+      status: discovered
+      legacy_slug: vf6
+      legacy_policy_doc_id: vf6-warranty-policy-vi
+    vf8-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành VF 8
+      listed: true
+      status: discovered
+      legacy_slug: vf8
+      legacy_policy_doc_id: vf8-warranty-policy-vi
+    vf7-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành VF 7
+      listed: true
+      status: discovered
+      legacy_slug: vf7
+      legacy_policy_doc_id: vf7-warranty-policy-vi
+    vf9-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành VF 9
+      listed: true
+      status: discovered
+      legacy_slug: vf9
+      legacy_policy_doc_id: vf9-warranty-policy-vi
+    lac-hong-900lx-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành Lạc Hồng 900LX
+      listed: true
+      status: discovered
+      legacy_slug: lac-hong-900lx
+      legacy_policy_doc_id: lac-hong-900lx-warranty-policy-vi
+    minio-green-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành Minio Green
+      listed: true
+      status: discovered
+      legacy_slug: minio-green
+      legacy_policy_doc_id: minio-green-warranty-policy-vi
+    nerio-green-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành Nerio Green
+      listed: true
+      status: discovered
+      legacy_slug: nerio-green
+      legacy_policy_doc_id: nerio-green-warranty-policy-vi
+    herio-green-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành Herio Green
+      listed: true
+      status: discovered
+      legacy_slug: herio-green
+      legacy_policy_doc_id: herio-green-warranty-policy-vi
+    limo-green-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành Limo Green
+      listed: true
+      status: discovered
+      legacy_slug: limo-green
+      legacy_policy_doc_id: limo-green-warranty-policy-vi
+    ec-van-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành EC Van
+      listed: true
+      status: discovered
+      legacy_slug: ec-van
+      legacy_policy_doc_id: ec-van-warranty-policy-vi
+    fadil-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành Fadil
+      listed: true
+      status: discovered
+      legacy_slug: fadil
+      legacy_policy_doc_id: fadil-warranty-policy-vi
+    lux-a2-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành LUX A2.0
+      listed: true
+      status: discovered
+      legacy_slug: lux-a2
+      legacy_policy_doc_id: lux-a2-warranty-policy-vi
+    lux-sa2-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành LUX SA2.0
+      listed: true
+      status: discovered
+      legacy_slug: lux-sa2
+      legacy_policy_doc_id: lux-sa2-warranty-policy-vi
+    president-v8-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành President V8
+      listed: true
+      status: discovered
+      legacy_slug: president-v8
+      legacy_policy_doc_id: president-v8-warranty-policy-vi
+    vf-mpv7-warranty-book-vi:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành VF MPV 7
+      listed: true
+      status: discovered
+      legacy_slug: vf-mpv7
+      legacy_policy_doc_id: vf-mpv7-warranty-policy-vi
+    escooter-lfp-before-20250815-warranty-book-vi:
+      vehicle_group: motorcycles
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-xe-may-dien
+      title: Sổ bảo hành Xe máy điện pin LFP (đối với xe xuất hóa đơn trước 15/08/2025)
+      listed: true
+      status: discovered
+      applicability_text: Sổ bảo hành Xe máy điện pin LFP (đối với xe xuất hóa đơn trước 15/08/2025)
+    escooter-lfp-after-20250815-warranty-book-vi:
+      vehicle_group: motorcycles
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-xe-may-dien
+      title: Sổ bảo hành Xe máy điện pin LFP (đối với xe xuất hóa đơn sau 15/08/2025)
+      listed: true
+      status: discovered
+      applicability_text: Sổ bảo hành Xe máy điện pin LFP (đối với xe xuất hóa đơn sau 15/08/2025)
+    escooter-other-battery-warranty-book-vi:
+      vehicle_group: motorcycles
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-xe-may-dien
+      title: Sổ bảo hành Xe máy điện pin khác
+      listed: true
+      status: discovered
+      applicability_text: Sổ bảo hành Xe máy điện pin khác
+    eb-6-warranty-book-vi:
+      vehicle_group: buses
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-ebus
+      title: Sổ bảo hành EB 6
+      listed: true
+      status: discovered
+    eb-8-warranty-book-vi:
+      vehicle_group: buses
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-ebus
+      title: Sổ bảo hành EB 8
+      listed: true
+      status: discovered
+    eb-10-warranty-book-vi:
+      vehicle_group: buses
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-ebus
+      title: Sổ bảo hành EB 10
+      listed: true
+      status: discovered
+    vinfast-vf3-warranty-policy-vi-v1-5:
+      vehicle_group: cars
+      source_pages:
+      - https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+      title: Sổ bảo hành VF 3
+      listed: true
+      status: present
+      legacy_slug: vf3
+      legacy_policy_doc_id: vf3-warranty-policy-vi
+      bytes: 1105068

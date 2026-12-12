@@ -1,0 +1,148 @@
+{
+  "qid": "q-manual-008",
+  "generated_at": "2026-11-04T03:36:08.437919+00:00",
+  "answer": {
+    "question": "Mã lỗi 10 và mã lỗi 65 của Theon biểu thị điều gì?",
+    "answer": "Mã lỗi 10 biểu thị \"Lỗi tay ga\" và mã lỗi 65 biểu thị \"Sắp hết pin Khóa thông minh\" [2][4].",
+    "behavior": "answer",
+    "citations": [
+      {
+        "marker": 2,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00113",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 68,
+        "page_end": 68,
+        "section_path": [],
+        "quote": "XỬ LÝ SỰ CỐ \n \n62 \n \nBảng mã lỗi \nMã lỗi Mô tả Mã lỗi Mô tả \n10 Lỗi tay ga 55 Lỗi bộ đổi nguồn DC-DC \n12 Lỗi phần cứng MCU 56 Quá dòng chân điều khiển MCU của VCU \n13 Lỗi cảm biến tốc độ 57 Quá dòng chân điều khiển DC-DC của VCU \n14 Điện áp cấp vào MCU quá thấp 58 Quá dòng chân điều khiển ABS của VC",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      },
+      {
+        "marker": 4,
+        "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00114",
+        "doc_id": "vinfast-theon-2021-manual-vi",
+        "title": "Hướng dẫn sử dụng xe máy điện VinFast Theon",
+        "page_start": 68,
+        "page_end": 68,
+        "section_path": [],
+        "quote": "hông minh \n21 Động cơ bị quá nhiệt 66 Xe bị VinFast khóa \n22 Lỗi cảm biến nhiệt độ động cơ 68 Mất tín hiệu HMI \n50 Mất tín hiệu MCU 92 Mất tín hiệu VCU \n51 Mất tín hiệu BMS 93 Lỗi bộ nhớ ngoài của HMI ",
+        "source_uri": "https://static-cms-prod.vinfastauto.com/theon-2021.pdf"
+      }
+    ],
+    "context": [
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00112",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 112,
+          "text": "XỬ LÝ SỰ CỐ \n \n61 \n \n7. XỬ LÝ SỰ CỐ \nĐối với hầu hết các lỗi đơn giản, người dùng chỉ cần sử dụng ứng dụng điện thoại để đọc lỗi và nhận hướng \ndẫn xử lý sự cố. \n7.1. Cụm đồng hồ đa chức năng HMI hiện biểu tượng lỗi \n• Dùng ứng dụng điện thoại để đọc lỗi và nhận hướng dẫn. \n• Khuyến cáo nên mang xe đến NPP ủy quyền của VinFast để được xử lý. \nNếu hệ thống tự chẩn đoán phát hiện ra lỗi, biểu tượng cảnh báo lỗi (A) sẽ hiển thị trên cụm đồng hồ đa \nchức năng. Mã lỗi sẽ được hiển thị tại vị trí (B). Vui lòng tham khảo bảng mã lỗi bên dưới. \n \nBA",
+          "page_start": 67,
+          "page_end": 67,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 1,
+        "score": 0.032266458495966696,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00113",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 113,
+          "text": "XỬ LÝ SỰ CỐ \n \n62 \n \nBảng mã lỗi \nMã lỗi Mô tả Mã lỗi Mô tả \n10 Lỗi tay ga 55 Lỗi bộ đổi nguồn DC-DC \n12 Lỗi phần cứng MCU 56 Quá dòng chân điều khiển MCU của VCU \n13 Lỗi cảm biến tốc độ 57 Quá dòng chân điều khiển DC-DC của VCU \n14 Điện áp cấp vào MCU quá thấp 58 Quá dòng chân điều khiển ABS của VCU \n15 Điện áp cấp vào MCU quá cao 59 Quá dòng chân điều khiển USB của VCU \n16 MCU bảo vệ quá nhiệt 61 Quá dòng chân điều khiển đèn pha của VCU \n17 MCU bảo vệ quá dòng 62 Quá dòng chân điều khiển đèn vị trí của VCU \n18 Động cơ bị kẹt 63 Không xác thực được ắc-quy Li-ion \n19 Lỗi cảm biến nhiệt độ MCU 64 Quá dòng chân đi ều khi ển đèn xi -nhan c ủa \nVCU \n20 Lỗi bộ nhớ EEPROM MCU 65 Sắp hết pin Khóa thông minh \n21 Động cơ bị quá nhiệt 66 Xe bị VinFast khóa \n22 Lỗi cảm biến nhiệt độ động cơ 68 Mất tí",
+          "page_start": 68,
+          "page_end": 68,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 2,
+        "score": 0.03225806451612903,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00115",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 115,
+          "text": "XỬ LÝ SỰ CỐ \n \n63 \n \nMã lỗi Mô tả Mã lỗi Mô tả \n52 Lỗi mô-đun BLE của HMI 100 Lỗi chức năng ABS-Phanh chống bó cứng \n53 Lỗi cảm biến gia tốc VCU 110 Khóa cổ điện bị kẹt \n54 Điện áp ắc-quy chì a-xít quá thấp   \n7.2. Vặn ga xe không chạy \n• Kiểm tra chỉ thị chế độ Parking và chỉ thị phanh trên HMI. \n• Kiểm tra xem đã rút sạc khỏi xe chưa. \n7.3. Xe liên tục báo chống trộm \n• Đặt Smart Key lại gần đầu xe khoảng 1 mét. \n• Dùng Smart Key tạm dừng hoặc tắt cảnh báo chống trộm. \n7.4. Không khởi động được xe \nBật điện xe nhưng xe không có phản hồi gì: \n• Kiểm tra nguồn điện ắc-quy chì a-xít sau đó thử khởi động lại. \n• Nếu không thành công, bạn hãy liên hệ hỗ trợ kỹ thuật. \n \n ",
+          "page_start": 69,
+          "page_end": 69,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 3,
+        "score": 0.03149801587301587,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00114",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 114,
+          "text": "hông minh \n21 Động cơ bị quá nhiệt 66 Xe bị VinFast khóa \n22 Lỗi cảm biến nhiệt độ động cơ 68 Mất tín hiệu HMI \n50 Mất tín hiệu MCU 92 Mất tín hiệu VCU \n51 Mất tín hiệu BMS 93 Lỗi bộ nhớ ngoài của HMI ",
+          "page_start": 68,
+          "page_end": 68,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 4,
+        "score": 0.031099324975891997,
+        "method": "hybrid_rrf"
+      },
+      {
+        "chunk": {
+          "chunk_id": "vinfast-theon-2021-manual-vi#5c941c6d#00030",
+          "doc_id": "vinfast-theon-2021-manual-vi",
+          "seq": 30,
+          "text": "TÌM HIỂU CÁC TÍNH NĂNG CỦA XE \n \n14 \n \nA. Cảnh báo có lỗi trong hệ thống \nHệ thống có kh ả năng tự chẩn đoán m ột số lỗi \nthường gặp. Khi có lỗi trong hệ thống, biểu tượng \nsẽ bật sáng kèm theo mã lỗi hiển thị luân phiên. \nB. Mã lỗi \nC. Thông báo có tin nhắn  \nD. Chỉ thị phanh điện \nE. Hiện thị tốc độ tức thời của xe  \nF. Chỉ thị kết nối Bluetooth với điện thoại \nG. Thông báo cuộc gọi nhỡ \nH. Mất kết nối Máy chủ \nI. Cảnh báo ví điện tử sắp hết \nJ. Quãng đường của hành trình \nK. Đèn chỉ thị xi-nhan phải \nL. Đèn chỉ thị đèn chiếu xa \nM. Đơn vị đo tốc độ xe km/h hoặc mph \nN. Cảm biến ánh sáng \nXe d ựa vào thông tin t ừ cảm bi ến này đ ể điều \nchỉnh cường độ sáng HMI cho phù hợp. \nO. Chế độ ECO/SPORT \n P. Thông tin hệ thống ắc-quy \nBao gồm: Dung lượng còn lại, nhiệt độ ắc-quy \nLi-ion, trạng th",
+          "page_start": 20,
+          "page_end": 20,
+          "section_path": [],
+          "section_id": null,
+          "chunker": "fixed",
+          "chunk_config_hash": "5c941c6d",
+          "doc_type": "manual",
+          "model": "Theon",
+          "model_year": 2021,
+          "language": "vi"
+        },
+        "rank": 5,
+        "score": 0.03055037313432836,
+        "method": "hybrid_rrf"
+      }
+    ],
+    "llm_model": "openai/gpt-4o-mini",
+    "prompt_version": "answer.v2",
+    "usage": {
+      "input_tokens": 1379,
+      "output_tokens": 35,
+      "cost_usd": null
+    },
+    "latency_ms": 2431
+  }
+}
