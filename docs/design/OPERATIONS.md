@@ -1,6 +1,6 @@
 # Vận hành: evaluation, monitoring, triển khai, bảo mật
 
-[Kiến trúc](../ARCHITECTURE.md) · [Mô hình dữ liệu](DATA-MODEL.md) · [Agent & tools](AGENT-TOOLS.md) · [Review & cập nhật](REVIEW-AND-UPDATES.md) · [Evaluation chung](../course/EVALUATION.md)
+[Kiến trúc](../ARCHITECTURE.md) · [Mô hình dữ liệu](DATA-MODEL.md) · [Agent & tools](AGENT-TOOLS.md) · [Review & cập nhật](REVIEW-AND-UPDATES.md)
 
 **Status:** `Proposed` · Ngày: 2026-11-08
 
@@ -52,7 +52,7 @@ Quy mô theo tuần:
 
 ### 1.4 Thí nghiệm
 
-Theo [EVALUATION chung](../course/EVALUATION.md): cố định câu hỏi, snapshot, generation khi so retrieval; thay từng yếu tố trong ablation; báo cáo theo `question_type` và `task_group` kèm số mẫu; ghi giả thuyết trước khi chạy (`templates/EXPERIMENT.md`). Failure case theo mẫu: câu hỏi → kỳ vọng → thực tế → bằng chứng → bước lỗi → nguyên nhân → cách sửa → kết quả chạy lại.
+Quy tắc chung: cố định câu hỏi, snapshot, generation khi so retrieval; thay từng yếu tố trong ablation; báo cáo theo `question_type` và `task_group` kèm số mẫu; ghi giả thuyết trước khi chạy (`templates/EXPERIMENT.md`). Failure case theo mẫu: câu hỏi → kỳ vọng → thực tế → bằng chứng → bước lỗi → nguyên nhân → cách sửa → kết quả chạy lại.
 
 ---
 

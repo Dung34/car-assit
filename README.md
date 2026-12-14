@@ -91,7 +91,7 @@ Thư mục liên quan ở cấp repo:
 - [data/manifest/warranty_books.yaml](data/manifest/warranty_books.yaml): sổ bảo hành PDF; chạy `python -m scripts.scrape warranty collect`.
 - [data/manifest/sales_policies.yaml](data/manifest/sales_policies.yaml): chính sách bán hàng PDF theo nhóm/năm; chạy `python -m scripts.scrape sales discover` rồi `sales collect`.
 - [data/manifest/sources.yaml](data/manifest/sources.yaml): nguồn đã xác minh ngoài các catalog nhóm, gồm ERG VF 3. Tài liệu gốc để trong `data/raw/`, đã gitignore.
-- [evals/datasets/](evals/datasets): bộ câu hỏi ≥10 câu/bộ tài liệu, theo schema trong [docs/EVALUATION.md](docs/course/EVALUATION.md).
+- [evals/datasets/](evals/datasets): bộ câu hỏi ≥10 câu/bộ tài liệu, theo schema trong [evals/README.md](evals/README.md).
 - [evals/results/](evals/results): kết quả Recall@5/MRR@5 theo commit + config.
 
 

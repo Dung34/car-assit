@@ -1,6 +1,6 @@
 # Thiết kế hệ thống — Car Buying & Ownership Assistant
 
-[README app](../README.md) · [Spec](../SPEC.md) · [Data contract](DATA-CONTRACT.md) · [Refactor roadmap](REFACTOR-ROADMAP.md) · [Chương trình](course/CURRICULUM.md)
+[README app](../README.md) · [Spec](../SPEC.md) · [Data contract](DATA-CONTRACT.md) · [Refactor roadmap](REFACTOR-ROADMAP.md)
 
 **Status:** `Proposed` · Ngày: 2026-11-08
 
@@ -271,8 +271,6 @@ Luồng bảo hành (`check_warranty` → `draft_request` → Admin duyệt) gi�
 | 0010 | Phát hành | Snapshot active + regression gate trước khi kích hoạt | Rollback nhất quán giữa chunk và bảng | Ngày 1 T5 |
 | 0011 | Worker | CLI chạy một lượt, không scheduler / queue | Đơn giản, idempotent, đủ cho demo | Ngày 1 T5 |
 | 0012 | Xác thực | API key Admin trong `.env` | Đủ để tách phía người dùng và phía Admin trong phạm vi khóa học | Ngày 1 T4 |
-
-Mẫu: [templates/ADR.md](course/ADR.md). Đặt trong [docs/adr/](adr).
 
 ---
 

@@ -1,6 +1,6 @@
 # evals — Car Assistant
 
-[Evaluation guidelines](../docs/course/EVALUATION.md) · [Quickstart](../docs/QUICKSTART.md)
+[Quickstart](../docs/QUICKSTART.md)
 
 Dataset/rubric đã được Nguyễn Quang Huy duyệt. Retrieval đã chấm; generation Hybrid đã chạy đủ 24 câu, điểm nội dung/citation đã được Nguyễn Quang Huy review và chấp thuận.
 
@@ -65,6 +65,6 @@ Mỗi dòng là một `RunRecord`:
 (Ví dụ chỉ giữ hit đầu; file thật có đủ `top_k` hit.)
 
 - Mỗi câu hỏi một record, kể cả câu `abstain` (tự loại khi tính Recall@5/MRR@5).
-- `hits` tối đa `top_k` (mặc định 5). Recall@5/MRR@5: so `hits[].evidence_units` với `evidence` của câu hỏi, theo [Evaluation guidelines](../docs/course/EVALUATION.md#retrieval).
+- `hits` tối đa `top_k` (mặc định 5). Recall@5/MRR@5: so `hits[].evidence_units` với `evidence` của câu hỏi.
 - `config_hash` đổi khi đổi `top_k`, `rrf_k`, `candidates` hoặc model embedding, nên kết quả cũ không bị ghi đè.
 - Câu lỗi API không được ghi (không tính là miss); khi đó file có đuôi `.partial.jsonl` và lệnh trả exit code 1. Không dùng file `.partial` để báo cáo.

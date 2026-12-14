@@ -1,6 +1,6 @@
 # Data contract v1.0 — Car Assistant
 
-[README app](../README.md) · [Spec](../SPEC.md) · [Evaluation](course/EVALUATION.md) · [Working agreements](course/WORKING-AGREEMENTS.md)
+[README app](../README.md) · [Spec](../SPEC.md)
 
 **Status:** `Draft` — chốt trong ngày 1 tuần 1. Sau khi merge, mọi thay đổi theo mục 8.
 
@@ -18,7 +18,7 @@ Nguồn sự thật là code; tài liệu này giải thích code:
 
 ## 1. Phân công tuần 1 và ranh giới
 
-Theo bảng luân phiên trong [WORKING-AGREEMENTS](course/WORKING-AGREEMENTS.md):
+Theo bảng luân phiên của nhóm:
 
 | Người | Vai trò | Sở hữu (implement) | Nhận vào | Giao ra | Làm song song bằng |
 |---|---|---|---|---|---|

@@ -114,7 +114,7 @@ load_retrievers (chỉ đọc) ──► BM25 từ snapshot · dense từ pgvect
 - [ ] `DenseRetriever` nhận `PgVectorStore`; unit test dùng fake trong [`tests/unit/fakes.py`](../tests/unit/fakes.py)
 - [ ] Cập nhật test: `test_vector_store`, `test_vector_index`, `test_dense_retriever`, `test_hybrid`, `test_runfile`, `integration/test_pg_vector_store`, `integration/test_openrouter_embedder`
 - [ ] Cập nhật [`RETRIEVAL.md`](RETRIEVAL.md) và [`QUICKSTART.md`](QUICKSTART.md): thứ tự bắt buộc `ingest → build_index → ask/run_retrieval`
-- [ ] Viết ADR ngắn trong [`docs/adr/`](adr) ghi lý do bỏ file store
+- [ ] Viết ADR ngắn ghi lý do bỏ file store
 
 **Xong khi:** `scripts.ask` chạy hai lần liên tiếp không gọi API embed cho chunk (chỉ embed query); `load_retrievers` không ghi DB; bớt khoảng 150–200 dòng.
 

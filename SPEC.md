@@ -1,6 +1,6 @@
 # Product spec (draft) — Car Buying & Ownership Assistant
 
-[README app](README.md) · Trang team · [Chương trình](docs/course/CURRICULUM.md) · [Evaluation](docs/course/EVALUATION.md)
+[README app](README.md) · Trang team
 
 **Status:** `Proposed` — bản nháp để team và mentor phản biện. Lĩnh vực chọn sơ bộ cuối tuần 1, xác nhận ở tuần 4. Các mục ghi **[TBD]** cần chốt trước khi bắt đầu tuần tương ứng.
 
@@ -92,7 +92,7 @@ User ──► UI (chat + evidence panel + review queue)
 Ingestion: fetch → parse → validate → dedup → mask PII → chunk → index (versioned snapshot)
 ```
 
-Stack: **[TBD]** — chọn ở ngày 1 tuần 1, ghi lý do bằng ADR trong [templates/ADR.md](docs/course/ADR.md).
+Stack: **[TBD]** — chọn ở ngày 1 tuần 1, ghi lý do bằng ADR.
 
 ## 5. Agent tools (tuần 4)
 
@@ -142,7 +142,7 @@ Trạng thái artifact: `draft` → `approved` / `rejected` → `published`. S�
 
 ## 8. Evaluation plan
 
-Theo [docs/EVALUATION.md](docs/course/EVALUATION.md). Phân bổ câu hỏi dự kiến ở tuần 4 (≥50 câu):
+Định dạng ở [evals/README.md](evals/README.md). Phân bổ câu hỏi dự kiến ở tuần 4 (≥50 câu):
 
 | Nhóm tác vụ | Số câu | Hành vi chủ yếu |
 |---|---:|---|
