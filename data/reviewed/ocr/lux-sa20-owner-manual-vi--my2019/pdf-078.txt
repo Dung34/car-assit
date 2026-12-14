@@ -1,0 +1,43 @@
+Máy tính tích hợp trên xe
+Mức tiêu thụ nhiên liệu trung bình
+Mức tiêu thụ nhiên liệu trung bình được tính
+trong khoảng thời gian động cơ đang hoạt động.
+Mức tiêu thụ nhiên liệu trung bình được tính cho
+quãng đường đã đi từ lần thiết lập lại gần nhất.
+Tốc độ trung bình
+Khoảng thời gian đỗ xe và dừng động cơ sẽ không
+được tính vào tốc độ trung bình.
+Cài đặt lại giá trị trung bình
+Để thiết lập lại các giá trị trung bình, nhấn nút OK
+trên vô lăng.
+Khoảng cách tới đích đến
+Khoảng cách còn lại tới điểm đến chỉ được hiển thị
+trên màn hình hệ thống định vị.
+Thời gian dự tính
+Thời gian đến ước tính được hiển thị nếu điểm
+đến được nhập vào hệ thống định vị trước khi bắt
+đầu xuất phát.
+Thời gian phải được cài đặt chính xác.
+Nhật ký hành trình
+Chiếc xe này được trang bị 3 loại nhật ký hành
+trình.
+
+| | |
+|---|---|
+| Hành trình A: | Thường xuyên thiết lập lại giá trị khi cần. |
+| Hành trình B: | Thường xuyên thiết lập lại giá trị khi cần |
+| Tổng quãng đường: | Giá trị không thể thiết lập lại được. |
+Thiết lập lại nhật ký hành trình
+1. Tìm hành trình A hoặc hành trình B
+2. Nhấn và giữ nút OK
+3. Tất cả các giá trị được cài đặt lại.
+Hiển thị trên màn hình điều khiển
+Hiển thị trên máy tính bảng hoặc nhật ký hành
+trình trên màn hình hiển thị
+1. “ Thông tin xe”
+2. “Thông tin tổng hợp” hoặc “nhật ký hành trình”
+Cài đặt mức tiêu thụ nhiên liệu
+1. Chuyển đến mức tiêu thụ nhiên liệu
+2. Nhấn và giữ nút OK
+3. Tất cả các giá trị được cài đặt lại.
+78

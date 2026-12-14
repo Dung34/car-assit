@@ -1,0 +1,3245 @@
+# Export từ DB bởi scripts.registry export; DB là nguồn sự thật (docs/DATA.md).
+vehicles:
+- model_key: eb10
+  name: EB 10
+  brand: VinFast
+  group: E-BUS
+  aliases:
+  - EB10
+  - VinFast EB 10
+  - xe buýt EB 10
+  status: on_sale
+  model_years:
+  - 2021
+- model_key: eb6
+  name: EB 6
+  brand: VinFast
+  group: E-BUS
+  aliases:
+  - EB6
+  - VinFast EB 6
+  - xe buýt EB 6
+  status: on_sale
+  model_years:
+  - 2025
+- model_key: eb8
+  name: EB 8
+  brand: VinFast
+  group: E-BUS
+  aliases:
+  - EB8
+  - VinFast EB 8
+  - xe buýt EB 8
+  status: on_sale
+  model_years:
+  - 2025
+- model_key: fadil
+  name: Fadil
+  brand: VinFast
+  group: CUV
+  aliases:
+  - VinFast Fadil
+  status: discontinued
+  model_years:
+  - 2019
+- model_key: herio-green
+  name: Herio Green
+  brand: VinFast
+  group: SUV
+  aliases:
+  - Herio
+  status: on_sale
+  model_years:
+  - 2025
+  - 2026
+- model_key: lac-hong-900lx
+  name: Lạc Hồng 900 LX
+  brand: VinFast
+  group: SUV
+  aliases:
+  - Lạc Hồng
+  - Lac Hong
+  - Lạc Hồng 900
+  status: on_sale
+  model_years:
+  - 2025
+  - 2026
+- model_key: limo-green
+  name: Limo Green
+  brand: VinFast
+  group: MPV
+  aliases:
+  - Limo
+  status: on_sale
+  model_years:
+  - 2025
+  - 2026
+- model_key: lux-a20
+  name: LUX A2.0
+  brand: VinFast
+  group: SEDAN
+  aliases:
+  - LUX A 2.0
+  - Lux A
+  - LUX A2
+  status: discontinued
+  model_years:
+  - 2019
+- model_key: lux-sa20
+  name: LUX SA 2.0
+  brand: VinFast
+  group: SUV
+  aliases:
+  - LUX SA2.0
+  - Lux SA
+  - LUX S2.0
+  status: discontinued
+  model_years:
+  - 2019
+- model_key: minio-green
+  name: Minio Green
+  brand: VinFast
+  group: MINICAR
+  aliases:
+  - Minio
+  status: on_sale
+  model_years:
+  - 2026
+- model_key: nerio-green
+  name: Nerio Green
+  brand: VinFast
+  group: SUV
+  aliases:
+  - Nerio
+  status: on_sale
+  model_years:
+  - 2025
+  - 2026
+- model_key: president
+  name: President V8
+  brand: VinFast
+  group: SUV
+  aliases:
+  - President
+  - VinFast President
+  status: discontinued
+  model_years:
+  - 2020
+- model_key: vf2
+  name: VF 2
+  brand: VinFast
+  group: MINICAR
+  aliases:
+  - VF2
+  status: on_sale
+  model_years:
+  - 2026
+- model_key: vf3
+  name: VF 3
+  brand: VinFast
+  group: MINICAR
+  aliases:
+  - VF3
+  status: on_sale
+  model_years:
+  - 2024
+  - 2025
+  - 2026
+- model_key: vf5
+  name: VF 5
+  brand: VinFast
+  group: SUV
+  aliases:
+  - VF5
+  status: on_sale
+  model_years:
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+- model_key: vf5-bco3
+  name: VF 5 BCO3
+  brand: VinFast
+  group: SUV
+  aliases:
+  - VF5 BCO3
+  status: on_sale
+  model_years:
+  - 2026
+- model_key: vf6
+  name: VF 6
+  brand: VinFast
+  group: SUV
+  aliases:
+  - VF6
+  status: on_sale
+  model_years:
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+- model_key: vf7
+  name: VF 7
+  brand: VinFast
+  group: SUV
+  aliases:
+  - VF7
+  status: on_sale
+  model_years:
+  - 2024
+  - 2025
+  - 2026
+- model_key: vf8
+  name: VF 8
+  brand: VinFast
+  group: SUV
+  aliases:
+  - VF8
+  status: discontinued
+  model_years:
+  - 2022
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+- model_key: vf8-new-gen
+  name: VF 8 thế hệ mới
+  brand: VinFast
+  group: SUV
+  aliases:
+  - VF 8 All New
+  - VF 8 The All New
+  - VF8 All New
+  - VF8NP
+  status: on_sale
+  model_years:
+  - 2026
+- model_key: vf9
+  name: VF 9
+  brand: VinFast
+  group: SUV
+  aliases:
+  - VF9
+  status: on_sale
+  model_years:
+  - 2023
+  - 2024
+  - 2025
+  - 2026
+- model_key: vf-e34
+  name: VF e34
+  brand: VinFast
+  group: SUV
+  aliases:
+  - VFe34
+  - e34
+  status: discontinued
+  model_years:
+  - 2021
+  - 2022
+  - 2023
+  - 2024
+- model_key: ec-van
+  name: VF EC VAN
+  brand: VinFast
+  group: VAN
+  aliases:
+  - EC Van
+  - VF EC
+  status: on_sale
+  model_years:
+  - 2025
+  - 2026
+- model_key: vf-mpv7
+  name: VF MPV 7
+  brand: VinFast
+  group: MPV
+  aliases:
+  - MPV 7
+  - VF MPV7
+  status: on_sale
+  model_years:
+  - 2026
+- model_key: vf-wild
+  name: VF Wild
+  brand: VinFast
+  group: PICKUP
+  aliases:
+  - VFWild
+  - VF Wild 2026
+  status: on_sale
+  model_years:
+  - 2026
+families:
+- doc_family: eb10-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng EB 10
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: eb10-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành EB 10
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: eb6-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành EB 6
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: eb8-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành EB 8
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: ec-van-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: 'VinFast EC Van: Giá 285 triệu, thông số, tải trọng, bảo hành & đặt cọc'
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: ec-van-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng VF EC VAN
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: ec-van-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành VF EC VAN
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: fadil-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng Fadil
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: fadil-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành Fadil
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: herio-green-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: VinFast Herio Green
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: herio-green-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng Herio Green
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: herio-green-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành Herio Green
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: lac-hong-900lx-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng Lạc Hồng 900 LX
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: lac-hong-900lx-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành Lạc Hồng 900 LX
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: limo-green-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: 'VinFast Limo Green: MPV điện 7 chỗ, pin 60,13 kWh, tầm xa 450 km, sạc nhanh 30 phút & giá mới
+    nhất'
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: limo-green-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng Limo Green
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: limo-green-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành Limo Green
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: lux-a20-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng Lux A2.0
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: lux-a20-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành LUX A2.0
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: lux-sa20-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng Lux SA2.0
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: lux-sa20-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành LUX SA 2.0
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: minio-green-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: VinFast MiniO Green 2025 - Giá Xe Thông Số & Ưu Đãi Mới Nhất
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: minio-green-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng Minio Green
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: minio-green-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành Minio Green
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: nerio-green-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: VinFast Nerio Green
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: nerio-green-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng Nerio Green
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: nerio-green-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành Nerio Green
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: president-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng President V8
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: president-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành President V8
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-battery-lease-to-purchase-2026-03-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách hỗ trợ Khách hàng chuyển đổi pin thuê sang pin mua các dòng ô tô VinFast
+    Tháng 03/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-charging-offer-2026-01-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 01/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-charging-offer-2026-02-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 02/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-charging-offer-2026-03-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 03/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-charging-offer-2026-04-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 04/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-charging-offer-2026-09-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 09/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-discontinued-models-sales-2026-01-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách bán hàng cho các dòng xe điện VinFast đã dừng sản xuất Tháng 01/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-discontinued-models-sales-2026-03-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách bán hàng cho các dòng xe điện VinFast đã dừng sản xuất Tháng 03/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-discontinued-models-sales-2026-07-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách bán hàng cho các dòng xe điện VinFast đã dừng sản xuất Tháng 07/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-estore-software-prices-2026-07-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách Giá bán Phần mềm VF eStore VinFast Tháng 07/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-ev-sales-promotion-2026-01-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 01/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-ev-sales-promotion-2026-02-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 02/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-ev-sales-promotion-2026-03-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 03/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-ev-sales-promotion-2026-04-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 04/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-ev-sales-promotion-2026-05-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 05/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-ev-sales-promotion-2026-06-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 06/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-ev-sales-promotion-2026-07-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 07/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-ev-sales-promotion-2026-08-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 08/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-ev-sales-promotion-2026-09-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 09/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-ev-sales-promotion-2026-10-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 10/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: sales-gas-to-ev-conversion-2026-01-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách hỗ trợ cho Khách hàng chuyển đổi xe xăng sang xe điện VinFast Tháng 01/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-gas-to-ev-conversion-2026-03-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách hỗ trợ Khách hàng chuyển đổi xe xăng sang xe điện VinFast Tháng 03/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-green-city-offer-2026-01-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách ưu đãi Vì Thủ Đô trong xanh và Sài Gòn Xanh dành cho ô tô điện Tháng 01/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-vehicle-prices-2026-01-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 01/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-vehicle-prices-2026-02-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 02/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-vehicle-prices-2026-05-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 05/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-vehicle-prices-2026-07-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 07/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-vehicle-prices-2026-09-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 09/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-vinclub-loyalty-2026-08-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách Khách hàng thân thiết VinClub Tháng 08/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: sales-vinclub-loyalty-2026-09-vi
+  doc_type: sales_policy
+  title: Thông báo Chính sách Khách hàng thân thiết VinClub Tháng 09/2026
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: shared-maintenance-service-vi
+  doc_type: service_policy
+  title: Dịch vụ bảo dưỡng ô tô VinFast
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: shared-repair-service-vi
+  doc_type: service_policy
+  title: Dịch vụ sửa chữa ô tô VinFast
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: shared-warranty-policy-vi
+  doc_type: warranty_policy
+  title: Chính sách bảo hành ô tô VinFast
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: shared
+- doc_family: vf2-brochure-vi
+  doc_type: spec_sheet
+  title: Brochure VF 2
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf2-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: 'Vinfast VF 2 lộ diện: Ưu đãi lớn cho khách hàng đăng ký ngay!'
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: vf2-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng VF 2
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf3-brochure-vi
+  doc_type: spec_sheet
+  title: Brochure VF 3
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf3-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: 'VinFast VF 3: Giá mới nhất, thông số, ưu đãi & lái thử'
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: vf3-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng VF 3
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf3-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành VF 3
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf5-bco3-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng VF 5 BCO3
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf5-brochure-vi
+  doc_type: spec_sheet
+  title: Brochure VF 5
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf5-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: 'VinFast VF 5: Giá 529 triệu, thông số, pin–tầm xa, sạc nhanh & bảo hành'
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: vf5-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng VF 5
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf5-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành VF 5
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf6-brochure-vi
+  doc_type: spec_sheet
+  title: Brochure VF 6
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf6-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: 'VinFast VF 6: Giá 689–745 triệu, thông số, pin 59,6 kWh, tầm xa 480 km & bảo hành'
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: vf6-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng VF 6
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf6-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành VF 6
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf7-brochure-vi
+  doc_type: spec_sheet
+  title: Brochure VF 7
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf7-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: 'VinFast VF 7: Giá 789–969 triệu, thông số, pin 59,6–75,3 kWh, tầm xa 504 km & bảo hành 10 năm'
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: vf7-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng VF 7
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf7-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành VF 7
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf8-brochure-vi
+  doc_type: spec_sheet
+  title: Brochure VF 8
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf8-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: 'VinFast VF 8: Giá 1,019–1,199 tỷ, thông số, pin 87,7 kWh, tầm xa & bảo hành 10 năm'
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: vf8-new-gen-brochure-vi
+  doc_type: spec_sheet
+  title: Brochure VF 8
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf8-new-gen-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: Vinfast VF 8 All New - Bảng Giá, Ưu Đãi Mới Tháng 11
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: vf8-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng VF 8
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf8-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành VF 8
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf9-brochure-vi
+  doc_type: spec_sheet
+  title: Brochure VF 9
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf9-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: 'VinFast VF 9: Giá 1,499–1,699 tỷ, 6–7 chỗ, pin 123 kWh, tầm xa & bảo hành 10 năm'
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: vf9-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng VF 9
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf9-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành VF 9
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf-e34-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng VF e34
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf-mpv7-brochure-vi
+  doc_type: spec_sheet
+  title: Brochure VF MPV 7
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf-mpv7-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: Đặt Cọc VinFast VF MPV 7 | Xe Điện 7 Chỗ Giá 819 Triệu
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: vf-mpv7-owner-manual-vi
+  doc_type: manual
+  title: Hướng dẫn sử dụng VF MPV 7
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf-mpv7-warranty-book-vi
+  doc_type: warranty_policy
+  title: Sổ bảo hành VF MPV 7
+  language: vi
+  publisher: VinFast
+  source_tier: official
+  scope: vehicle
+- doc_family: vf-wild-dealer-profile-vi
+  doc_type: vehicle_profile
+  title: VinFast VF Wild 2026 - Cập Nhật Giá Bán, Ưu Đãi Mới Nhất
+  language: vi
+  publisher: VinFast
+  source_tier: dealer
+  scope: vehicle
+- doc_family: vn-compulsory-insurance
+  doc_type: fee_regulation
+  title: Bảo hiểm bắt buộc trách nhiệm dân sự
+  language: vi
+  publisher: Chính phủ
+  source_tier: official
+  scope: regulation
+- doc_family: vn-inspection-certificate-fee
+  doc_type: fee_regulation
+  title: Lệ phí cấp giấy chứng nhận kiểm định
+  language: vi
+  publisher: Bộ Tài chính
+  source_tier: official
+  scope: regulation
+- doc_family: vn-inspection-price
+  doc_type: fee_regulation
+  title: Giá dịch vụ kiểm định xe
+  language: vi
+  publisher: Bộ Xây dựng
+  source_tier: official
+  scope: regulation
+- doc_family: vn-plate-fee
+  doc_type: fee_regulation
+  title: Lệ phí đăng ký, cấp biển số xe
+  language: vi
+  publisher: Bộ Tài chính
+  source_tier: official
+  scope: regulation
+- doc_family: vn-registration-tax
+  doc_type: fee_regulation
+  title: Lệ phí trước bạ ô tô
+  language: vi
+  publisher: Chính phủ
+  source_tier: official
+  scope: regulation
+- doc_family: vn-road-usage-fee
+  doc_type: fee_regulation
+  title: Phí sử dụng đường bộ
+  language: vi
+  publisher: Chính phủ
+  source_tier: official
+  scope: regulation
+documents:
+- doc_id: eb10-owner-manual-vi--my2021
+  legacy_ids:
+  - eb-10-2021-423fe099
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng VinFast EB 10 (mục 2021, xe buýt)
+  source_uri: https://om.vinfastauto.com/vfom/1e/e8ca/8ca83/260811_OwnerManualEBUS10MVN.pdf?c=6ae0868f7ea1b
+  format: pdf
+  checksum_sha256: 10537af5f3899e7a766bbcbf3eb174f112939c3a4b853167769aa8839cf7f4df
+  retrieved_at: '2026-11-11T03:04:16.805869Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: PDF hướng dẫn sử dụng xe buýt công khai trên cổng VinFast OM; dùng cho dự án nội bộ.
+  applies_to:
+  - model: eb10
+    from_year: 2021
+    to_year: 2021
+    trims: null
+- doc_id: eb10-warranty-book-vi--v1
+  legacy_ids:
+  - eb-10-warranty-book-vi
+  status: approved
+  version_label: null
+  title: Sổ bảo hành EB 10
+  source_uri: https://static-cms-prod.vinfastauto.com/251015_wb_ebus10_vi_svc40000017aa-wip.pdf
+  format: pdf
+  checksum_sha256: ee83ba6b816694fb9a6dbbe6c9c8fdebafe97cb603677f665db6365db720fb94
+  retrieved_at: '2026-11-10T09:56:06.508363Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2025-10-15'
+  market: VN
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+  applies_to:
+  - model: eb10
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: eb6-warranty-book-vi--v1
+  legacy_ids:
+  - eb-6-warranty-book-vi
+  status: approved
+  version_label: null
+  title: Sổ bảo hành EB 6
+  source_uri: https://static-cms-prod.vinfastauto.com/250909_wb_ebus6m_vi_v1-svc43000000aa.pdf
+  format: pdf
+  checksum_sha256: de930cb6c110594c04d9dd690408ba6ee9a2bd5c4b5db5276020c188dfcc1d9f
+  retrieved_at: '2026-11-10T09:55:58.474092Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2025-09-09'
+  market: VN
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+  applies_to:
+  - model: eb6
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: eb8-warranty-book-vi--v1
+  legacy_ids:
+  - eb-8-warranty-book-vi
+  status: approved
+  version_label: null
+  title: Sổ bảo hành EB 8
+  source_uri: https://static-cms-prod.vinfastauto.com/251015_wb_ebus8m_vi_svc42000001ab-wip.pdf
+  format: pdf
+  checksum_sha256: 8a313450dc30b0390f7c1bab2a030e77413db7a1b2b4d05c4a3ce909c4448678
+  retrieved_at: '2026-11-10T09:56:04.157761Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2025-10-15'
+  market: VN
+  license_note: Sổ bảo hành PDF nguyên bản công khai trên website chính thức VinFast.
+  applies_to:
+  - model: eb8
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: ec-van-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-ec-van
+  status: approved
+  version_label: null
+  title: 'VinFast EC Van: Giá 285 triệu, thông số, tải trọng, bảo hành & đặt cọc'
+  source_uri: https://vinfastvn.vn/vinfast-ec-van/
+  format: markdown
+  checksum_sha256: 0b38af967c8c2cea674792fbaaa87f5d936b995dfc1d25f8d1b4a6e22cbae620
+  retrieved_at: '2026-11-11T04:22:51Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: ec-van
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: ec-van-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-ec-van-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast VF EC VAN
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=EC%20VAN&year=2026
+  format: html
+  checksum_sha256: e9e5c467e05c3f82af2e9a84cd973db383c8e8c1f51651644f88d2736c4f8358
+  retrieved_at: '2026-11-06T10:11:42Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: ec-van
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: ec-van-warranty-book-vi--v2
+  legacy_ids:
+  - vinfast-ec-van-warranty-vi
+  status: approved
+  version_label: v2
+  title: Sổ bảo hành xe VinFast VF EC VAN
+  source_uri: https://static-cms-prod.vinfastauto.com/260115_ecvan-wb_vn_vi_v2.pdf
+  format: pdf
+  checksum_sha256: b42d01d0176d9fcc387b304657390bf3f78dfb68ad76942d364c1ff7f448c373
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-01-15'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: ec-van
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: fadil-owner-manual-vi--my2019
+  legacy_ids:
+  - fadil-2019-caec6dfd
+  status: draft
+  version_label: null
+  title: Hướng dẫn sử dụng VinFast Fadil (mục 2019)
+  source_uri: https://om.vinfastauto.com/vfom/c4/4ca4/ca423/210305_HDSDFADIL(182x130).pdf?c=6ae0867b08bb3
+  format: pdf
+  checksum_sha256: e7ac8170742df7a1ec48d9d1c8721d0ec631da25502d747f46b64ae52d569b94
+  retrieved_at: '2026-11-10T09:57:03.871272Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: PDF hướng dẫn sử dụng công khai trên cổng VinFast OM; dùng cho dự án nội bộ.
+  applies_to:
+  - model: fadil
+    from_year: 2019
+    to_year: 2019
+    trims: null
+- doc_id: fadil-warranty-book-vi--v1
+  legacy_ids:
+  - vinfast-fadil-warranty-vi
+  status: approved
+  version_label: null
+  title: Sổ bảo hành xe VinFast Fadil
+  source_uri: https://static-cms-prod.vinfastauto.com/So%20bao%20Hanh%20-%20Fadil%20%28FINAL%29_1644573657.pdf
+  format: pdf
+  checksum_sha256: 9ab9875d007564d1f8f0791020537956b4294cafb90e7348eecb0a7b35b9c52a
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: fadil
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: herio-green-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-herio-green
+  status: approved
+  version_label: null
+  title: VinFast Herio Green
+  source_uri: https://vinfastvn.vn/vinfast-herio-green/
+  format: markdown
+  checksum_sha256: 9ea1fc2445e37e4f05b88861cb2a4696c24df62bfefaed5a0b1c5b9eabb24230
+  retrieved_at: '2026-11-11T04:23:37Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: herio-green
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: herio-green-owner-manual-vi--my2025
+  legacy_ids: []
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng Herio Green 2025
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?year=2025#herio-green
+  format: html
+  checksum_sha256: ba2641200e753a88ac321592d20c9d911448fce2fbac25b155846274f2d08991
+  retrieved_at: '2026-11-26T01:59:05.641285Z'
+  effective_date: null
+  effective_date_note: Nguồn OM không ghi ngày hiệu lực; chọn bản theo đời xe áp dụng
+  published_date: null
+  market: VN
+  license_note: ''
+  applies_to:
+  - model: herio-green
+    from_year: 2025
+    to_year: 2025
+    trims: null
+- doc_id: herio-green-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-herio-green-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast Herio Green
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=Herio%20Green&year=2026
+  format: html
+  checksum_sha256: 0c930b375c46da627b077416b9e87f0e653572b9c08f4cf3bc50c1933a4c4953
+  retrieved_at: '2026-11-06T10:04:06Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: herio-green
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: herio-green-warranty-book-vi--v1-2
+  legacy_ids:
+  - vinfast-herio-green-warranty-vi
+  status: approved
+  version_label: v1.2
+  title: Sổ bảo hành xe VinFast Herio Green
+  source_uri: https://static-cms-prod.vinfastauto.com/250618_herio_vn_vn_1.2_svc73000217aa.pdf
+  format: pdf
+  checksum_sha256: f26f7857c890bf68cfe0b550da96969eeb098f76d33031954c2b11e6aa581ac7
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2025-06-18'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: herio-green
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: lac-hong-900lx-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-lac-hong-900lx-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast Lạc Hồng 900 LX
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=LacHong900LX&year=2026
+  format: html
+  checksum_sha256: c80f5b875c2c0c7a6446bf045cb26a1f070726b61ef6e84ee3daa11ea1674d2c
+  retrieved_at: '2026-11-10T03:03:38Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: lac-hong-900lx
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: lac-hong-900lx-warranty-book-vi--v1
+  legacy_ids:
+  - vinfast-lac-hong-900lx-warranty-vi
+  status: approved
+  version_label: v1
+  title: Sổ bảo hành xe VinFast Lạc Hồng 900 LX
+  source_uri: https://static-cms-prod.vinfastauto.com/250924_wb_lh-900lx_vn_vi_v1.pdf
+  format: pdf
+  checksum_sha256: 0a69c965aa73926c11c2caa372f51dc46a8d07c814404390f7062e15c94c4659
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2025-09-24'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: lac-hong-900lx
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: limo-green-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-limo-green
+  status: approved
+  version_label: null
+  title: 'VinFast Limo Green: MPV điện 7 chỗ, pin 60,13 kWh, tầm xa 450 km, sạc nhanh 30 phút & giá mới
+    nhất'
+  source_uri: https://vinfastvn.vn/vinfast-limo-green/
+  format: markdown
+  checksum_sha256: f0f941e6debb3441cd2540d5ea03b89193a18dbcfb5c349d057419d71b9fa326
+  retrieved_at: '2026-11-11T04:23:54Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: limo-green
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: limo-green-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-limo-green-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast Limo Green
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=Limo%20Green&year=2026
+  format: html
+  checksum_sha256: a25a88d68181f5ff80590ee77765424ba85cacb744cc78b9dd8c595e6b0d671c
+  retrieved_at: '2026-11-09T02:26:48Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: limo-green
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: limo-green-warranty-book-vi--v1
+  legacy_ids:
+  - vinfast-limo-green-warranty-vi
+  status: approved
+  version_label: null
+  title: Sổ bảo hành xe VinFast Limo Green
+  source_uri: https://static-cms-prod.vinfastauto.com/250312_wb_limogreen_vn_vi_250618.pdf
+  format: pdf
+  checksum_sha256: d9b9a45c76e307de05de63092d8036cdc1b7bdc789fc7c1c7b8b85c8ee159920
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2025-03-12'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: limo-green
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: lux-a20-owner-manual-vi--my2019
+  legacy_ids:
+  - lux-a2-0-2019-f7c8429f
+  status: draft
+  version_label: null
+  title: Hướng dẫn sử dụng VinFast Lux A2.0 (mục 2019)
+  source_uri: https://om.vinfastauto.com/vfom/10/09f9/9f912/260603_HDSD_LuxA2.0.pdf?c=6ae08696db831
+  format: pdf
+  checksum_sha256: efa0d5f4629810fc376571c66e45ae6357e0f8ab4f58997344cae2182439487d
+  retrieved_at: '2026-11-10T09:58:05.951451Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: PDF hướng dẫn sử dụng công khai trên cổng VinFast OM; dùng cho dự án nội bộ.
+  applies_to:
+  - model: lux-a20
+    from_year: 2019
+    to_year: 2019
+    trims: null
+- doc_id: lux-a20-warranty-book-vi--v1
+  legacy_ids:
+  - vinfast-lux-a-warranty-vi
+  status: approved
+  version_label: null
+  title: Sổ bảo hành xe VinFast LUX A2.0
+  source_uri: https://static-cms-prod.vinfastauto.com/So%20bao%20Hanh%20-%20LUX%20A%20%28FINAL%29_1644573676.pdf
+  format: pdf
+  checksum_sha256: e4e209e4e5fce47810c1587459c81714be74e1dfeb6b1c2bb100ad03631f36b6
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: lux-a20
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: lux-sa20-owner-manual-vi--my2019
+  legacy_ids:
+  - lux-sa2-0-2019-459e41a8
+  status: draft
+  version_label: null
+  title: Hướng dẫn sử dụng VinFast Lux SA2.0 (mục 2019)
+  source_uri: https://om.vinfastauto.com/vfom/d7/714d/14d2c/260603_HDSD_LuxSA2.0.pdf?c=6ae0869945416
+  format: pdf
+  checksum_sha256: 87e06729b75fa3db3c464e6ea203d61eefd81d2ce190facc6003595b5c4b643c
+  retrieved_at: '2026-11-10T09:58:36.131975Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: PDF hướng dẫn sử dụng công khai trên cổng VinFast OM; dùng cho dự án nội bộ.
+  applies_to:
+  - model: lux-sa20
+    from_year: 2019
+    to_year: 2019
+    trims: null
+- doc_id: lux-sa20-warranty-book-vi--v1
+  legacy_ids:
+  - vinfast-lux-sa-warranty-vi
+  status: approved
+  version_label: null
+  title: Sổ bảo hành xe VinFast LUX SA 2.0
+  source_uri: https://static-cms-prod.vinfastauto.com/So%20bao%20Hanh%20-%20LUX%20SA%20%28FINAL%29_1644573699.pdf
+  format: pdf
+  checksum_sha256: e2d507f5db9d48e760ebdeab51e566a779fdcf6b3ac34993f038034529c4e248
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: lux-sa20
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: minio-green-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-minio-green
+  status: approved
+  version_label: null
+  title: VinFast MiniO Green 2025 - Giá Xe Thông Số & Ưu Đãi Mới Nhất
+  source_uri: https://vinfastvn.vn/vinfast-minio-green/
+  format: markdown
+  checksum_sha256: 25ec3fc1f0990ede568d74c312986ce168ef474fb8d687430ce0f210602c302e
+  retrieved_at: '2026-11-11T04:24:28Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: minio-green
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: minio-green-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-minio-green-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast Minio Green
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=Minio%20Green&year=2026
+  format: html
+  checksum_sha256: b3b44dc452447596605af3d75e279f930b71b9fe33017ff61c3c19e07a7999cb
+  retrieved_at: '2026-11-06T10:02:40Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: minio-green
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: minio-green-warranty-book-vi--v1
+  legacy_ids:
+  - vinfast-minio-green-warranty-vi
+  status: approved
+  version_label: null
+  title: Sổ bảo hành xe VinFast Minio Green
+  source_uri: https://static-cms-prod.vinfastauto.com/250312_wb_mgreen_vn_vi_250618.pdf
+  format: pdf
+  checksum_sha256: a56b0555040a2accfc5de2ca044e43543b0487c5ad4468c5eb49718818c379d0
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2025-03-12'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: minio-green
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: nerio-green-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-nerio-green
+  status: approved
+  version_label: null
+  title: VinFast Nerio Green
+  source_uri: https://vinfastvn.vn/vinfast-nerio-green/
+  format: markdown
+  checksum_sha256: b1a32b1a8d8d6840536c2c1fb55f926cf6915d18e20595e4333dfe18fed710cf
+  retrieved_at: '2026-11-11T04:23:45Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: nerio-green
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: nerio-green-owner-manual-vi--my2025
+  legacy_ids: []
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng Nerio Green 2025
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?year=2025#nerio-green
+  format: html
+  checksum_sha256: f8263ea75de3f7f36148bd57ed075cf075e5ced6bcd7c0bda2acac6a9738fc06
+  retrieved_at: '2026-11-26T01:59:16.243866Z'
+  effective_date: null
+  effective_date_note: Nguồn OM không ghi ngày hiệu lực; chọn bản theo đời xe áp dụng
+  published_date: null
+  market: VN
+  license_note: ''
+  applies_to:
+  - model: nerio-green
+    from_year: 2025
+    to_year: 2025
+    trims: null
+- doc_id: nerio-green-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-nerio-green-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast Nerio Green
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=Nerio%20Green&year=2026
+  format: html
+  checksum_sha256: 480e41806d9113be8368723564d90d479c71dc96dccf7cdfc699d56a783ce2f5
+  retrieved_at: '2026-11-06T10:05:28Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: nerio-green
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: nerio-green-warranty-book-vi--v1-1
+  legacy_ids:
+  - vinfast-nerio-green-warranty-vi
+  status: approved
+  version_label: v1.1
+  title: Sổ bảo hành xe VinFast Nerio Green
+  source_uri: https://static-cms-prod.vinfastauto.com/250618_nerio-green_vn_vi_1.1_svc20000368aa.pdf
+  format: pdf
+  checksum_sha256: 0d93c8e5d3ede046c7945d3758ebb5414806bec2f5ac2360dacfaa4961256794
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2025-06-18'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: nerio-green
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: president-owner-manual-vi--my2020
+  legacy_ids:
+  - president-2020-f51c35b5
+  - vinfast-president-2020-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast President V8
+  source_uri: https://om.vinfastauto.com/vfom/a8/87ff/7ff67/HDSDV8_PresidentINMARKET.pdf?c=6ae0867d37e57
+  format: pdf
+  checksum_sha256: 6534868da8f6d3cdee83d524a77239ff0f8392dc21be677188099c01f532586f
+  retrieved_at: '2026-11-11T03:04:28.281265Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: president
+    from_year: 2020
+    to_year: 2020
+    trims: null
+- doc_id: president-warranty-book-vi--v1
+  legacy_ids:
+  - vinfast-president-warranty-vi
+  status: approved
+  version_label: null
+  title: Sổ bảo hành xe VinFast President V8
+  source_uri: https://static-cms-prod.vinfastauto.com/So%20bao%20Hanh%20-%20PRESIDENT%20%28FINAL%29_1644573719.pdf
+  format: pdf
+  checksum_sha256: 72b36657e0f787ef89c19d1a62bd9dd86522ab7bcfda51bc4e57b996b110ad38
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: president
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-battery-lease-to-purchase-2026-03-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-ho-tro-khach-hang-chuyen-488850a649
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách hỗ trợ Khách hàng chuyển đổi pin thuê sang pin mua các dòng ô tô VinFast
+    Tháng 03/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260316_thong-bao-chinh-sach-ho-tro-kh-chuyen-doi-pin-thue-sang-pin-mua-cac-dong-o-to-dien-vf-thang-03.2026.pdf
+  format: pdf
+  checksum_sha256: fa4cea69c1c2854ac2fdcdebdd71ba7ce4de4f3abb7aec2a62bfe8355d2919f4
+  retrieved_at: '2026-11-06T03:43:37Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-03-16'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-charging-offer-2026-01-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-877e77e029
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 01/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260127_thong-bao-chinh-sach-uu-dai-sac-pin-cho-cac-dong-xe-o-to-dien-vinfast-tai-thi-truong-viet-nam-thang-01.2026.pdf
+  format: pdf
+  checksum_sha256: 726c21cca0908561aa5660f3f7b74963fdf22abac7967228bb55093f9fe6925e
+  retrieved_at: '2026-11-06T03:43:44Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-01-27'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-charging-offer-2026-02-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-388780c1a3
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 02/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260210_thong-bao-chinh-sach-uu-dai-sac-pin-cho-cac-dong-xe-o-to-dien-vinfast-thang-02.2026.pdf
+  format: pdf
+  checksum_sha256: 7942a3680c734862e7401b2c7664c92ae75f9ea7640bbb8262cc6716d609886b
+  retrieved_at: '2026-11-06T03:43:39Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-02-10'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-charging-offer-2026-03-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-0e24678fa3
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 03/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260326_thong-bao-chinh-sach-uu-dai-sac-pin-cho-cac-dong-xe-o-to-dien-vinfast-tai-thi-truong-viet-nam-thang-03.2026.pdf
+  format: pdf
+  checksum_sha256: fc206805a2cefade478ce46239e92296edd3f4f08d452516c77475dbb838aacc
+  retrieved_at: '2026-11-06T03:43:31Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-03-26'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: ec-van
+    from_year: null
+    to_year: null
+    trims: null
+  - model: minio-green
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-charging-offer-2026-04-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-a8016a4bc7
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 04/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260518_thong-bao-chinh-sach-uu-dai-sac-pin-cho-cac-dong-xe-o-to-dien-vinfast-tai-thi-truong-viet-nam-thang-04.2026-update_3.pdf
+  format: pdf
+  checksum_sha256: b7b4070e6796bad5fb0ab51bd922d1664b275fb0e84651ca5e8d497a9970c238
+  retrieved_at: '2026-11-06T03:43:14Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-05-18'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: ec-van
+    from_year: null
+    to_year: null
+    trims: null
+  - model: minio-green
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-charging-offer-2026-09-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-0f34b78655
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 09/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260919_thong-bao-chinh-sach-uu-dai-sac-pin-cac-dong-xe-o-to-dien-vinfast-thang-09.2026.pdf
+  format: pdf
+  checksum_sha256: 8c158dc02e70d587b8a2af7710e1c0fd42018d42dee8fb8e25cc23ade0db25d6
+  retrieved_at: '2026-11-06T03:43:03Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-09-19'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: ec-van
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf-wild
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-discontinued-models-sales-2026-01-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-547676f47c
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách bán hàng cho các dòng xe điện VinFast đã dừng sản xuất Tháng 01/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260119_thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-dien-vinfast-da-dung-san-xuat-thang-01.2026_2.pdf
+  format: pdf
+  checksum_sha256: c64a05764fd431be5f48ab9ced641754e305945cec3dbb389d7800c4e51f9472
+  retrieved_at: '2026-11-06T03:43:42Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-01-19'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-discontinued-models-sales-2026-03-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-6b8ce77e00
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách bán hàng cho các dòng xe điện VinFast đã dừng sản xuất Tháng 03/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260316_thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-dien-vinfast-da-dung-san-xuat-thang-03.2026.pdf
+  format: pdf
+  checksum_sha256: db7cad9900427a31551d06edbfb662077eba908da587127b955b80b76b073a06
+  retrieved_at: '2026-11-06T03:43:35Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-03-16'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: ec-van
+    from_year: null
+    to_year: null
+    trims: null
+  - model: minio-green
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-discontinued-models-sales-2026-07-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-a15e3c1799
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách bán hàng cho các dòng xe điện VinFast đã dừng sản xuất Tháng 07/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260718_thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-dien-vinfast-da-dung-san-xuat-thang-07.2026.pdf
+  format: pdf
+  checksum_sha256: 7471b5f963e08af5d106777b929011ab2dd11f393047581cb5cf2c1fa4ab2382
+  retrieved_at: '2026-11-06T03:43:06Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-07-18'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-estore-software-prices-2026-07-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-gia-ban-phan-mem-vf-esto-c0a398fda7
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách Giá bán Phần mềm VF eStore VinFast Tháng 07/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260701_thong-bao-chinh-sach-gia-ban-phan-mem-vf-estore-tai-viet-nam-thang-07.2026_2.pdf
+  format: pdf
+  checksum_sha256: ddab4f3ece5dc2686fc6b41fbbef7167cb5d0a2ced3d20ffa7dba071c0cfa787
+  retrieved_at: '2026-11-06T03:43:09Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-07-01'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-ev-sales-promotion-2026-01-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-c95ed9f8f0
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 01/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260119_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-01.2026_0.pdf
+  format: pdf
+  checksum_sha256: 2c63e37350102c1f23cc415f8bbd87f4ca908a7e4aa173e2ae20f2d1f3ee70b9
+  retrieved_at: '2026-11-06T03:43:46Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-01-19'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf6
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf-mpv7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-ev-sales-promotion-2026-02-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-88a6cc8fc8
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 02/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20261202_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-02.2026_0.pdf
+  format: pdf
+  checksum_sha256: 4a92534615f3b48c8296f52af034c434459f477a1b969437d7eacde8337561a5
+  retrieved_at: '2026-11-06T03:43:40Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf-mpv7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-ev-sales-promotion-2026-03-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-59c51b6a36
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 03/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20262603_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-03.2026.pdf
+  format: pdf
+  checksum_sha256: a9f43ef255f93f840940586894e5b032ab7745adc2c3fa1855da7ffebab80703
+  retrieved_at: '2026-11-06T03:43:34Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-ev-sales-promotion-2026-04-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-c305c05b3a
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 04/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260415_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-04.2026_0.pdf
+  format: pdf
+  checksum_sha256: d4f72cf4511bc0cd682ab9ee6ba3a3c30e30453a9589bf7598cc6088587df2fc
+  retrieved_at: '2026-11-06T03:43:16Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-04-15'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-ev-sales-promotion-2026-05-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-4c0a5ec50e
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 05/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260530_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-05.2026_0.pdf
+  format: pdf
+  checksum_sha256: 09b98720a5257b8e2f8f0aab11df1447a029c0ec960015b3ec091bc538365cba
+  retrieved_at: '2026-11-06T03:43:13Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-05-30'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: limo-green
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf5
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf-mpv7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-ev-sales-promotion-2026-06-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-be26498873
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 06/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260616_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-06.2026_1.pdf
+  format: pdf
+  checksum_sha256: d3fd2b813178e7e2180b01bc4bfedf4c9dbd78a4c69577359a5ac3e50eee307b
+  retrieved_at: '2026-11-06T03:43:10Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-06-16'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: limo-green
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf5
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf-mpv7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-ev-sales-promotion-2026-07-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-53039682d1
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 07/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260718_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-07.2026_1.pdf
+  format: pdf
+  checksum_sha256: 8db8d0849bb5e5986f4c27e8bae4de25d4166e59bab5bc7b8097b06048138a57
+  retrieved_at: '2026-11-06T03:43:08Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-07-18'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf-mpv7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-ev-sales-promotion-2026-08-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-39d07131ec
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 08/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260805_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-08.2026_0.pdf
+  format: pdf
+  checksum_sha256: b71dcff0b11341cad55b9dc9aeb314639ea995b9f74c8f5dcaa02da6b55b5547
+  retrieved_at: '2026-11-06T03:43:05Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-08-05'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: ec-van
+    from_year: null
+    to_year: null
+    trims: null
+  - model: limo-green
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf9
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf-mpv7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-ev-sales-promotion-2026-09-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-916e630a3d
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 09/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260930_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-09.2026_0.pdf
+  format: pdf
+  checksum_sha256: dfb2c43ccadd419525a5594cd107d04570bedecef0e9d140fb0bd0fc144a2a42
+  retrieved_at: '2026-11-06T03:42:59Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-09-30'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: ec-van
+    from_year: null
+    to_year: null
+    trims: null
+  - model: limo-green
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf9
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf-mpv7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-ev-sales-promotion-2026-10-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-4cd0333adb
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 10/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20261013_thong-bao-chinh-sach-thuc-day-ban-hang-o-to-dien-thang-10.2026.pdf
+  format: pdf
+  checksum_sha256: d9551590e76652707a5fa1395dfdd7e49f60bdb630a87af87d40172d3bc6ea4e
+  retrieved_at: '2026-11-06T03:38:49Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-10-13'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to:
+  - model: limo-green
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf9
+    from_year: null
+    to_year: null
+    trims: null
+  - model: vf-mpv7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: sales-gas-to-ev-conversion-2026-01-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-ho-tro-cho-khach-hang-ch-16ddd008b2
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách hỗ trợ cho Khách hàng chuyển đổi xe xăng sang xe điện VinFast Tháng 01/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260105_thong-bao-chinh-sach-ho-tro-cho-khach-hang-chuyen-doi-xe-xang-sang-xe-dien-thang-01.2026.pdf
+  format: pdf
+  checksum_sha256: 6396074e0b728f4031b95b30c23416e485078351157142c85a02ec581b0002fb
+  retrieved_at: '2026-11-06T03:43:50Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-01-05'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-gas-to-ev-conversion-2026-03-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-ho-tro-khach-hang-chuyen-0a7f032861
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách hỗ trợ Khách hàng chuyển đổi xe xăng sang xe điện VinFast Tháng 03/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260316_thong-bao-chinh-sach-ho-tro-kh-chuyen-doi-tu-xe-xang-sang-xe-dien-thang-03.2026.pdf
+  format: pdf
+  checksum_sha256: b1d6428a808ef3145e29a2cfa58732bc1b14adc5436bc6cf608d45bc91f596b7
+  retrieved_at: '2026-11-06T03:43:36Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-03-16'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-green-city-offer-2026-01-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-uu-ai-vi-thu-o-trong-xan-50af14fc65
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách ưu đãi Vì Thủ Đô trong xanh và Sài Gòn Xanh dành cho ô tô điện Tháng 01/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260105_thong-bao-chinh-sach-uu-dai-vi-thu-do-trong-xanh-va-sai-gon-xanh-danh-cho-o-to-dien-thang-01.2026_0.pdf
+  format: pdf
+  checksum_sha256: 09968ff5bbc2908a694cf6f22be8e2e1a43157b23e395b8d79c68308492b227d
+  retrieved_at: '2026-11-06T03:43:48Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-01-05'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-vehicle-prices-2026-01-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-026d5d85fd
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 01/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260119_thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinfast-thang-01.2026_2.pdf
+  format: pdf
+  checksum_sha256: b10813424a5cbbcd88051306d5a2c4450265bcd67ec49755f584a994893b532b
+  retrieved_at: '2026-11-06T03:43:41Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-01-19'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-vehicle-prices-2026-02-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-716883200d
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 02/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/202600212_thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinfast-thang-02.2026_0.pdf
+  format: pdf
+  checksum_sha256: 42697f6ee62431324cd980923664822040e30fbea8f006e9f5df3fc663d48527
+  retrieved_at: '2026-11-06T03:43:38Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-vehicle-prices-2026-05-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-236a5af441
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 05/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/202600522_thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinfast-thang-05.2026_1.pdf
+  format: pdf
+  checksum_sha256: 425bbdf786ced44842ddb83ec503feeae941c23fa9b25de3c4a6d1de16c5fafa
+  retrieved_at: '2026-11-06T03:43:11Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-vehicle-prices-2026-07-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-3f69ca713b
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 07/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/202607015_thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinfast-thang-07.2026_0.pdf
+  format: pdf
+  checksum_sha256: b82e77f3f46a14cbd94a4cc26a63f2d448ab70d944cd683a13971becc6ebaa93
+  retrieved_at: '2026-11-06T03:43:07Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-vehicle-prices-2026-09-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-b4a57a88e1
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 09/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260919_thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinfast-thang-09.2026_0.pdf
+  format: pdf
+  checksum_sha256: 384d459d9b62cd6913c42a92abb7a6198ff4b8eb8bd52b0ab2eadf3a5d2d8455
+  retrieved_at: '2026-11-06T03:42:58Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-09-19'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-vinclub-loyalty-2026-08-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-khach-hang-than-thiet-vi-d28142778a
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách Khách hàng thân thiết VinClub Tháng 08/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260801_thong-bao-cs-khach-hang-than-thiet-vinclub-thang-08.2026.pdf
+  format: pdf
+  checksum_sha256: e7664b8213276f3b498b6c12db47ee1d6ff5656a4bcabe4bb64df1826a746798
+  retrieved_at: '2026-11-06T03:43:04Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-08-01'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: sales-vinclub-loyalty-2026-09-vi--v1
+  legacy_ids:
+  - sales-2026-thong-bao-chinh-sach-khach-hang-than-thiet-vi-bf24bc1508
+  status: draft
+  version_label: null
+  title: Thông báo Chính sách Khách hàng thân thiết VinClub Tháng 09/2026
+  source_uri: https://static-cms-prod.vinfastauto.com/20260904_thong-bao-chinh-sach-khach-hang-than-thiet-vinclub-thang-09.2026.pdf
+  format: pdf
+  checksum_sha256: 0be3fe591c42585e975180a470b7289e83bf79b0914312548b4c836db1735386
+  retrieved_at: '2026-11-06T03:43:01Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-09-04'
+  market: VN
+  license_note: PDF công khai trên website chính thức VinFast; các khoảng hiệu lực đã duyệt được quản
+    lý trong sales_policies.yaml.
+  applies_to: []
+- doc_id: shared-maintenance-service-vi--2026-11-06
+  legacy_ids:
+  - vinfast-maintenance-service-vi
+  status: approved
+  version_label: null
+  title: Dịch vụ bảo dưỡng ô tô VinFast
+  source_uri: https://vinfastauto.com/vn_vi/dich-vu-bao-duong-oto
+  format: markdown
+  checksum_sha256: 13890e0ab585199e8de42b2db5fcad2f33328aaa41cdd06ad7e35a79de9aba3f
+  retrieved_at: '2026-11-06T10:23:57Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to: []
+- doc_id: shared-repair-service-vi--2026-11-06
+  legacy_ids:
+  - vinfast-repair-service-vi
+  status: approved
+  version_label: null
+  title: Dịch vụ sửa chữa ô tô VinFast
+  source_uri: https://vinfastauto.com/vn_vi/dich-vu-sua-chua-oto
+  format: markdown
+  checksum_sha256: 24b6cac840a60b68faf0493887941d3437546d1b47c331cfcbe7f191d51dc169
+  retrieved_at: '2026-11-06T10:19:57Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to: []
+- doc_id: shared-warranty-policy-vi--2026-11-06
+  legacy_ids:
+  - vinfast-warranty-policy-vi
+  status: approved
+  version_label: null
+  title: Chính sách bảo hành ô tô VinFast
+  source_uri: https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+  format: markdown
+  checksum_sha256: 2a907a4decd0987bc284716127321612ef8fb75b7540dc9c3e24e38134c5d379
+  retrieved_at: '2026-11-06T10:08:30Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to: []
+- doc_id: vf2-brochure-vi--v1
+  legacy_ids:
+  - vf2-brochure-vi
+  status: approved
+  version_label: null
+  title: Brochure thông số kỹ thuật VinFast VF 2
+  source_uri: https://static-cms-prod.vinfastauto.com/brochure_vf_2.pdf
+  format: pdf
+  checksum_sha256: e349fe44934406547076b9cb80e93d8c90f25bb4dd95f0e2b1b9645325850225
+  retrieved_at: '2026-11-11T04:30:09.281865Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  applies_to:
+  - model: vf2
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf2-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-vf-2
+  status: approved
+  version_label: null
+  title: 'Vinfast VF 2 lộ diện: Ưu đãi lớn cho khách hàng đăng ký ngay!'
+  source_uri: https://vinfastvn.vn/vinfast-vf-2/
+  format: markdown
+  checksum_sha256: d67ff904a202dcee6e607c84b224199bf1e69c1f2c35f8ebf7f621b3ae03135f
+  retrieved_at: '2026-11-11T04:20:24Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: vf2
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf2-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-vf2-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast VF 2
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF2&year=2026
+  format: html
+  checksum_sha256: 7718361cb8ded4d7b717c1cd129148cc65cb7463acbd11733c2cf7c671cca513
+  retrieved_at: '2026-11-10T02:54:57Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf2
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: vf3-brochure-vi--2026-06
+  legacy_ids:
+  - vf3-brochure-vi-2026
+  status: draft
+  version_label: null
+  title: Brochure VinFast VF 3
+  source_uri: https://static-cms-prod.vinfastauto.com/statics/shared/16062026-Brochure-VF-3.pdf
+  format: pdf
+  checksum_sha256: f2d6407ec62e052b14bcfadde89c1ad18e2c39bf00fc317ca4b56a61dcf789d9
+  retrieved_at: '2026-11-10T09:54:37.508077Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-06-16'
+  market: VN
+  license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  applies_to:
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf3-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-vf-3
+  status: approved
+  version_label: null
+  title: 'VinFast VF 3: Giá mới nhất, thông số, ưu đãi & lái thử'
+  source_uri: https://vinfastvn.vn/vinfast-vf-3/
+  format: markdown
+  checksum_sha256: c1ef8a1c5a429d36b49b1a4d7bd0c318a02a2b30bc7131b756cacd42fc200fcf
+  retrieved_at: '2026-11-11T04:24:48Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf3-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-vf3-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast VF 3
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF3&year=2026
+  format: html
+  checksum_sha256: ad4cb5173bebab3f89d8632a5a87c96881c8bb15971a3648d8e4b305d72a2655
+  retrieved_at: '2026-11-06T08:30:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf3
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: vf3-warranty-book-vi--v1-5
+  legacy_ids:
+  - vinfast-vf3-warranty-vi
+  status: approved
+  version_label: SVC69000164AA v1.5
+  title: Sổ bảo hành xe VinFast VF 3
+  source_uri: https://static-cms-prod.vinfastauto.com/250618_vf3_vn_vi_1.5_svc69000164aa.pdf
+  format: pdf
+  checksum_sha256: dcd1e2b912608650c5480e0d3340c60c376e9ee449379c18bcd91ab3512553d8
+  retrieved_at: '2026-11-06T08:05:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2025-06-18'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf3
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf5-bco3-owner-manual-vi--my2026
+  legacy_ids: []
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng VF 5 BCO3 2026
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?year=2026#vf5-bco3
+  format: html
+  checksum_sha256: 5a1df31f621320da7ec3af1f63cb19c27712c1f45d6e90e601c6c50ac3f6d23c
+  retrieved_at: '2026-11-26T01:59:11.914864Z'
+  effective_date: null
+  effective_date_note: Nguồn OM không ghi ngày hiệu lực; chọn bản theo đời xe áp dụng
+  published_date: null
+  market: VN
+  license_note: ''
+  applies_to:
+  - model: vf5-bco3
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: vf5-brochure-vi--2026-04
+  legacy_ids:
+  - vf5-brochure-vi-2026
+  status: approved
+  version_label: null
+  title: Brochure VinFast VF 5
+  source_uri: https://static-cms-prod.vinfastauto.com/09042026-brochure-vf-5.pdf
+  format: pdf
+  checksum_sha256: 4692fdbe560368522dc7b19db03129ea33d9e0d7dbfb337e2acea121475684ca
+  retrieved_at: '2026-11-11T04:30:12.815759Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-04-09'
+  market: VN
+  license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  applies_to:
+  - model: vf5
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf5-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-vf-5
+  status: approved
+  version_label: null
+  title: 'VinFast VF 5: Giá 529 triệu, thông số, pin–tầm xa, sạc nhanh & bảo hành'
+  source_uri: https://vinfastvn.vn/vinfast-vf-5/
+  format: markdown
+  checksum_sha256: a82fe68d4a9fdda797a4985c601322be280a5908d67b890e555751c746d5ae5d
+  retrieved_at: '2026-11-11T04:26:05Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: vf5
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf5-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-vf5-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast VF 5
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF5&year=2026
+  format: html
+  checksum_sha256: deec3611f47d7bba4f922e1989b005d2fc8857b60b6ed9f194d20aa6fffb47df
+  retrieved_at: '2026-11-10T02:56:19Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf5
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: vf5-warranty-book-vi--v2-2
+  legacy_ids:
+  - vinfast-vf5-warranty-vi
+  status: approved
+  version_label: v2.2
+  title: Sổ bảo hành xe VinFast VF 5
+  source_uri: https://static-cms-prod.vinfastauto.com/250618_vf5_vn_vn_2.2_svc73000155aa.pdf
+  format: pdf
+  checksum_sha256: 6f2ce600ee6f8d67d42de31448193854f9318b58eb2bce375225053c7f388f41
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2025-06-18'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf5
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf6-brochure-vi--2026-05
+  legacy_ids:
+  - vf6-brochure-vi-2026
+  status: approved
+  version_label: null
+  title: Brochure VinFast VF 6 — Eco và Plus
+  source_uri: https://storage.googleapis.com/vinfast-data-01/brochure/14052026/VF%206_Brochure_Final_130526%20%2812AM%29_compressed.pdf
+  format: pdf
+  checksum_sha256: c0d32299e68489b9c74427c877beb3bbc4826732e8b29fa3cda2b23538343fba
+  retrieved_at: '2026-11-11T04:30:18.066425Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-05-14'
+  market: VN
+  license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  applies_to:
+  - model: vf6
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf6-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-vf-6
+  status: approved
+  version_label: null
+  title: 'VinFast VF 6: Giá 689–745 triệu, thông số, pin 59,6 kWh, tầm xa 480 km & bảo hành'
+  source_uri: https://vinfastvn.vn/vinfast-vf-6/
+  format: markdown
+  checksum_sha256: f2dc4bba885532bf1e31c2c03879c8c1dc0ec10f36f300820971d83def4f7635
+  retrieved_at: '2026-11-11T04:25:25Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: vf6
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf6-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-vf6-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast VF 6
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF6&year=2026
+  format: html
+  checksum_sha256: 6de9c6b64c6ab055424f452c4eec66292ee61ac875cf02eebb90be86b6448528
+  retrieved_at: '2026-11-06T09:30:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf6
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: vf6-warranty-book-vi--v1-5
+  legacy_ids:
+  - vinfast-vf6-warranty-vi
+  status: approved
+  version_label: SVC70001295AA v1.5
+  title: Sổ bảo hành xe VinFast VF 6
+  source_uri: https://static-cms-prod.vinfastauto.com/250618_vf6_vn_vi_1.5_svc70001295aa.pdf
+  format: pdf
+  checksum_sha256: 30373eaf1b50ae3e7fec210b113d600677a8bb2cdfa9180a8cd77cc0b62d7178
+  retrieved_at: '2026-11-06T09:25:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2025-06-18'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf6
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf7-brochure-vi--2026-04
+  legacy_ids:
+  - vf7-brochure-vi-2026
+  status: approved
+  version_label: null
+  title: Brochure VinFast VF 7
+  source_uri: https://static-cms-prod.vinfastauto.com/statics/shared/10042026-Brochur-%20VF-7.pdf
+  format: pdf
+  checksum_sha256: 40cda76a4af50e87b29693cec9e8e6a315502851ae510b0e8ee53e819f63f3fc
+  retrieved_at: '2026-11-11T04:30:23.641080Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-04-10'
+  market: VN
+  license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  applies_to:
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf7-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-vf-7
+  status: approved
+  version_label: null
+  title: 'VinFast VF 7: Giá 789–969 triệu, thông số, pin 59,6–75,3 kWh, tầm xa 504 km & bảo hành 10 năm'
+  source_uri: https://vinfastvn.vn/vinfast-vf-7/
+  format: markdown
+  checksum_sha256: 0b884a1659f27509b0cc6a21f76e2b6e360553efadc045ea3bb8e112e02db094
+  retrieved_at: '2026-11-11T04:26:43Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf7-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-vf7-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast VF 7
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF7&year=2026
+  format: html
+  checksum_sha256: 83b52b9622052393e10bb8d0a044cfd895b5ba888072aac62a1ff20a9c698a7a
+  retrieved_at: '2026-11-10T02:57:58Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf7
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: vf7-warranty-book-vi--v1-6
+  legacy_ids:
+  - vinfast-vf7-warranty-vi
+  status: approved
+  version_label: v1.6
+  title: Sổ bảo hành xe VinFast VF 7
+  source_uri: https://static-cms-prod.vinfastauto.com/260613_vf7_vn_vn_1.6_260810.pdf
+  format: pdf
+  checksum_sha256: b9ef20ab83a9e7b42c3017f46bd427ad5541dbd88a1f3d8ec83a99594554d264
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-06-13'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf8-brochure-vi--2026-02
+  legacy_ids:
+  - vf8-brochure-vi-2026
+  status: approved
+  version_label: null
+  title: Brochure VinFast VF 8 — Eco và Plus
+  source_uri: https://storage.googleapis.com/vinfast-data-01/brochure/VF8_Brochure_03022026.pdf
+  format: pdf
+  checksum_sha256: b7736a7c1705b7e6a98de67f161e30c10301565e3d42926bc4a5804b58e75737
+  retrieved_at: '2026-11-11T04:30:44.181834Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-02-03'
+  market: VN
+  license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  applies_to:
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf8-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-vf-8
+  status: approved
+  version_label: null
+  title: 'VinFast VF 8: Giá 1,019–1,199 tỷ, thông số, pin 87,7 kWh, tầm xa & bảo hành 10 năm'
+  source_uri: https://vinfastvn.vn/vinfast-vf-8/
+  format: markdown
+  checksum_sha256: f120f19547b316c7530b892492569bf7e19b7af404ca608e01ab947fb7b4820b
+  retrieved_at: '2026-11-11T04:27:25Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf8-new-gen-brochure-vi--2026-05
+  legacy_ids:
+  - vf8-new-brochure-vi-2026
+  status: draft
+  version_label: Thế hệ mới
+  title: Brochure VinFast VF 8 Thế hệ mới
+  source_uri: https://static-cms-prod.vinfastauto.com/brochure/26052026/VF%208%20The%20he%20moi_Brochure_final%2020.05.pdf
+  format: pdf
+  checksum_sha256: aea323d56530112205a74ad58e07c7d47b08c30a0620e91640592cf949e07ff2
+  retrieved_at: '2026-11-10T09:56:14.798522Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-05-26'
+  market: VN
+  license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  applies_to:
+  - model: vf8-new-gen
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf8-new-gen-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-vf-8-all-new
+  status: approved
+  version_label: null
+  title: Vinfast VF 8 All New - Bảng Giá, Ưu Đãi Mới Tháng 11
+  source_uri: https://vinfastvn.vn/vinfast-vf-8-all-new/
+  format: markdown
+  checksum_sha256: a356935e011cc5e72bcf3ac32acd7e8aebece98409af706c9de65baba8d6d7f4
+  retrieved_at: '2026-11-11T04:20:45Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: vf8-new-gen
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf8-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-vf8-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast VF 8
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF8&year=2026
+  format: html
+  checksum_sha256: 087a54d2949f99d408a944bd633f59533ae37297f24cb4cc0fd92d0545805fdf
+  retrieved_at: '2026-11-10T02:59:31Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf8
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: vf8-warranty-book-vi--v1-6
+  legacy_ids:
+  - vinfast-vf8-warranty-vi
+  status: approved
+  version_label: v1.6
+  title: Sổ bảo hành xe VinFast VF 8
+  source_uri: https://static-cms-prod.vinfastauto.com/brochure/260309_VF8_VN_1.6.pdf
+  format: pdf
+  checksum_sha256: a598f00438052ac8afb9383382f72e29d5bfa5689a7605651ad598521da65ff4
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-03-09'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf8
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf9-brochure-vi--v1
+  legacy_ids:
+  - vf9-brochure-vi-2026
+  status: approved
+  version_label: null
+  title: Brochure VinFast VF 9
+  source_uri: https://storage.googleapis.com/vinfast-data-01/brochure/VF%209_%20Brochure.pdf
+  format: pdf
+  checksum_sha256: 9b720899fe5df5df3f2bc97b17f1a14d8bb382d4b83573ae10c6900cf739fc8f
+  retrieved_at: '2026-11-11T04:31:10.334321Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai qua trang sản phẩm VinFast; dùng cho dự án nội bộ.
+  applies_to:
+  - model: vf9
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf9-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-vf-9
+  status: approved
+  version_label: null
+  title: 'VinFast VF 9: Giá 1,499–1,699 tỷ, 6–7 chỗ, pin 123 kWh, tầm xa & bảo hành 10 năm'
+  source_uri: https://vinfastvn.vn/vinfast-vf-9/
+  format: markdown
+  checksum_sha256: fdcb57b715d11cf6698b87d54c304d82fb834bbe62a13f52c995435bb6ded62e
+  retrieved_at: '2026-11-11T04:28:11Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: vf9
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf9-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-vf9-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast VF 9
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF9&year=2026
+  format: html
+  checksum_sha256: 0d7318a1edd36d39341c2bd360fbc0fe53f97958c7a7c10461b9255511a11d47
+  retrieved_at: '2026-11-10T03:02:15Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf9
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: vf9-warranty-book-vi--v2-0
+  legacy_ids:
+  - vinfast-vf9-warranty-vi
+  status: approved
+  version_label: v2.0
+  title: Sổ bảo hành xe VinFast VF 9
+  source_uri: https://static-cms-prod.vinfastauto.com/brochure/260309_VF9_VN_VI_2.0.pdf
+  format: pdf
+  checksum_sha256: 107a49cc536e163a77c13fb15b3e895616f849d22cd57afa62f5526f514b9ba9
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-03-09'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf9
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf-e34-owner-manual-vi--my2024
+  legacy_ids:
+  - vinfast-vf-e34-2024-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast VF e34
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF%20e34&year=2024
+  format: html
+  checksum_sha256: fd9a3eea42f812bb1499f371e904090fc56ac7620f61ca9ef15cd68204eb19e0
+  retrieved_at: '2026-11-06T10:07:07Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf-e34
+    from_year: 2024
+    to_year: 2024
+    trims: null
+- doc_id: vf-mpv7-brochure-vi--2026-02
+  legacy_ids:
+  - vf-mpv7-brochure-vi-2026
+  status: approved
+  version_label: null
+  title: Brochure VinFast VF MPV 7
+  source_uri: https://static-cms-prod.vinfastauto.com/statics/shared/05022026-Brochure-VF-MPV-7.pdf
+  format: pdf
+  checksum_sha256: 38a3130bea83400a55d74360dbedaa4ebb6e27e4b378cfc976974096a4c02da7
+  retrieved_at: '2026-11-11T04:30:20.427692Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-02-05'
+  market: VN
+  license_note: Tài liệu công khai trên website chính thức VinFast; dùng cho dự án nội bộ.
+  applies_to:
+  - model: vf-mpv7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf-mpv7-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-vf-mpv-7
+  status: approved
+  version_label: null
+  title: Đặt Cọc VinFast VF MPV 7 | Xe Điện 7 Chỗ Giá 819 Triệu
+  source_uri: https://vinfastvn.vn/vinfast-vf-mpv-7/
+  format: markdown
+  checksum_sha256: b92bbd8f51253b235f78732afb261ea4918bad6c61942942595db33f965986c0
+  retrieved_at: '2026-11-11T04:21:56Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: vf-mpv7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf-mpv7-owner-manual-vi--my2026
+  legacy_ids:
+  - vinfast-vf-mpv7-2026-manual-vi
+  status: approved
+  version_label: null
+  title: Hướng dẫn sử dụng xe VinFast VF MPV 7
+  source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF%20MPV%207&year=2026
+  format: html
+  checksum_sha256: ea098a0ca1d9f66ccfbf272ac36e961aa1af580f78196a6744f66a9cb45e76ac
+  retrieved_at: '2026-11-06T10:10:41Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf-mpv7
+    from_year: 2026
+    to_year: 2026
+    trims: null
+- doc_id: vf-mpv7-warranty-book-vi--v1-0
+  legacy_ids:
+  - vinfast-vf-mpv7-warranty-vi
+  status: approved
+  version_label: v1.0
+  title: Sổ bảo hành xe VinFast VF MPV 7
+  source_uri: https://static-cms-prod.vinfastauto.com/260325_wb_mpv7_vn_vi_1.0.pdf
+  format: pdf
+  checksum_sha256: 853caa324de890f0c96042bae46255a4db782570052efbf3f9ac4cd5f76af2dd
+  retrieved_at: '2026-11-06T10:00:00Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: '2026-03-25'
+  market: VN
+  license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  applies_to:
+  - model: vf-mpv7
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vf-wild-dealer-profile-vi--2026-11-11
+  legacy_ids:
+  - vinfastvn-vinfast-vf-wild
+  status: approved
+  version_label: null
+  title: VinFast VF Wild 2026 - Cập Nhật Giá Bán, Ưu Đãi Mới Nhất
+  source_uri: https://vinfastvn.vn/vinfast-vf-wild/
+  format: markdown
+  checksum_sha256: 4751fb51395050a6df19b40f8a11ce833eae770ce4672bb395ad3fb110f3eccf
+  retrieved_at: '2026-11-11T04:21:28Z'
+  effective_date: null
+  effective_date_note: null
+  published_date: null
+  market: VN
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+  applies_to:
+  - model: vf-wild
+    from_year: null
+    to_year: null
+    trims: null
+- doc_id: vn-compulsory-insurance--nd-67-2023
+  legacy_ids:
+  - vn-nd-67-2023-bao-hiem-tnds
+  status: approved
+  version_label: 67/2023/NĐ-CP
+  title: Nghị định 67/2023/NĐ-CP về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới
+  source_uri: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf
+  format: pdf
+  checksum_sha256: 19a1de3a974866c90498f3478597798a08892ed6f73d4c461c3f1ef5f41253c8
+  retrieved_at: '2026-11-18T05:16:00Z'
+  effective_date: '2023-09-06'
+  effective_date_note: Ngày hiệu lực theo điều khoản thi hành (fee_regulations.yaml)
+  published_date: null
+  market: VN
+  license_note: Văn bản quy phạm pháp luật đăng Công báo, công khai
+  applies_to: []
+- doc_id: vn-inspection-certificate-fee--tt-156-2025
+  legacy_ids:
+  - vn-tt-156-2025-le-phi-kiem-dinh
+  status: approved
+  version_label: 156/2025/TT-BTC
+  title: Thông tư 156/2025/TT-BTC sửa đổi Thông tư 199/2016/TT-BTC về lệ phí cấp giấy chứng nhận kiểm
+    định
+  source_uri: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/21/156btcsigned-17689882631501236800531.pdf
+  format: pdf
+  checksum_sha256: d7dfd6492a28a278bf8b40c612a3b7eb76696a183caff1db74268028c3e74d3f
+  retrieved_at: '2026-11-18T05:16:00Z'
+  effective_date: '2026-01-01'
+  effective_date_note: Ngày hiệu lực theo điều khoản thi hành (fee_regulations.yaml)
+  published_date: null
+  market: VN
+  license_note: Văn bản quy phạm pháp luật đăng Công báo, công khai
+  applies_to: []
+- doc_id: vn-inspection-price--qd-1838-2026
+  legacy_ids:
+  - vn-qd-1838-2026-gia-kiem-dinh
+  status: approved
+  version_label: 1838/QĐ-BXD
+  title: Quyết định 1838/QĐ-BXD ban hành giá tối đa dịch vụ kiểm định, miễn kiểm định lần đầu cho xe cơ
+    giới
+  source_uri: https://moc.gov.vn/Images/FileVanBan/BXD_1838-Q%C4%90-BXD_26102026.pdf
+  format: pdf
+  checksum_sha256: 5e37ac3441d09f5c5b681af38400a4388f5d68912373e858a8ba8a699329ea93
+  retrieved_at: '2026-11-18T09:19:39Z'
+  effective_date: '2026-10-26'
+  effective_date_note: Ngày hiệu lực theo điều khoản thi hành (fee_regulations.yaml)
+  published_date: null
+  market: VN
+  license_note: Văn bản trên cổng thông tin Bộ Xây dựng, công khai
+  applies_to: []
+- doc_id: vn-plate-fee--tt-155-2025
+  legacy_ids:
+  - vn-tt-155-2025-le-phi-dang-ky-bien-so
+  status: approved
+  version_label: 155/2025/TT-BTC
+  title: Thông tư 155/2025/TT-BTC quy định lệ phí đăng ký, cấp biển phương tiện giao thông
+  source_uri: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf
+  format: pdf
+  checksum_sha256: 68ac50fc537463b7374035b2659cc918b5367caef9991b80be2b73bae9d361c4
+  retrieved_at: '2026-11-18T05:16:00Z'
+  effective_date: '2026-01-01'
+  effective_date_note: Ngày hiệu lực theo điều khoản thi hành (fee_regulations.yaml)
+  published_date: null
+  market: VN
+  license_note: Văn bản quy phạm pháp luật đăng Công báo, công khai
+  applies_to: []
+- doc_id: vn-registration-tax--nd-51-2025
+  legacy_ids:
+  - vn-nd-51-2025-le-phi-truoc-ba
+  status: approved
+  version_label: 51/2025/NĐ-CP
+  title: Nghị định 51/2025/NĐ-CP sửa đổi Nghị định 10/2022/NĐ-CP về lệ phí trước bạ
+  source_uri: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/3/44397/55344-1-2025493-49451-2025-nd-cp.pdf
+  format: pdf
+  checksum_sha256: 5212bbf7d169849114e261c06d8bc3988c7bd0f1138fd63c8f40420c24e63d19
+  retrieved_at: '2026-11-18T05:16:00Z'
+  effective_date: '2025-03-01'
+  effective_date_note: Ngày hiệu lực theo điều khoản thi hành (fee_regulations.yaml)
+  published_date: null
+  market: VN
+  license_note: Văn bản quy phạm pháp luật đăng Công báo, công khai
+  applies_to: []
+- doc_id: vn-road-usage-fee--nd-364-2025
+  legacy_ids:
+  - vn-nd-364-2025-phi-su-dung-duong-bo
+  status: approved
+  version_label: 364/2025/NĐ-CP
+  title: Nghị định 364/2025/NĐ-CP quy định mức thu phí sử dụng đường bộ thu qua đầu phương tiện đối với
+    xe ô tô
+  source_uri: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/364-ndcp.signed.pdf
+  format: pdf
+  checksum_sha256: 165bfca004faf31f022288445ea358212f748e701f1ebb222fa5ff221c6cef33
+  retrieved_at: '2026-11-18T05:15:00Z'
+  effective_date: '2026-01-01'
+  effective_date_note: Ngày hiệu lực theo điều khoản thi hành (fee_regulations.yaml)
+  published_date: null
+  market: VN
+  license_note: Văn bản quy phạm pháp luật trên cổng Chính phủ, công khai
+  applies_to: []

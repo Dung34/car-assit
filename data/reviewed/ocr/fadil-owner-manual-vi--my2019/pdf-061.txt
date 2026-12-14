@@ -1,0 +1,39 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 59]
+
+Chế độ này cho biết quãng
+đường dự đoán đi được đối với
+mức nhiên liệu hiện tại trong
+bình nhiên liệu.
+Nếu đổ xăng khi xe đang xuống
+dốc hoặc đã ngắt kết nối ắc quy,
+sẽ không thể đọc được giá trị
+thực tế của đồng hồ đo hành
+trình.
+Lưu ý
+Đồng hồ đo hành trình là thiết bị
+phụ trợ và có thể có sự khác biệt
+về quãng đường thực tế tính
+trên lượng nhiên liệu còn lại tùy
+từng trường hợp.
+Quãng đường xe đi được với
+lượng nhiên liệu còn lại thay đổi
+tùy vào người lái, mặt đường và
+tốc độ của xe, vì giá trị này được
+tính toán dựa trên mức hiệu quả
+nhiên liệu thay đổi.
+
+Tốc độ trung bình của xe
+Chế độ này cho biết tốc độ
+trung bình của xe.
+Tốc độ trung bình của xe được
+tích lũy trong khi động cơ chạy
+ngay cả khi không điều khiển
+ô tô.
+Để cài đặt lại tốc độ trung bình,
+ấn SET/CLR.
+
+Tiết kiệm nhiên liệu tức thời
+Màn hình hiển thị mức tiêu hao
+nhiên liệu tức thời.
+Mức tiết kiệm nhiên liệu
+trung bình

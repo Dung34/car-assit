@@ -4,7 +4,6 @@ import copy
 import hashlib
 import io
 import json
-from pathlib import Path
 from types import SimpleNamespace
 from urllib.error import HTTPError
 
@@ -12,13 +11,13 @@ import pytest
 import yaml
 
 from scripts import extract_warranty_policies
-from scripts.scape.common.paths import source_path
 from scripts.scape.inputs import load_manifest
 from scripts.scape.warranty import cli as warranty
 from scripts.scape.warranty import discovery
 from scripts.scape.warranty.schema import WarrantyManifest, load_warranty_manifest
 from scripts.scrape import main
 from src.ingestion.parsers.pdf import PDFParser
+from src.ingestion.source_paths import source_path
 
 PAGE = "https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto"
 MOTORCYCLES = "https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-xe-may-dien"
@@ -343,23 +342,6 @@ def test_old_extraction_command_forwards_to_pdf_collection(monkeypatch):
     )
     assert extract_warranty_policies.main(["--fetch", "--dry-run"]) == 0
     assert calls == [["collect", "--dry-run"]]
-
-
-def test_repository_catalog_contains_pdf_sources_only_and_keeps_groups_separate():
-    root = Path(__file__).resolve().parents[2] / "data/manifest"
-    data = load_warranty_manifest(root / "warranty_books.yaml")
-    assert data.sources
-    assert {meta.vehicle_group for meta in data.discovery.documents.values()} == {
-        "cars",
-        "motorcycles",
-        "buses",
-    }
-    assert all(source.format == "pdf" for source in data.sources)
-    assert not (
-        {source.doc_id for source in data.sources}
-        & {doc.doc_id for doc in load_manifest(root / "sources.yaml")}
-    )
-    assert all(doc.doc_type != "warranty_policy" for doc in load_manifest(root / "sources.yaml"))
 
 
 def test_failed_page_does_not_skip_other_vehicle_groups(collector, monkeypatch):

@@ -1,0 +1,24 @@
+[Đầu trang nguồn: Giới thiệu | 4]
+
+phần cho biết nơi bạn có thể tìm thấy thông tin.
+• Phần phụ lục giúp bạn tìm kiếm thông tin cụ thể.
+• Sách Hướng dẫn sử dụng này mô tả các xe có tay lái phía bên trái. Hãy tiến hành các thao tác tương tự cho xe tay lái phía bên phải.
+• Tài liệu này sử dụng các thông số động cơ từ nhà máy. Bạn có thể tham khảo mục “Thông số kỹ thuật” để nắm được các thông số sản phẩm tương ứng.
+• Các thông số về hướng như trái hoặc phải, trước hoặc sau được định nghĩa dựa trên hướng chuyển động của xe.
+• Màn hình hiển thị trên xe có thể không hỗ trợ một số ngôn ngữ nhất định.
+• Các thông báo trên màn hình và nhãn phía trong xe đều sử dụng chữ in đậm.
+
+Nguy hiểm, Cảnh báo và Chú ý
+[Biểu tượng tam giác cảnh báo] NGUY HIỂM
+Nội dung trong cuốn sổ này được đánh dấu [biểu tượng tam giác cảnh báo] Nguy hiểm biểu thị khả năng gặp phải thương tích gây tử vong. Bạn có thể gặp nguy hiểm đến tính mạng nếu bỏ qua thông tin này.
+
+[Biểu tượng tam giác cảnh báo] CẢNH BÁO
+Nội dung trong cuốn sổ này được đánh dấu [biểu tượng tam giác cảnh báo] Cảnh báo biểu thị khả năng gặp phải tai nạn hoặc thương tích. Bạn có thể bị thương nếu bỏ qua thông tin này.
+
+[Biểu tượng tam giác cảnh báo] CHÚ Ý
+Nội dung trong cuốn sổ này được đánh dấu [biểu tượng tam giác cảnh báo] Chú ý biểu thị những hư hại có thể xảy ra cho xe. Xe của bạn có thể bị hư hỏng nếu bỏ qua thông tin này.
+
+Biểu tượng
+Các trang tham khảo được biểu thị bằng ký hiệu ➜ có nghĩa là “xem ở trang”.
+
+Chúc quý khách hàng có trải nghiệm lái xe an toàn và thú vị.

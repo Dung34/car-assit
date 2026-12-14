@@ -1,0 +1,8 @@
+Ghi chú
+Mã số nhận dạng xe (VIN): [ô trống]
+Mã nhận dạng động cơ: [ô trống]
+Nhiên liệu: Dung tích bình xăng danh nghĩa [ô trống]
+Dầu động cơ: Chất lượng [ô trống]; Độ nhớt [ô trống]
+Áp suất lốp tiêu chuẩn: Cỡ lốp [ô trống]; Lốp trước [ô trống]; Lốp sau [ô trống]
+Trọng lượng xe: Trọng lượng xe không tải [ô trống]; Tổng trọng lượng xe [ô trống]
+Các thông tin cần lưu ý khác: [các dòng trống]

@@ -1,0 +1,86 @@
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong series
+xe đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia... mà một số trang
+bị được mô tả cũng có thể không có sẵn trên xe
+của bạn. Điều này cũng được áp dụng đối với các
+chức năng và hệ thống an toàn.
+Hệ thống chống bó cứng phanh ABS
+Hệ thống ABS giúp ngăn khóa các bánh xe trong
+khi phanh.
+Đối với xe được trang bị hệ thống ABS, xe vẫn có
+thể đánh lái được trong quá trình phanh.
+ABS được kích hoạt ngay sau khi khởi động động cơ.
+Hệ thống hỗ trợ phanh BA
+Nếu đạp bàn đạp phanh nhanh và mạnh, hệ thống
+sẽ tự động tạo lực phanh tối đa (phanh hoàn toàn).
+Giữ đều lực phanh trên bàn đạp phanh khi cần
+phanh hoàn toàn.
+Lực phanh tối đa sẽ tự động giảm khi nhả bàn đạp
+phanh.
+
+Hệ thống hỗ trợ khởi hành ngang dốc (HAC)
+Hệ thống này hỗ trợ lái xe trên đường dốc. Không
+cần phải sử dụng phanh tay.
+1. Giữ xe dừng bằng phanh chân.
+2. Nhả phanh chân và lái xe đi ngay.
+Sau khi nhả phanh chân, xe sẽ được giữ tại vị trí
+trong khoảng 1 giây.
+Tùy theo tải trọng hoặc khi đang sử dụng moóc, xe
+có thể bị kéo nhẹ về phía sau.
+Lái xe đi ngay
+Sau khi nhả phanh chân, người lái phải
+lái xe ngay do hệ thống hỗ trợ lái xe sẽ
+không giữ được xe tại chỗ quá 1 giây và xe
+sẽ lăn ngược lại.
+Hệ thống điều khiển cân bằng điện tử ESC
+Khái niệm
+Hệ thống điều khiển cân bằng điện tử (ESC) giúp
+tăng độ ổn định khi lái xe khi cần. Tùy theo giới
+hạn vật lý, ESC giúp giữ xe trong thời gian ngắn
+bằng cách giảm tốc độ động cơ và phanh bánh xe.
+
+Điều chỉnh phong cách lái theo tình huống
+Lái xe phải có trách nhiệm lái xe đúng cách
+Các nguyên lý vật lý là không thể thay đổi,
+kể cả với ESC
+Do đó, không lái xe nguy hiểm gây mất
+an toàn.
+Chỉ báo/Đèn cảnh báo
+Đèn LED báo nháy: ESC kiểm soát lực lái và
+lực phanh.
+Đèn LED báo sáng liên tục: ESC đang gặp lỗi.
+Chế độ ưu tiên lực kéo (TC)
+Khái niệm
+Chế độ ưu tiên lực kéo (TC) là một phần của hệ
+thống cân bằng điện tử (ESC).
+Chế độ này cải thiện đáng kể độ ổn định của xe
+khi đi trên mặt đường trơn trượt, ví dụ như đường
+tuyết...
+Do đó cần phải lái xe cẩn thận.
+Bạn có thể thấy TC rất hữu ích trong các trường
+hợp đặc biệt dưới đây:
+» Khi lái xe trên đường bùn lầy, hoặc đường
+
+phủ tuyết...
+» Khi rung chuyển xe hoặc lái xe trên các bề
+mặt bị phủ nhiều tuyết hoặc bề mặt bùn lầy.
+Khi lái xe có sử dụng bộ xích chạy đường
+tuyết.
+Kích hoạt/Tắt chế độ ưu tiên lực kéo (TC)
+Kích hoạt chế độ ưu tiên lực kéo sẽ cung cấp độ
+bám tối ưu trên bề mặt bùn lầy. Hệ thống sẽ bị hạn
+chế trong quá trình tăng tốc và khi vào cua.
+Kích hoạt chế độ ưu tiên lực kéo
+TC
+>	Ấn nút
+Hiển thị Bật chế độ ưu tiên lực kéo trên bảng
+táp lô và đèn chỉ báo TC sáng.
+Tắt chế độ ưu tiên lực kéo
+>	Ấn nút.
+Tắt chế độ ưu tiên lực kéo, chỉ báo TC và đèn tắt.
+Chỉ báo/Đèn cảnh báo
+Khi TC được kích hoạt, TC ON và ESC-OFF-LED hiện
+trên đồng hồ đo số vòng quay động cơ.
+Đèn LED báo sáng: Chế độ ưu tiên lực

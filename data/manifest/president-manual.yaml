@@ -1,0 +1,17 @@
+# Hướng dẫn sử dụng President V8 (PDF có lớp chữ, chú giải đầy đủ), tải từ cổng om.vinfastauto.com.
+# Ingest với --skip-figures: 163 hình chỉ minh họa cho chữ, không gọi VLM mô tả
+# (xem processed/review/president-2020-figures.html). Ingest lại phải giữ cờ này để ra cùng chunk.
+sources:
+  - doc_id: president-owner-manual-vi--my2020
+    title: Hướng dẫn sử dụng xe VinFast President V8
+    source_uri: "https://om.vinfastauto.com/vfom/a8/87ff/7ff67/HDSDV8_PresidentINMARKET.pdf?c=6ae0867d37e57"
+    format: pdf
+    doc_type: manual
+    brand: VinFast
+    model: President V8
+    model_year: 2020
+    vehicle_group: SUV
+    language: vi
+    checksum_sha256: 6534868da8f6d3cdee83d524a77239ff0f8392dc21be677188099c01f532586f
+    retrieved_at: "2026-11-10T10:22:56+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

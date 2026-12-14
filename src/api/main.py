@@ -6,7 +6,7 @@ from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 
-from src.api.routes import chat, health, ingest, search
+from src.api.routes import agent, health, search
 from src.core.errors import AppError
 
 API_PREFIX = "/api/v1"
@@ -17,8 +17,8 @@ def _error(status: int, code: str, message: str) -> JSONResponse:
 
 
 def create_app() -> FastAPI:
-    app = FastAPI(title="Car Assistant RAG API", version="1.0")
-    for module in (health, ingest, search, chat):
+    app = FastAPI(title="Car Assistant API", version="1.0")
+    for module in (health, search, agent):
         app.include_router(module.router, prefix=API_PREFIX)
 
     @app.exception_handler(AppError)

@@ -1,0 +1,40 @@
+Các cài đặt chung
+Đèn chờ
+Đèn chờ sẽ bật trong tối nếu được chọn. Đèn chờ
+không hoạt động khi xung quanh sáng.
+Đèn chào
+Chọn bất kỳ khoảng thời gian có trong danh sách
+để kích hoạt chức năng này. Ví dụ: chọn 30s, đèn
+sẽ sáng và giữ sáng trong 30 giây sau khi mở khóa
+xe bằng chìa khóa điều khiển từ xa.
+Tính năng đèn chờ đường
+Nếu kích hoạt chức năng này, đèn sẽ duy trì sáng
+trong khoảng thời gian được cài đặt ngay cả khi
+rời xe và khóa cửa bằng chìa khóa từ xa.
+Tự động gập gương
+Gương chiếu hậu bên ngoài sẽ tự động gập sau
+khi rời xe và khóa cửa.
+Sạc không dây
+Sạc không dây trong hộc giữa chỉ kích hoạt khi bật
+tùy chọn này.
+
+Bluetooth
+Bluetooth
+Bluetooth chỉ khả dụng khi chọn tùy chọn này.
+Tự động kết nối
+Tự động kết nối các thiết bị đã dùng trước đó. Nếu
+không sẽ cần một số câu hỏi xác nhận trước khi
+nối
+Tự động trả lời
+Chức năng Bluetooth của xe tự động trả lời bất kỳ
+thiết bị nào.
+Quản lý thiết bị
+Liệt kê các thiết bị đã dùng trước đó. Để thêm thiết
+bị mới, chạm [biểu tượng tìm kiếm] để tìm kiếm thiết bị. Danh sách
+các thiết bị sẽ được cập nhật, và thiết bị của bạn sẽ
+có trong danh sách này. Chạm thiết bị muốn kết
+nối và sau đó chạm biểu tượng Kết nối. Không thể
+kết nối trên đồng thời nhiều thiết bị một lần.
+Nếu muốn ngắt kết nối thiết bị, chạm biểu tượng
+ngắt kết nối.
+201

@@ -1,0 +1,21 @@
+Màn hình
+Thiết bị trên xe
+Tất cả các thiết bị tiêu chuẩn, đặc trưng của từng quốc gia và các thiết bị tùy chọn có trong sê-ri xe đều được mô tả trong chương này. Do tính chất tùy chọn hoặc tùy theo quốc gia mà một số thiết bị được mô tả cũng có thể không có sẵn. Điều này cũng được áp dụng đối với các chức năng và hệ thống an toàn.
+Cụm đồng hồ
+Tổng quan, cụm điều khiển
+1. Đồng hồ hiển thị vận tốc
+2. Màn hình LCD
+3. Đồng hồ đo tốc độ vòng quay động cơ
+4. Đồng hồ nhiên liệu
+5. Đèn chỉ báo
+6. Nhiệt độ nước làm mát động cơ
+Tổng quan, màn hình LCD
+1. Màn hình cảnh báo
+2. Nhiệt độ bên ngoài
+3. Menu
+4. Hệ thống thông tin cho người lái
+5. Thời gian
+6. Đồng hồ đo quãng đường
+7. Vị trí cần số
+8. Đồng hồ đo hành trình
+71

@@ -1,0 +1,72 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 96]
+
+tiên hãy ngắt kết nối thiết bị
+Bluetooth đang có.
+- Thiết bị này có thể ghép đôi
+với tối đa 10 thiết bị Bluetooth.
+Thêm/Kết nối/Ngắt kết nối/Xóa
+thiết bị Bluetooth
+Trước tiên, cài đặt thiết bị
+Bluetooth từ menu cài đặt để
+cho phép các thiết bị khác tìm
+kiếm thiết bị Bluetooth.
+Bấm PHONE > bấm MENU để
+chọn thiết bị Bluetooth > xoay
+MENU để chuyển tới mục danh
+sách thiết bị > bấm - để chọn
+mục menu mong muốn.
+- Chọn Add ( Thêm): Thông tin
+“Name: Tên thiết bị / PIN:
+0000" sẽ xuất hiện trên màn
+hình và sau đó quá trình ghép
+đôi sẽ bắt đầu.
+- Chọn Connect (Kết nối): Sau
+khoảng thời gian ngắn, thiết
+bị Bluetooth sẽ tự động kết
+nối, và thông báo “ Bluetooth
+
+Connected’ ( Đã kết nối
+Bluetooth) sẽ xuất hiện trên
+màn hình hiển thị.
+- Chọn Disconnect ( Ngắt kết
+nối): Ngắt kết nối với thiết bị
+Bluetooth từ menu Phone List
+(Danh sách điện thoại).
+. Chọn Delete ( Xóa): Xóa thiết bị
+Bluetooth đã đăng ký từ menu
+Phone List (Danh sách điện
+thoại).
+■	Đầu phát nhạc qua
+Bluetooth
+Kết nối đầu phát nhạc qua
+Bluetooth
+Kết nối với thiết bị Bluetooth có
+lưu tệp nhạc.
+Bấm liên tục MEDIA để chọn
+chế độ Nhạc qua Bluetooth.
+
+. Tệp âm thanh trong thiết bị
+Bluetooth sẽ tự động phát sau
+khi thông báo “ Bluetooth
+Music” ( Nhạc qua Bluetooth)
+xuất hiện trên màn hình hiển
+thị.
+- Nếu sau khi chuyển sang chế
+độ truyền phát âm thanh (Âm
+thanh qua Bluetooth) hoặc sau
+khi bấm Play trên thiết bị di
+động, hệ thống vẫn không thể
+phát nhạc từ thiết bị di động,
+hãy thử tiến hành lại bằng cách
+bấm nút Play ( Phát) lần nữa.
+Trong khi phát, bấm ⏮ hoặc ⏭
+để chuyển tới bài tiếp theo hoặc
+bài trước.
++ Chức năng này chỉ hoạt động
+với các thiết bị Bluetooth hỗ
+trợ Cấu hình điều khiển từ xa
+video âm thanh ( AVRCP) phiên
+bản 1.0 hoặc cao hơn. Tùy vào
+tùy chọn của thiết bị Bluetooth,
+một vài thiết bị có thể hiển thị
+Cấu hình điều khiển từ xa video

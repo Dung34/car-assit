@@ -1,0 +1,15 @@
+# Hướng dẫn sử dụng Lạc Hồng 900 LX, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+sources:
+  - doc_id: lac-hong-900lx-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast Lạc Hồng 900 LX
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=LacHong900LX&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: Lạc Hồng 900 LX
+    model_year: 2026
+    vehicle_group: SUV
+    language: vi
+    checksum_sha256: c80f5b875c2c0c7a6446bf045cb26a1f070726b61ef6e84ee3daa11ea1674d2c
+    retrieved_at: "2026-11-10T10:03:38+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

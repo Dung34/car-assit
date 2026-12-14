@@ -1,0 +1,45 @@
+[Đầu trang nguồn: Chăm sóc xe | 158]
+
+Khi mực dầu động cơ xuống
+thấp hơn mức MIN, đổ thêm dầu
+động cơ.
+Chúng tôi khuyến cáo sử dụng
+cùng loại dầu động cơ đã dùng
+
+ở lần thay dầu gần nhất.
+Mực dầu động cơ không được
+vượt quá mức MAX trên que
+thăm dầu.
+[Biểu tượng tam giác cảnh báo] CHÚ Ý
+Dầu động cơ quá mức phải
+được xả hoặc hút ra.
+Dung tích và thông số kỹ thuật
+➜ T.205.
+Khớp thẳng nắp bình chứa dầu
+và siết chặt.
+Hệ thống kiểm soát tuổi
+thọ dầu động cơ
+Chiếc xe này có hệ thống máy
+tính thông báo thời điểm thay
+dầu và bộ lọc.
+Thời điểm này được xác định
+dựa trên số vòng quay động
+cơ, nhiệt độ động cơ và quãng
+đường đi được.
+
+Tùy theo tình trạng lái xe, quãng
+đường đi được biểu thị thời
+điểm thay dầu có thể thay đổi.
+Để hệ thống kiểm soát tuổi thọ
+dầu động cơ hoạt động chính
+xác, cần cài đặt lại hệ thống sau
+mỗi lần thay dầu.
+Hiển thị dự đoán về thời gian
+hữu dụng còn lại của dầu.
+Thông tin này chỉ hiển thị khi xe
+đứng yên. Nếu màn hình hiển
+thị số 98, thời gian hữu dụng
+còn lại của dầu hiện tại là 98%.
+Khi mức dầu động cơ còn lại
+thấp, mã thông báo 82 ( Thay
+dầu động cơ sớm) hoặc [biểu tượng dầu và %] (Oil

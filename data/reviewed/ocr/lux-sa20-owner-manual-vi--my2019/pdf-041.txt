@@ -1,0 +1,38 @@
+Điều chỉnh
+Gương
+Gương chiếu hậu bên ngoài
+Tổng quan
+1. Gương trái/phải
+Để đổi sang gương khác: Công tắc lật có các vị
+trí trái - trung gian - phải
+2. Điều chỉnh
+Vị trí gương tương ứng với hướng ấn nút.
+3. Gập vào trong và ra ngoài
+Chỉ điều khiển gập gương được khi tốc độ xe
+nhỏ hơn 20 km/h.
+Gương đã được gập vào trong sẽ tự động mở ra
+khi xe đạt tốc độ khoảng 20 km/h.
+
+Thông tin chung
+Gương phía bên hành khách sẽ cong hơn gương
+phía bên lái.
+Ước tính chính xác khoảng cách
+Đối tượng được phản chiếu trong gương
+sẽ gần hơn vị trí thực tế. Không ước lượng
+khoảng cách đối với phương tiện phía sau
+dựa trên những gì bạn nhìn thấy trong
+gương, điều này sẽ làm tăng nguy cơ xảy
+ra tai nạn.
+Tùy theo trang bị của xe, thiết lập dành cho gương
+được lưu trữ để sử dụng chìa khóa điều khiển từ
+xa. Khi xe được mở khóa bằng chìa khóa điều
+khiển từ xa, vị trí sẽ được khôi phục lại tự động nếu
+hệ thống có cài đặt chức năng này.
+Lựa chọn gương
+[L R] Để đổi sang gương khác: Bấm công tắc thay
+đổi gương.
+Điều chỉnh bằng điện
+Vị trí gương tương ứng với hướng ấn nút.
+Điều chỉnh bằng tay
+Ví dụ khi xuất hiện sự cố về điện, hãy ấn nhẹ mép
+41

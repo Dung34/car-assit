@@ -1,0 +1,76 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 91]
+
+Thiết lập thời gian và ngày
+tháng
+Thiết lập thời gian: Đặt giờ và
+phút cho thời gian hiện tại bằng
+tay.
+« Chọn Set Time (thiết lập thời
+gian) trong menu Time and
+Date ( giờ và ngày) để truy cập
+menu phụ tương ứng.
+« Bấm - để chọn định dạng thời
+gian 12 giờ hoặc 24 giờ.
+« Xoay MENU để đổi giờ, sau
+đó bấm MENU để chuyển tới
+Minute Setting (cài đặt phút).
+« Xoay MENU để đổi phút, sau
+đó bấm MENU để chuyển tới
+cài đặt AM hoặc PM.
+« Xoay MENU để chọn AM hoặc
+PM, sau đó bấm MENU để kết
+thúc thiết lập thời gian. Khi
+bấm MENU, menu Time and
+Date (ngày và giờ) sẽ tự động
+hiển thị.
+
+Thiết lập ngày tháng: Thiết lập
+thủ công năm, tháng hoặc ngày
+hiện tại.
+Chọn Set Date ( thiết lập ngày
+tháng) trong menu Time and
+Date (thời gian và ngày tháng)
+để truy cập menu phụ tương
+ứng.
+Bấm - để chọn định dạng ngày
+Định dạng hiển thị:
+DD/MM/YYYY : 15. Oct. 2016
+MM/DD/YYYY : Oct. 15. 2016
+YYYY/MM/DD : 2016. Oct. 15
+. Xoay MENU để thay đổi Month
+(tháng), sau đó bấm MENU để
+chuyển sang Day Setting (cài
+đặt ngày).
+. Xoay MENU để thay đổi Day
+(ngày), sau đó bấm MENU để
+chuyển sang Year Setting ( cài
+đặt năm).
+. Xoay MENU để thay đổi Year
+(năm), sau đó bấm MENU để
+hoàn tất thiết lập ngày. Khi
+bấm MENU, menu Time and
+
+Date (ngày và giờ) sẽ tự động
+hiển thị.
+Thiết lập thời gian và ngày
+tháng tự động.
+Bấm - để chọn chế độ cài đặt
+thời gian trong menu Set Time
+(cài đặt thời gian).
+. Tắt ( thủ công): Bật chế độ thủ
+công.
+- Trên mạng di động: Bật hoặc
+tắt tính năng đồng bộ đồng hồ
+mạng di động.
+- Bật-RDS: Đặt bật hoặc tắt tính
+năng đồng bộ đồng hồ RDS.
+Cài đặt âm báo
+- Để biết chi tiết ➜ T.81.
+Cài đặt âm lượng tự động
+Chế độ tự động điều chỉnh
+âm lượng (Auto volume) dựa
+trên tốc độ hoặc tiếng ồn xung
+quanh xe.
+- Off ( Tắt): Chế độ Auto volume
+không hoạt động.
++ Low ( Thấp): Điều chỉnh âm

@@ -3,7 +3,7 @@ from pathlib import Path
 import pytest
 from pydantic import ValidationError
 
-from src.core.config import RetrievalConfig, Settings, load_generation_config
+from src.core.config import RetrievalConfig, Settings
 
 ENV_VARS = (
     "DATABASE_URL",
@@ -73,18 +73,3 @@ def test_candidates_must_cover_top_k():
     RetrievalConfig(top_k=5, candidates=5)
     with pytest.raises(ValidationError, match="candidates"):
         RetrievalConfig(top_k=5, candidates=3)
-
-
-def test_generation_config_resolves_prompt_next_to_config():
-    path = Path(__file__).parents[2] / "configs" / "base.yaml"
-    config = load_generation_config(path)
-    assert config.prompt == path.parent / "prompts" / "answer.v2.md"
-    assert config.prompt.is_file()
-    assert config.max_context_chunks == 5
-
-
-def test_generation_config_rejects_unknown_key(tmp_path):
-    path = tmp_path / "c.yaml"
-    path.write_text("generation:\n  max_chunks: 3\n", encoding="utf-8")
-    with pytest.raises(ValidationError):
-        load_generation_config(path)

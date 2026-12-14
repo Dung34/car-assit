@@ -1,0 +1,34 @@
+Màn hình
+hệ thống kiểm tra tự động.
+Thông tin bổ sung của tin nhắn khẩn cấp tự động
+hiển thị trên màn hình điều khiển
+Biểu tượng
+Tùy theo thông điệp cảnh báo có thể thực hiện các
+bước dưới đây.
+» “Sách hướng dẫn sử dụng”
+Tra cứu sách hướng dẫn sử dụng
+» “Yêu cầu dịch vụ” Liên hệ nhà phân phối”
+Ẩn thông báo kiểm tra
+Nhấn nút OK trên cụm công tắc trên vô lăng.
+» Màn hình không ngừng hiển thị một số thông
+báo kiểm tra cho đến khi lỗi chức năng được
+khắc phục. Nếu xảy ra nhiều lỗi cùng lúc, màn
+hình hiển thị thông báo liên tiếp.
+Có thể ẩn các thông báo này sau khoảng 10 giây.
+Sau đó, thông báo sẽ tự động hiển thị lại.
+» Các thông báo kiểm tra khác tự động ẩn sau
+khoảng 20 giây. Thông báo được lưu và sẽ hiện
+lại sau đó.
+
+Hiện thông báo kiểm tra đã lưu
+1. “ Thông tin xe”
+2. “ Tình trạng xe”
+3. “Kiểm tra”
+4. Lựa chọn thông báo bằng chữ.
+Thông báo sau khi kết thúc hành trình
+Các thông báo đặc biệt hiển thị trong quá trình lái
+xe sẽ hiển thị lại sau khi khóa khởi động tắt.
+Đồng hồ nhiên liệu
+Xe nằm trên mặt phẳng nghiêng có thể khiến
+đồng hồ chỉ thị không đúng.
+74

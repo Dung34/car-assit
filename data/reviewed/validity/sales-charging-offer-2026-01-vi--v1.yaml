@@ -1,0 +1,30 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-charging-offer-2026-01-vi--v1
+checksum_sha256: 726c21cca0908561aa5660f3f7b74963fdf22abac7967228bb55093f9fe6925e
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-4fb2bb70778c
+  section: Thời gian áp dụng chính sách
+  valid_from: null
+  valid_to: '2027-06-30'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '- Áp dụng tới hết 30/6/2027.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-ce4e2151dd36
+  section: Thời gian áp dụng chính sách
+  valid_from: null
+  valid_to: '2027-12-31'
+  end_condition: fixed_date
+  date_basis: purchase_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '- Đối với các Khách hàng đã mua xe kèm pin trước ngày 01/03/2025 sẽ gia hạn áp dụng chính sách thêm 06 tháng (tới hết 31/12/2027).'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.

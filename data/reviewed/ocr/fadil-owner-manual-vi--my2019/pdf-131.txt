@@ -1,0 +1,65 @@
+[Đầu trang nguồn: Hệ thống điều hòa không khí | 129]
+
+Hệ thống điều khiển điều
+hòa không khí tự động
+Điều khiển:
++ Nhiệt độ
+« Phân phối gió
+- Tốc độ quạt
+« Chế độ tự động
+« Tuần hoàn không khí
+- Làm tan sương và tan băng
++ Điều hòa không khí
+Nhiệt độ
+Xoay núm để điều chỉnh nhiệt độ
+Màu đỏ: Sưởi
+Màu xanh: Làm mát
+
+Chế độ sưởi sẽ không đạt hiệu
+quả tối đa khi động cơ chưa đạt
+nhiệt độ hoạt động thông thường.
+Phân phối gió
+[Biểu tượng gió vùng đầu]: Tới vùng đầu, qua cửa gió có
+chớp chỉnh hướng
+[Biểu tượng gió vùng đầu và chân]: Tới vùng đầu và sàn để chân
+[Biểu tượng gió sàn]: Tới sàn để chân, với một lượng
+nhỏ gió hướng lên kính chắn gió,
+cửa sổ trước và các cửa gió bên
+cạnh.
+[Biểu tượng kính chắn gió và chân]: Tới kính chắn gió và sàn để
+chân, với một lượng nhỏ gió
+hướng lên cửa sổ trước và các
+cửa gió bên cạnh.
+[Biểu tượng khử băng kính trước]: Tới kính chắn gió và cửa sổ
+trước, với một lượng nhỏ gió
+hướng sang các cửa gió bên
+cạnh.
+Tốc độ quạt
+Xoay núm điều chỉnh quạt đến
+tốc độ mong muốn để điều
+chỉnh lưu lượng gió.
+Ấn [biểu tượng nguồn] hoặc điều chỉnh núm quạt
+
+để tắt hoặc bật quạt.
+Chế độ tự động
+Hệ thống tự động điều chỉnh
+tốc độ quạt, lượng gió thổi,
+nhiệt độ không khí và tuần
+hoàn không khí để sưởi ấm
+hoặc làm mát xe theo nhiệt độ
+mong muốn. Khi đèn báo chế
+độ AUTO sáng, hệ thống ở chế
+độ vận hành tự động. Nếu người
+dùng điều chỉnh chế độ phân
+phối gió, tốc độ quạt, hệ thống
+tuần hoàn không khí, đèn báo
+TỰ ĐỘNG tắt. Xe tự động chọn
+hệ thống tuần hoàn không khí
+khi thời tiết ấm áp để tiết kiệm
+nhiên liệu và làm mát xe nhanh
+hơn. Đèn hệ thống tuần hoàn
+không khí không sáng. Ấn [biểu tượng tuần hoàn gió]
+để chọn hệ thống tuần hoàn
+không khí; ấn lại để chọn lấy
+gió ngoài. Để tắt hệ thống, ấn
+nguồn [biểu tượng nguồn].

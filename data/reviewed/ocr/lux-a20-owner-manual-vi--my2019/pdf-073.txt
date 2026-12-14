@@ -1,0 +1,90 @@
+Chỉ số tốc độ bằng chữ cái
+Q= tối đa 160 km/h
+R= tối đa 170 km/h
+S= tối đa 180 km/h
+T= tối đa 190 km/h
+H = tối đa 210 km/h
+V = tối đa 240 km/h
+W = tối đa 270 km/h
+Y = tối đa 300 km/h
+Số nhận dạng lốp xe
+Mã số DOT: DOT xxxx xxx 0419
+xxxx: mã nhà sản xuất lốp
+xxx: kích thước và cấu trúc lốp
+0419: thời gian sản xuất lốp
+Thời gian sản xuất lốp
+DOT ... 0419: lốp được sản xuất vào tuần thứ 4 của
+năm 2019.
+Khuyến nghị
+Thay lốp ít nhất 6 năm/lần, không kể độ hao mòn lốp.
+Phân hạng chất lượng lốp
+Hạng mức chất lượng lốp có thể được tìm thấy trên
+mặt bên của lốp, giữa vai lốp và bề mặt rộng nhất.
+
+Ví dụ: Độ mòn lốp 200; Khả năng bám đường AA;
+Khả năng chịu nhiệt A
+Các hạng mức chất lượng DOT
+» Độ mòn lốp
+» Khả năng bám đường AA A B C
+» Khả năng chịu nhiệt A B C.
+Tất cả các loại lốp xe chở khách đều phải tuân theo
+Yêu cầu về an toàn của nước sở tại.
+Độ mòn lốp
+Độ mòn lốp được đánh giá tương đối dựa trên kết
+quả đo kiểm độ mòn trong các bài thử nghiệm
+riêng biệt. Ví dụ, lốp được xếp mức 150 có khả năng
+chịu mòn gấp 1,5 lần so với lốp hạng 100 trong quá
+trình kiểm tra thử nghiệm. Tuy nhiên, hiệu suất
+tương đối của lốp phụ thuộc vào điều kiện sử dụng
+thực tế và có thể khác xa tiêu chuẩn do những
+thay đổi về thói quen lái xe, thực tiễn dịch vụ xe và
+những khác biệt về đường xá và khí hậu.
+Khả năng bám đường
+Khả năng bám đường, từ hạng cao nhất tới thấp
+nhất là AA, A, B,và C.
+Những mức hạng này thể hiện khả năng dừng
+trên mặt đường trơn của lốp được đo trong điều
+
+kiện được kiểm soát trên các bề mặt đường nhựa
+và bê tông theo yêu cầu cụ thể của đăng kiểm.
+Lốp có kí hiệu C có thể có khả năng bám đường
+kém.
+Mức khả năng bám đường này của lốp dựa trên
+các lần thử nghiệm độ bám đường khi phanh
+thẳng về phía trước và không bao gồm các đặc
+tính gia tốc, vào cua, trượt nước hoặc độ bám
+đường tối đa.
+Khả năng chịu nhiệt
+Khả năng chịu nhiệt mức cao nhất là A, sau đó là
+mức B và C thể hiện khả năng chịu nhiệt và khả
+năng tản nhiệt của lốp xe khi được kiểm tra trong
+trong phòng thí nghiệm. Nhiệt độ cao trong thời
+gian dài có thể làm lốp bị thoái hóa và giảm tuổi
+thọ của lốp, nhiệt độ quá cao có thể làm hỏng lốp
+đột ngột. Mức C tương ứng với mức hiệu suất mà
+tất cả các lốp xe khách phải đáp ứng được. Mức
+A thể hiện lốp có hiệu suất cao hơn mức tối thiểu
+do luật pháp quy định sau khi thử nghiệm trong
+phòng thí nghiệm.
+
+Mức chịu nhiệt của loại lốp này
+Mức chịu nhiệt của loại lốp này được xác
+định khi lốp được bơm hơi đúng cách và
+không bị chở quá tải. Tốc độ quá cao, và/
+hoặc bơm hơi quá căng hoặc chở tải quá
+mức, có thể gây tích nhiệt và làm hỏng lốp.
+Phải kéo xe đi nếu cần thiết.
+M+S
+Lốp dùng cho mùa đông và mọi mùa dùng trong
+thời tiết lạnh tốt hơn lốp dùng cho mùa hè.
+Gai lốp xe
+Lốp dùng cho mùa hè
+Khuyến nghị: Không lái xe khi độ sâu gai lốp còn
+dưới 3 mm.
+Nếu độ sâu gai lốp thấp hơn 3 mm sẽ làm tăng
+nguy cơ trượt nước.
+Lốp dùng cho mùa đông - loại lốp này có thể
+không áp dụng cho một số thị trường
+Không lái xe khi độ sâu gai lốp còn dưới 4 mm.
+Lốp xe có độ sâu gai lốp thấp hơn 4 mm ít phù hợp
+với điều kiện vận hành mùa đông.

@@ -13,6 +13,24 @@ from sqlalchemy.schema import CreateSchema, DropSchema
 
 from src.storage.db import make_engine, make_session_factory
 from src.storage.repositories.documents import PostgresDocumentStore
+from src.storage.repositories.snapshots import SnapshotStore
+
+
+@pytest.fixture
+def publish(postgres_store):
+    """Tạo snapshot ghim bộ chunk của `chunk_config_hash`; `activate` thì kích hoạt luôn;
+    `catalog`: danh mục xe chép vào snapshot (mặc định rỗng)."""
+    snapshots = SnapshotStore(postgres_store[0].sessions)
+
+    def run(chunk_config_hash: str, *, activate: bool = True, catalog=()) -> str:
+        snapshot_id = snapshots.create_snapshot(
+            list(catalog), "test-catalog", chunk_config_hash, None
+        )
+        if activate:
+            snapshots.activate(snapshot_id, "admin:test", "test")
+        return snapshot_id
+
+    return run
 
 
 @pytest.fixture
@@ -45,7 +63,7 @@ def postgres_store(monkeypatch):
             )
         monkeypatch.setenv("DATABASE_URL", test_url)
         config = Config(str(app_dir / "alembic.ini"))
-        command.upgrade(config, "ingestion_v2_sections")
+        command.upgrade(config, "head")
         yield PostgresDocumentStore(make_session_factory(engine)), engine, config
     finally:
         if engine is not None:

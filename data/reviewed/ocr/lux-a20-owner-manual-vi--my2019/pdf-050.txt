@@ -1,0 +1,91 @@
+Camera toàn cảnh
+Khái niệm
+Camera toàn cảnh kết hợp với camera sau, hỗ
+trợ trong việc đỗ và điều khiển xe. Khu vực xung
+quanh cửa và khu vực đường xung quanh xe được
+thể hiện trên màn hình quan sát.
+Thông tin chung
+Hình ảnh được ghi bởi cả 2 camera tích hợp trong
+các gương chiếu hậu bên ngoài, camera ở lưới tản
+nhiệt trên phía trước và camera sau. Phạm vi tối
+thiểu cách cạnh, đầu và đuôi xe 2 m. Theo đó, hệ
+thống sẽ dễ dàng dò ra các chướng ngại vật có độ
+cao bằng vị trí của các gương chiếu hậu bên ngoài.
+Kiểm tra tình hình giao thông xung quanh
+xe bằng mắt thường. Nếu không, có thể
+xảy ra tai nạn do người tham gia giao
+thông hoặc các vật thể nằm ngoài khu vực
+quan sát của các camera.
+Tổng quan
+Nút trong xe
+Chỉ có khi xe được trang bị camera toàn cảnh,
+người dùng có thể dùng nút bấm để kích hoạt/
+
+ngắt kích hoạt bằng tay.
+Camera
+Các thấu kính của các camera quan sát quanh xe
+được đặt ở mặt dưới của gương chiếu hậu bên
+ngoài và trên lưới tản nhiệt đầu xe cùng với camera
+sau. Chất lượng hình ảnh có thể kém đi do bụi bẩn.
+Lau thấu kính →T.181.
+Bật/Tắt
+Bật tự động
+Khi động cơ đang hoạt động, cần số ở vị trí R.
+Hình ảnh từ trên cao và phía sau xe được thể hiện
+nếu như hệ thống được bật.
+Hệ thống tự động tắt khi tiến xe
+Hệ thống sẽ tự động tắt màn hình quan sát phía
+sau khi tiến xe nếu khoảng cách đến vật cản phía
+sau trên 50 m, hoặc tốc độ vượt quá 15 km/h.
+Hệ thống tự động tắt khi lùi xe
+Hệ thống sẽ tự động tắt màn hình quan sát phía
+sau khi lùi xe nếu tốc độ xe vượt quá 15 km/h, và sẽ
+tự động bật lại nếu tốc độ dưới 10 km/h.
+Bật/Tắt thủ công
+Ấn nút.
+
+» Bật: Đèn LED sáng
+» Tắt: Đèn LED tắt
+Màn hình
+Cảnh báo
+Màn hình điều khiển có thể hiển thị thông báo khi xe
+tiếp cận một vật thể nào đó. Màn hình sẽ xuất hiện
+ngay khi kích hoạt Hệ thống quan sát quanh xe
+Khi hệ thống hoạt động, có thể chuyển đổi cách
+quan sát phía sau sang phía trước hoặc hai bên bằng
+tay hoặc tự động.
+Lựa chọn khoảng quan sát tự động
+Đẩy cần số sang vị trí R. Màn hình hiển thị
+quan sát phía trên và phía sau.
+Nếu cần số không ở vị trí R và không bật tín
+hiệu rẽ: Màn hình hiển thị quan sát phía trên
+và hai bên
+Nếu cần số không ở vị trí R và bật tín hiệu rẽ: Màn
+hình hiển thị quan sát phía trên và phía trước.
+Lựa chọn khoảng quan sát thủ công
+Chạm hình ảnh dưới hình ảnh của camera để lựa
+chọn tầm nhìn mong muốn bằng tay và bỏ chế độ
+lựa chọn tầm nhìn tự động.
+» Chạm khu vực phía trước xe: Hiển thị quan sát
+
+từ phía trên và phía trước
+Chạm khu vực phía sau xe: Hiển thị quan sát
+từ phía trên và phía sau
+Chạm khu vực bên trái xe: Hiển thị quan sát từ
+phía trên và bên trái
+Chạm khu vực bên phải xe: Hiển thị quan sát
+từ phía trên và bên phải
+Lựa chọn nhìn toàn màn hình
+Nếu tầm nhìn phía trước và phía sau được thể
+hiện, có thể chuyển đổi giữa việc xem toàn màn
+hình và chia màn hình bằng cách chạm vào màn
+hình 2 lần.
+Hạn chế hệ thống
+Hệ thống quan sát quanh xe có thể không sử
+dụng được trong các trường hợp sau:
+» Khi cửa mở.
+» Nắp cốp mở.
+» Có một gương chiếu hậu bên ngoài bị gập vào.
+» Ánh sáng yếu.
+Thông báo Kiểm tra hiện lên trong một trong số
+những trường hợp trên.

@@ -11,10 +11,10 @@ from pathlib import Path
 import yaml
 
 from scripts.scape.common.catalog import SourceEntry, write_source_manifest
-from scripts.scape.common.paths import source_path
 from scripts.scape.warranty.schema import WarrantyManifest, load_warranty_manifest
 from src.core.config import get_settings
-from src.ingestion.export import _atomic_write
+from src.core.files import atomic_write
+from src.ingestion.source_paths import source_path
 
 from . import discovery, download
 
@@ -27,7 +27,7 @@ def _app_path(path: Path) -> Path:
 
 def _report(path: Path, action: str, results: list[dict]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    _atomic_write(
+    atomic_write(
         path,
         json.dumps(
             {
@@ -127,7 +127,7 @@ def main(argv: list[str] | None = None) -> int:
                         content = discovery.fetch_page(page["url"])
                     updated, count = discovery.update_catalog(payload, page, content)
                     report_path.parent.mkdir(parents=True, exist_ok=True)
-                    _atomic_write(report_path.parent / f"{page['vehicle_group']}.html", content)
+                    atomic_write(report_path.parent / f"{page['vehicle_group']}.html", content)
                     write_source_manifest(path, updated)
                     payload = updated
                     result = {

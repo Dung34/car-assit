@@ -1,0 +1,38 @@
+Các cài đặt chung
+bật công tắc. Nếu xe tắt khi đang để âm lượng lớn,
+cài đặt này sẽ thiết lập âm lượng tối đa sau khi bật
+lại công tắc ( điều này giúp cho lái xe không giật
+mình)
+Âm lượng ứng dụng
+Có thể điều chỉnh âm lượng riêng cho các chức
+năng Điều hướng, Đa phương tiện, âm nhạc
+Bluetooth, cuộc gọi điện thoại, và Nhận diện giọng
+nói.
+Chọn màn hình cảm ứng tùy chọn nếu muốn kích
+hoạt hoặc tắt tiếng ồn khi chạm màn hình.
+Thông tin xe
+Cửa
+Mở khóa cửa
+
+Có thể cài đặt cửa nào sẽ mở khi mở cửa bằng nút
+bấm mở trên khóa cửa. Chọn cửa bên lái để chỉ mở
+cửa bên lái. Nếu không toàn bộ cửa sẽ mở.
+Bật đèn khi khóa hoặc mở khóa
+Đèn vị trí và đèn trang trí được kích hoạt bằng
+cách khóa và tắt bằng cách mở khóa.
+Còi báo khi khóa
+Còi được kích hoạt nếu khóa xe bằng chìa khóa từ
+xa hoặc nút bấm trên khóa cửa.
+Tự động mở khóa
+Khi xe dừng và cần số ở vị trí “P”, cửa đã chọn sẽ
+tự động mở.
+Khóa tự động theo tốc độ
+Cửa sẽ tự động khóa khi xe vượt quá tốc độ 10 kmh.
+Cửa hậu mở tự động
+Cửa hậu tự động mở khi mở xe bằng chìa khóa
+từ xa.
+Đèn
+Đèn ban ngày
+Đèn vị trí và đèn trang trí kích hoạt khi lái xe ban
+ngày.
+200

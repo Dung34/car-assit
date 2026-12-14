@@ -1,14 +1,13 @@
 import pytest
 
+from src.core.errors import RetrievalError
 from src.domain.documents import RetrievedChunk, SearchFilter
 from src.domain.ports import Retriever
-from src.indexing.bm25 import BM25Index
-from src.indexing.vector import VectorIndexer
-from src.indexing.vector_store import InMemoryVectorStore
-from src.retrieval.bm25 import BM25Retriever
+from src.retrieval.bm25 import BM25Index, BM25Retriever
 from src.retrieval.dense import DenseRetriever
 from src.retrieval.hybrid import HybridRRFRetriever
-from tests.unit.fakes import FakeEmbedder, load_chunks
+from src.retrieval.indexer import VectorIndexer
+from tests.unit.fakes import FakeEmbedder, FakeVectorStore, load_chunks
 
 CHUNKS = {c.chunk_id: c for c in load_chunks()}
 IDS = sorted(CHUNKS)
@@ -86,7 +85,7 @@ def test_with_real_bm25_and_dense():
     index = BM25Index()
     index.rebuild(chunks)
     embedder = FakeEmbedder()
-    store = InMemoryVectorStore()
+    store = FakeVectorStore()
     VectorIndexer(embedder, store).index(chunks)
     hybrid = HybridRRFRetriever([BM25Retriever(index), DenseRetriever(embedder, store)])
 
@@ -97,3 +96,17 @@ def test_with_real_bm25_and_dense():
     }
     # Dense trả mọi chunk nên hybrid vẫn có kết quả dù BM25 rỗng
     assert len(hybrid.search("xyzzy", top_k=5)) == 5
+
+
+class FailingRetriever:
+    method = "dense"
+
+    def search(self, query, top_k=5, filters=None):
+        raise RetrievalError("embedding thất bại")
+
+
+def test_failed_method_falls_back_to_the_others():
+    hybrid = HybridRRFRetriever([StubRetriever([C, A]), FailingRetriever()])
+    assert [r.chunk.chunk_id for r in hybrid.search("q", top_k=5)] == [C, A]
+    with pytest.raises(RetrievalError):
+        HybridRRFRetriever([FailingRetriever(), FailingRetriever()]).search("q")

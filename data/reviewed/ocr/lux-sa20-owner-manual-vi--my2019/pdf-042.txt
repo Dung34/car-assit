@@ -1,0 +1,40 @@
+Điều chỉnh
+của mặt gương.
+Quan sát lề đường tự động
+Khái niệm
+Khi xe chạy số lùi, mặt gương phía bên khách
+trước sẽ nghiêng xuống dưới một chút. Điều này
+giúp cho việc quan sát lề đường và các vật thể tầm
+thấp khi đỗ xe được rõ hơn.
+Kích hoạt
+1. [L R] Bấm công tắc về phía R.
+2. Chọn vị trí cần số R.
+Ngắt kích hoạt
+Bấm công tắc về vị trí L.
+Gập vào trong và ra ngoài
+Ấn nút
+Hoạt động khi xe di chuyển dưới 20km/h.
+Ví dụ, dưới đây là ưu điểm:
+» Khi rửa xe.
+Trên những tuyến phố hẹp.
+» Để gập lại gương đã được mở ra bằng tay.
+Gương đã được gập vào trong có thể tự động mở
+ra khi xe đạt tốc độ khoảng 20 km/h.
+
+Gập gương khi rửa xe
+Trước khi rửa xe trong trạm rửa xe tự động,
+hãy gập gương chiếu hậu bên ngoài vào
+bằng tay hoặc nút bấm, nếu không, gương
+có thể bị hỏng.
+Gương chiếu hậu bên ngoài có chức năng sấy
+Chức năng sấy của gương chiếu hậu sẽ được kích
+hoạt khi bật sấy kính cửa hậu.
+Gương chiếu hậu trong xe, tính năng chống
+chói tự động.
+Khái niệm
+Đèn quang điện được sử dụng để điều khiển:
+» Mặt trước gương.
+» Phía lưng gương.
+Khi hệ thống chống chói đang bật và xe vào số lùi
+“R”, tính năng chống chói sẽ tắt.
+42

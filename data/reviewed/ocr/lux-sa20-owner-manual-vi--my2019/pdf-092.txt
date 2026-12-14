@@ -1,0 +1,35 @@
+Hệ thống kiểm soát ổn định lái
+Đèn LED chỉ báo sáng: Chế độ ưu tiên
+lực kéo (TC) được kích hoạt.
+Đèn LED ESC-OFF sẽ phát tín hiệu giảm độ
+ổn định khi đang sử dụng chế độ kiểm soát
+lực kéo ( TC).
+HDC - Hệ thống hỗ trợ đổ đèo
+Khái niệm
+HDC là hệ thống hỗ trợ đổ đèo, tự động kiểm soát
+tốc độ của xe trên các đoạn đường xuống dốc cao.
+Không cần nhấn bàn đạp phanh, xe vẫn di chuyển
+ở tốc độ mà bạn thiết lập.
+Có thể kích hoạt hệ thống hỗ trợ đổ đèo khi tốc độ
+dưới 30 km/h. Khi lái xe xuống dốc, xe giảm tốc độ
+đến mức bạn thiết lập và sau đó giữ tốc độ không
+đổi.
+Trường hợp bạn đang dùng phanh, hệ thống sẽ
+ở chế độ chờ. Hệ thống không phanh xe lại trong
+suốt thời gian này.
+Chỉ sử dụng hệ thống HDC ở số thấp hoặc ở vị trí
+số D hoặc R.
+
+Kích hoạt hệ thống HDC
+Ấn nút, đèn LED chỉ báo HDC sáng.
+Tắt hệ thống HDC
+Ấn nút, đèn LED chỉ báo HDC tắt. HDC-tự động
+tắt khi tốc độ xe trên 40 km/h.
+Điều chỉnh tốc độ HDC
+Tăng tốc độ:
+Để tăng tốc độ xe khi hệ thống HDC đang hoạt
+động, hãy nhấn nhẹ bàn đạp ga/chân ga. Nhả bàn
+đạp ga/chân ga khi xe đạt đến tốc độ mong muốn.
+HDC tiếp tục hoạt động với tốc độ mới được cài
+đặt.
+92

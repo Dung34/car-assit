@@ -1,0 +1,8 @@
+Hỗ trợ trong trường hợp gặp sự cố
+Vị trí lắp móc kéo
+Ấn vào nắp che để nhìn thấy vị trí lắp móc kéo.
+Kéo khởi động
+Không khởi động xe bằng kéo cưỡng bức.
+Động cơ không thể khởi động bằng cách kéo
+cưỡng bức do được trang bị hộp số tự động.
+182

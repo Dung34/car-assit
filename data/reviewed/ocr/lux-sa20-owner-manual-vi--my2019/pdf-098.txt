@@ -1,0 +1,50 @@
+Chế độ lái Comfort (thoải mái)
+lượt bắt đầu từ chướng ngại vật ở gần xe nhất.
+Chuông báo sẽ bị gián đoạn sau khoảng 3 giây khi:
+» Nếu như xe di chuyển song song với bức tường.
+» Khi xe di chuyển xa khỏi vật thể khoảng hơn
+10 cm
+» Khi cần số ở vị trí P
+Cảnh báo
+Màn hình điều khiển có thể hiển thị thông báo
+khi xe tiếp cận một đối tượng nào đó. Màn hình sẽ
+xuất hiện ngay khi kích hoạt Hệ thống hỗ trợ đỗ xe
+PDC. Phạm vi của cảm biến được thể hiện bằng
+màu đỏ, xanh và vàng
+Giới hạn hệ thống
+Giới hạn của cảm biến siêu âm
+Việc phát hiện các đối tượng có thể gặp phải
+những giới hạn về mặt vật lý của cảm biến siêu
+âm trong các trường hợp sau:
+» Đối với trẻ nhỏ và động vật nhỏ.
+» Đối với những người mặc những kiểu trang
+phục như áo khoác.
+» Nếu có nhiễu sóng siêu âm từ bên ngoài như khi
+vượt qua các xe hoặc máy móc phát ra âm thanh
+lớn.
+
+» Khi cảm biến bị bẩn, đóng băng, hỏng hoặc lệch
+vị trí.
+» Trong một số điều kiện thời tiết nhất định như
+độ ẩm cao, mưa, tuyết, quá nóng hoặc gió mạnh.
+» Khi kéo xe khác.
+» Đối với các vật thể mỏng hoặc hình mũi nhọn.
+» Đối với các vật thể đang di chuyển.
+» Đối với các vật thể được nâng lên, nhô ra như ga
+mép hoặc hàng hóa.
+› Đối với những vật thể có góc hoặc mép sắc.
+› Đối với những vật thể có kết cấu bề mặt sắc
+nhọn như hàng rào.
+› Đối với những vật thể có bề mặt rỗng.
+Các vật thể thấp đã được hiển thị như lề đường, có
+thể rơi vào điểm mù của cảm biến trước hoặc sau
+một hồi âm báo liên tiếp.
+Cảnh báo sai
+PDC có thể phát cảnh báo trong các trường hợp
+dưới đây cho dù không có chướng ngại vật nào
+trong phạm vi dò:
+» Khi trời mưa to.
+» Khi cảm biến rất bẩn hoặc bị đóng băng.
+» Khi cảm biến phủ tuyết.
+» Trên bề mặt đường gồ ghề.
+98

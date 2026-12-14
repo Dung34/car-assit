@@ -1,0 +1,23 @@
+3. Đệm đỡ lưng
+Điều chỉnh chi tiết
+1. Độ cao
+Kéo/ấn nút để điều chỉnh độ cao mặt ngồi của ghế.
+2. Tựa lưng
+Kéo nút để điều chỉnh gập/ngả tựa lưng ghế.
+
+3. Tiến/lùi
+Gạt nút về phía trước/sau để di chuyển ghế tiến/lùi
+đến vị trí mong muốn.
+4.Nghiêng ghế
+Kéo nút lên/xuống để điều chỉnh mặt ngồi nghiêng
+lên/xuống.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+5. Điều chỉnh đệm đỡ lưng
+Có thể điều chỉnh độ cong tựa lưng ghế sao cho
+phù hợp với vùng xương sống thắt lưng, giúp giữ
+thẳng phần xương sống & lưng dưới.
+Nhấn phần trước/sau của công tắc
+Độ uốn cong sẽ được tăng/giảm
+Nhấn phần trên/dưới của công tắc
+Độ uốn cong được nâng lên/hạ xuống

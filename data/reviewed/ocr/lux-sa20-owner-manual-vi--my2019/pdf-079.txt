@@ -1,0 +1,44 @@
+Máy tính tích hợp trên xe
+Cảnh báo tốc độ
+Khái niệm
+Hiển thị giới hạn tốc độ mà khi xe đạt đến tốc độ đó thì hệ thống sẽ phát cảnh báo.
+Thông báo sẽ lại hiện ra khi tốc độ của xe đã giảm xuống ít nhất 5km/h so với tốc độ giới hạn cài đặt.
+Hiển thị, cài đặt hoặc thay đổi giới hạn
+1. “Thiết lập”
+2. “Giới hạn tốc độ”
+3. “Nhấn OK để thiết lập”
+4. Nhấn nút tiến/lùi trên vô lăng cho đến khi hiển thị giới hạn mong muốn.
+5. Nhấn OK để kết thúc. Giới hạn tốc độ được lưu.
+Kích hoạt/ngừng kích hoạt giới hạn
+1. “Thiết lập”
+2. “Giới hạn tốc độ”
+3. “Cảnh báo”
+Cài đặt tốc độ hiện tại làm giới hạn
+1. “Thiết lập”
+2. “Giới hạn tốc độ”
+3. “Lựa chọn tốc độ hiện tại”
+4. Nhấn OK để kết thúc.
+Tốc độ hiện tại của xe được lưu làm tốc độ giới hạn.
+
+Cài đặt trên màn hình điều khiển
+Thời gian
+Cài đặt múi giờ
+1. “Thiết lập”
+2. “Thời gian/Ngày”
+3. “Múi giờ”
+4. Lựa chọn múi giờ mong muốn.
+Múi giờ đã được lưu.
+Cài đặt thời gian
+1. “Thiết lập”
+2. “Thời gian/Ngày”
+3. “Thời gian:”
+4. Nhấn nút tiến/lùi trên vô lăng cho đến khi hiển thị số giờ mong muốn.
+5. Nhấn chọn để kết thúc
+6. Nhấn nút tiến/lùi trên vô lăng cho đến khi hiển thị số phút mong muốn.
+7. Nhấn OK để kết thúc.
+Thời gian đã được lưu.
+Cài đặt định dạng thời gian
+1. “Thiết lập”
+2. “Thời gian/Ngày”
+3. “Định dạng:”
+79

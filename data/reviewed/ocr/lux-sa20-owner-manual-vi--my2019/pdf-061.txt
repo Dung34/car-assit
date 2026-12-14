@@ -1,0 +1,32 @@
+Lái xe
+Tắt chức năng Khởi động/Dừng động cơ một
+cách tự động
+Trong những trường hợp nhất định, chức năng
+Khởi động/Dừng động cơ tự động sẽ tự động tắt
+vì lý do an toàn, ví dụ khi hệ thống phát hiện người
+lái rời khỏi xe.
+Lỗi
+Nếu tính năng Khởi động/Dừng động cơ tự động
+không thể điều khiển động cơ một cách tự động
+nữa, màn hình hiển thị thông báo kiểm tra. Bạn
+vẫn có thể tiếp tục lái xe. Tuy nhiên, cần kiểm tra
+lại hệ thống.
+Khởi động động cơ khẩn cấp
+Khởi động động cơ bằng chế độ khẩn cấp trên
+chìa khóa điều khiển từ xa
+Nếu màn hình hiển thị thông báo kiểm tra (ví dụ
+pin chìa khóa yếu), đặt chìa khóa điều khiển từ xa
+trong khoang chứa đồ nhỏ dưới tựa tay trước như
+hình minh họa.
+Ấn nút công tắc động cơ trong vòng 10 giây trong
+khi nhấn bàn đạp phanh.
+Nếu không hiệu quả, hãy thay đổi một chút vị trí
+của chìa khóa điều khiển từ xa và lặp lại quy trình
+trên.
+
+Phanh tay
+Khái niệm
+Phanh tay được sử dụng để ngăn không cho xe
+lăn bánh trong khi đỗ xe.
+Cài đặt
+61

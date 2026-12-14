@@ -1,0 +1,14 @@
+Bản đồ dẫn đường
+Thanh chức năng
+[Biểu tượng cột trái giữ trong ảnh nguồn; nhãn hàng trong ngoặc vuông dưới đây do reviewer bổ sung.]
+| Biểu tượng | Chức năng |
+|---|---|
+| [Ảnh hàng 1] | Bắt đầu dẫn hướng từ đích đến mong muốn. |
+| [Ảnh hàng 2] | Hủy dẫn hướng từ đích đến mong muốn. |
+| [Ảnh hàng 3] | Chuyển sang tìm kiếm menu chính |
+| [Ảnh hàng 4] | Dừng dẫn hướng từ đích đến mong muốn. |
+| [Ảnh hàng 5] | Màn hình sẽ hiển thị các thông tin như chi phí, thời gian đến, khoảng cách và hướng. |
+| [Ảnh hàng 6] | Thay đổi tham số quan trọng khi nhập đích đến. |
+| [Ảnh hàng 7] | Khu vực đã chọn không còn trong tuyến đường bạn muốn điều hướng |
+| [Ảnh hàng 8] | Thông tin giao thông: màn hình hiển thị thông tin về lưu lượng giao thông ở chế độ xem bản đồ. |
+208

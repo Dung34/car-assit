@@ -1,0 +1,44 @@
+Chế độ lái Comfort (thoải mái)
+định, chế độ kiểm soát hành trình sẽ được đặt ở
+chế độ chờ.
+Màn hình hiển thị trong cụm đồng hồ
+Đèn LED chỉ báo
+Tùy theo trang bị của xe, đèn LED chỉ báo
+trên cụm đồng hồ sẽ sáng khi hệ thống đã
+được bật.
+Tốc độ mong muốn
+» Đèn sáng màu xanh: hệ thống đang hoạt
+động.
+» Đèn sáng màu cam: hệ thống bị gián
+đoạn.
+» Đèn không sáng: hệ thống đã tắt.
+Màn hình trạng thái tóm tắt
+Tốc độ đã được lựa chọn.
+Nếu thông báo Kiểm tra xuất hiện nhanh
+trên màn hình, có thể chưa đáp ứng được
+các yêu cầu về vận hành hệ thống.
+
+PDC- Hệ thống hỗ trợ đỗ xe
+Khái niệm
+PDC hỗ trợ khi đỗ xe. Khi đến gần các đối tượng ở
+phía trước hoặc phía sau, xe của bạn sẽ ra tín hiệu
+bằng:
+» Chuông tín hiệu.
+» Màn hình hiển thị.
+Thông tin chung
+Việc đo lường được thực hiện bởi cảm biến siêu
+âm. Tùy theo chướng ngại vật và điều kiện môi
+trường, phạm vi hoạt động vào khoảng 1,5m.
+Một cảnh báo âm thanh được phát ra đầu tiên bởi:
+» Hai cảm biến góc phía trước và hai cảm biến
+góc phía sau khi cách đối tượng khoảng 70 cm.
+» Cảm biến giữa phía trước và phía sau khi cách
+đối tượng khoảng 1,50 m.
+Để đảm bảo hoạt động của toàn hệ thống:
+» Không che cảm biến bằng hình dán hoặc
+những vật tương tự.
+» Giữ cảm biến sạch sẽ.
+» Khi rửa xe bằng vòi cao áp, không xịt vào cảm
+biến quá lâu và giữ khoảng cách tối thiểu là 30
+cm.
+96

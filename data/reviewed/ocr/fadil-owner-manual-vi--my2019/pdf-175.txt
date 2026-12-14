@@ -1,0 +1,40 @@
+[Đầu trang nguồn: Chăm sóc xe | 173]
+
+Số | Mạch
+1 | Hệ thống dịch vụ Onstar
+2 | Mô đun HVAC
+3 | Cụm đồng hồ bảng táp lô
+4 | Mô đun điều khiển hộp số biến thiên vô cấp
+5 | Radio
+6 | Mô đun điều khiển thân xe 1 (Dừng & Khởi động CVT)
+7 | Cảnh báo điểm mù hông xe/hỗ trợ đỗ xe phía sau
+8 | Kết nối liên kết dữ liệu
+9 | Khóa trụ lái điện
+10 | Mô đun cảm biến và chẩn đoán
+11 | Bộ chuyển đổi DC-DC
+12 | Mô đun hệ thống hệ thống khóa ảo
+13 | Hệ thống thu phí cầu đường điện tử
+14 | Mô đun điện tuyến tính (NON KOR)
+15 | Hệ thống khởi động thông minh
+16 | Ổ khóa khởi động logic rời rạc (Không dừng & khởi động CVT)
+17 | Tránh va chạm phía trước
+18 | Cụm đồng hồ bảng táp lô
+19 | Màn hình cảnh báo đèn LED phản chiếu
+20 | Công tắc cân bằng đèn trước
+21 | Cửa sổ điện trước
+22 | Cửa sổ điện sau
+23 | –
+24 | Mô đun hộp số sàn tự động
+25 | Ổ cắm điện phụ
+26 | Cửa nóc
+27 | Mô đun cửa trung tâm
+28 | Mô đun điều khiển thân xe 8
+29 | Mô đun điều khiển thân xe 7
+30 | Mô đun điều khiển thân xe 6
+31 | Mô đun điều khiển thân xe 5
+32 | Mô đun điều khiển thân xe 4
+33 | Mô đun điều khiển thân xe 3
+34 | Mô đun điều khiển thân xe 2 (Không dừng & Khởi động CVT)
+35 | Mô đun điều khiển thân xe 1 (Không dừng & Khởi động CVT)
+36 | Công tắc khởi động logic riêng biệt (dừng & khởi động CVT)
+37 | Đèn nền bộ điều khiển trên vô lăng

@@ -12,7 +12,7 @@ from pathlib import Path
 from sqlalchemy.exc import SQLAlchemyError
 
 from src.core.config import get_settings
-from src.ingestion.export import _atomic_write
+from src.core.files import atomic_write
 from src.ingestion.locations import (
     NORMALIZER_VERSION,
     locator_provenance_path,
@@ -63,6 +63,7 @@ def run(args: argparse.Namespace) -> int:
         ),
         "rejected": len(prepared.rejected),
         "duplicate_rows": prepared.duplicate_rows,
+        "out_of_scope": prepared.out_of_scope,
         "report_path": str((output / "report.json").resolve()),
     }
     write_jsonl(output / "normalized.jsonl", (r.model_dump(mode="json") for r in prepared.records))
@@ -82,12 +83,12 @@ def run(args: argparse.Namespace) -> int:
             report["status"] = "stored_with_rejections" if prepared.rejected else "stored"
         except SQLAlchemyError:
             report["status"] = "database_error"
-            _atomic_write(output / "report.json", json.dumps(report, ensure_ascii=False, indent=2))
+            atomic_write(output / "report.json", json.dumps(report, ensure_ascii=False, indent=2))
             raise
         finally:
             if engine is not None:
                 engine.dispose()
-    _atomic_write(output / "report.json", json.dumps(report, ensure_ascii=False, indent=2) + "\n")
+    atomic_write(output / "report.json", json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(report, ensure_ascii=False))
     return exit_code
 

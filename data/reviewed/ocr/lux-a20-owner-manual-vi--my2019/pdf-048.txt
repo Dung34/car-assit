@@ -1,0 +1,79 @@
+Trách nhiệm cá nhân
+Người lái cần đảm bảo trách nhiệm trong
+quá trình lái xe, không được phụ thuộc vào
+hệ thống.
+Do hạn chế về kỹ thuật, hệ thống có thể
+không phản hồi một cách chính xác trong
+tất cả các tình huống giao thông.
+Liên tục theo dõi và tập trung vào việc lái
+xe, vào khu vực xung quanh xe và tình hình
+giao thông, chủ động can thiệp khi cần,
+nếu không sẽ có nguy cơ xảy ra tai nạn.
+Tránh lái xe quá nhanh khi đỗ, lùi xe.
+Tránh tiếp cận đối tượng quá nhanh.
+Tránh lái xe đi ngay khi PDC chưa sẵn sàng.
+Vì lí do kỹ thuật, hệ thống có thể phát cảnh
+báo chậm.
+
+Tổng quan
+Nút bấm PDC
+[biểu tượng PDC] PDC- Hệ thống hỗ trợ đỗ xe
+Bật/Tắt
+Bật tự động
+Khi động cơ đang hoạt động, cần số ở vị trí R.
+Tự động ngừng trong khi đang tiến
+Hệ thống sẽ tắt khi vượt quá tốc độ (15 km/h) hoặc
+khoảng cách lái xe nhất định (10 km/h).
+Bật lại hệ thống nếu cần thiết.
+Bật/Tắt thủ công
+Ấn nút.
+Bật: Đèn LED sáng.
+» Tắt: Đèn LED tắt.
+
+[Đầu mục nguồn chỉ thấy chữ h]
+Chuông tín hiệu
+Khi xe gần 1 chướng ngại vật, chuông sẽ kêu theo
+hồi để cảnh báo khoảng cách với đối tượng đó.
+Càng gần chướng ngại vật, thì khoảng cách giữa
+các hồi chuông báo càng gần nhau.
+Chuông sẽ kêu liên tiếp nếu khoảng cách đến
+chướng ngại vật nhỏ hơn 40 cm.
+Với PDC ở phía đầu xe, nếu chướng ngại vật có cả ở
+đằng trước và đằng sau xe, chuông cảnh báo sẽ kêu
+lần lượt bắt đầu từ chướng ngại vật ở gần xe nhất.
+Chuông báo sẽ bị gián đoạn sau khoảng 3 giây khi:
+»	Nếu như xe di chuyển song song với bức tường.
+Khi xe di chuyển xa khỏi vật thể khoảng hơn
+10cm
+» Khi cần số ở vị trí P
+Cảnh báo
+Màn hình điều khiển có thể hiển thị thông báo
+khi xe tiếp cận một vật thể nào đó. Màn hình sẽ
+xuất hiện ngay khi kích hoạt Hệ thống hỗ trợ đỗ
+xe PDC. Phạm vi của cảm biến được thể hiện bằng
+màu đỏ, xanh và vàng.
+
+Hạn chế của hệ thống cảm biến
+Hạn chế của cảm biến siêu âm
+Việc phát hiện các đối tượng có thể bị hạn chế khi
+đối tượng là một trong các trường hợp sau:
+» Trẻ nhỏ và động vật nhỏ.
+» Những người mặc kiểu trang phục như áo
+khoác.
+»	Nếu có sự gây nhiễu sóng siêu âm từ bên ngoài
+như khi đi qua các xe hoặc máy móc phát ra
+âm thanh lớn.
+» Khi bộ cảm biến bị bẩn, bị đóng băng, bị hỏng
+hoặc bị lệch vị trí.
+Trong một số điều kiện thời tiết nhất định như
+độ ẩm cao, mưa, tuyết, quá nóng hoặc gió mạnh.
+Khi giật mạnh đòn kéo và moóc của xe khác.
+Đối với các vật thể hình mũi nhọn.
+Đối với các vật thể đang di chuyển.
+Đối với các vật thể được nâng lên, nhô ra như
+gờ mép hoặc hàng hóa.
+» Đối với những vật thể có góc hoặc mép sắc.
+Đối với những vật thể có kết cấu bề mặt nhọn
+sắc như hàng rào.
+Đối với những vật thể có bề mặt xốp.
+Các vật thể ở vị trí thấp đã được hiển thị như lề

@@ -1,0 +1,25 @@
+Thông số kỹ thuật
+Dung tích
+| Hạng mục | Đơn vị | Giá trị |
+|---|---|---|
+| Dung tích dầu động cơ bao gồm bộ lọc | [L] | 4,75 |
+| Dung tích thùng nhiên liệu | [L] | 85 ± 2 |
+Bánh xe
+Lux SA2.0
+[Chú thích reviewer: giữ hai nhóm cột Loại1/Loại2 và cặp Phía trước/Phía sau; ô phiên bản được gộp theo từng loại trong nguồn.]
+| | Loại1 - Phía trước | Loại1 - Phía sau | Loại2 - Phía trước | Loại2 - Phía sau |
+|---|---|---|---|---|
+| Phiên bản xe | Bánh mùa hè - loại cơ bản | Bánh mùa hè - loại cơ bản | Bánh mùa hè - loại cao cấp | Bánh mùa hè - loại cao cấp |
+| Vành trước | 9JX19“ | 10JX19“ | 10JX20“ | 11JX20“ |
+| Lốp xe | 255/50R19 107V | 285/45R19 111V | 275/40R20 106V / T | 315/35 R20 110V / T |
+| Offset[mm] | 48 | 53 | 40 | 37 |
+Lốp cho mùa đông
+| Loại | Xe | Vành bánh xe | Trước/Sau | Kích thước |
+|---|---|---|---|---|
+| Dùng cho mùa đông | LUX SA2.0 | Bản tiêu chuẩn; Có dây xích dùng cho mùa đông | Bánh trước/ Bánh sau | 255/55 R18 109T |
+| Dùng cho mùa đông | LUX SA2.0 | Bản tiêu chuẩn; Không có dây xích dùng cho mùa đông | Bánh trước | 255/50 R19 107T |
+| Dùng cho mùa đông | LUX SA2.0 | Bản tiêu chuẩn; Không có dây xích dùng cho mùa đông | Bánh sau | 285/45 R19 111T |
+| Dùng cho mùa đông | LUX SA2.0 | Bản cao cấp; Không có dây xích dùng cho mùa đông | Bánh trước | 275/40 R20 106T |
+| Dùng cho mùa đông | LUX SA2.0 | Bản cao cấp; Không có dây xích dùng cho mùa đông | Bánh sau | 315/35 R20 110T |
+Lực siết đai ốc bánh xe: 140 N.m
+191

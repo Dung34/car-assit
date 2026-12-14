@@ -1,0 +1,68 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 99]
+
+Nếu cả hai cuộc gọi đều đang
+hoạt động (chế độ chờ cuộc
+gọi), hệ thống sẽ không hiển thị
+thông báo chờ cuộc gọi.
+Điều chỉnh âm lượng điện thoại
+Xoay [núm nguồn] để điều chỉnh âm lượng
+điện thoại trong khi đang thực
+hiện cuộc gọi (ví dụ mức âm
+lượng 0 ~ 63).
+[Biểu tượng tam giác cảnh báo] CHÚ Ý
+Có thể đổi nhạc chuông tùy
+vào điện thoại di động.
+Điều chỉnh âm lượng của điện
+thoại nếu âm lượng quá nhỏ.
+Bạn có thể sử dụng điều khiển
+âm lượng để điều chỉnh Âm
+lượng nhạc chuông khi nhạc
+chuông phát ra ở mức âm lượng
+tối thiểu.
+Phạm vi âm lượng từ mức 3 cho
+tới cực đại.
+
+Trong khi gọi
+Trong cuộc gọi đang thực hiện,
+màn hình Cuộc gọi hiện tại sẽ
+hiển thị thông tin liên quan tới
+cuộc gọi đang thực hiện.
+End (Kết thúc): Kết thúc cuộc
+gọi hiện tại.
+Khi kết thúc cuộc gọi, hệ thống
+trở về màn hình trước cuộc gọi.
+Mute/Unmute (Tắt tiếng/Bật
+tiếng): Tắt micro của xe trong
+khi đang có cuộc gọi bằng cách
+bấm nút.
+Nếu micro đã tắt, nhãn thông báo
+sẽ chuyển thành Unmute ( Bật
+tiếng). Bấm lại nút để bật micro.
+Handset/hands-free ( Cầm tay/
+rảnh tay): chuyển từ chế độ
+rảnh tay sang chế độ cầm tay
+
+bằng cách bấm trực tiếp -.
+« Nếu cuộc gọi hiện tại đang ở
+chế độ cầm tay, nhãn thông
+báo sẽ chuyển thành chế độ
+rảnh tay.
+. Bấm nút để chuyển cuộc gọi
+sang chế độ rảnh tay.
+- Chế độ rảnh tay là mặc định
+khi bắt đầu khởi tạo cuộc gọi.
+« Nếu xảy ra sự cố và cuộc gọi
+không được chuyển sang chế
+độ rảnh tay hoặc cầm tay theo
+yêu cầu của người dùng, hệ
+thống sẽ hiển thị thông báo
+để báo cho người dùng biết
+rằng việc chuyển đổi không
+thể thực hiện được. Vui lòng
+thử lại.
+Keypad ( Bàn phím số): Vào
+màn hình bàn phím số.
+Kết thúc cuộc gọi
+Nếu kết thúc cuộc gọi khi hệ
+thống đang không hiển thị màn
+hình Cuộc gọi đang thực hiện,

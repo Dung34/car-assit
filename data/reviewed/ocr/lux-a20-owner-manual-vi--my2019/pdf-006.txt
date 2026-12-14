@@ -1,0 +1,55 @@
+Khu vực khoang lái
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong series
+xe đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia... mà một số trang
+bị được mô tả có thể không có sẵn trên xe của
+bạn. Điều này cũng được áp dụng đối với các chức
+năng và hệ thống an toàn.
+Khu vực vô lăng
+
+1. Công tắc an toàn cửa kính sau >T.28
+2. Công tắc vận hành cửa sổ điện >T.27
+3. Cụm công tắc điều chỉnh gương chiếu hậu
+bên ngoài →T.38
+4. Cụm công tắc điều khiển hệ thống chiếu
+sáng >T.78
+5. Cần gạt mở nắp ca pô >T.150
+6	Cần gạt, bên trái
+Đèn báo rẽ và đèn báo chuyển làn
+>T.60
+Công tắc chuyển pha/cốt, nháy đèn
+pha →T.81
+Hiển thị trong màn hình thông tin
+>T.74
+Đèn báo đỗ xe bên đường →T.80
+7	Cụm nút bấm trên vô lăng, bên trái
+Điện thoại
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Điều chỉnh âm lượng bằng núm điều
+chỉnh lên/xuống
+Tắt tiếng: Nhấn núm điều chỉnh
+Nguồn giải trí
+š ?>\	Trước/tiếp theo
+Điều khiển bằng giọng nói
+8	Cụm đồng hồ
+9	Cụm nút bấm trên vô lăng, bên phải
+Bật/tắt, ngắt hệ thống kiểm soát hành
+trình
+Giữ tốc độ bằng cách đẩy núm điều
+chỉnh xuống
+Lấy lại tốc độ bằng cách đẩy núm điều
+chỉnh lên
+Tăng/giảm tốc độ bằng việc đẩy núm
+điều chỉnh lên/xuống
+
+Kiểm soát màn hình cụm đồng hồ
+Trở lại
+10	Cần gạt, bên phải
+Cần gạt nước kính chắn gió »T.61
+Cảm biến mưa →T.62
+Rửa kính chắn gió →T.63
+11	Còi
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

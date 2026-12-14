@@ -2,14 +2,13 @@ import pytest
 
 from src.core.errors import RetrievalError
 from src.domain.ports import Indexer
-from src.indexing.vector import VectorIndexer
-from src.indexing.vector_store import InMemoryVectorStore
-from tests.unit.fakes import FakeEmbedder, load_chunks
+from src.retrieval.indexer import VectorIndexer
+from tests.unit.fakes import FakeEmbedder, FakeVectorStore, load_chunks
 
 
 def _setup():
     embedder = FakeEmbedder()
-    store = InMemoryVectorStore()
+    store = FakeVectorStore()
     return embedder, store, VectorIndexer(embedder, store)
 
 
@@ -57,7 +56,7 @@ class DroppingEmbedder(FakeEmbedder):
 
 def test_vector_count_mismatch_writes_nothing():
     embedder = DroppingEmbedder()
-    store = InMemoryVectorStore()
+    store = FakeVectorStore()
     with pytest.raises(RetrievalError, match="vector cho"):
         VectorIndexer(embedder, store).index(load_chunks())
     assert store.existing_ids(embedder.model_name) == set()
@@ -86,13 +85,17 @@ def test_changed_text_is_reembedded_and_returned():
     assert store.get_chunks(embedder.model_name)[edited.chunk_id] == edited
 
 
-def test_changed_metadata_updates_chunk_without_api_call():
+def test_new_chunk_set_copies_vectors_of_unchanged_text():
     embedder, store, indexer = _setup()
-    chunks = load_chunks()
+    chunks = load_chunks()[:5]
     indexer.index(chunks)
     embedder.calls.clear()
-    page = (chunks[0].page_start or 0) + 1
-    moved = chunks[0].model_copy(update={"page_start": page, "page_end": page})
-    indexer.index([moved])
-    assert embedder.calls == []
-    assert store.get_chunks(embedder.model_name)[moved.chunk_id] == moved
+    # Bộ chunk mới (cùng config, set_key khác): 4 text giữ nguyên, 1 text đổi
+    new_set = [
+        c.model_copy(update={"set_key": "abcdef01", "chunk_id": f"{c.doc_id}#abcdef01#{c.seq:05d}"})
+        for c in chunks
+    ]
+    new_set[0] = new_set[0].model_copy(update={"text": new_set[0].text + " (bản sửa)"})
+    indexer.index(new_set)
+    assert embedder.calls == [[new_set[0].text]]
+    assert store.existing_ids(embedder.model_name) >= {c.chunk_id for c in new_set}

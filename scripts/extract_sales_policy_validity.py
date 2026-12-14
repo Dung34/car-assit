@@ -28,9 +28,9 @@ import yaml
 from pypdf import PdfReader
 from pypdf.errors import PdfReadError
 
-from scripts.scape.common.paths import source_path
 from scripts.scape.sales.schema import SalesManifest, SalesSource, load_sales_manifest
 from src.core.config import get_settings
+from src.ingestion.source_paths import source_path
 from src.ingestion.validate import checksum_file
 
 APP_DIR = Path(__file__).resolve().parents[1]

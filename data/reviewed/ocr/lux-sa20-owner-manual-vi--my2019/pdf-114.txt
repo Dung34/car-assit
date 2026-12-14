@@ -1,0 +1,14 @@
+Hệ thống điều khiển điều hòa không khí tự động
+Cửa ở hàng ghế thứ hai, ở giữa
+Gió có thể thổi sang bên trái hoặc phải, lên trên
+hoặc xuống dưới.
+Gạt cần sang hết hướng “X” để đóng cửa gió.
+Cửa ở hàng ghế thứ ba, ở giữa
+Nút bật quạt. Đèn LED sáng.
+
+Núm điều chỉnh dùng để điều chỉnh gió:
+» Vặn núm điều chỉnh về phía trước, gió sẽ thổi
+trong khu vực để chân
+› Vặn núm điều chỉnh về phía sau, gió sẽ thổi
+trong chỗ đựng đồ giữa các ghế.
+114

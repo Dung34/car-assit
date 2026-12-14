@@ -1,0 +1,15 @@
+# Hướng dẫn sử dụng VF 7, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+sources:
+  - doc_id: vf7-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast VF 7
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF7&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: VF 7
+    model_year: 2026
+    vehicle_group: SUV
+    language: vi
+    checksum_sha256: 83b52b9622052393e10bb8d0a044cfd895b5ba888072aac62a1ff20a9c698a7a
+    retrieved_at: "2026-11-10T09:57:58+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

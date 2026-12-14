@@ -1,0 +1,57 @@
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong series
+xe đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia mà một số trang
+bị được mô tả cũng có thể không có sẵn. Điều này
+cũng áp dụng đối với các chức năng và hệ thống
+an toàn.
+Điều khiển sấy kính và âm lượng
+1. Ấn nút -BẬT/TẮT -Làm tan sương/băng trên
+kính chắn gió phía trước (tốc độ quạt gió tối đa/
+nhiệt độ “cao”).
+2. Ấn nút -BẬT/TẮT -Làm tan sương/băng trên
+kính chắn gió phía sau.
+
+3. Núm điều chỉnh âm lượng / BẬT/TẮT hệ thống
+đa phương tiện
+» Ấn nút tắt tiếng/bật tiếng
+» Nhấn giữ -Tắt nguồn màn hình đa phương
+tiện (để trống, tạm dừng phát nhạc, tắt âm
+thanh)
+» Vặn theo chiều kim đồng hồ: tăng âm lượng
+» Vặn ngược chiều kim đồng hồ: giảm âm lượng
+» Nếu không có nguồn âm thanh, điều chỉnh
+âm lượng đa phương tiện theo mặc định.
+Việc điều chỉnh âm lượng này sẽ được đồng bộ với
+cài đặt âm lượng trên màn hình.
+» Ấn giữ: tắt tất cả các nguồn âm thanh ngoại
+trừ chức năng điện thoại và tất cả âm thanh
+cảnh báo.
+Ấn nhanh: tắt tất cả các nguồn âm thanh ngoại
+trừ chức năng điện thoại, điều hướng và các âm
+thanh cảnh báo.
+Cách mở/đóng chức năng điều khiển điều
+hòa không khí toàn màn hình
+Để mở màn hình thao tác điều hòa, chạm biểu
+tượng điều hòa giữa cạnh dưới màn hình hiển thị.
+Biểu tượng này hiển thị cài đặt điều hòa thực tế
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+cho lái xe.
+Thao tác này giúp bạn truy cập menu điều chỉnh
+điều hòa.
+Để đóng menu điều chỉnh điều hòa, chạm “X” ở
+cạnh dưới màn hình
+USB	¡POD
+8
+AUTO
+
+Màn hình điều khiển điều hòa không khí
+[Chữ đọc trực tiếp trong hình giao diện; các biểu tượng xem nguồn]
+LTE | 11:33 | SUNDAY
+A/C | MAX A/C | ION | RECIRC
+DRIVER | PASS
+OFF | AUTO | SYNC | AUTO | OFF
+Bên DRIVER: 26.5 °C; bên PASS: 26.5 °C
+X

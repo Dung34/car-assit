@@ -1,0 +1,8 @@
+Khu vực khoang lái
+Khu vực trần xe
+1. BẬT/TẮT đèn đọc sách trái hoặc phải
+2. BẬT/TẮT chức năng đèn sáng tự động(liên kết với cửa xe)
+3. BẬT/TẮT đèn nội thất
+4. Microphone
+5. Hộp để kính
+14

@@ -1,0 +1,10 @@
+Bảo dưỡng
+[Bảng tiếp PDF163–164; nhãn chu kỳ trong ngoặc vuông kế thừa đầu bảng ở PDF163. ○:Kiểm tra; ●:Thay thế.]
+| Hạng mục | [8.000km hoặc12tháng] | [16.000km hoặc24tháng] | [24.000km hoặc36tháng] |
+|---|---|---|---|
+| Dầu vi sai trước | [Ô gộp3cột: Thay thế sau mỗi100.000km] | | |
+| Dầu vi sai sau | [Ô gộp3cột: Thay thế sau mỗi100.000km] | | |
+| Tình trạng lốp & Áp suất lốp | ○ | ○ | ○ |
+| Đèn, còi, gạt nước kính chắn gió và nước rửa kính | ○ | ○ | ○ |
+| Dây an toàn, khóa cài & bộ neo | ○ | ○ | ○ |
+165

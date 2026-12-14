@@ -1,0 +1,89 @@
+Điều hòa không khí - chức năng “BẬT/TẮT
+điều hòa”
+>*
+A/C
+Tổng quan về điều hòa không khí
+Ở chế độ Thủ công (“AUTO" tắt), ấn nút “A/C” sẽ
+kích hoạt máy nén hoạt động, nút A/C sẽ sáng và
+chế độ điều chỉnh thủ công vẫn đang hoạt động.
+Ấn lại nút “A/C" sẽ tắt máy nén, nút A/C không
+sáng và chế độ điều chỉnh thủ công vẫn đang hoạt
+động.
+Ở chế độ Tự động (“AUTO” bật), ấn nút “A/C” sẽ
+TẮT máy nén điều hòa không khí. Nút “A/C” không
+sáng, nhưng chế độ “Tự động” vẫn đang hoạt
+động.
+Sau khi tắt và khởi động lại xe, điều hòa không khí
+được kích hoạt lại theo mặc định và khách hàng
+phải ấn lại nút “A/C” nếu không muốn dùng chức
+năng điều hòa không khí tự động.
+
+Điều hòa không khí - chức năng “Điều hòa
+tối đa” (MAX A/C)
+MAX
+A/C
+Khái niệm MAX A/C - Tối đa công suất điều hòa
+Trong hai chế độ “Tự động” và “Thủ công”, khách
+hàng có thể chọn vận hành làm mát tối đa bằng
+cách điều chỉnh giá trị nhiệt độ trong xe về mức
+nhỏ nhất.
+Nút “Điều hòa tối đa” sẽ sáng khi kích hoạt.
+Có thể kích hoạt chức năng này ở phía bên lái và
+bên khách và hệ thống sẽ tự động dẫn tới các vận
+hành sau:
+» Tốc độ quạt gió tối đa
+» Chế độ phân phối gió ở vùng thân.
+» Bật chế độ tuần hoàn không khí.
+» Chức năng “Đồng bộ” (SYNC) tắt
+» Bật máy nén điều hòa.
+Nếu chuyển sang chế độ “Điều hòa tối đa” khi
+đang sử dụng chế độ “Tự động”, hệ thống sẽ
+thay đổi như sau:
+» Điều chỉnh mức quạt gió => tắt chế độ “Tự
+
+động”, chỉ thay đổi mức quạt, không thay đổi
+các chức năng khác.
+Điều chỉnh chế độ gió => tắt chế độ “Tự động”,
+chỉ thay đổi chế độ điều chỉnh gió, không thay
+đổi các chức năng khác.
+Điều chỉnh nhiệt độ:
+Bên lái: điều hòa duy trì ở chế độ “Tự động”
+Bên khách: điều hòa duy trì ở chế độ “Tự động”,
+giảm nhiệt độ bên lái xuống “0,5” °C.
+Điều chỉnh chế độ tuần hoàn không khí =>
+duy trì ở chế độ “Tự động” và chế độ “Điều hòa
+tối đa”, chỉ thay đổi chế độ tuần hoàn không
+khí.
+Ấn nút “A/C” trong màn hình trung tâm => tắt
+chế độ “Tự động”, chỉ thay đổi tình trạng điều
+hòa không khí.
+Chuyển sang chế độ “Điều hòa tối đa” khi đang
+sử dụng chế độ “Thủ công”:
+Điều chỉnh mức quạt gió => duy trì chế độ “Thủ
+công”, chỉ thay đổi mức quạt gió, không thay
+đổi các chức năng khác.
+Điều chỉnh chế độ gió => duy trì chế độ “Thủ
+công”, chỉ thay đổi chế độ gió, không thay đổi
+các chức năng khác.
+
+» Điều chỉnh nhiệt độ:
+Bên lái: điều hòa duy trì ở chế độ “Thủ công”.
+Bên khách: duy trì ở chế độ “Thủ công”, bật chức
+năng “Đồng bộ”, giảm nhiệt độ bên lái xuống “0,5” °C.
+Điều chỉnh chế độ tuần hoàn khí => duy trì ở
+chế độ “Thủ công” và chế độ “Điều hòa tối đa”,
+chỉ thay đổi chế độ tuần hoàn không khí.
+» Ấn nút “A/C" trong màn hình trung tâm =>
+duy trì chế độ “Thủ công”, chỉ thay đổi tình
+trạng điều hòa không khí.
+Điều hòa không khí - Chức năng “Ion hóa”
+[biểu tượng ion hóa]
+ION
+Khái niệm
+Chức năng ion hóa làm sạch và tươi mát không
+khí bên trong xe. Quá trình ion hóa không khí bên
+trong xe không gây mùi trong xe.
+BẬT/TẮT chức năng
+Khi bật, chức năng ion hóa sẽ chạy “chế độ làm
+sạch” trong 5 phút. Sau đó quá trình ion hóa sẽ
+giảm dần cho tới khi TẮT chức năng hoặc TẮT

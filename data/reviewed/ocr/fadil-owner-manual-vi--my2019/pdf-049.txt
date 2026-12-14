@@ -1,0 +1,40 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 47]
+
+Ổ cắm điện
+Ổ cắm điện 12 V được đặt ở hộc
+giữa.
+Không sử dụng quá công suất
+tối đa 120 W.
+Khi tắt khóa khởi động, ổ cắm
+điện cũng tắt. Ngoài ra, ổ cắm
+điện cũng tắt khi điện áp ắc
+quy thấp.
+Không kết nối với bất kỳ thiết
+bị mang điện nào, ví dụ: thiết bị
+đang sạc điện hoặc ắc quy.
+Sử dụng phích cắm không phù
+hợp có thể làm hỏng ổ cắm.
+
+Đèn cảnh báo, đồng hồ
+và các đèn báo hiệu
+Đồng hồ đo tốc độ
+Hiển thị tốc độ xe.
+Kim chỉ đồng hồ đo tốc độ có thể
+rung nhẹ sau khi tắt động cơ. Đây
+không phải là dấu hiệu hỏng hóc
+mà là hoạt động bình thường
+để hiệu chỉnh vị trí kim chỉ trong
+đồng hồ đo tốc độ và đồng hồ đo
+số vòng quay động cơ.
+
+Đồng hồ đo quãng đường
+Dòng dưới cùng thể hiện quãng
+đường đã đi tính bằng km.
+Đồng hồ đo hành trình
+Dòng trên cùng thể hiện quãng
+đường đã đi kể từ lần cài đặt
+cuối.
+Để đặt lại, bấm SET/CLR trên
+cần gạt đèn báo rẽ trong vài
+giây. Hệ thống trung tâm thông
+tin cho người lái (DIC) ➜ T.57.

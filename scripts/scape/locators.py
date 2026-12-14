@@ -28,8 +28,8 @@ from urllib.error import URLError
 from urllib.request import Request, urlopen
 
 from src.core.config import get_settings
+from src.core.files import atomic_write
 from src.domain.locations import LOCATION_GROUPS as GROUPS
-from src.ingestion.export import _atomic_write
 from src.ingestion.locations import load_rows, locator_provenance_path, parse_point
 
 CDN = "https://static-cms-prod.vinfastauto.com/locators/"
@@ -216,8 +216,8 @@ def main(argv: list[str] | None = None) -> int:
         raw_dir.mkdir(parents=True, exist_ok=True)
         suffix = ".json.gz" if raw[:2] == b"\x1f\x8b" else ".json"
         raw_path = raw_dir / f"vinfast-locators-{meta['generation']}{suffix}"
-        _atomic_write(raw_path, raw)
-        _atomic_write(
+        atomic_write(raw_path, raw)
+        atomic_write(
             locator_provenance_path(raw_path),
             json.dumps(
                 {
@@ -237,8 +237,8 @@ def main(argv: list[str] | None = None) -> int:
     groups = split_groups(rows, args.city)
     counts = {}
     for group, items in groups.items():
-        _atomic_write(args.out / f"{group}.csv", to_csv(items))
-        _atomic_write(args.out / f"{group}.json", json.dumps(items, ensure_ascii=False, indent=1))
+        atomic_write(args.out / f"{group}.csv", to_csv(items))
+        atomic_write(args.out / f"{group}.json", json.dumps(items, ensure_ascii=False, indent=1))
         counts[group] = len(items)
         review = sum(item["needs_review"] for item in items)
         print(f"{group}: {len(items)} điểm, {review} cần kiểm tra")
@@ -251,9 +251,7 @@ def main(argv: list[str] | None = None) -> int:
         "cities": [CITIES[city][1] for city in args.city],
         "counts": counts,
     }
-    _atomic_write(
-        args.out / "provenance.json", json.dumps(provenance, ensure_ascii=False, indent=2)
-    )
+    atomic_write(args.out / "provenance.json", json.dumps(provenance, ensure_ascii=False, indent=2))
     return 0
 
 

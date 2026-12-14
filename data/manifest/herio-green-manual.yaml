@@ -1,0 +1,15 @@
+# Hướng dẫn sử dụng Herio Green, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+sources:
+  - doc_id: herio-green-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast Herio Green
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=Herio%20Green&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: Herio Green
+    model_year: 2026
+    vehicle_group: SUV
+    language: vi
+    checksum_sha256: 0c930b375c46da627b077416b9e87f0e653572b9c08f4cf3bc50c1933a4c4953
+    retrieved_at: "2026-11-06T17:04:06+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

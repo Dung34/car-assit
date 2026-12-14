@@ -1,0 +1,84 @@
+# Văn bản nhà nước làm nguồn cho bảng fee_rules (phí lăn bánh). Bản PDF Công báo có lớp chữ,
+# tải ngày 2026-11-18 vào raw/fees/<doc_id>.pdf. Nguồn và con số đã đối chiếu: reviewed/fees/SOURCES.md.
+sources:
+  - doc_id: vn-registration-tax--nd-51-2025
+    title: Nghị định 51/2025/NĐ-CP sửa đổi Nghị định 10/2022/NĐ-CP về lệ phí trước bạ
+    source_uri: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/3/44397/55344-1-2025493-49451-2025-nd-cp.pdf
+    format: pdf
+    doc_type: fee_regulation
+    brand: Chính phủ
+    model: null
+    language: vi
+    effective_date: "2025-03-01"
+    version: 51/2025/NĐ-CP
+    checksum_sha256: 5212bbf7d169849114e261c06d8bc3988c7bd0f1138fd63c8f40420c24e63d19
+    retrieved_at: "2026-11-18T12:16:00+07:00"
+    license_note: Văn bản quy phạm pháp luật đăng Công báo, công khai
+  - doc_id: vn-plate-fee--tt-155-2025
+    title: Thông tư 155/2025/TT-BTC quy định lệ phí đăng ký, cấp biển phương tiện giao thông
+    source_uri: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf
+    format: pdf
+    doc_type: fee_regulation
+    brand: Bộ Tài chính
+    model: null
+    language: vi
+    effective_date: "2026-01-01"
+    version: 155/2025/TT-BTC
+    checksum_sha256: 68ac50fc537463b7374035b2659cc918b5367caef9991b80be2b73bae9d361c4
+    retrieved_at: "2026-11-18T12:16:00+07:00"
+    license_note: Văn bản quy phạm pháp luật đăng Công báo, công khai
+  - doc_id: vn-compulsory-insurance--nd-67-2023
+    title: Nghị định 67/2023/NĐ-CP về bảo hiểm bắt buộc trách nhiệm dân sự của chủ xe cơ giới
+    source_uri: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf
+    format: pdf
+    doc_type: fee_regulation
+    brand: Chính phủ
+    model: null
+    language: vi
+    effective_date: "2023-09-06"
+    version: 67/2023/NĐ-CP
+    checksum_sha256: 19a1de3a974866c90498f3478597798a08892ed6f73d4c461c3f1ef5f41253c8
+    retrieved_at: "2026-11-18T12:16:00+07:00"
+    license_note: Văn bản quy phạm pháp luật đăng Công báo, công khai
+  # Bản PDF duy nhất lấy được là bản scan (không có lớp chữ); số liệu đọc từ ảnh trang 15–16.
+  - doc_id: vn-road-usage-fee--nd-364-2025
+    title: Nghị định 364/2025/NĐ-CP quy định mức thu phí sử dụng đường bộ thu qua đầu phương tiện đối với xe ô tô
+    source_uri: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/364-ndcp.signed.pdf
+    format: pdf
+    doc_type: fee_regulation
+    brand: Chính phủ
+    model: null
+    language: vi
+    effective_date: "2026-01-01"
+    version: 364/2025/NĐ-CP
+    checksum_sha256: 165bfca004faf31f022288445ea358212f748e701f1ebb222fa5ff221c6cef33
+    retrieved_at: "2026-11-18T12:15:00+07:00"
+    license_note: Văn bản quy phạm pháp luật trên cổng Chính phủ, công khai
+  # Bản Công báo là bản scan (không có lớp chữ); số liệu đọc từ ảnh trang 2 của file.
+  - doc_id: vn-inspection-certificate-fee--tt-156-2025
+    title: Thông tư 156/2025/TT-BTC sửa đổi Thông tư 199/2016/TT-BTC về lệ phí cấp giấy chứng nhận kiểm định
+    source_uri: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/21/156btcsigned-17689882631501236800531.pdf
+    format: pdf
+    doc_type: fee_regulation
+    brand: Bộ Tài chính
+    model: null
+    language: vi
+    effective_date: "2026-01-01"
+    version: 156/2025/TT-BTC
+    checksum_sha256: d7dfd6492a28a278bf8b40c612a3b7eb76696a183caff1db74268028c3e74d3f
+    retrieved_at: "2026-11-18T12:16:00+07:00"
+    license_note: Văn bản quy phạm pháp luật đăng Công báo, công khai
+  # moc.gov.vn không gửi chứng chỉ trung gian; Python không tự tải được, cần tải bằng trình duyệt.
+  - doc_id: vn-inspection-price--qd-1838-2026
+    title: Quyết định 1838/QĐ-BXD ban hành giá tối đa dịch vụ kiểm định, miễn kiểm định lần đầu cho xe cơ giới
+    source_uri: https://moc.gov.vn/Images/FileVanBan/BXD_1838-Q%C4%90-BXD_26102026.pdf
+    format: pdf
+    doc_type: fee_regulation
+    brand: Bộ Xây dựng
+    model: null
+    language: vi
+    effective_date: "2026-10-26"
+    version: 1838/QĐ-BXD
+    checksum_sha256: 5e37ac3441d09f5c5b681af38400a4388f5d68912373e858a8ba8a699329ea93
+    retrieved_at: "2026-11-18T16:19:39+07:00"
+    license_note: Văn bản trên cổng thông tin Bộ Xây dựng, công khai

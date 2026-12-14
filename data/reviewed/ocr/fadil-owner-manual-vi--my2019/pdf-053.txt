@@ -1,0 +1,30 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 51]
+
+Các đèn báo điều khiển trên cụm đồng hồ
+Tổng quan
+[Biểu tượng tương ứng nằm trước từng mục trong ảnh nguồn; không thay bằng ký tự OCR gần giống.]
+Đèn báo rẽ ➜ T.52.
+Hệ thống nhắc cài dây đai an toàn ➜ T.53.
+Đèn báo túi khí và bộ căng đai khẩn cấp ➜ T.53.
+Đèn báo bật/tắt túi khí ➜ T.53.
+Đèn báo hệ thống sạc ➜ T.53.
+Đèn báo lỗi ➜ T.54.
+Đèn báo bảo dưỡng xe ➜ T.54.
+Đèn cảnh báo hệ thống phanh và ly hợp ➜ T.54.
+Đèn cảnh báo hệ thống chống bó cứng phanh ABS ➜ T.54.
+Đèn sang số ➜ T.54.
+Đèn báo trợ lực lái biến thiên ➜ T.55.
+Đèn báo hệ thống điều khiển cân bằng điện tử (ESC) ➜ T.55.
+Đèn báo hệ thống điều khiển cân bằng điện tử (ESC) tắt ➜ T.55.
+Đèn báo tắt hệ thống chống trượt (TCS) ➜ T.148.
+Đèn cảnh báo nhiệt độ nước làm mát động cơ ➜ T.55.
+Đèn báo áp suất dầu động cơ ➜ T.55.
+Đèn cảnh báo mức nhiên liệu thấp ➜ T.56.
+Đèn báo khóa động cơ ➜ T.56.
+Đèn báo công suất động cơ giảm ➜ T.56.
+Đèn báo đèn pha bật ➜ T.56.
+Đèn sương mù phía trước ➜ T.57.
+Đèn nhắc bật đèn ➜ T.57.
+Đèn báo nắp ca pô chưa đóng chặt ➜ T.57.
+Đèn báo cửa chưa đóng chặt ➜ T.57.
+Đèn báo đạp chân phanh ➜ T.56.

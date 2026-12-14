@@ -1,0 +1,64 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 55]
+
+Đèn báo trợ lực lái biến thiên
+[Biểu tượng vô lăng và dấu chấm than] sáng màu vàng.
+Sáng khi bật khóa khởi động và
+tắt ngay sau khi động cơ khởi
+động.
+Lỗi hệ thống lái trợ lực điện.
+Tình trạng này có thể khiến
+người lái phải đánh lái nhiều
+hoặc ít hơn. Tham khảo ý kiến
+xưởng sửa chữa.
+Đèn báo hệ thống điều
+khiển cân bằng điện tử
+(ESC)
+Đèn báo [biểu tượng xe trượt] phát sáng một thời
+gian ngắn khi khóa khởi động
+bật cho biết đèn đang hoạt động.
+Nếu đèn nháy sáng khi đang
+lái xe, hệ thống ESC (điều khiển
+cân bằng điện tử) đang hỗ trợ
+duy trì độ bám đường và độ ổn
+định của xe.
+
+Nếu đèn sáng hoặc không tắt
+khi đang lái xe, hãy liên hệ ngay
+với Đại lý ủy quyền.
+Đèn báo hệ thống điều
+khiển cân bằng điện tử
+(ESC) tắt
+Đèn báo [biểu tượng xe trượt OFF] sáng một thời gian ngắn khi khóa khởi động bật cho biết đèn đang hoạt động.
+[Biểu tượng xe trượt OFF] sáng khi tắt ESC.
+Hệ thống điều khiển cân bằng
+điện tử (ESC) ➜ T.149.
+Đèn cảnh báo nhiệt độ
+nước làm mát động cơ
+[Biểu tượng nhiệt kế nước làm mát] sáng màu đỏ.
+Sáng khi bật khóa khởi động và tắt
+ngay sau khi động cơ khởi động.
+Đèn này cho biết nước làm mát
+động cơ bị quá nhiệt.
+Nếu vận hành ô tô trong các
+điều kiện lái xe bình thường,
+
+dừng xe, tạt vào ven đường và
+để động cơ nổ cầm chừng trong
+vài phút.
+Nếu đèn không tắt, tắt động cơ
+và hỏi ý kiến xưởng sửa chữa
+càng sớm càng tốt. Nên hỏi ý
+kiến đại lý ủy quyền.
+Đèn báo áp suất dầu động cơ
+[Biểu tượng bình dầu] sáng màu đỏ.
+Sáng khi bật khóa khởi động và
+tắt ngay sau khi động cơ khởi
+động.
+Sáng khi động cơ đang chạy
+[Biểu tượng tam giác cảnh báo] CHÚ Ý
+Quá trình bôi trơn động cơ bị
+gián đoạn. Điều này có thể gây
+hỏng xe và/hoặc khóa bánh xe
+dẫn động.
+Nếu đèn báo áp suất dầu động
+cơ sáng trong khi lái xe, tạt xe

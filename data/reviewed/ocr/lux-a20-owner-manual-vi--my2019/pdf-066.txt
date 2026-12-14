@@ -1,0 +1,64 @@
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong series
+xe đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia mà một số trang
+bị được mô tả cũng có thể không có sẵn. Điều này
+cũng được áp dụng đối với các chức năng và hệ
+thống an toàn.
+Gợi ý
+Quá tải xe
+Không chở quá trọng tải để tránh vượt
+quá khả năng chịu tải quy định của lốp xe.
+Quá tải xe có thể gây quá nhiệt và làm lốp
+nhanh hỏng hơn. Điều này có thể dẫn đến
+mất áp suất lốp xe đột ngột.
+Không để chất lỏng trong cốp
+Đảm bảo không để chất lỏng lọt vào trong
+cốp, nếu không có thể làm hỏng xe.
+
+Vật nặng và cứng
+Không đặt bất kỳ vật nặng và cứng nào
+trong khoang khách mà không cố định lại,
+nếu không chúng có thể gây nguy hiểm
+cho hành khách trên xe, ví dụ khi phanh
+xe và khi xe chuyển động đột ngột.
+Xác định tải trọng tối đa của xe
+1. Tham khảo thông tin tổng trọng lượng xe trên
+bảng thông tin tải trọng của xe.
+2. Xác định tổng trọng lượng của người lái và các
+hành khách ngồi trên xe.
+3. Lấy tổng XXX kg trừ đi tổng trọng lượng của người
+lái và các hành khách trên xe.
+4. Kết quả là tải trọng cho phép của hàng hóa và
+
+hành lý.
+Ví dụ, nếu XXX là 450 kg và trên xe có 4 hành
+khách nặng 70 kg thì tải trọng cho phép của
+hàng hóa và hành lý là 170 kg: 450 kg - 280 kg
+=170 kg.
+5. Xác định tổng trọng lượng của hàng hóa và hành
+lý được chở trên xe. Tổng trọng lượng đó có thể
+vượt quá tải trọng cho phép của hàng hóa và hành
+lý đã được tính ở Bước 4.
+Tải trọng
+[Hình minh họa: ba trường hợp tổng người và hành lý ≤ Max. Load; xem PDF nguồn]
+Tải trọng tối đa là tổng trọng lượng của hành
+khách trên xe và hàng hóa.
+Hành khách càng nặng thì xe càng chở được ít
+hàng hóa.
+
+Xếp hàng hóa
+» Che các cạnh sắc nhọn của hàng hóa.
+Hàng hóa nặng: hạn chế xếp gần phía trước,
+xếp ngay sau và dưới tựa lưng ghế phụ sau.
+Hàng hóa rất nặng: khi không có người ngồi
+ở hàng ghế sau, cố định dây đai an toàn
+ngoài vào móc khóa đối diện.
+Gập tựa lưng ghế sau xuống để xếp hàng hóa
+nếu cần thiết.
+» Không xếp hàng hóa lên mép trên của tựa lưng.
+Cố định hàng hóa
+Móc treo trong khoang hành lý
+Sử dụng 4 móc treo trong khoang hành lý để cố
+định hàng hóa.

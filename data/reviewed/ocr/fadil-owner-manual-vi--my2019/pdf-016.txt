@@ -1,0 +1,60 @@
+[Đầu trang nguồn: Chìa khóa, Cửa, và Cửa sổ | 14]
+
+An ninh trên xe
+Hệ thống báo động chống
+trộm
+Hệ thống này giám sát:
+. Cửa, cửa hậu, nắp capô
+. Khóa khởi động
+Mở khóa xe hủy kích hoạt đồng
+thời cả hai hệ thống.
+Đèn LED báo trạng thái được
+tích hợp trong cảm biến trên
+mặt bảng táp lô.
+Trạng thái trong 30 giây sau khi
+kích hoạt hệ thống báo động
+chống trộm:
+
+Đèn LED sáng: kiểm tra, chuyển
+sang chế độ sẵn sàng báo động.
+Đèn LED nháy nhanh: các cửa,
+cửa hậu và nắp capô không đóng
+hoàn toàn, hoặc lỗi hệ thống.
+Ngắt kích hoạt
+Bộ điều khiển từ xa: Mở khóa xe
+bằng cách bấm nút [biểu tượng ổ khóa mở] sẽ ngắt
+kích hoạt hệ thống báo động
+chống trộm.
+Hệ thống không được ngắt
+kích hoạt khi mở khóa cửa phía
+người lái bằng chìa khóa hoặc
+nút khóa trung tâm ở khoang
+hành khách.
+Báo động
+Có thể tắt tiếng báo động bằng
+cách bấm bất kì nút nào trên bộ
+điều khiển từ xa hoặc bằng cách
+bật khóa khởi động.
+Có thể tắt hệ thống báo động
+chống trộm bằng cách bấm nút
+[biểu tượng ổ khóa mở] hoặc bật khóa khởi động.
+
+Khóa động cơ
+Hệ thống này là một phần của
+ổ khóa, giúp kiểm tra liệu xe có
+được phép khởi động bằng chìa
+khóa đang sử dụng hay không.
+Khóa động cơ được kích hoạt
+tự động sau khi rút chìa khóa ra
+khỏi ổ khóa.
+Nếu đèn báo điều khiển [biểu tượng xe và ổ khóa]
+nhấp nháy khi mở khóa khởi
+động, có lỗi hệ thống xảy ra;
+động cơ không thể khởi động.
+Tắt khóa khởi động và thử khởi
+động lại.
+Nếu đèn báo điều khiển [biểu tượng xe và ổ khóa] tiếp
+tục nhấp nháy, thử khởi động
+động cơ bằng chìa khóa dự
+phòng và nhờ đại lý dịch vụ trợ
+giúp.

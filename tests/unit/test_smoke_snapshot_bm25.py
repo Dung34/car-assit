@@ -1,6 +1,6 @@
 """Smoke test Phase 0 (không cần DB): snapshot fixture → load_retrievers(bm25) → search.
 
-Lưới an toàn cho refactor (docs/REFACTOR-ROADMAP.md): chạy `pytest tests -q -m smoke`.
+Lưới an toàn khi sửa luồng chính: chạy `pytest tests -q -m smoke`.
 """
 
 import pytest

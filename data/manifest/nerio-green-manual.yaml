@@ -1,0 +1,15 @@
+# Hướng dẫn sử dụng Nerio Green, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+sources:
+  - doc_id: nerio-green-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast Nerio Green
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=Nerio%20Green&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: Nerio Green
+    model_year: 2026
+    vehicle_group: SUV
+    language: vi
+    checksum_sha256: 480e41806d9113be8368723564d90d479c71dc96dccf7cdfc699d56a783ce2f5
+    retrieved_at: "2026-11-06T17:05:28+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

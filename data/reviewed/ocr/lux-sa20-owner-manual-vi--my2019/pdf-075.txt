@@ -1,0 +1,33 @@
+Màn hình
+Đồng hồ đo tốc độ vòng quay động cơ
+Tránh để động cơ chạy ở vùng tốc độ màu đỏ.
+Trong phạm vi này, nhiên liệu sẽ không được cung
+cấp liên tục để bảo vệ động cơ.
+Đồng hồ nhiệt độ dung dịch nước làm mát
+
+» Động cơ nguội: kim chỉ ở mức nhiệt độ thấp. Lái
+xe ở tốc độ vừa phải
+» Nhiệt độ hoạt động bình thường: kim chỉ ở giữa
+hoặc bên trái của màn hình nhiệt độ.
+» Động cơ nóng: kim chỉ ở phần bên phải của
+màn hình nhiệt độ. Màn hình có thể hiển thị
+thông báo kiểm tra.
+Nếu dung dịch làm mát và động cơ quá nóng,
+màn hình hiển thị thông báo kiểm tra. Kiểm tra
+mức dung dịch nước làm mát → T.160
+Phạm vi đi được còn lại
+Sau khi đạt đến phạm vi đi được còn lại cho phép:
+» Màn hình hiển thị thông báo.
+» Phạm vi đi được còn lại hiển thị trên máy tính.
+Màn hình liên tục hiển thị thông báo khi phạm vi
+đi được còn lại dưới 80 km.
+Nạp nhiên liệu ngay
+Bổ sung nhiên liệu ngay khi cảnh báo sắp
+hết nhiên liệu xuất hiện với phạm vi đi
+được còn lại (→ T.75), nếu không sẽ không
+đảm bảo hoạt động của động cơ và có thể
+xảy ra hư hỏng.
+Hiển thị phạm vi hành trình
+1. “Cài đặt”
+2. “ Màn hình thông tin”
+75

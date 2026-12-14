@@ -1,13 +1,12 @@
-import logging
 import unicodedata
 from pathlib import Path
 
 import pytest
 
+from src.core.errors import RetrievalError
 from src.domain.documents import Chunk, SearchFilter
 from src.domain.ports import Retriever
-from src.indexing.bm25 import BM25Index
-from src.retrieval.bm25 import BM25Retriever
+from src.retrieval.bm25 import BM25Index, BM25Retriever
 
 FIXTURE = Path(__file__).parents[1] / "fixtures" / "retrieval" / "chunks.jsonl"
 WARRANTY_DOC = "fx-vf6-warranty-vi"
@@ -101,12 +100,19 @@ def test_doc_ids_without_match_returns_empty(retriever, doc_ids):
     assert retriever.search("pin cao áp", filters=SearchFilter(doc_ids=doc_ids)) == []
 
 
-def test_unsupported_filter_logs_warning_and_is_ignored(retriever, caplog):
-    query = "pin cao áp"
-    with caplog.at_level(logging.WARNING, logger="src.retrieval.bm25"):
-        filtered = retriever.search(query, filters=SearchFilter(model="VF 8", model_year=2024))
-    assert filtered == retriever.search(query)
-    assert "model" in caplog.text
+def test_metadata_filter_without_catalog_raises(retriever):
+    with pytest.raises(RetrievalError):
+        retriever.search("pin cao áp", filters=SearchFilter(model="VF 8", model_year=2024))
+
+
+def test_metadata_filter_keeps_only_matching_documents():
+    chunks = _load_chunks()
+    documents = {c.doc_id: {"model": c.model, "model_year": c.model_year} for c in chunks}
+    index = BM25Index()
+    index.rebuild(chunks)
+    model = next(c.model for c in chunks if c.model)
+    results = BM25Retriever(index, documents).search("pin", filters=SearchFilter(model=model))
+    assert results and all(r.chunk.model in (model, None) for r in results)
 
 
 @pytest.mark.parametrize("query", ["", "   ", "?!..."])

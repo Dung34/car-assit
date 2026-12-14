@@ -1,14 +1,30 @@
 # Config mặc định. Mỗi lần chạy evaluation ghi lại file config cùng commit và snapshot.
 ingestion:
-  chunker: fixed
-  chunk_size: 800        # ký tự
+  chunker: structured # fixed: tái lập snapshot cũ; structured: PyMuPDF, theo đề mục và bảng
+  chunk_size: 800 # ký tự
   chunk_overlap: 100
+  figures: # Cắt hình trong PDF, ghép nhãn với chú giải bằng code (không gọi VLM)
+    enabled: true # false: tái lập snapshot tuần 1 (hash 5c941c6d)
 
 retrieval:
   top_k: 5
   methods: [bm25, dense, hybrid_rrf]
   rrf_k: 60
+  rerank: # Xếp lại ứng viên trước khi trả lời (scripts.ask, agent); null: tắt
+    backend: openrouter # POST /rerank
+    model: mongodb/rerank-3
+    candidates: 20
 
-generation:
-  prompt: prompts/answer.v2.md
-  max_context_chunks: 5
+agent: # Agent loop: search_docs + tool bảng (giá, màu, ưu đãi, mô tả); src/agent/loop.py
+  prompt: prompts/agent.v13.md # Cũng dùng cho POST /api/v1/agent/chat
+  max_steps: 6
+  max_tool_calls: 8
+  max_same_call: 2
+  top_k: 5
+  total_timeout_s: 45
+  max_total_tokens: 24000
+  max_output_tokens: 2048 # Mỗi lượt LLM; thấp quá thì final_answer dài bị cắt, JSON hỏng
+
+tools: # Giới hạn thời gian khi chạy tool (registry; dùng cho /agent/chat)
+  tool_timeout_s: 10
+  total_timeout_s: 45

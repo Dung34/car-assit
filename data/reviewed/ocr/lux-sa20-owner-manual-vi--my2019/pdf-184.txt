@@ -1,0 +1,49 @@
+Chăm sóc xe
+Trước khi lái xe vào khu vực rửa xe
+Thực hiện những bước sau để đảm bảo xe có thể
+lăn trong khu vực rửa xe:
+(A) Khu vực rửa xe cho phép động cơ hoạt động
+1. Lái vào khu vực rửa xe.
+2. Cài số N.
+3. Nhả phanh điện
+4. Không tắt động cơ, nếu không phanh tay điện
+tử có thể hoạt động làm cho bánh xe không
+xoay được, dẫn đến hỏng xe và dụng cụ rửa xe.
+(B) Khu vực rửa xe không cho phép động cơ hoạt
+động
+1. Lái xe vào trong khu vực rửa xe.
+2. Đạp phanh
+3. Cài số N.
+4. Ấn nút công tắc động cơ để tắt động cơ và kích
+hoạt phanh tay điện tử
+5. Nhả bàn đạp phanh
+6. Ấn nút công tắc động cơ để bật khóa điện
+(động cơ tắt)
+7. Nhấn bàn đạp phanh và tắt phanh tay điện tử
+8. Nhả phanh và bắt đầu chế độ rửa xe tự động
+9. Không ấn nút công tắc động cơ trong quá trình
+rửa xe tự động, nếu không có thể kích hoạt khóa
+điện, dẫn đến phanh điện hoạt động làm cho
+bánh xe không xoay được, gây hỏng xe và dụng
+cụ rửa xe.
+10. Sau khi làm theo các bước này, khóa điện sẽ bật,
+cần số sẽ ở vị trí “N”, sau đó xuất hiện thông báo
+Khởi động động cơ sau khi rửa xe:
+1. Đạp bàn đạp phanh.
+2. Nhấn nút công tắc động cơ.
+Khóa điện tắt nếu nhấn nút công tắc động cơ mà
+không đạp phanh
+Không thể khóa xe từ bên ngoài khi hộp số đang ở
+vị trí N. Có tín hiệu âm thanh phát ra nếu cố khóa
+xe lại.
+Vị trí số
+Số P được cài tự động
+» Khi tắt khóa khởi động.
+» Sau khoảng 15 phút.
+Đèn pha
+» Không lau khô, không sử dụng dung dịch vệ
+sinh có tính ăn mòn.
+» Dùng dung dịch vệ sinh phù hợp để vệ sinh vùng
+bị bẩn do côn trùng, và rửa sạch bằng nước.
+» Dùng dung dịch xịt tan băng để phá băng;
+184

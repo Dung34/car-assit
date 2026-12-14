@@ -1,0 +1,55 @@
+[Đầu trang nguồn: Vận hành và lái xe | 148]
+
+Hệ thống kiểm soát
+lái xe
+Hệ thống chống trượt (TCS)
+Hệ thống chống trơn trượt (TC)
+là một phần của Hệ thống điều
+khiển cân bằng điện tử.
+Hệ thống TC giúp nâng cao độ
+cân bằng khi lái xe khi cần, với
+mọi mặt đường hay rãnh lốp,
+bằng cách ngăn các bánh dẫn
+động khỏi sự quay vòng.
+Ngay sau khi bánh dẫn động
+bắt đầu quay vòng, công suất
+động cơ giảm và bánh xe bị
+quay vòng nhiều nhất sẽ được
+phanh riêng. Việc này cải thiện
+đáng kể độ ổn định của xe khi đi
+trên mặt đường trơn trượt.
+Có thể sử dụng hệ thống TC
+ngay sau khi đèn báo điều khiển
+[biểu tượng xe trượt] tắt.
+
+Khi hệ thống TC hoạt động, đèn
+[biểu tượng xe trượt] nháy sáng.
+[Biểu tượng tam giác cảnh báo] CẢNH BÁO
+Không để bản thân gặp nguy
+hiểm khi lái xe do lạm dụng
+tính năng an toàn đặc biệt này.
+Điều chỉnh tốc độ xe theo điều
+kiện đường xá.
+Đèn báo điều khiển [biểu tượng xe trượt]. Đèn báo
+hệ thống điều khiển cân bằng
+điện tử (ESC) ➜ T.55.
+Ngắt kích hoạt
+
+Có thể tắt hệ thống TC khi
+cần quay vòng bánh dẫn động:
+Bấm nhanh [nút xe trượt OFF].
+Đèn báo điều khiển [biểu tượng TC tắt] sáng. Kích
+hoạt lại hệ thống TC bằng cách
+bấm lại [nút xe trượt OFF]
+Hệ thống TC cũng được kích
+hoạt lại khi bật khóa khởi động.
+Lỗi
+Nếu hệ thống xảy ra lỗi, đèn báo
+điều khiển [biểu tượng xe trượt] phát sáng liên tục
+và Hệ thống Trung tâm thông
+tin dành cho lái xe xuất hiện tin
+nhắn thông báo hoặc mã cảnh
+báo. Hệ thống không hoạt động
+trong trường hợp này.
+Mang xe đến xưởng sửa chữa để
+khắc phục sự cố.

@@ -1,0 +1,25 @@
+Chế độ lái Comfort (thoải mái)
+Thiết bị trên xe
+Tất cả các thiết bị tiêu chuẩn, đặc trưng của từng quốc gia và các thiết bị tùy chọn có trong sê-ri xe đều được mô tả trong chương này. Do tính chất tùy chọn hoặc tùy theo quốc gia mà một số thiết bị được mô tả cũng có thể không có sẵn. Điều này cũng được áp dụng đối với các chức năng và hệ thống an toàn.
+Hệ thống kiểm soát hành trình
+Khái niệm
+Hệ thống hoạt động trong phạm vi tốc độ bắt đầu từ 30 km/h và lên đến 160 km/h.
+Hệ thống duy trì tốc độ đã cài đặt bằng cách sử dụng các nút điều khiển trên vô lăng.
+Điều kiện bất lợi
+Không sử dụng hệ thống nếu gặp những điều kiện bất lợi cản trở việc lái xe ở tốc độ ổn định, ví dụ như:
+▸ Trên đoạn đường cong.
+▸ Trên đường đông.
+▸ Trên những đoạn đường trơn trượt, có sương mù, tuyết hoặc mưa, hoặc trên mặt đường lầy lội.
+Nếu không có thể mất kiểm soát xe và gây tai nạn.
+Hướng dẫn
+Tổng quan
+| Ấn nút | Chức năng |
+|---|---|
+| [Ảnh nút hàng 1 trong bảng nguồn] | Bật/tắt hệ thống kiểm soát hành trình. |
+| [Ảnh công tắc hàng 2 trong bảng nguồn] | Kéo công tắc xuống: Lưu/giữ tốc độ. |
+| [Ảnh công tắc hàng 3 trong bảng nguồn] | Kéo công tắc lên: Khôi phục lại tốc độ. |
+| [Ảnh công tắc hàng 4 trong bảng nguồn] | Nhấn công tắc: Cài đặt hệ thống ở chế độ chờ. |
+Bật
+Ấn nút trên vô lăng.
+Sau khi bật, hệ thống kiểm soát hành trình ở chế độ chờ.
+94

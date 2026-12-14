@@ -1,0 +1,74 @@
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong model
+series xe đều được mô tả trong chương này. Do tính
+chất tùy chọn hoặc tùy theo quốc gia mà một số
+trang bị được mô tả cũng có thể không có sẵn. Điều
+này cũng được áp dụng đối với các chức năng và hệ
+thống an toàn.
+Tổng quan
+1. Đèn sương mù phía sau
+2. Chế độ đèn tự động, đèn chào mừng
+Đèn ban ngày
+
+3. Tắt đèn, chỉ còn đèn ban ngày
+4. Đèn đỗ xe - đèn vị trí, đèn ban ngày
+5.	Đèn cốt, các đèn báo
+6.	Điều chỉnh phạm vi chiếu sáng đèn
+pha
+7. Mở nắp cốp xe
+8.	Camera toàn cảnh
+Đèn báo đỗ xe/đèn cốt, điều chỉnh đèn pha
+Thông tin chung
+Vị trí công tắc: 0, [hai ký hiệu đèn — xem ảnh PDF]
+Đèn ngoài xe sẽ tự động tắt khi cửa bên lái mở và
+khóa khởi động tắt
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Đèn vị trí
+Vị trí công tắc [biểu tượng đèn vị trí]: đèn xe sáng ở tất cả các phía,
+ví dụ khi đỗ xe.
+Không bật đèn vị trí trong thời gian dài, nếu không
+ắc quy của xe có thể hết điện và dẫn đến khó khởi
+động động cơ.
+Khi đỗ xe bên lề đường, nên bật đèn vị trí phía
+cạnh lề đường.
+Đèn cốt
+Vị trí công tắc [biểu tượng đèn cốt] và khóa khởi động bật: đèn cốt
+sáng.
+Các đèn báo
+Khi đỗ xe, để công tắc ở vị trí [biểu tượng đèn cốt] hoặc [biểu tượng đèn tự động]: đèn đỗ
+xe và đèn trong xe sáng lên nhanh khi mở khóa xe.
+Kích hoạt/vô hiệu hóa
+1. “Cài đặt”
+2. “Chiếu sáng”
+3. “Các đèn báo”
+Tính năng đèn tắt từ từ
+Khi tắt các đèn và bật công tắc nháy đèn pha, đèn
+cốt sẽ sáng thêm một khoảng thời gian ngắn sau
+khi tắt khóa khởi động.
+Cài đặt khoảng thời gian
+
+1. “Cài đặt”
+2. “Chiếu sáng”
+3. “Chiếu sáng đường:”
+4. Đặt khoảng thời gian
+Điều chỉnh đèn tự động
+Vị trí công tắc đèn cốt bật và tắt tự động, ví dụ
+khi qua đường hầm, lúc mờ sáng hoặc khi có mưa.
+Đèn chỉ báo trong cụm đồng hồ sẽ sáng.
+Khi công tắc đèn ở vị trí đèn TỰ ĐỘNG, đèn hậu và
+đèn pha sẽ tự động BẬT hoặc TẮT tùy theo lượng
+ánh sáng bên ngoài xe.
+Đèn có thể bật khi trời vẫn sáng nhưng mặt trời đã
+xuống thấp.
+Trách nhiệm cá nhân
+Việc điều chỉnh đèn tự động không thể
+thay thế phán đoán cá nhân trong việc xác
+định khi nào nên bật đèn cho phù hợp với
+điều kiện ánh sáng xung quanh.
+Ví dụ, cảm biến sẽ không thể phát hiện
+sương mù hoặc thời tiết xấu. Trong những
+điều kiện thời tiết như vậy, bạn nên luôn
+bật đèn bằng tay để tránh gặp phải những
+rủi ro về an toàn.

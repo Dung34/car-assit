@@ -1,0 +1,58 @@
+[Đầu trang nguồn: Vận hành và lái xe | 139]
+
+làm ấm hộp số tự động trong
+khoảng 5 phút.
+Cần số phải ở vị trí P.
+Điều khiển hệ thống khởi
+động tự động
+Chức năng này kiểm soát quá
+trình khởi động động cơ. Người
+lái không cần giữ chìa khóa ở vị
+trí 3.
+Sau khi vận hành chức năng, hệ
+thống sẽ tiếp tục tự động khởi
+động cho tới khi động cơ chạy.
+Do phải thực hiện quy trình
+kiểm tra, động cơ sẽ bắt đầu
+chạy sau khoảng trễ ngắn.
+Nguyên nhân khiến động cơ
+không khởi động:
+- Không vận hành bàn đạp ly
+hợp ( hộp số sàn)
+- Hết thời gian chờ
+■	Cắt nhiên liệu khi giảm tốc
+Hệ thống sẽ tự động cắt nhiên
+liệu trong quá trình giảm tốc,
+
+nghĩa là khi xe đang cài số chạy
+nhưng người lái nhả bàn đạp ga.
+Nguồn lưu điện cho phụ
+kiện (RAP)
+Tắt nguồn lưu điện
+Các hệ thống điện tử sau có thể
+hoạt động cho đến khi mở cửa
+phía người lái hoặc ít nhất 10
+phút sau khi tắt khóa khởi động:
+. Cửa sổ điện
+- Ổ cắm điện
+Nguồn điện cho hệ thống thông
+tin giải trí sẽ tiếp tục vận hành
+trong 30 phút hoặc cho tới khi
+rút chìa khóa ra khỏi ổ khóa,
+ngay cả khi cửa xe mở.
+
+Đỗ xe
+[Biểu tượng tam giác cảnh báo] CẢNH BÁO
++ Không đỗ xe trên bề mặt dễ
+cháy. Nhiệt độ cao của hệ
+thống xả có thể làm bén lửa
+bề mặt đường xe đang đỗ.
+« Luôn cài phanh tay. Không
+nhấn nút nhả phanh khi kéo
+phanh tay. Kéo phanh tay hết
+cỡ khi xe lên dốc hoặc xuống
+dốc. Nhấn phanh chân cùng
+lúc để giảm lực kéo phanh.
+. Tắt động cơ và khóa khởi
+động. Xoay vô lăng cho tới
+khi vô lăng khóa lại.

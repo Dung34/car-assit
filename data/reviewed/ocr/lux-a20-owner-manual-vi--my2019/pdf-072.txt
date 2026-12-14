@@ -1,0 +1,78 @@
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong series
+xe đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia mà một số trang
+bị được mô tả cũng có thể không có sẵn. Điều này
+cũng được áp dụng đối với các chức năng và hệ
+thống an toàn.
+Áp suất lốp xe
+Thông tin an toàn
+Các đặc điểm và áp suất của lốp ảnh hưởng đến:
+» Tuổi thọ của lốp.
+» An toàn giao thông.
+» Sự thoải mái khi lái xe.
+Kiểm tra áp suất
+Qua một thời gian sử dụng, lốp xe sẽ bị giảm áp suất
+tự nhiên.
+Các thiết bị đo áp suất hiển thị đơn vị đo chính xác
+tới 0,1 bar.
+Đối với hệ thống giám sát áp suất lốp: khởi động
+lại sau khi điều chỉnh áp suất lốp.
+
+Các chỉ số áp suất
+Bảng áp suất lốp →T.143, bao gồm tất cả các chỉ
+số áp suất cho các kích thước lốp ở nhiệt độ môi
+trường. Các chỉ số này áp dụng cho các kích thước
+lốp tiêu chuẩn và các nhãn hiệu lốp khuyên dùng.
+Bạn có thể tham khảo thông tin này tại nhà phân
+phối xe.
+Lưu ý những điểm sau để xác định đúng áp suất lốp:
+» Kích thước lốp của xe.
+» Tốc độ lái tối đa cho phép.
+Thường xuyên kiểm tra áp suất lốp xe
+Thường xuyên kiểm tra áp suất lốp và điều
+chỉnh khi cần thiết, ít nhất 2 lần/tháng và
+trước mỗi chuyến đi dài. Nếu không tuân thủ
+theo thì áp suất lốp có thể không đảm bảo,
+dẫn đến tình trạng mất ổn định khi lái xe,
+làm hỏng lốp và có nguy cơ xảy ra tai nạn.
+Lốp nóng lên khi xe chạy và áp suất lốp sẽ tăng
+theo nhiệt độ của lốp. Các chỉ số áp suất lốp là mức
+áp suất đo được khi lốp ở trạng thái lạnh hoặc ở
+nhiệt độ môi trường.
+Chỉ kiểm tra áp suất lốp khi lốp nguội hoặc ở nhiệt độ
+môi trường. Tức là sau khi xe chạy không quá 2 km
+
+[Trang sách 143 — Vành và lốp xe]
+hoặc khi xe đã dừng được ít nhất 2 giờ.
+Bảng áp suất lốp xe
+Để lái xe được thoải mái nhất hãy lưu ý các giá trị áp suất trong bảng áp suất lốp, và điều chỉnh khi cần thiết.
+[Hình nhãn áp suất lốp ở bệ cửa xe bên lái]
+Các giá trị áp suất lốp này có thể được ghi trên nhãn áp suất lốp dán trên bệ cửa xe bên lái.
+Các chỉ số áp suất được đo bằng bar:
+
+Áp suất lốp
+[Bản chép bảng theo vị trí cột trong ảnh. Không suy ý nghĩa các ô trống; các cột mũi tên dưới hình xe giữ thứ tự trái/phải như PDF. Mỗi giá trị ghi bar / kPa.]
+Nhóm lốp bên trái bảng | Biểu tượng tải trong ảnh | Cột mũi tên trái | Cột mũi tên phải
+245/45 R18 100V M&S XL | max; 3 hình người | 2,5 / 250 | 2,5 / 250
+245/45 R18 100V M&S XL | 5 hình người và hành lý | 2,7 / 270 | 3,1 / 310
+245/45 R18 100W XL | max; 3 hình người | 2,5 / 250 | 2,5 / 250
+245/45 R18 100W XL | 5 hình người và hành lý | 2,7 / 270 | 3,1 / 310
+Nhóm lốp bên phải bảng | Hàng tương ứng theo ảnh | Cột mũi tên trái | Cột mũi tên phải
+275/35 ZR19 (100Y); 275/35 R19 100Y XL | hàng trên | [trống] | 2,3 / 230
+275/35 ZR19 (100Y); 275/35 R19 100Y XL | hàng dưới | [trống] | 3,1 / 310
+245/40 ZR19 (98Y); 245/40 R19 98Y XL | hàng trên | 2,3 / 230 | [trống]
+245/40 ZR19 (98Y); 245/40 R19 98Y XL | hàng dưới | 2,6 / 260 | [trống]
+
+Các ký hiệu trên lốp xe
+Kích thước lốp
+245/45 R18 100 Y XL
+245: chiều rộng lốp, mm
+45: tỷ lệ chiều cao/chiều rộng, %
+R: cấu trúc bố dạng tỏa tròn
+18: đường kính vành, inch
+100: chỉ số tải trọng giới hạn
+Y: chỉ số tốc độ giới hạn
+XL: tải trọng thêm, loại lốp này có thể sử dụng áp suất lốp cao hơn để chở nhiều trọng lượng hơn lốp tiêu chuẩn
+M+S: lốp dùng cho mùa đông và tất cả các mùa

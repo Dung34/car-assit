@@ -1,0 +1,77 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 100]
+
+thông báo Call Ended ( Kết thúc
+cuộc gọi) sẽ hiển thị.
+. Cuộc gọi có thể kết thúc do
+người ở đầu dây bên kia ngắt
+thiết bị Bluetooth hoặc bấm
+[biểu tượng tắt tiếng/gác máy] trên bảng điều khiển âm
+thanh trên vô lăng.
+. Sau 5 giây, màn hình trở về
+màn hình trước đó.
+Quay lại số máy vừa gọi
+Nếu cuộc gọi bị dừng, bạn có
+thể quay lại số máy đó trước khi
+hết thời gian bằng cách bấm
+- bên dưới màn hình có nhãn
+Redial ( Gọi lại).
+Gọi một số trong nhật ký cuộc
+gọi
+Bấm PHONE để vào menu
+Phone List (Danh sách điện
+thoại) > xoay MENU để chọn
+Recent Calls (cuộc gọi gần đây)
+> bấm MENU > xoay MENU để
+chọn Missed Calls (Cuộc gọi
+nhỡ), Received Calls (Cuộc gọi
+
+đã nhận) hoặc Sent Calls (Cuộc
+gọi đi), sau đó bấm MENU.
+Danh sách cuộc gọi gần đây
+hiển thị menu trung gian bao
+gồm các cuộc gọi nhỡ, cuộc gọi
+đã nhận, cuộc gọi đi.
+Xoay MENU để chọn tên hoặc số
+điện thoại, sau đó bấm MENU
+để thực hiện cuộc gọi.
+Gọi một số trong danh bạ
+Bấm PHONE để vào menu
+Phone List (Danh sách điện
+thoại) > xoay MENU để chọn
+Contacts ( Danh bạ) > bấm
+MENU > xoay MENU để chọn tên
+hoặc số điện thoại, sau đó bấm
+MENU để thực hiện cuộc gọi.
+Nguồn điện thoại gọi đi cuối
+cùng được giữ lại tại chu kỳ khởi
+động xe tiếp theo nếu người
+dùng kết nối lại điện thoại đã gọi.
+Tải về danh bạ
+Nếu thiết bị Bluetooth hỗ trợ
+chức năng đồng bộ hóa danh
+
+bạ, danh bạ được tự động tải về
+sau khi kết nối.
+- Bạn có thể tải về danh sách
+lịch sử cuộc gọi từ thiết bị
+Bluetooth được kết nối.
+« Không hỗ trợ tính năng sắp
+xếp lịch sử cuộc gọi theo thời
+gian.
+Bạn có thể tải về lịch sử cuộc
+gọi ngay cả khi đang tiến hành
+thao tác khác.
+Bạn không thể bắt đầu quá
+trình tải về khi tắt tính năng tải
+về lịch sử cuộc gọi trong thiết
+bị Bluetooth.
+Sau khi ghép đôi hoàn tất, yêu
+cầu tải về danh bạ sẽ được gửi
+tới điện thoại của bạn. Một số
+điện thoại yêu cầu xác nhận bổ
+sung. Vui lòng kiểm tra điện
+thoại và chấp nhận yêu cầu tải
+về nếu cần.
+Nếu xóa điện thoại đã ghép
+đôi, danh sách lịch sử cuộc gọi
+cũng sẽ bị xóa khỏi hệ thống.

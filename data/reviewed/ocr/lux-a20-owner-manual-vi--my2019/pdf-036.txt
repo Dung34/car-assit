@@ -1,0 +1,68 @@
+Hệ thống điều khiển cân bằng điện tử
+ESC
+Đèn chỉ báo lỗi
+(①)	Phanh
+(!)	Cảnh báo áp suất lốp
+Cảnh báo thắt dây đai an toàn
+Đèn cảnh báo túi khí
+Cảnh báo hệ thống trợ lực lái
+Cảnh báo hệ thống chống bó cứng
+phanh ABS
+Cảnh báo lỗi hộp số
+Cảnh báo sắp hết nhiên liệu
+Cảnh báo hệ thống sạc điện
+Cảnh báo nhiệt độ nước làm mát
+
+Cảnh báo mức dầu động cơ
+Hệ thống kiểm soát hành trình
+!	Có ít nhất 1 thông báo kiểm tra được
+hiển thị hoặc được lưu trữ
+Thông báo bằng chữ
+Thông báo bằng chữ kèm theo biểu tượng trên
+cụm đồng hồ giải thích cho thông báo kiểm tra và
+ý nghĩa của các đèn cảnh báo và hiển thị
+Thông báo phụ bằng chữ
+Thông tin bổ sung như nguyên nhân gây lỗi hoặc
+hành động cần phải thực hiện, sẽ có thể được tra
+cứu qua tính năng kiểm tra.
+Thông tin bổ sung của tin nhắn khẩn cấp được
+hiển thị tự động trên màn hình điều khiển.
+Biểu tượng
+Tùy theo thông báo kiểm tra, có thể lựa chọn các
+tính năng dưới đây:
+[biểu tượng sách] “Hướng dẫn sử dụng”
+Hiển thị thông tin bổ sung về thông báo kiểm tra
+trong Hướng dẫn sử dụng tích hợp trên xe.
+» [biểu tượng cảnh báo] “Yêu cầu dịch vụ” Liên hệ trung tâm dịch vụ
+
+» [biểu tượng hỗ trợ] “Hỗ trợ dọc đường” Liên hệ dịch vụ hỗ trợ dọc
+đường
+Ẩn thông báo Kiểm tra
+OK	Nhấn nút OK trên công tắc vô lăng đa năng.
+>»	Một số thông báo kiểm tra hiện liên tục cho
+đến khi khắc phục được lỗi. Nếu cùng lúc xảy
+ra nhiều lỗi, các thông báo sẽ hiển thị liên tiếp.
+Có thể ẩn các thông báo này sau khoảng 10
+giây. Sau thời gian này, thông báo sẽ tự động
+hiện lại.
+Các thông báo kiểm tra khác sẽ tự động biến
+mất sau khoảng 20 giây. Thông báo được lưu
+và sẽ hiện lại sau đó.
+Hiện thông báo kiểm tra đã được lưu
+1. “Thông tin xe”
+2. “Tình trạng xe”
+3. [Biểu tượng cảnh báo trong PDF] “Kiểm tra”
+4. Lựa chọn thông báo bằng chữ
+Thông báo sau khi kết thúc hành trình
+Các thông báo đặc biệt được hiển thị trong quá
+trình lái xe sẽ được hiển thị lại sau khi tắt khóa khởi
+động.
+
+Đồng hồ nhiên liệu
+Xe bị nghiêng có thể làm màn hình hiển thị bị sai
+khác. Gợi ý nạp nhiên liệu. →T.138
+E	F
+Đồng hồ đo số vòng quay động cơ
+Tránh để động cơ chạy ở vùng cảnh báo màu đỏ.
+Trong phạm vi này, nguồn cung nhiên liệu sẽ bị
+gián đoạn để bảo vệ động cơ.

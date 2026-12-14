@@ -1,0 +1,68 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 92]
+
+lượng ở dải âm lượng thấp,
+tương ứng với sự thay đổi tốc
+độ xe
+« Medium-Low ( Trung bình-
+thấp): Điều chỉnh âm lượng ở
+dải âm lượng Trung bình -Thấp
+- Medium ( Trung bình): Điều
+chỉnh âm lượng ở dải âm
+lượng trung bình, tương ứng
+với sự thay đổi tốc độ xe.
+- Medium-High ( Trung bình-
+cao): Điều chỉnh âm lượng ở
+dải âm lượng Trung bình - cao
+- High ( Cao): Điều chỉnh âm
+lượng ở dải âm lượng cao hơn,
+tương ứng với sự thay đổi tốc
+độ xe
+Cài đặt âm lượng tối đa lúc
+khởi động
+Cài đặt thủ công để giới hạn
+mức âm lượng tối đa khi khởi
+động.
+Cài đặt ngôn ngữ
+Xoay MENU để chọn Cài đặt
+
+xe trong menu Cài đặt > bấm
+MENU
+> xoay MENU để chọn Ngôn ngữ
+> bấm MENU để vào menu chỉ
+tiết của mục.
+Chọn ngôn ngữ bạn muốn hiển
+thị.
+Khôi phục cài đặt gốc
+Xoay MENU để chọn Cài đặt
+xe trong menu Cài đặt > bấm
+MENU > xoay MENU để chọn
+Khôi phục cài đặt gốc > bấm
+MENU để vào menu chi tiết của
+mục.
+Khôi phục tất cả cài đặt trở lại
+thành cài đặt mặc định.
+Thông tin về phần mềm
+Xoay MENU để chọn Cài đặt
+xe trong menu Cài đặt > bấm
+MENU > xoay MENU để chọn
+Thông tin về phần mềm > bấm
+MENU để vào menu chi tiết của
+mục.
+
+Hiển thị phiên bản phần mềm
+hiện tại.
+Chế độ nhận diện chủ xe
+(Valet mode)
+Chế độ này sẽ khóa hệ thống
+thông tin giải trí và bộ điều
+khiển trên vô lăng. Đồng thời,
+hạn chế truy cập vào các vị trí
+lưu trữ của xe (nếu có).
+Để bật chế độ nhận diện chủ xe,
+nhập mã gồm 4 chữ số và chọn
+Enter bằng cách sử dụng núm
+xoay TUNE > nhập lại mã 4 chữ
+số ở trên.
+Chọn Lock (khóa) hoặc Unlock
+(mở khóa) để khóa hoặc mở
+khóa hệ thống.

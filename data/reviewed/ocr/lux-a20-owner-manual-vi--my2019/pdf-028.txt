@@ -1,0 +1,89 @@
+» Khi người ngồi ghế lái không thắt đai an toàn,
+cửa lái mở và đèn cốt tắt
+Đèn cốt chuyển sang đèn đỗ xe sau khoảng 15
+phút không sử dụng.
+Khi tắt khóa điện, mở hoặc đóng cửa bên lái, tháo
+dây đai an toàn bên lái, xe sẽ vẫn ở chế độ chờ.
+Chế độ chờ
+Ấn nút công tắc động cơ khi xe ở trạng thái không
+hoạt động, chế độ chờ được kích hoạt. Chế độ chờ
+sẽ tự động tắt trong vòng 20 phút khi không sử
+dụng.
+Khởi động động cơ:
+Gợi ý
+Khu vực kín khí
+Không để động cơ hoạt động trong các
+khu vực kín khí, do nguy cơ hít phải khí thải
+có thể dẫn đến bất tỉnh và tử vong. Trong
+khí thải có chứa carbon monoxit, một loại
+khí rất độc không màu, không mùi.
+
+Xe không có người
+Không để động cơ hoạt động khi trên xe
+không có người vì có thể gây nguy hiểm
+cho người xung quanh. Trước khi ra khỏi
+xe, cài phanh tay và cần số về vị trí P hoặc
+số trung gian để xe không thể di chuyển.
+Khởi động lại liên tiếp
+Tránh khởi động xe nhiều lần mà không
+thành công hoặc khởi động xe nhiều lần
+liên tiếp. Nếu không, nhiên liệu sẽ không
+được đốt cháy hoặc không đủ để đốt cháy
+gây hiện tượng quá nhiệt và làm hỏng bộ
+trung hòa khí xả.
+Không đợi động cơ nóng lên khi xe đang đứng yên.
+Bắt đầu lái xe với tốc độ động cơ vừa phải để làm
+nóng động cơ.
+Khởi động động cơ:
+1. Nhấn bàn đạp phanh.
+2. Nhấn công tắc động cơ.
+Hệ thống khởi động tự động kích hoạt trong 1
+khoảng thời gian nhất định và sẽ dừng khi động
+cơ khởi động.
+
+Dừng động cơ
+Tắt động cơ
+1. Chọn số P khi xe đã dừng
+2. Ấn công tắc động cơ
+Động cơ tắt.
+Chế độ chờ bật.
+3. Cài phanh tay.
+Gợi ý
+Luôn giữ điều khiển từ xa bên mình
+Mang theo điều khiển từ xa khi ra khỏi xe
+để tránh trẻ nhỏ khởi động động cơ.
+Cài phanh tay và các biện pháp bảo vệ
+cần thiết
+Cài chắc phanh tay khi đỗ xe, nếu không,
+xe có thể chuyển động. Khi đỗ xe trên dốc,
+cân nhắc các biện pháp an toàn hơn, như
+đánh lái có thể hạn chế chuyển động của
+bánh xe.
+Trước khi lái xe vào khu vực rửa xe
+Để xe có thể di chuyển vào khu vực rửa xe, lưu ý
+các thông tin có liên quan đến việc rửa xe tự động
+→T.178
+
+Chức năng Khởi động/Dừng động cơ tự động
+Khái niệm
+Chức năng Khởi động/Dừng động cơ tự động giúp
+người dùng tiết kiệm nhiên liệu. Hệ thống sẽ ngắt
+động cơ khi dừng, ví dụ như tắc đường hoặc khi
+dừng đèn đỏ... Khóa điện vẫn ở trạng thái bật. Động
+cơ sẽ tự động khởi động trở lại để tiếp tục lái xe.
+Một số bộ phận xe có thể bị mòn do ảnh hưởng
+của hệ thống này.
+Chế độ tự động
+Chức năng Khởi động/Dừng động cơ tự động tự
+động được kích hoạt sau khi khởi động động cơ.
+Chức năng này sẽ hoạt động khi vận tốc xe đạt
+trên 8 km/h.
+Dừng động cơ
+Động cơ tự động tắt khi có tín hiệu dừng và thỏa
+mãn đồng thời các điều kiện sau:
+» Cần số ở vị trí D
+» Vẫn đạp phanh khi xe đang đứng yên
+» Dây đai an toàn của lái xe đã được cài và cửa
+bên lái đã đóng
+Lượng khí của điều hòa giảm khi động cơ được
+ngắt.

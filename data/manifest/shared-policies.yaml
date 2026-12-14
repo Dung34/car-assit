@@ -1,0 +1,47 @@
+# 3 tài liệu chung (model: null): chính sách bảo hành, dịch vụ bảo dưỡng, dịch vụ sửa chữa.
+# Trang vinfastauto.com chặn bot: bản Markdown lưu tay ngày 2026-11-06, phân phối qua Google Drive
+# (hỏi nhóm để lấy link). File local: raw/<doc_id>.md.
+# Metadata/checksum giống shared.yaml; không gồm tài liệu cứu hộ.
+sources:
+  - doc_id: shared-warranty-policy-vi--2026-11-06
+    title: Chính sách bảo hành ô tô VinFast
+    source_uri: https://vinfastauto.com/vn_vi/chinh-sach-bao-hanh-oto
+    format: markdown
+    doc_type: warranty_policy
+    brand: VinFast
+    model: null
+    model_year: null
+    vehicle_group: null
+    language: vi
+    effective_date: null
+    checksum_sha256: 2a907a4decd0987bc284716127321612ef8fb75b7540dc9c3e24e38134c5d379
+    retrieved_at: "2026-11-06T17:08:30+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  - doc_id: shared-maintenance-service-vi--2026-11-06
+    title: Dịch vụ bảo dưỡng ô tô VinFast
+    source_uri: https://vinfastauto.com/vn_vi/dich-vu-bao-duong-oto
+    format: markdown
+    doc_type: service_policy
+    brand: VinFast
+    model: null
+    model_year: null
+    vehicle_group: null
+    language: vi
+    effective_date: null
+    checksum_sha256: 13890e0ab585199e8de42b2db5fcad2f33328aaa41cdd06ad7e35a79de9aba3f
+    retrieved_at: "2026-11-06T17:23:57+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ
+  - doc_id: shared-repair-service-vi--2026-11-06
+    title: Dịch vụ sửa chữa ô tô VinFast
+    source_uri: https://vinfastauto.com/vn_vi/dich-vu-sua-chua-oto
+    format: markdown
+    doc_type: service_policy
+    brand: VinFast
+    model: null
+    model_year: null
+    vehicle_group: null
+    language: vi
+    effective_date: null
+    checksum_sha256: 24b6cac840a60b68faf0493887941d3437546d1b47c331cfcbe7f191d51dc169
+    retrieved_at: "2026-11-06T17:19:57+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

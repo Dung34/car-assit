@@ -1,0 +1,50 @@
+Chế độ lái Comfort (thoải mái)
+› Trên các bề mặt không bằng phẳng như đường
+xóc.
+» Trong các tòa nhà lớn có những bức tường
+vuông góc và phẳng như trong các ga-ra ngầm.
+» Khi xả mạnh.
+» Do các nguồn siêu âm khác như máy quét, máy
+lau bằng hơi nước cao áp hoặc đèn neon.
+Lỗi
+Một thông báo kiểm tra hiện lên.
+Phạm vi của cảm biến được thể hiện là vùng bóng
+mờ trên màn hình điều khiển.
+PDC không hoạt động. Cần kiểm tra lại hệ thống.
+Để đảm bảo hoạt động của toàn hệ thống:
+» Giữ cảm biến sạch sẽ và không bị đóng băng.
+» Không dán bất kỳ hình dán nào lên cảm biến.
+» Khi rửa xe bằng vòi cao áp, không xịt vào cảm
+biến quá lâu và giữ khoảng cách tối thiểu là
+30 cm.
+Hệ thống quan sát quanh xe
+Khái niệm
+Hệ thống quan sát quanh xe bao gồm hệ thống
+hỗ trợ camera sau, hệ thống camera trước và bên
+cạnh xe, có thể giúp lái xe khi đỗ, điều khiển và ở
+
+những khu vực lối ra và giao lộ phức tạp.
+» Camera sau
+» Camera toàn cảnh
+Camera sau
+Khái niệm
+Camera sau hỗ trợ khi đỗ xe hoặc đi lùi. Khu vực
+phía sau xe được thể hiện trên màn hình điều
+khiển.
+Gợi ý
+Kiểm tra tình hình giao thông xung quanh xe bằng
+mắt thường. Nếu không, tai nạn có thể xảy ra do
+những người tham gia giao thông hoặc những vật
+thể nằm ngoài phạm vi quan sát của camera.
+Tổng quan
+Camera
+Camera nằm ở cửa hậu. Chất lượng hình ảnh có
+thể kém đi do bụi bẩn.
+Lau thấu kính → T.185
+Bật/Tắt
+Bật tự động
+Khi động cơ đang hoạt động, cài cần số vào vị trí R.
+Hình ảnh của camera sau sẽ hiện lên nếu như hệ
+thống đã được bật.
+Tự động tắt khi đang di chuyển về phía trước
+99

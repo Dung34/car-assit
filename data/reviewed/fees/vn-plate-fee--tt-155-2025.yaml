@@ -1,0 +1,111 @@
+doc_id: vn-plate-fee--tt-155-2025
+checksum_sha256: 68ac50fc537463b7374035b2659cc918b5367caef9991b80be2b73bae9d361c4
+doc_family: vn-plate-fee--tt-155-2025
+reviewed_by: Duong
+extractor_version: manual-fee-v1
+valid_from: '2026-01-01'
+fee_rules:
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf#page=6
+  source_quote: 'I.2 Xe ô tô chở người từ 9 chỗ trở xuống (bao gồm cả xe con pick-up): Khu vực I 14.000.000;
+    Khu vực II 140.000 (đồng/lần/xe)'
+  fee_type: plate_fee
+  region: hanoi
+  vehicle_class: passenger_lt6
+  calc: fixed_vnd
+  amount_vnd: 14000000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf#page=6
+  source_quote: 'I.2 Xe ô tô chở người từ 9 chỗ trở xuống (bao gồm cả xe con pick-up): Khu vực I 14.000.000;
+    Khu vực II 140.000 (đồng/lần/xe)'
+  fee_type: plate_fee
+  region: hcmc
+  vehicle_class: passenger_lt6
+  calc: fixed_vnd
+  amount_vnd: 14000000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf#page=6
+  source_quote: 'I.2 Xe ô tô chở người từ 9 chỗ trở xuống (bao gồm cả xe con pick-up): Khu vực I 14.000.000;
+    Khu vực II 140.000 (đồng/lần/xe)'
+  fee_type: plate_fee
+  vehicle_class: passenger_lt6
+  calc: fixed_vnd
+  amount_vnd: 140000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf#page=6
+  source_quote: 'I.2 Xe ô tô chở người từ 9 chỗ trở xuống (bao gồm cả xe con pick-up): Khu vực I 14.000.000;
+    Khu vực II 140.000 (đồng/lần/xe)'
+  fee_type: plate_fee
+  region: hanoi
+  vehicle_class: passenger_6_9
+  calc: fixed_vnd
+  amount_vnd: 14000000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf#page=6
+  source_quote: 'I.2 Xe ô tô chở người từ 9 chỗ trở xuống (bao gồm cả xe con pick-up): Khu vực I 14.000.000;
+    Khu vực II 140.000 (đồng/lần/xe)'
+  fee_type: plate_fee
+  region: hcmc
+  vehicle_class: passenger_6_9
+  calc: fixed_vnd
+  amount_vnd: 14000000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf#page=6
+  source_quote: 'I.2 Xe ô tô chở người từ 9 chỗ trở xuống (bao gồm cả xe con pick-up): Khu vực I 14.000.000;
+    Khu vực II 140.000 (đồng/lần/xe)'
+  fee_type: plate_fee
+  vehicle_class: passenger_6_9
+  calc: fixed_vnd
+  amount_vnd: 140000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf#page=6
+  source_quote: 'I.2 Xe ô tô chở người từ 9 chỗ trở xuống (bao gồm cả xe con pick-up): Khu vực I 14.000.000;
+    Khu vực II 140.000 (đồng/lần/xe)'
+  fee_type: plate_fee
+  region: hanoi
+  vehicle_class: pickup
+  calc: fixed_vnd
+  amount_vnd: 14000000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf#page=6
+  source_quote: 'I.2 Xe ô tô chở người từ 9 chỗ trở xuống (bao gồm cả xe con pick-up): Khu vực I 14.000.000;
+    Khu vực II 140.000 (đồng/lần/xe)'
+  fee_type: plate_fee
+  region: hcmc
+  vehicle_class: pickup
+  calc: fixed_vnd
+  amount_vnd: 14000000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf#page=6
+  source_quote: 'I.2 Xe ô tô chở người từ 9 chỗ trở xuống (bao gồm cả xe con pick-up): Khu vực I 14.000.000;
+    Khu vực II 140.000 (đồng/lần/xe)'
+  fee_type: plate_fee
+  vehicle_class: pickup
+  calc: fixed_vnd
+  amount_vnd: 140000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf#page=6
+  source_quote: 'I.1 Xe ô tô, trừ xe ô tô quy định tại điểm 2, điểm 3 Mục này: Khu vực I 350.000; Khu
+    vực II 100.000 (đồng/lần/xe)'
+  fee_type: plate_fee
+  region: hanoi
+  vehicle_class: cargo_van
+  calc: fixed_vnd
+  amount_vnd: 350000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf#page=6
+  source_quote: 'I.1 Xe ô tô, trừ xe ô tô quy định tại điểm 2, điểm 3 Mục này: Khu vực I 350.000; Khu
+    vực II 100.000 (đồng/lần/xe)'
+  fee_type: plate_fee
+  region: hcmc
+  vehicle_class: cargo_van
+  calc: fixed_vnd
+  amount_vnd: 350000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/19/155signed-17688179776971709387288.pdf#page=6
+  source_quote: 'I.1 Xe ô tô, trừ xe ô tô quy định tại điểm 2, điểm 3 Mục này: Khu vực I 350.000; Khu
+    vực II 100.000 (đồng/lần/xe)'
+  fee_type: plate_fee
+  vehicle_class: cargo_van
+  calc: fixed_vnd
+  amount_vnd: 100000
+  valid_from: '2026-01-01'

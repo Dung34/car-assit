@@ -1,0 +1,66 @@
+[Đầu trang nguồn: Vận hành và lái xe | 146]
+
+Phanh
+Phanh
+Hệ thống phanh bao gồm hai
+mạch phanh độc lập.
+Nếu một mạch phanh hỏng,
+vẫn có thể phanh xe bằng mạch
+còn lại. Tuy nhiên, phanh chỉ
+có hiệu quả khi đạp mạnh bàn
+đạp phanh. Nếu quãng đường
+phanh dài hơn, liên hệ ngay
+xưởng sửa chữa để được hỗ trợ
+trước khi tiếp tục hành trình.
+Khi động cơ không chạy, bộ trợ
+lực phanh không hoạt động sau
+khi đã nhấn bàn đạp phanh một
+hoặc hai lần.
+Hiệu quả phanh không giảm,
+nhưng cần dùng nhiều lực hơn
+khi phanh. Đây là điểm đặc biệt
+quan trọng cần lưu ý khi kéo
+xe. Đèn báo điều khiển [biểu tượng cảnh báo phanh]. Đèn
+
+cảnh báo Hệ thống phanh và ly
+hợp ➜ T.54.
+Hệ thống chống bó cứng
+phanh ( ABS)
+Hệ thống chống bó cứng phanh
+(ABS) giúp bánh xe không bị khóa
+cứng.
+ABS bắt đầu điều chỉnh áp lực
+phanh ngay sau khi nhận thấy
+bánh xe có xu hướng bị khóa. Xe
+vẫn có thể đánh lái được, ngay
+cả khi phanh gấp.
+Có thể nhận biết điều khiển ABS
+qua xung trên bàn đạp phanh
+và âm thanh trong quá trình
+ABS hoạt động.
+Để tối ưu hiệu quả phanh, nhấn
+hết bàn đạp phanh trong suốt
+quá trình phanh, dù lúc này bàn
+đạp phanh bị rung. Không giảm
+lực đạp trên bàn đạp phanh.
+Sau khi khởi động, hệ thống tự
+kiểm tra và bạn có thể nghe thấy
+
+âm thanh của quá trình này.
+Đèn báo điều khiển [biểu tượng ABS]. Đèn
+cảnh báo Hệ thống chống bó
+cứng phanh ( ABS) ➜ T.54.
+■	Đèn phanh thích ứng
+Trong khi phanh hoàn toàn, cả 3
+đèn phanh nháy sáng trong thời
+gian điều khiển ABS.
+Lỗi
+[Biểu tượng tam giác cảnh báo] CẢNH BÁO
+Nếu hệ thống ABS lỗi, bánh xe
+có thể sẽ bị khóa do lực phanh
+nặng hơn bình thường. ABS
+không còn tác dụng nữa. Khi
+phanh gấp, không thể đánh lái
+được và xe có thể bị lệch.
+Liên hệ ngay xưởng sửa chữa để
+khắc phục sự cố.

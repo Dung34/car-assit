@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from src.domain.documents import RetrievalMethod, RetrievedChunk, SearchFilter
 from src.domain.ports import Embedder
-from src.indexing.vector_store import VectorStore
-from src.retrieval.filters import allowed_doc_ids
+from src.retrieval.filters import DocumentCatalog, allowed_doc_ids
+from src.storage.vector_store import PgVectorStore
 
 
 class DenseRetriever:
@@ -13,14 +13,20 @@ class DenseRetriever:
 
     method: RetrievalMethod = "dense"
 
-    def __init__(self, embedder: Embedder, store: VectorStore) -> None:
+    def __init__(
+        self,
+        embedder: Embedder,
+        store: PgVectorStore,
+        documents: DocumentCatalog | None = None,
+    ) -> None:
         self._embedder = embedder
         self._store = store
+        self._documents = documents
 
     def search(
         self, query: str, top_k: int = 5, filters: SearchFilter | None = None
     ) -> list[RetrievedChunk]:
-        allowed = allowed_doc_ids(filters, self.method)
+        allowed = allowed_doc_ids(filters, self._documents)
         # Trả rỗng sớm để không tốn một lần gọi API embed
         if top_k <= 0 or not query.strip() or allowed == set():
             return []

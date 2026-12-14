@@ -1,0 +1,30 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-vinclub-loyalty-2026-08-vi--v1
+checksum_sha256: e7664b8213276f3b498b6c12db47ee1d6ff5656a4bcabe4bb64df1826a746798
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-0108dd8ba32f
+  section: '1. Thời gian áp dụng: Áp dụng từ ngày 01/08/2024 cho đến khi có thông báo mới.'
+  valid_from: '2024-08-01'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '1. Thời gian áp dụng: Áp dụng từ ngày 01/08/2024 cho đến khi có thông báo mới.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-cda46f64fb1b
+  section: '2. Nội dung chính sách ưu đãi:'
+  valid_from: '2026-08-01'
+  valid_to: '2026-10-31'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: • Áp dụng đối với xe được xuất hóa đơn trong thời gian từ ngày 01/08/2026 đến hết ngày 31/10/2026.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.

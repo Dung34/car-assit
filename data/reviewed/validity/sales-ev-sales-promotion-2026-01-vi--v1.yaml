@@ -1,0 +1,215 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-ev-sales-promotion-2026-01-vi--v1
+checksum_sha256: 2c63e37350102c1f23cc415f8bbd87f4ca908a7e4aa173e2ae20f2d1f3ee70b9
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-3524cdcbf0e2
+  section: '1. Chính sách ưu đãi cọc sớm VF MPV 7:'
+  valid_from: '2026-01-20'
+  valid_to: '2026-02-15'
+  end_condition: fixed_date
+  date_basis: purchase_date
+  models:
+  - VF MPV 7
+  date_precision: day
+  evidence:
+    page: 1
+    text: '- Khách hàng/Đại lý phân phối tiên phong đặt cọc mua xe VF MPV7 từ ngày 20/01/2026 đến hết ngày 15/02/2026 online qua website của VinFast sẽ được tặng 2 năm bảo hiểm'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-3bd469047dba
+  section: '2. Chương trình Mãnh liệt vì Tương lai Xanh:'
+  valid_from: '2026-01-04'
+  valid_to: '2026-12-31'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '- Thời gian áp dụng: Từ ngày 04/01/2026 đến ngày 31/12/2026 theo ngày xuất hóa đơn.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-d8bccc556426
+  section: '3. Chính sách “Mua xe 0 Đồng”:'
+  valid_from: '2026-01-04'
+  valid_to: '2026-12-31'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '- Thời gian áp dụng: Từ ngày 04/01/2026 đến 31/12/2026 theo ngày xuất hóa đơn.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-0d3bbbd3960d
+  section: '4. Chính sách ưu đãi cho VF 6 Eco, VF 7 Eco và Limo Green:'
+  valid_from: '2025-12-04'
+  valid_to: '2026-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models:
+  - VF 3
+  date_precision: day
+  evidence:
+    page: 2
+    text: VF 3 Eco – Tiêu chuẩn 1 - Giảm giá 3.000.000 VNĐ/xe (đã bao gồm VAT). Từ ngày 04/12/2025 đến hết ngày 10/2/2026 theo ngày
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-097dce5086b4
+  section: '4. Chính sách ưu đãi cho VF 6 Eco, VF 7 Eco và Limo Green:'
+  valid_from: '2025-12-13'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models:
+  - VF 6
+  date_precision: day
+  evidence:
+    page: 2
+    text: VF 6 Eco 2025 - Tặng 2 năm bảo hiểm vật chất. Gói bảo hiểm Từ ngày 13/12/2025 đến khi có thông báo mới.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-bb1f4e7ec3a1
+  section: '4. Chính sách ưu đãi cho VF 6 Eco, VF 7 Eco và Limo Green:'
+  valid_from: '2025-10-03'
+  valid_to: '2026-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models:
+  - VF 7
+  date_precision: day
+  evidence:
+    page: 2
+    text: VF 7 Plus – Tiêu chuẩn 1 (1 cầu) Giảm giá 50.000.000 VNĐ/xe (đã bao gồm VAT). Từ ngày 03/10/2025 đến hết ngày 10/02/2026.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-8f904e18f3af
+  section: '4. Chính sách ưu đãi cho VF 6 Eco, VF 7 Eco và Limo Green:'
+  valid_from: '2025-10-10'
+  valid_to: '2026-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: Plus – Tiêu chuẩn 1 (2 cầu) Từ ngày 10/10/2025 đến hết ngày 10/02/2026.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-520c4fb1fe94
+  section: '4. Chính sách ưu đãi cho VF 6 Eco, VF 7 Eco và Limo Green:'
+  valid_from: '2025-10-10'
+  valid_to: '2026-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: Plus – Nâng cấp Từ ngày 10/10/2025 đến hết ngày 10/02/2026.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-c107cb61b163
+  section: '4. Chính sách ưu đãi cho VF 6 Eco, VF 7 Eco và Limo Green:'
+  valid_from: '2025-12-06'
+  valid_to: '2026-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: Plus – Tiêu chuẩn 2 (2 cầu) Giảm giá 30.000.000 VNĐ/xe (đã bao gồm VAT). Từ ngày 06/12/2025 đến hết ngày 10/02/2026.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-68e9f4471b0e
+  section: '4. Chính sách ưu đãi cho VF 6 Eco, VF 7 Eco và Limo Green:'
+  valid_from: '2025-12-06'
+  valid_to: '2026-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models:
+  - VF 8
+  date_precision: day
+  evidence:
+    page: 2
+    text: VF 8 Eco 2 cầu (bản Việt Nam) Giảm giá 50.000.000 VNĐ/xe (đã bao gồm VAT). Từ ngày 06/12/2025 đến hết ngày 10/02/2026 theo ngày
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-fad7e1b93141
+  section: '4. Chính sách ưu đãi cho VF 6 Eco, VF 7 Eco và Limo Green:'
+  valid_from: '2025-12-06'
+  valid_to: '2026-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: Eco 1 cầu (bản Việt Nam) Giảm giá 20.000.000 VNĐ/xe (đã bao gồm VAT). Từ ngày 06/12/2025 đến hết ngày 10/02/2026 theo ngày
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-d1b1ae00edcd
+  section: '5. Chương trình tặng rượu Tri ân Khách hàng Tết 2026:'
+  valid_from: '2025-12-01'
+  valid_to: '2026-02-10'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: '- Đối tượng áp dụng: Khách hàng mua xe và xuất hóa đơn từ 01/12/2025 đến hết 10/02/2026 (bao gồm cả khách hàng cá nhân mua xe từ Doanh nghiệp vận tải).'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-f9632c33500f
+  section: '6. Chính sách ưu đãi cho xe công vụ:'
+  valid_from: '2025-07-15'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 3
+    text: 'o Đối với xe mua qua kênh O2O: Từ ngày 15/07/2025 cho đến khi có thông báo mới.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-e01bd9009c0c
+  section: '6. Chính sách ưu đãi cho xe công vụ:'
+  valid_from: '2025-08-13'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 3
+    text: 'o Đối với xe mua qua kênh Đại lý: Từ ngày 13/08/2025 cho đến khi có thông báo mới.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-cb69a35b2dea
+  section: '7. Chính sách chuyển đổi xanh:'
+  valid_from: '2025-07-24'
+  valid_to: '2026-01-04'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 3
+    text: Thành phố Hà Nội Từ ngày 24/07/2025 đến hết ngày 04/01/2026.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-3e0f37be2ae4
+  section: '7. Chính sách chuyển đổi xanh:'
+  valid_from: '2025-07-30'
+  valid_to: '2026-01-04'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 3
+    text: Thành phố Hồ Chí Minh, Tỉnh An Giang Từ ngày 30/07/2025 đến hết ngày 04/01/2026.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-dca9f6dc2a93
+  section: '7. Chính sách chuyển đổi xanh:'
+  valid_from: '2025-08-14'
+  valid_to: '2026-01-04'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 3
+    text: Địa phương khác Từ ngày 14/08/2025 đến hết ngày 04/01/2026.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.

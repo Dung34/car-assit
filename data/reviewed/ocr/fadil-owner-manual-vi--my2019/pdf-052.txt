@@ -1,0 +1,10 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 50]
+
+Các đèn báo hiệu điều khiển trên cụm đồng hồ
+[Mô tả biên tập từ hình nguồn độ phân giải cao; các số màn hình là minh họa, không phải thông số vận hành đo được.]
+Bên trái: đồng hồ vòng tua có vạch 1–8, đơn vị x1000/min. Bên phải: đồng hồ tốc độ có các vạch 0–220, đơn vị km/h.
+Dải trên: nhiệt độ nước có vạch 50, 90, 130 và biểu tượng nhiệt kế; nhiên liệu có vạch 0, 1/2, 1 và biểu tượng bơm nhiên liệu.
+Màn hình giữa có SHIFT, chữ số minh họa 8, các biểu tượng dây đai, biểu tượng dầu với %, AVG, đơn vị nhiên liệu/tiêu hao, hình xe, hình sách thông tin, CODE, miles và km. Các dãy số 8 dùng để minh họa toàn bộ đoạn hiển thị.
+Các biểu tượng trong đồng hồ trái: đèn pha, bơm nhiên liệu, ABS, xe trượt OFF, cửa mở, bình dầu, đèn vị trí, mũi tên trái, bàn chân/bàn đạp, ắc quy, động cơ, động cơ với mũi tên xuống, xe trượt và nhiệt kế.
+Các biểu tượng trong đồng hồ phải: ổ khóa/xe, dây đai, P với sóng cảnh báo đỗ xe, dấu chấm than phanh, xe với cờ lê, đèn sương mù, mũi tên phải, túi khí, vô lăng với dấu chấm than, lốp với dấu chấm than, nắp capô mở và TC gạch chéo.
+[Giữ ảnh gốc để xem vị trí và hình dạng; ý nghĩa thao tác của đèn cần đối chiếu phần chú giải và hướng dẫn tương ứng, không suy chỉ từ hình.]

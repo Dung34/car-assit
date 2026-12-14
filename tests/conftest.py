@@ -10,8 +10,8 @@ import pytest
 from pypdf import PdfWriter
 from pypdf.generic import DecodedStreamObject, DictionaryObject, NameObject
 
+from src.core.files import checksum_file
 from src.domain.documents import Document
-from src.ingestion.validate import checksum_file
 
 
 @pytest.fixture

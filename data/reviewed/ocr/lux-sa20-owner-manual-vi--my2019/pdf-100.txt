@@ -1,0 +1,48 @@
+Chế độ lái Comfort (thoải mái)
+Hệ thống sẽ tắt khi vượt quá tốc độ (15 km/h) hoặc
+xe đi được một quãng đường nhất định (50 m).
+Bật lại hệ thống nếu cần thiết.
+Tự động tắt khi đang di chuyển lùi
+Hệ thống tắt khi vượt quá tốc độ nhất định
+(15 km/h) và bật lại khi tốc độ xe nhỏ hơn một tốc
+độ nhất định (10 km/h).
+Hiển thị trên màn hình điều khiển
+Các yêu cầu chức năng
+» Camera sau bật.
+» Cửa hậu đóng hoàn toàn.
+Lộ trình
+» Được thể hiện trên hình ảnh của camera sau khi
+hiện lên hình ảnh khu vực phía sau.
+» Giúp bạn ước chừng khoảng trống cần thiết để
+đỗ xe và điều khiển xe trên đường dốc.
+» Độc lập với góc bẻ lái hiện tại và được điều chỉnh
+liên tục so với di chuyển của vô lăng.
+Camera toàn cảnh
+Khái niệm
+Camera toàn cảnh tích hợp với camera sau, hỗ
+trợ trong việc đỗ và điều khiển xe. Khu vực xung
+quanh cửa và khu vực đường xung quanh xe được
+thể hiện trên màn hình quan sát.
+Thông tin chung
+Hình ảnh được ghi bởi cả 2 camera tích hợp trong
+các gương chiếu hậu bên ngoài, camera ở lưới tản
+nhiệt trên phía trước và camera sau. Phạm vi tối
+thiểu cách cạnh, đầu và đuôi xe 2 m. Theo đó, hệ
+thống sẽ dễ dàng dò ra các chướng ngại vật có
+độ cao bằng độ cao của các gương chiếu hậu bên
+ngoài
+Kiểm tra tình hình giao thông xung
+quanh xe bằng mắt thường. Nếu không,
+có thể xảy ra tai nạn do người tham gia
+giao thông hoặc các vật thể nằm ngoài
+tầm quan sát của các camera.
+Tổng quan
+Nút bấm
+Chỉ có khi xe được trang bị hệ thống quan sát
+quanh xe, người dùng có thể dùng nút bấm để
+kích hoạt /tắt bằng tay.
+Camera
+Các camera quan sát quanh xe được đặt ở đáy của
+gương chiếu hậu bên ngoài và trên lưới tản nhiệt
+đầu xe đến camera sau. Chất lượng hình ảnh có
+100

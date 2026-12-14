@@ -1,0 +1,44 @@
+An toàn
+trường hợp khẩn cấp hoặc kích hoạt túi
+khí ngoài ý muốn, và có thể gây thương
+tích.
+Các thông tin và cảnh báo trên túi khí cũng có trên
+tấm chắn nắng.
+Hệ thống túi khí sẵn sàng hoạt động
+Khi bật khóa điện, đèn báo trong cụm đồng
+hồ sáng trong một thời gian ngắn cho biết
+toàn bộ hệ thống túi khí và bộ căng đai đã
+sẵn sàng hoạt động.
+Lỗi hệ thống túi khí
+» Đèn báo không sáng khi bật khóa điện.
+» Đèn báo sáng liên tục.
+Khi có lỗi cần kiểm tra hệ thống túi khí
+ngay
+Kiểm tra hệ thống túi khí ngay lập tức khi
+xảy ra lỗi, nếu không hệ thống sẽ không
+hoạt động chính xác trong trường hợp xảy
+ra tai nạn nghiêm trọng.
+
+Để chân trong khu vực để chân
+Đảm bảo hành khách phía trước để chân
+trong khu vực để chân, nếu không túi khí
+bên phụ trước có thể hoạt động không
+đúng cách.
+Hệ thống theo dõi áp suất lốp gián tiếp iTPMS
+Khái niệm
+iTPMS là hệ thống theo dõi áp suất lốp gián tiếp
+thông qua cảm biến và xử lý tín hiệu, có thể theo
+dõi được áp suất của 1-4 lốp xe.
+Hệ thống không trực tiếp đo áp suất của lốp xe.
+iTPMS sử dụng 2 nguyên lý để phát hiện ra lốp bị
+non hơi: thứ nhất là theo dõi thay đổi bán kính
+quay bánh xe và nguyên lý thứ hai là theo dõi sự
+dao động trong chuyển động quay của bánh xe.
+Kết hợp thông tin nêu trên sẽ cho ra tín hiệu có
+thể phát hiện tình trạng không đủ áp suất trên
+bánh xe.
+Các yêu cầu chức năng
+Chỉ kích hoạt hệ thống khi áp suất lốp chính đang
+ở trạng thái tiêu chuẩn, nếu không sẽ không đảm
+bảo độ tin cậy của hệ thống. Khởi động lại hệ
+87

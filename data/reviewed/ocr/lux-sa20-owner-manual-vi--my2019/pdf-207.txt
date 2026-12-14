@@ -1,0 +1,19 @@
+Bản đồ dẫn đường
+2 Hạng mục
+Trong menu này, các điểm yêu thích được phân chia theo hạng mục.
+3 Tìm kiếm xung quanh
+Có thể chọn các điểm yêu thích gần đó được liệt kê trong menu này.
+4 Phối hợp
+Trong menu này, có thể tùy chỉnh bản đồ bằng tay để tùy chọn điểm đến.
+5 Lịch sử
+Trong menu này, bạn có thể tìm thấy đích đến đã từng tìm kiếm trước đó.
+6 Yêu thích
+Bạn có thể tìm kiếm đích đến đã đặt trong danh sách yêu thích.
+Tổng quan màn hình hiển thị
+[Hình minh họa bản đồ và thanh nút:Search;Stop guidance;Traffic info;Route info]
+1. Thanh chức năng
+2. Trường trạng thái phía trên
+3. Trường trạng thái phía dưới
+4. Vị trí hiện tại
+5. Lộ trình
+207

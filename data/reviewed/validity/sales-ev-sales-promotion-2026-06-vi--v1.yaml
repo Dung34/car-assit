@@ -1,0 +1,294 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-ev-sales-promotion-2026-06-vi--v1
+checksum_sha256: d3fd2b813178e7e2180b01bc4bfedf4c9dbd78a4c69577359a5ac3e50eee307b
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-952f4b953e96
+  section: 1. Chương trình Mùa Hè R ực Rỡ - VINFASCINATION
+  valid_from: '2026-06-01'
+  valid_to: '2026-06-30'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: month
+  date_derivation: calendar_month_bounds
+  evidence:
+    page: 1
+    text: '- Đối tượng & thời gian áp dụng: Khách hàng xuất hóa đơn trong tháng 06/2026.'
+  review_notes: Nguồn chỉ ghi tháng; valid_from và valid_to là ngày đầu và ngày cuối của tháng dương lịch được chuẩn hóa tự động.
+- period_id: period-1c52ebc1d295
+  section: '2. Chính sách Mầm Non Xanh:'
+  valid_from: '2026-05-28'
+  valid_to: '2026-05-31'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models:
+  - VF 5
+  - Limo Green
+  date_precision: day
+  evidence:
+    page: 1
+    text: '- Áp dụng cho các xe VF 5 và Limo Green xu ất hóa đơn bán lẻ từ ngày 28/05/2026 đến hết ngày 31/05/2026.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-967ff0c275ea
+  section: '3. Chính sách ưu đãi tiên phong VF 8 Th ế hệ mới:'
+  valid_from: '2026-05-27'
+  valid_to: '2026-06-03'
+  end_condition: fixed_date
+  date_basis: deposit_date
+  models:
+  - VF 8
+  date_precision: day
+  evidence:
+    page: 1
+    text: '- Ưu đãi: Gi ảm giá 51.000.000 VNĐ (đã bao g ồm VAT) cho Khách hàng đặt cọc VF 8 Th ế hệ mới trong giai đoạn từ ngày 27/05/2026 đến hết ngày 03/06/2026.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-3db9041eb2f8
+  section: '3. Chính sách ưu đãi tiên phong VF 8 Th ế hệ mới:'
+  valid_from: null
+  valid_to: '2026-12-31'
+  end_condition: fixed_date
+  date_basis: booking_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: Hiệu lực booking Đến hết ngày 31/12/2026.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-4bed09ede419
+  section: '4. Chương trình tặng Voucher chương trình Gi ờ Trái Đất:'
+  valid_from: null
+  valid_to: '2026-06-30'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: '- Đối tượng áp dụng: Khách hàng đặt cọc mua xe trong các giai đoạn ngày 20 – 22/03/2026 và ngày 26 – 30/03/2026, đồng thời xuất hóa đơn đến hết ngày 30/06/2026.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-29b7ce69289d
+  section: '5. Chương trình thu xăng đổi điện:'
+  valid_from: '2026-03-11'
+  valid_to: '2026-05-31'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 3
+    text: '- Thời gian áp dụng: Từ ngày 11/03/2026 đến hết ngày 31/05/2026 theo ngày xuất hóa đơn.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-37ca8f8e7a66
+  section: '5. Chương trình thu xăng đổi điện:'
+  valid_from: '2026-05-01'
+  valid_to: '2026-05-31'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models:
+  - VF 8
+  date_precision: month
+  date_derivation: calendar_month_bounds
+  evidence:
+    page: 3
+    text: 'o Với VF 8 Thế hệ mới: Khách hàng đã cọc trong tháng 05/2026 được lựa chọn chính sách tại thời điểm cọc hoặc thời điểm xuất hóa đơn với điều kiện bộ chính sách Giá'
+  review_notes: Nguồn chỉ ghi tháng; valid_from và valid_to là ngày đầu và ngày cuối của tháng dương lịch được chuẩn hóa tự động.
+- period_id: period-7401a94cba45
+  section: '5. Chương trình thu xăng đổi điện:'
+  valid_from: '2026-05-01'
+  valid_to: '2026-05-31'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: month
+  date_derivation: calendar_month_bounds
+  evidence:
+    page: 3
+    text: 'o Với các dòng xe khác: Khách hàng đã c ọc từ tháng 05/2026 tr ở về trước được quyền lựa chọn chính sách tại thời điểm cọc hoặc thời điểm xuất hóa đơn, với điều kiện'
+  review_notes: Nguồn chỉ ghi tháng; valid_from và valid_to là ngày đầu và ngày cuối của tháng dương lịch được chuẩn hóa tự động.
+- period_id: period-ed3f4bd1cc3d
+  section: '5. Chương trình thu xăng đổi điện:'
+  valid_from: null
+  valid_to: '2026-07-31'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 3
+    text: Khách hàng phải chuyển đổi từ cọc sang xuất hóa đơn không muộn hơn ngày 31/07/2026.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-7dd10d4cc89a
+  section: '6. Chương trình Mãnh liệt vì Tương lai Xanh:'
+  valid_from: '2026-01-23'
+  valid_to: '2026-12-31'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 3
+    text: '❖ Thời gian áp dụng: Từ ngày 23/01/2026 đến ngày 31/12/2026 theo ngày xuất hóa đơn.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-1929471c9c0b
+  section: '7. Chính sách “Mua xe 0 Đồng”:'
+  valid_from: '2026-01-04'
+  valid_to: '2026-12-31'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 4
+    text: '- Thời gian áp dụng: Từ ngày 04/01/2026 đến ngày 31/12/2026 theo ngày xu ất hóa đơn.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-b362d338fe9a
+  section: '8. Chính sách ưu đãi cho một số dòng xe:'
+  valid_from: '2025-12-04'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: invoice_date
+  models:
+  - VF 3
+  date_precision: day
+  evidence:
+    page: 4
+    text: VF 3 Eco – Tiêu chuẩn 1 Giảm giá 3.000.000 VNĐ/xe (đã bao gồm VAT). Từ ngày 04/12/2025 đến khi có thông báo mới theo ngày xuất hóa đơn.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-9cf99868b85d
+  section: '8. Chính sách ưu đãi cho một số dòng xe:'
+  valid_from: '2026-03-25'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 4
+    text: Eco/Plus Miễn phí màu sơn năng cao cho VIN 2025 trở về trước. Từ ngày 25/03/2026 đến khi có thông báo mới theo ngày xuất hóa đơn .
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-31c4b7cc305d
+  section: '8. Chính sách ưu đãi cho một số dòng xe:'
+  valid_from: '2026-06-04'
+  valid_to: '2026-06-30'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models:
+  - VF 5
+  date_precision: day
+  evidence:
+    page: 4
+    text: VF 5/ Herio Plus Tặng 2 năm bảo hiểm hoặc quy đổi tiền mặt trị giá Từ ngày 04/06/2026 đến hết ngày 30/06/2026 theo ngày xuất hóa đơn.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-871cf847b5c0
+  section: '8. Chính sách ưu đãi cho một số dòng xe:'
+  valid_from: '2025-10-03'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models:
+  - VF 7
+  date_precision: day
+  evidence:
+    page: 4
+    text: VF 7 Plus – Tiêu chuẩn 1 (1 cầu) Từ ngày 03/10/2025 đến khi có thông báo mới.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-6cb831f36280
+  section: '8. Chính sách ưu đãi cho một số dòng xe:'
+  valid_from: '2025-10-10'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 4
+    text: Plus – Tiêu chuẩn 1 (2 cầu) Giảm giá 50.000.000 VNĐ/xe (đã bao gồm VAT). Từ ngày 10/10/2025 đến khi có thông báo mới.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-fb64996000ba
+  section: '8. Chính sách ưu đãi cho một số dòng xe:'
+  valid_from: '2025-10-10'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 4
+    text: Plus – Nâng cấp Từ ngày 10/10/2025 đến khi có thông báo mới.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-b8fdedd58568
+  section: '8. Chính sách ưu đãi cho một số dòng xe:'
+  valid_from: '2026-05-22'
+  valid_to: null
+  end_condition: unspecified
+  date_basis: invoice_date
+  models:
+  - VF MPV 7
+  date_precision: day
+  evidence:
+    page: 4
+    text: VF MPV 7 Tặng 2 năm bảo hiểm quy đổi tiền mặt 15.000.000 VNĐ/xe Từ ngày 22/05/2026 đến hết ngày 3 0/06/2026 theo ngày xuất hóa đơn.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-b916c8b3f098
+  section: '8. Chính sách ưu đãi cho một số dòng xe:'
+  valid_from: '2025-12-06'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: invoice_date
+  models:
+  - VF 8
+  date_precision: day
+  evidence:
+    page: 4
+    text: VF 8 Eco 2 cầu (bản Việt Nam) Giảm giá 50.000.000 VNĐ/xe (đã bao gồm VAT). Từ ngày 06/12/2025 đến khi có thông báo mới theo ngày xuất hóa đơn.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-76b151e0546e
+  section: '8. Chính sách ưu đãi cho một số dòng xe:'
+  valid_from: '2025-12-06'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 4
+    text: Eco 1 cầu (bản Việt Nam) Giảm giá 20.000.000 VNĐ/xe (đã bao gồm VAT). Từ ngày 06/12/2025 đến khi có thông báo mới theo ngày xuất hóa đơn.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-74d02bd98567
+  section: '9. Chính sách ưu đãi cho xe công v ụ:'
+  valid_from: '2025-07-15'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 5
+    text: 'o Đối với xe mua qua kênh O2O: Từ ngày 15/07/2025 cho đến khi có thông báo mới.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-5f9c0da31440
+  section: '9. Chính sách ưu đãi cho xe công v ụ:'
+  valid_from: '2025-08-13'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 5
+    text: 'o Đối với xe mua qua kênh Đại lý: Từ ngày 13/08/2025 cho đến khi có thông báo mới.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-7f304bddd499
+  section: '10. Chính sách ưu đãi cho Khách hàng ph ục vụ trong ngành Công an và Quân đ ội:'
+  valid_from: '2026-02-04'
+  valid_to: '2026-12-31'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 5
+    text: '- Thời gian áp dụng: Từ ngày 04/02/2026 đến hết ngày 31/12/2026.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.

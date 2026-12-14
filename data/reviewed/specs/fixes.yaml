@@ -1,0 +1,100 @@
+# Chỉnh tay cho bundle thông số; `scripts.tool_data specs` áp file này mỗi lần chạy.
+# Chỉ tách theo đúng chữ trong HDSD, không suy ra số mới. Ô mơ hồ để nguyên value_text.
+#
+# version_keys: variant (khớp đúng tên) → các version_key trong bảng giá vinfastvn.
+#   Chỉ gán khi khớp rõ. Để trống: pin SDI (bảng giá chỉ có bản CATL), VF 7 PLUS (bảng giá có
+#   PLUS 1 cầu và 2 cầu, HDSD ghi chung một số), VF 7 S, EC Van BASE/OPT, Lạc Hồng (chưa có giá).
+#   Dòng có variant mà không có version_key chỉ hiện khi hỏi cả mẫu xe, không hiện khi hỏi một
+#   phiên bản; biến thể áp cho mọi phiên bản (vd. số ghế) phải liệt kê đủ key ở đây.
+# splits: vị trí nguồn (phần sau "#" của source_locator) → các dòng thay thế. Mỗi dòng giữ
+#   raw_value và source_quote gốc; có thể đổi attribute, variant, value_num, unit.
+# reviewed_by: người chịu trách nhiệm duyệt bundle thông số (project mock, duyệt mức đủ dùng).
+reviewed_by: Duong
+version_keys:
+  vf6-owner-manual-vi--my2026:
+    ECO: [vinfast-vf-6-eco]
+    BASE ECO: [vinfast-vf-6-eco]
+    PLUS: [vinfast-vf-6-plus]
+  vf7-owner-manual-vi--my2026:
+    ECO: [vinfast-vf-7-eco]
+  vf8-owner-manual-vi--my2026:
+    ECO; Pin CATL: [vinfast-vf-8-eco-pin-catl]
+    PLUS; Pin CATL: [vinfast-vf-8-plus-pin-catl]
+    Pin CATL: [vinfast-vf-8-eco-pin-catl, vinfast-vf-8-plus-pin-catl]
+  vf9-owner-manual-vi--my2026:
+    ECO: [vinfast-vf-9-eco-pin-catl]  # chiều rộng ECO không tách theo pin
+    ECO; Pin CATL: [vinfast-vf-9-eco-pin-catl]
+    PLUS; Pin CATL: [vinfast-vf-9-plus-pin-catl]
+    PLUS; Pin CATL; 7 ghế; trần thép: [vinfast-vf-9-plus-pin-catl]
+    PLUS; Pin CATL; 6 ghế; trần thép: [vinfast-vf-9-plus-pin-catl]
+    PLUS; Pin CATL; 6 ghế; trần kính: [vinfast-vf-9-plus-pin-catl]
+    Pin CATL: [vinfast-vf-9-eco-pin-catl, vinfast-vf-9-plus-pin-catl]
+    7 ghế: [vinfast-vf-9-eco-pin-catl, vinfast-vf-9-plus-pin-catl]
+    6 ghế: [vinfast-vf-9-eco-pin-catl, vinfast-vf-9-plus-pin-catl]
+splits:
+  ec-van-owner-manual-vi--my2026:
+    article-1338888/table-1/row-0:  # BASE: 738 OPT: 934
+      - {variant: BASE, value_num: 738, unit: kg}
+      - {variant: OPT, value_num: 934, unit: kg}
+  limo-green-owner-manual-vi--my2026:
+    article-1369335/table-0/row-1: [{value_num: 1729, unit: mm}]  # 1729mm (LIMO GREEN)
+    article-1369335/table-0/row-6: [{value_num: 180, unit: mm}]  # 180mm (LIMO GREEN)
+  vf-mpv7-owner-manual-vi--my2026:
+    article-1369549/table-0/row-1: [{value_num: 1734, unit: mm}]  # 1734mm (VF MPV 7)
+    article-1369549/table-0/row-6: [{value_num: 185, unit: mm}]  # 185mm (VF MPV 7)
+  nerio-green-owner-manual-vi--my2026:
+    article-1323865/table-0/row-2:  # Bao gồm cả gương / Không bao gồm gương: 1994 1768
+      - {attribute: width_with_mirrors, value_num: 1994, unit: mm}
+      - {attribute: width_without_mirrors, value_num: 1768, unit: mm}
+    article-1323865/table-2/row-6: [{value_num: 242, unit: Nm}]  # 242 Nm tại 4500 rpm
+    article-1323865/table-2/row-8: [{value_num: 110, unit: kW}]  # 110 kW tại 4500 rpm
+  vf-e34-owner-manual-vi--my2024:
+    article-1325226/table-0/row-2:
+      - {attribute: width_with_mirrors, value_num: 1994, unit: mm}
+      - {attribute: width_without_mirrors, value_num: 1768, unit: mm}
+    article-1325226/table-2/row-6: [{value_num: 242, unit: Nm}]
+    article-1325226/table-2/row-8: [{value_num: 110, unit: kW}]
+  vf6-owner-manual-vi--my2026:
+    article-1341416/table-4/row-0:  # VF 6 ECO - 130kW VF 6 PLUS - 150kW
+      - {variant: ECO, value_num: 130, unit: kW}
+      - {variant: PLUS, value_num: 150, unit: kW}
+    article-1341416/table-8/row-1: [{value_num: 10.7, unit: m}]  # 10.7 m (~35.1 ft)
+  vf7-owner-manual-vi--my2026:
+    article-1345346/table-1/row-1:  # PLUS: 2187 (trần kính) 2175 (trần thép)
+      - {variant: PLUS; trần kính, value_num: 2187, unit: kg}
+      - {variant: PLUS; trần thép, value_num: 2175, unit: kg}
+    article-1345346/table-4/row-0:  # VF 7 ECO - 130kW VF 7 PLUS - 260kW
+      - {variant: ECO, value_num: 130, unit: kW}
+      - {variant: PLUS, value_num: 260, unit: kW}
+    article-1345346/table-5/row-0:  # 59.6 (VF 7 ECO) 75.3 (VF 7 PLUS)
+      - {variant: ECO, value_num: 59.6, unit: kWh}
+      - {variant: PLUS, value_num: 75.3, unit: kWh}
+  vf8-owner-manual-vi--my2026:
+    article-1375706/table-0/row-4:  # 175 (CATL Battery) 179 (SDI battery)
+      - {variant: Pin CATL, value_num: 175, unit: mm}
+      - {variant: Pin SDI, value_num: 179, unit: mm}
+    article-1375706/table-10/row-1: [{value_num: 12.4, unit: m}]  # 12.4 (m) - 40.6 (ft)
+  vf9-owner-manual-vi--my2026:
+    article-1372747/table-0/row-2:  # VF 9 ECO 2004 VF 9 PLUS 2070 (Pin SDI) 2065 (CATL)
+      - {variant: ECO, value_num: 2004, unit: mm}
+      - {variant: PLUS; Pin SDI, value_num: 2070, unit: mm}
+      - {variant: PLUS; Pin CATL, value_num: 2065, unit: mm}
+    article-1372747/table-0/row-5:  # ECO 194 (SDI) 175 (CATL) PLUS 194 (SDI) 175 (CATL)
+      - {variant: ECO; Pin SDI, value_num: 194, unit: mm}
+      - {variant: ECO; Pin CATL, value_num: 175, unit: mm}
+      - {variant: PLUS; Pin SDI, value_num: 194, unit: mm}
+      - {variant: PLUS; Pin CATL, value_num: 175, unit: mm}
+    article-1372747/table-1/row-0:  # VF 9 ECO: 2911 (CATL Pin) 2830 (SDI Pin)
+      - {variant: ECO; Pin CATL, value_num: 2911, unit: kg}
+      - {variant: ECO; Pin SDI, value_num: 2830, unit: kg}
+    article-1372747/table-1/row-1:  # VF 9 PLUS: 7 cấu hình pin/ghế/trần
+      - {variant: PLUS; Pin SDI; 7 ghế; trần thép, value_num: 2885, unit: kg}
+      - {variant: PLUS; Pin SDI; 6 ghế; trần thép, value_num: 2892, unit: kg}
+      - {variant: PLUS; Pin SDI; 7 ghế; trần kính, value_num: 2866, unit: kg}
+      - {variant: PLUS; Pin SDI; 6 ghế; trần kính, value_num: 2866, unit: kg}
+      - {variant: PLUS; Pin CATL; 7 ghế; trần thép, value_num: 2968, unit: kg}
+      - {variant: PLUS; Pin CATL; 6 ghế; trần thép, value_num: 2932, unit: kg}
+      - {variant: PLUS; Pin CATL; 6 ghế; trần kính, value_num: 2928, unit: kg}
+    article-1372747/table-1/row-2:  # 550 (7Ghế) 475 (6 Ghế)
+      - {variant: 7 ghế, value_num: 550, unit: kg}
+      - {variant: 6 ghế, value_num: 475, unit: kg}

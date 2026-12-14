@@ -1,0 +1,50 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 52]
+
+Màn hình bảo dưỡng
+Hệ thống kiểm soát tuổi thọ
+dầu động cơ cho biết thời điểm
+thay dầu động cơ và bộ lọc. Dựa
+vào điều kiện lái xe, thời gian
+thay dầu động cơ và bộ lọc có
+thể khác nhau đáng kể.
+Có thể chọn menu và chức năng
+qua các nút trên cần gạt đèn
+báo rẽ.
+Để hiển thị thời gian sử dụng
+dầu động cơ còn lại:
+
+Ấn MENU để chọn menu thông
+tin xe.
+Xoay bánh xe điều chỉnh để chọn
+thời hạn sử dụng dầu còn lại.
+Thiết lập lại hệ thống mỗi khi
+thay dầu động cơ để có thể vận
+hành chính xác. Liên hệ ngay
+xưởng sửa chữa để được hỗ trợ.
+Ấn SET/CLR để thiết lập lại. Bật
+khóa khởi động với động cơ
+không chạy.
+Khi hệ thống tính toán thời hạn
+sử dụng dầu động cơ đã hết, hệ
+
+thống Trung tâm thông tin cho
+người lái xuất hiện thông báo
+thay dầu động cơ sớm hoặc mã
+cảnh báo. Thay dầu động cơ và
+bộ lọc tại xưởng sửa chữa trong
+vòng 1000 km tiếp theo.
+Hệ thống trung tâm thông tin
+cho người lái (DIC) ➜ T.57.
+Thông tin bảo dưỡng ➜ T.192.
+Đèn báo rẽ
+[Biểu tượng mũi tên báo rẽ trái/phải] sáng hoặc nháy màu lục.
+Nháy đèn
+Đèn nháy cảnh báo nguy hiểm
+hoặc đèn nháy báo rẽ được kích
+hoạt.
+Nháy nhanh: lỗi đèn báo rẽ hoặc
+cầu chì liên quan, lỗi đèn báo rẽ
+trên rơ moóc.
+Thay bóng đèn ➜ T.163.
+Cầu chì ➜ T.169.
+Đèn báo rẽ và chuyển làn ➜ T.69.

@@ -1,0 +1,30 @@
+Bảo dưỡng
+Thiết bị trên xe
+Tất cả các thiết bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các thiết bị tùy chọn có trong sê-ri xe
+đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia mà một số thiết
+bị được mô tả cũng có thể không có sẵn. Điều này
+được áp dụng đối với các chức năng và hệ thống
+an toàn.
+Ổ cắm cho hệ thống chẩn đoán lỗi OBD
+Ổ cắm cho hệ thống chẩn đoán lỗi
+Chỉ để kĩ thuật viên đã qua đào tạo và cấp
+chứng chỉ bởi Vinfast tác động vào hệ
+thống chẩn đoán lỗi nếu không, có thể gây
+lỗi vận hành cho xe.
+
+Vị trí
+Ổ cắm OBD nằm ở vị trí bên trái phía dưới cụm
+táp lô.
+Hệ thống khí xả
+[Nhãn SERVICE ENGINE SOON] Đèn cảnh báo sáng: Kiểm tra xe càng sớm
+càng tốt.
+Đèn cảnh báo nhấp nháy trong các trường
+hợp sau:
+Điều này cho biết hệ thống phát hiện có lỗi trong
+động cơ.
+Giảm tốc độ xe và kiểm tra hệ thống ngay lập
+tức; động cơ bỏ lửa nghiêm trọng trong thời gian
+ngắn có thể gây hư hỏng các bộ phận kiểm soát
+162

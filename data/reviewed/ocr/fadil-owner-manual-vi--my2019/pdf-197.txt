@@ -1,0 +1,19 @@
+[Đầu trang nguồn: Bảo trì và bảo dưỡng | 195]
+
+Kilomet (dặm) hoặc thời gian theo tháng, tùy điều kiện nào đến trước
+Hạng mục bảo dưỡng | X 1.000km (1): 15 | 30 | 45 | 60
+Năm (1) | 1 | 2 | 3 | 4
+Dầu phanh | Thay thế sau mỗi 60.000 km hoặc 2 năm
+Má & đĩa phanh trước (4) | ○ | ○ | ○ | ○
+Má phanh sau & đĩa hoặc trống phanh sau & bố phanh sau (4) | ○ | ○ | ○ | ○
+Đường phanh & đường nối (bao gồm trợ lực phanh) | ○ | ○ | ○ | ○
+Dầu hộp số sàn | Thay thế sau mỗi 160.000 km hoặc 10 năm
+Hộp số biến thiên vô cấp (CVT) | Xem chú thích bên dưới (6)
+Bu lông & đai ốc khung gầm và gầm xe chặt/chắc chắn | ○ | ○ | ○ | ○
+Tình trạng lốp & áp suất lốp | Xem chú thích bên dưới (7)
+Đảo lốp | Đảo sau mỗi 12.000 km
+Góc đặt bánh xe | Xem chú thích bên dưới (8)
+Vô lăng và các đăng lái | ○ | ○ | ○ | ○
+Cao su chụp bụi trục láp | ○ | ○ | ○ | ○
+Dây an toàn, khóa cài & bộ neo | ○ | ○ | ○ | ○
+Khóa bôi trơn, bản lề & lẫy cài nắp ca pô | ○ | ○ | ○ | ○

@@ -1,0 +1,35 @@
+Hỗ trợ trong trường hợp gặp sự cố
+Thân xe không tiếp xúc với nhau
+Đảm bảo rằng thân hai xe không tiếp xúc
+với nhau; nếu không, có nguy cơ đoản
+mạch.
+Đầu cực của hệ thống hỗ trợ khởi động
+Thứ tự nối
+Nối dây mồi khởi động theo đúng thứ tự;
+nếu không có nguy cơ thương tích từ mồi
+lửa. Một cực của hệ thống hỗ trợ khởi động
+trong khoang động cơ hoạt động như cực
+dương ắc quy.
+Cực còn lại có thể là đai ốc trên thân xe, nó
+hoạt động như cực âm ắc quy.
+Nối dây sạc
+1. Mở nắp bảo vệ đầu cực.
+2. Gắn một kẹp đầu nối dây mồi dương vào cực
+dương ắc quy, hoặc vào thiết bị hỗ trợ khởi
+động tương ứng của xe hỗ trợ.
+
+3. Gắn kẹp đầu nối còn lại của dây sạc vào cực
+dương ắc quy, hoặc vào thiết bị hỗ trợ khởi
+động tương ứng của xe nhận hỗ trợ.
+4. Gắn một kẹp đầu nối dây mồi âm vào cực âm ắc
+quy, hoặc điểm tiếp mát thân xe của xe hỗ trợ.
+5. Gắn kẹp đầu nối thứ hai vào cực âm ắc quy,
+hoặc điểm tiếp mát thân xe của xe nhận hỗ trợ.
+Khởi động động cơ
+1. Khởi động động cơ xe hỗ trợ và để chạy trong
+vài phút ở tốc độ không tải.
+2. Khởi động động cơ của xe nhận hỗ trợ theo
+cách thông thường.
+Nếu khởi động lần đầu thất bại, đợi vài phút
+trước khi thử lại.
+179

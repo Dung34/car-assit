@@ -1,0 +1,3693 @@
+{
+  "doc_id": "lux-sa2-0-2019-459e41a8",
+  "source_sha256": "87e06729b75fa3db3c464e6ea203d61eefd81d2ce190facc6003595b5c4b643c",
+  "pages": [
+    {
+      "pdf_page": 1,
+      "printed_page": null,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "0e336a2a2f1cc96ebc9ed86a4bae7eeaba4b20f7639ea24836476d01db716884",
+      "reviewed_text_sha256": "84418e63d3d93ce2531938fa46a5bb74fc1cee74000568f6a132d2af942b52bd",
+      "text_file": "pdf-001.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Đọc toàn bộmục lục2cột, sửaHOẠTĐỘNG/Nạpnhiênliệu vàloại glyphchữdọc; khôngcó sốtrangin."
+      ]
+    },
+    {
+      "pdf_page": 2,
+      "printed_page": null,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "a1539e7ed738a227b348bd339d2c742d25ed81dbff721545251db91255845b10",
+      "reviewed_text_sha256": "583d281c8fc6fa9eec6f8ca0e23017d5c903c2850b745d82943dc19cff897b1e",
+      "text_file": "pdf-002.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửa dẫnsửdụng/láixe/và tronglờichào; khôngcó sốtrangin, giữlogo."
+      ]
+    },
+    {
+      "pdf_page": 3,
+      "printed_page": 3,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "ed68df17c6db1bc49b1f8a489f9ea2f6198a891b53754b377dfc2244687ca14d",
+      "reviewed_text_sha256": "ba4ddcd352b43df5518ed6025cc1f6f50b6ab577397bdf7bf3642380ed75d412",
+      "text_file": "pdf-003.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửa dấu/Thiếtbị/header; giữphầnmôtả kýhiệu, nhãntrongngoặcvuông làdiễngiảiicon nguồn."
+      ]
+    },
+    {
+      "pdf_page": 4,
+      "printed_page": 4,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "9befa8839f6c0f62027628f278fd5313300223edacedb2829bd4f220471dfb25",
+      "reviewed_text_sha256": "633ceeef022a71284682975f2f09ef45640e0ee3073bd070a619916b1ce4f7cd",
+      "text_file": "pdf-004.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửa thíchnghi/không vàfooter; đốichiếu đầyđủ điềukiệnbảohành/phụtùng, giữnguồn."
+      ]
+    },
+    {
+      "pdf_page": 5,
+      "printed_page": 5,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "5e4cf091f4b604ed70646698d6074e64f08d43bd5ec2d75beba884dec585810f",
+      "reviewed_text_sha256": "4635c97400b7a8a9e9a012be44addab0b36aefa1f71623ecdd60ee541704a105",
+      "text_file": "pdf-005.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửa đọckĩ/Bộnhớdữliệu/thể vàheader; giữphânloạibảohànhvàđiềukiệnbảodưỡng nguyênvăn."
+      ]
+    },
+    {
+      "pdf_page": 6,
+      "printed_page": 6,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "b91dfe3ed21582f33b4a45499f0562c19db00c56525d85fef96ac3be692918bd",
+      "reviewed_text_sha256": "d165ba08f3a9bd958f3f7e2262a779542adccb34e48e77c8ce5ff567c8e4ea54",
+      "text_file": "pdf-006.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửa kĩthuật/thể/bổsung,dấu–, khôngtạo chữ ởvùngtrắng."
+      ]
+    },
+    {
+      "pdf_page": 7,
+      "printed_page": 7,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "095be335c485c286d18e92d8a09892686a74d2b3be1be4771ae4040f14b3768c",
+      "reviewed_text_sha256": "5d8b3b642362829d5f2495fbda7b32b4fb7f52c61543534bdee7eb384d18286f",
+      "text_file": "pdf-007.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Tranglogo; bỏglyphA khôngphảichữ, giữsố7."
+      ]
+    },
+    {
+      "pdf_page": 8,
+      "printed_page": 8,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "4aa28d2ea82b53976462c0aaf09e95ce3c35225e4ea9d6c75e9d9b12fb723f70",
+      "reviewed_text_sha256": "cc699c6ee5b41bcda844aa6a864e83e0a33dba5515e37e0900c88011afc07f3f",
+      "text_file": "pdf-008.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Trangchuyểnchương, chỉlogo và8; khôngphátsinhnộidung."
+      ]
+    },
+    {
+      "pdf_page": 9,
+      "printed_page": 9,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "bb58458dd1cb2c26e344d5d82cf41de76ffefda99731afc1b38ff7a7e4b718d2",
+      "reviewed_text_sha256": "e055f103c0526328498b86275cc07366717b4773ceb2aab7f5f28625b2d40d10",
+      "text_file": "pdf-009.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "SửaKhuvực, bỏsố/chữtrongảnhkhỏivănxuôi, giữđoạngiớithiệu chương."
+      ]
+    },
+    {
+      "pdf_page": 10,
+      "printed_page": 10,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "073c2bb9ec6f6c89307241528a5140f18215feeed149b09cac787559f157a58f",
+      "reviewed_text_sha256": "64c17872ca12105e2c0b6e4d04c9a64e70072f3d50a514e168b49580e8b2b342",
+      "text_file": "pdf-010.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "KhôiphụcVôlăngvàđủchúgiải1–7, Côngtắcantoàncửakínhsau,nguồngiảitrí; sửaT.81/41/63/83/77, khônggộp số tronghình vàođoạnvăn."
+      ]
+    },
+    {
+      "pdf_page": 11,
+      "printed_page": 11,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "e7acc3a61c06f693e1a66932be5667d462e8524bfbed87c586b193e82356cf15",
+      "reviewed_text_sha256": "9bef86567119325892c70bc110c17fc8d68adb530049dd23a3bc9cd3eb1e6586",
+      "text_file": "pdf-011.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Khôiphụcđủ8/9/10/11 vàcácnútSET/RES/OK/REAR; T.64 thayvìglyphöo4; giữảnhnút."
+      ]
+    },
+    {
+      "pdf_page": 12,
+      "printed_page": 12,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "080cf38b794e126d293f7fed4b0307f4d033ad5663602221d8d066a5bed5df42",
+      "reviewed_text_sha256": "7ca2fb3d4ce4f599091d286d7d61a1d1886585ed823f28bda198e37f0b84e0bd",
+      "text_file": "pdf-012.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "KhôiphụcHệthốngđiềukhiểnchiếusáng và11chúgiải; giữT.82 vàđiềukiệnsưởivôlăngchỉmộtsốthịtrường."
+      ]
+    },
+    {
+      "pdf_page": 13,
+      "printed_page": 13,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "81537d2b1c670a421c6a1b788b6c6ac20f31cf0f6c1d73283746baab30b9869e",
+      "reviewed_text_sha256": "a359eff6600632f3f2638c6af17459bc84a2db9b2a2de65c3839abcbc09b5220",
+      "text_file": "pdf-013.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "KhôiphụcKhuvựctrungtâmvàchúgiải1–5bịmất, gộpđúngchứcnăngnútthuộcmục3, kiểmT.96/T.61."
+      ]
+    },
+    {
+      "pdf_page": 14,
+      "printed_page": 14,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "3e71857bc072b5ad8de21e0b798ed0afb50a4db1be34b5ae231d4cb58f7505cf",
+      "reviewed_text_sha256": "ce8d666ca64735dc8a8bb7fcc4524ddb909560b64713d3b80f082ba380312a50",
+      "text_file": "pdf-014.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "KhôiphụcKhuvựctrầnxe, chúgiải1bịmất và1–5,chữđểkính."
+      ]
+    },
+    {
+      "pdf_page": 15,
+      "printed_page": 15,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "c4718af95c10575e18726e0a328f63d53232dbedd1fb8c0733f5462cdf6f3f30",
+      "reviewed_text_sha256": "701ebbcc3c294dd576b12b31b8de76ff78cf75239798fef7b7ddc09c9f4f5712",
+      "text_file": "pdf-015.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Tranglogo, bỏglyphA, giữ15."
+      ]
+    },
+    {
+      "pdf_page": 16,
+      "printed_page": 16,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "af2ef4071bd80d159628d542eeaa7c2a02acb661afe32fabf6c86634681d0183",
+      "reviewed_text_sha256": "bec5a48be766d1f5a135783bdd152381be16ad5696e62242f076981dc73a2ff1",
+      "text_file": "pdf-016.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Trangchuyểnchương, logo và16đúngnguồn."
+      ]
+    },
+    {
+      "pdf_page": 17,
+      "printed_page": 17,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "3729e86633fc96fa96fc9b0f487896d1289a9e90377203b149f79cd4bdb07923",
+      "reviewed_text_sha256": "41eeee5f6c7916d24f12bb7100940af244d41546abf726902566b2932aed3bd6",
+      "text_file": "pdf-017.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "SửaĐiềukhiển, bỏsốvàVINFASTtrongảnhkhỏivănxuôi."
+      ]
+    },
+    {
+      "pdf_page": 18,
+      "printed_page": 18,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "91b50f81113702e3045feab6f834237ad32b30b23ef4b5960323f2ab19e45782",
+      "reviewed_text_sha256": "8caa33e45385d151f90ea35b1ef0e1e5ebd5636d27587be3d919167741127af2",
+      "text_file": "pdf-018.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửa3chúgiảikhóa,Chìakhóacơ,hướng1bịđọc]; kiểm2chìakhóa,footer."
+      ]
+    },
+    {
+      "pdf_page": 19,
+      "printed_page": 19,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "0f5af2574e0e9b001eee8d77cb28163d750ff8154a5864c3ad0cad021247187d",
+      "reviewed_text_sha256": "d239ccb7099c229fb48e4476a50911dacb4487c7ddf3a7279e082f4f717253d9",
+      "text_file": "pdf-019.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "SửaPhânphối/kíchhoạt/vôhiệu/chống, T.27 vànối2cột; giữpinquađãsửdụng nhưnguồn."
+      ]
+    },
+    {
+      "pdf_page": 20,
+      "printed_page": 20,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "9238f8890ca88faeb677a3ec6e9564c8a41b2700c0c2d2ca4b3c2ed3a3f85e5e",
+      "reviewed_text_sha256": "41689a0dc284f40c5680b2afe431a664813a1e12388edbd75c3d829610931dfb",
+      "text_file": "pdf-020.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửađể,footer; kiểmT.200vàđiềukiệnmởcửakính, khôngđổicáchdùngnút."
+      ]
+    },
+    {
+      "pdf_page": 21,
+      "printed_page": 21,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "389fed3cf775b3c736c1a42282166e5850214bf71115a6f49d5e9820503183be",
+      "reviewed_text_sha256": "6abf45cc433508af87d597566953313e2be5dda5d87d112e6497c0f1b954a93c",
+      "text_file": "pdf-021.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Bỏglyphbi./c:)/4,nốicột,sửađể/cửahậu; kiểm10giâyhaiđoạn và1giây mờcửahậu."
+      ]
+    },
+    {
+      "pdf_page": 22,
+      "printed_page": 22,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "ca5ee7fd566de7810e009dbb0cb749b455e471db75ec98d042d45c44e10339b4",
+      "reviewed_text_sha256": "eb03238a6ce3829a1cf85d38efc36ab1d3b8852d598ba2d27fbc4a2884951098",
+      "text_file": "pdf-022.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "SửaTháo,số1bịđọc], nối câuquacột; kiểm3bước khóa cửa."
+      ]
+    },
+    {
+      "pdf_page": 23,
+      "printed_page": 23,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "cbf8442ac3f9449fb46fb0a41ddb5236e18343bb85b59f2f2e2281ff419d26ba",
+      "reviewed_text_sha256": "d31216375f32807092c4058a108dfd5bc15b1758ca27bf97c70c535b194cae91",
+      "text_file": "pdf-023.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửa chìa/nhiên vàheader; kiểmkéotaycửa2lần vàcảnhbáokẹp."
+      ]
+    },
+    {
+      "pdf_page": 24,
+      "printed_page": 24,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "e4899b7939be5589d4bbb3092300c9a8e5c256621b0ffa594504c0dd95dbca6d",
+      "reviewed_text_sha256": "6bbc1496caf91a2bab79ccda9caac7217828af5f5a7ae80eb3319e76149b1f75",
+      "text_file": "pdf-024.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Chéplạiđoạnmấtchữ/glyphởhộpcảnhbáo,giữđủ4điềukiệngiánđoạn, thứtựđóng/mởcửahậu."
+      ]
+    },
+    {
+      "pdf_page": 25,
+      "printed_page": 25,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "261bd0f484408ee65a95c8875b49b6b6f6e4559da590af20fc59e3119f6cdb35",
+      "reviewed_text_sha256": "60973c37ca311fadd10f4c96547548a6a22b973127c894ee36e62cd2f53752b7",
+      "text_file": "pdf-025.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "SửaMở/chuyển, nốicâuquacột; giữkhôngthểđóngbằngchân vàcácchứcnăngComfortAccess."
+      ]
+    },
+    {
+      "pdf_page": 26,
+      "printed_page": 26,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "2703b5fc1b97191e4ddbce251f8138065ae11c93ccc7504f3ed2a284ad112869",
+      "reviewed_text_sha256": "9d2209f2af162640b3ff75e4dec2e09ab0f70ed77055b4e1126fcfb0ccfa9e90",
+      "text_file": "pdf-026.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửathể/glyph/khóa, nhãn n útmởkhóa/khóatrongngoặcvuông,kiểm2giây và1giây."
+      ]
+    },
+    {
+      "pdf_page": 27,
+      "printed_page": 27,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "83fd5082211f6ee59ffd35f7cde9d489b77ffa278eef1600ca98d2f64eebbdee",
+      "reviewed_text_sha256": "568b8511c35f76e8355795c36d9b0a833c4fb22f28b098e0c19503ee28ea3ca6",
+      "text_file": "pdf-027.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửađể/glyph/khivàheader, nốicột; giữđủđiềukiệnbáođộng,nhãnnútmởcửahậu."
+      ]
+    },
+    {
+      "pdf_page": 28,
+      "printed_page": 28,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "1103aba063be75b8aa1f02f81b0dc189552a4ca7bfe158ddade3d491a395f843",
+      "reviewed_text_sha256": "f50725bc460ac065835b2c1d4b70b2fe4219ac77758138634d8f02ccd35f0e60",
+      "text_file": "pdf-028.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "SửaCửasổđiện/glyph/footer,giữcụm bậtbật đúngnguồn,đọcđủđiềukiệnbáođộngvàmởkính."
+      ]
+    },
+    {
+      "pdf_page": 29,
+      "printed_page": 29,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "15066e1fc23a874e07fa3ffd1749213b565a9aa9c34ed2ab3c4c0f02be9b049b",
+      "reviewed_text_sha256": "e8b73e853d7ede768a070bd25f205399bcdec1650c42ef9052f9928261dda000",
+      "text_file": "pdf-029.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "SửaKéo/thể/kẹp,glyph,header; kiểmT.20 vàtấtcảcảnhbáobảovệchốngkẹp."
+      ]
+    },
+    {
+      "pdf_page": 30,
+      "printed_page": 30,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "76ae32582f4062aea18a285f0f7d415d10e001c8859233beee0b9a282aacd075",
+      "reviewed_text_sha256": "367d0ecdb46a1178651f63011d1276d2c360d3c74ec0fdb649bdc8f377ea9e20",
+      "text_file": "pdf-030.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửanút/thể,kiểmgiữ4giây vàcôngtắcantoàn,khôngthêmhướngdẫntrongvùngtrắng."
+      ]
+    },
+    {
+      "pdf_page": 31,
+      "printed_page": 31,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "8a3f169ea998c53065a898b4f9152b0aecb98b92b8c187cf5386d9c7a60871e7",
+      "reviewed_text_sha256": "3dfbac7fda98e38e663cc0775867d9c3a413750c4f75592bfa3d45b42b93fd03",
+      "text_file": "pdf-031.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửađoạnláixebịdínhchữ,tiêuđềGhếđiềuchỉnhbántựđộng,chúgiải1–3vàdấu; kiểmT.37/39/85."
+      ]
+    },
+    {
+      "pdf_page": 32,
+      "printed_page": 32,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "a664f4771ba7c00a1d4e6704dde6c1e135c6eceafdbbe1b26929ed2cc6a72a4d",
+      "reviewed_text_sha256": "9c54bbe4931c84cece8508c240102642aed944c96082907c7900b7605d20c499",
+      "text_file": "pdf-032.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "SửaĐiềuchỉnh/Tiếnlùi/Độcao,chúgiải1/2vàfooter; giữTiến/ngảsauđúngnguồn."
+      ]
+    },
+    {
+      "pdf_page": 33,
+      "printed_page": 33,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "7c4e6e055eb061695ef3b51b8e36617e103342f15c2ad0e26f5113a1ff00e08d",
+      "reviewed_text_sha256": "97930f73350f709bc5c33ab33a3013f7f4f08ec396f8391ab4430644e9dfdf04",
+      "text_file": "pdf-033.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "SửaĐệmđỡlưng/Chitiết/Độcao/header,giữđủ4mục vàhìnhhướngđiềuchỉnh."
+      ]
+    },
+    {
+      "pdf_page": 34,
+      "printed_page": 34,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "807a49ed0ebebdb30a4088da4e46351c9b1d4b65e4564617136d347f30230321",
+      "reviewed_text_sha256": "3bf2f9c774651406824fa0d6a9388954a346d67ca4fb00970629974fe80c1243",
+      "text_file": "pdf-034.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "KhôiphụcCó,nhãn1/2bịmất,để/chuyển/glyph; giữđủ3cảnhbáoghếsau."
+      ]
+    },
+    {
+      "pdf_page": 35,
+      "printed_page": 35,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "85cf41ea80537a2d714f1f99ac6fc217392bb3a641f4f0d4b0e25397673ecc5c",
+      "reviewed_text_sha256": "3014f0347807e534ab38e9c3db6bd023ca3f5716275294a9c3d6ab5107d8b236",
+      "text_file": "pdf-035.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửa1thay],Ngả/Gạt/vàáp/chuyển/header; giữthứtựhàngghế2/3."
+      ]
+    },
+    {
+      "pdf_page": 36,
+      "printed_page": 36,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "01556e2b94409540f49c5f440ab8017fbb541a6e388c64ad5d7cfa986d2cee75",
+      "reviewed_text_sha256": "3451a5978f7b525b57889aab7a482de01248335e0980b58209602550bad4f3e4",
+      "text_file": "pdf-036.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửa thể/bị/lưng,glyph/footer; kiểmhàngghế3dành2người vàthứtựtháochắn hànghóa."
+      ]
+    },
+    {
+      "pdf_page": 37,
+      "printed_page": 37,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "393b79263d5cd81dcbcc1020ab0e644570c4e001c207289a1a3f185001d55bf3",
+      "reviewed_text_sha256": "4be9d2a764d41870d7a26b71616948efaea700c6127d08c058522fd76b974592",
+      "text_file": "pdf-037.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "SửaGập/đai/header; kiểm7ghếngồi,giữtrangmộtbị nhưPDF,kèođailạiđúngđoạn."
+      ]
+    },
+    {
+      "pdf_page": 38,
+      "printed_page": 38,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "85f25226785bd88aaa1c418972b33e21e9f512af7abd995477b51241160d9eb9",
+      "reviewed_text_sha256": "327fe16d64506ac6ee0edd1c1257390dbe3b62476ea5bcc792d3bd1a0eec2655",
+      "text_file": "pdf-038.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửa khách/thể/ôm,glyph/footer,kiểmđủ3bướctháodâyđai."
+      ]
+    },
+    {
+      "pdf_page": 39,
+      "printed_page": 39,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "b0eae89cda12f88d1bfe085e069260654bfc407d66ab4558bdd5b7d7d6460ebc",
+      "reviewed_text_sha256": "3efe618f8c3821583b05c4361989fb197a8a6cff40a781436265cb4954010b5e",
+      "text_file": "pdf-039.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửaheader/glyphĐộcao; kiểmtrênkhoảng10km/h,hạđầutheomũitên1."
+      ]
+    },
+    {
+      "pdf_page": 40,
+      "printed_page": 40,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "655ec5d46178a8e58f9840aa7e3dae055965bfd1993295b5bb99bcb2538e5cda",
+      "reviewed_text_sha256": "f7edd0724ea87980ecbe3911249c2ca4bd982afb6360fd2d8c2b30250a5906b5",
+      "text_file": "pdf-040.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửacâudínhchữ/đẩy/glyph/footer; giữkhôngđiềuchỉnhđộcaođầugiữa vàđủ2bướctháo."
+      ]
+    },
+    {
+      "pdf_page": 41,
+      "printed_page": 41,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "dda61912dae2bdd30c57e9bee11903ddf14ad1ac72dce4cc8b945551cfd88b35",
+      "reviewed_text_sha256": "0b6e4cc5da0160ea8c7a935e530404d821b156315553772b19cbcfb4541950e0",
+      "text_file": "pdf-041.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Sửa gương/đổi/cách/header,glyph; kiểm20km/hhaicâu, giữLRvàảnhđiềuchỉnh."
+      ]
+    },
+    {
+      "pdf_page": 42,
+      "printed_page": 42,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "f494d76ffa710462976afe97c335ec0c676d52dcf98529380dd54bb18e18e033",
+      "reviewed_text_sha256": "b275116a78c5a6578bd4a2ab3f9aedb51ff623cead93e57ce002394a6fd3b3f7",
+      "text_file": "pdf-042.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "Khôiphụcbước1BấmcôngtắcphíaR,Gập/glyph/footer; kiểm20km/h vàtắtchốngchóikhivàosốR."
+      ]
+    },
+    {
+      "pdf_page": 43,
+      "printed_page": 43,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v14",
+      "baseline_text_sha256": "7de8a682ba81ce82d339cd359a88bc497e3bcbd01f86f9ac81cd5ee717225b29",
+      "reviewed_text_sha256": "54ccb63ba025154c959389563064c7ce3b4d079b049d60bea5f12e63130d87e8",
+      "text_file": "pdf-043.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo/chúgiải với PDF; giữ ảnh nguồn và điều kiện thiết bị tùy chọn. Nhãn ngoặc vuông nếu có do reviewer thêm.",
+      "table_format": null,
+      "notes": [
+        "SửaVôlăng/hậu/header; kiểmđủ3bướcđiềuchỉnhvôlăng, khôngđổidiềukiệnchốngchói."
+      ]
+    },
+    {
+      "pdf_page": 44,
+      "printed_page": 44,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v4",
+      "baseline_text_sha256": "da1b3295b540c8c5738a19ba461642cab0b15d6cb5d9615514e1dd0688466cce",
+      "reviewed_text_sha256": "198224576ff0c824f1ae72b00ffb57bc4c586a9caaa34a7bffb99f2c50fc8da2",
+      "text_file": "pdf-044.txt",
+      "scope": "Đọc toàn bộ chữ nội dung/tiêu đề/bảng trên ảnh; không OCR chữ dọc trang trí LUX SA2.0/Điều khiển hay biến icon thành chữ; không suy diễn hình minh họa.",
+      "table_format": null,
+      "notes": [
+        "Đối chiếu toàn bộ chữ/hộp cảnh báo, sửa TỬ VONG, dấu và glyph tam giác bị đọc thành4/A; nối câu qua cột."
+      ]
+    },
+    {
+      "pdf_page": 45,
+      "printed_page": 45,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v4",
+      "baseline_text_sha256": "b34891832716254a4a52101a5f75d65cdd5f99a4f54cbb2d8e84e27d155ebbed",
+      "reviewed_text_sha256": "b1f278341ae623869064c6c8a957aedd49957aeed63cb7228c71545b4e4f7ad6",
+      "text_file": "pdf-045.txt",
+      "scope": "Đọc toàn bộ chữ nội dung/tiêu đề/bảng trên ảnh; không OCR chữ dọc trang trí LUX SA2.0/Điều khiển hay biến icon thành chữ; không suy diễn hình minh họa.",
+      "table_format": null,
+      "notes": [
+        "Nối câu qua cột, chuyển header khỏi giữa câu; sửa lựa chọn, tựa đầu, chữ hoa và glyph cuối cảnh báo."
+      ]
+    },
+    {
+      "pdf_page": 46,
+      "printed_page": 46,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v4",
+      "baseline_text_sha256": "2166e5746bf8140fdbdfcc188ed0d04a7e60b9c9d2595538a7f0e48cf0e5557a",
+      "reviewed_text_sha256": "4b58b2bfcbc55575aa96f4589abace601fc2748c730eade44039a090dad63614",
+      "text_file": "pdf-046.txt",
+      "scope": "Đọc toàn bộ chữ nội dung/tiêu đề/bảng trên ảnh; không OCR chữ dọc trang trí LUX SA2.0/Điều khiển hay biến icon thành chữ; không suy diễn hình minh họa.",
+      "table_format": "Markdown; ô gộp giữ chung; dấu chấm phẩy phân tách các dòng trong cùng ô, không thêm nội dung.",
+      "notes": [
+        "Kiểm từng ô bảng, phục hồi F/G, B1, ISO/L1/R1, U,L FWD, nhóm I/II/III; giữ ô gộp đúng nguồn."
+      ]
+    },
+    {
+      "pdf_page": 47,
+      "printed_page": 47,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v4",
+      "baseline_text_sha256": "647bf084a464e204f9270e6f648f45a42602d4fdb96c644e963ee9c551207464",
+      "reviewed_text_sha256": "c76ea9fbf3e4313c8178fa13ce1b417e70c8acb4ca0527ffaf41a320effb453f",
+      "text_file": "pdf-047.txt",
+      "scope": "Đọc toàn bộ chữ nội dung/tiêu đề/bảng trên ảnh; không OCR chữ dọc trang trí LUX SA2.0/Điều khiển hay biến icon thành chữ; không suy diễn hình minh họa.",
+      "table_format": null,
+      "notes": [
+        "Sửa nấc3 còn sót ở cột phải, nhómIII, đệm bọc; nối câu qua cột, giữ hình."
+      ]
+    },
+    {
+      "pdf_page": 48,
+      "printed_page": 48,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v4",
+      "baseline_text_sha256": "de767b0a881cf7fb8808452e5d6622b0e68cec5a1c520605fda76cedab9da29a",
+      "reviewed_text_sha256": "d69d9621d107fb9504735643d38b23fb8af6c214b4e9938790b7e926570aa859",
+      "text_file": "pdf-048.txt",
+      "scope": "Đọc toàn bộ chữ nội dung/tiêu đề/bảng trên ảnh; không OCR chữ dọc trang trí LUX SA2.0/Điều khiển hay biến icon thành chữ; không suy diễn hình minh họa.",
+      "table_format": "Markdown; ô gộp giữ chung; dấu chấm phẩy phân tách các dòng trong cùng ô, không thêm nội dung.",
+      "notes": [
+        "Kiểm từng ô bảng, phục hồi hai tiêu đề cột, chữU trongU,L, I/II vàISO/L1."
+      ]
+    },
+    {
+      "pdf_page": 49,
+      "printed_page": 49,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v4",
+      "baseline_text_sha256": "096a70131c522b908512aa78ee91fc07bdab7158e7e4854d82d9d000fac567ca",
+      "reviewed_text_sha256": "75d3d123c7ff3303d70a0dc2d9f3741e887ed3a36ce7bd600da5e03024fd0ea4",
+      "text_file": "pdf-049.txt",
+      "scope": "Đọc toàn bộ chữ nội dung/tiêu đề/bảng trên ảnh; không OCR chữ dọc trang trí LUX SA2.0/Điều khiển hay biến icon thành chữ; không suy diễn hình minh họa.",
+      "table_format": "Markdown; ô gộp giữ chung; dấu chấm phẩy phân tách các dòng trong cùng ô, không thêm nội dung.",
+      "notes": [
+        "Kiểm từng ô và chú giải; sửa B1, II/III, i-size, dấu; giữ tênBitrax đúng PDF."
+      ]
+    },
+    {
+      "pdf_page": 50,
+      "printed_page": 50,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "20914476ce7dff480f8aab8be89b0bac8dcaefafa1eabd9a769d74e951896ac8",
+      "reviewed_text_sha256": "833227b747a41ad50a81172fc29f60112ec2c3878151a3d7d1bc5968de655360",
+      "text_file": "pdf-050.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": "Markdown; dấu chấm phẩy ngăn dòng trong cùng ô, không thêm nội dung.",
+      "notes": [
+        "Phóng ảnh nguồn 180 DPI kiểm lại mã E4 04 444 305, E1 04 301 304, E1 04 301 146, E4 129R – 000 001."
+      ]
+    },
+    {
+      "pdf_page": 51,
+      "printed_page": 51,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "507b9ef92afae5dcfe154df8f02ee6cddb0b5cbd6d28852d8cd466ac405f7c46",
+      "reviewed_text_sha256": "9e8b4583b329379250aeac9804f5b3fe359c587e11cd32fe1facb2638873f13e",
+      "text_file": "pdf-051.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": "Markdown; dấu chấm phẩy ngăn dòng trong cùng ô, không thêm nội dung.",
+      "notes": [
+        "Bảng tiếp giữa hai trang; giữ ô gộp và thứ tự mã. Không biến I/II/III thành 1/11/111."
+      ]
+    },
+    {
+      "pdf_page": 52,
+      "printed_page": 52,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "8f5b30980f6aa980840c8be29e21ae4881ca6f2d5b342bfb242324fd731dd35a",
+      "reviewed_text_sha256": "b7987ac55a85092acccef304f6c627c8d6e0d8dc90fe8d9a3bcd3f8de93cfbaf",
+      "text_file": "pdf-052.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": "Markdown; dấu chấm phẩy ngăn dòng trong cùng ô, không thêm nội dung.",
+      "notes": [
+        "Bảng tiếp giữa hai trang; giữ ô gộp và thứ tự mã. Không biến I/II/III thành 1/11/111."
+      ]
+    },
+    {
+      "pdf_page": 53,
+      "printed_page": 53,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "35005b18c327ca7bea224f270827c37fbecaea8cdc879d3a9cae645074116727",
+      "reviewed_text_sha256": "565735f78722e45ae1d67af8b1d903dda0b96b8980b34db708bb2b282b5b0333",
+      "text_file": "pdf-053.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": [
+        "Giữ nguyên 30kg theo PDF; bước 2 tiếp sang trang sau theo nguồn."
+      ]
+    },
+    {
+      "pdf_page": 54,
+      "printed_page": 54,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "9332b762dd11a9059001a4f3ecb640f72e86fd30e1121edd29b553f4ac388920",
+      "reviewed_text_sha256": "d10c92c8b4ca9d197c21f4478de8d2bc36b5844937cb863fd28e4dcf36ccf909",
+      "text_file": "pdf-054.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": [
+        "Ảnh sơ đồ có nhãn1–6; chú giải tương ứng nằm ở PDF55; ảnh giữ nguyên."
+      ]
+    },
+    {
+      "pdf_page": 55,
+      "printed_page": 55,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "8d46875aa701913c0a1776fa763b7f3f82ea984fd1956778708bdaa7128f536c",
+      "reviewed_text_sha256": "eac6d4242a3412f941b6118c28cdb58f7f23f387e9ddaf3e372b2136821aa50d",
+      "text_file": "pdf-055.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": [
+        "Giữ chú giải hình PDF54 và các vị trí1/2 của hình cửa."
+      ]
+    },
+    {
+      "pdf_page": 56,
+      "printed_page": 56,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "dbac4f57dd3a7dc094d8a0157bf4458840c2ae2e7721de98ccaae6cf75ba7a4c",
+      "reviewed_text_sha256": "22834a994324d0052f63867d4f87d26d545fe21ba5d8943c7056a4e6f443991a",
+      "text_file": "pdf-056.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": [
+        "Câu cuối tiếp sang PDF57; bỏ dòng lặp OCR, giữ nguyên tiêu đề Hộp số vị trí P với khi tắt khóa điện dù cách viết nguồn bất thường."
+      ]
+    },
+    {
+      "pdf_page": 57,
+      "printed_page": 57,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "585ad421614a1ae4530d329adef79f4fc30b6a9a6a7357106f14361171a77eca",
+      "reviewed_text_sha256": "cf7a7341fc040e02ed14edada784c51a1495992bb58e51f4b5b91bd485df9ea5",
+      "text_file": "pdf-057.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": []
+    },
+    {
+      "pdf_page": 58,
+      "printed_page": 58,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "ddc05351cd371abf9e78e0c70e3945a6d5281e67467dead0f071e72a9eef0e51",
+      "reviewed_text_sha256": "d086be54b1b2fe7839da012143a703f32ad3e2c701dca639da6ef3842ff54cea",
+      "text_file": "pdf-058.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": [
+        "Giữ ảnh các biểu tượng chỉ báo; không coi glyph ® là chữ nguồn. Kiểm 8km/h và T.184."
+      ]
+    },
+    {
+      "pdf_page": 59,
+      "printed_page": 59,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "979f641882869cc71336342e75e4d1df98abfde0e63efd138856e0dc08ae1501",
+      "reviewed_text_sha256": "b24ebfb5f59709246d4ab564e63fb8831b44eb84434372ad269fde7293d7e492",
+      "text_file": "pdf-059.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": []
+    },
+    {
+      "pdf_page": 60,
+      "printed_page": 60,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "401d836f9a2f27428e46a20f81a14c9c7bf7d8b3f6efbcafaa89514604a5ca2a",
+      "reviewed_text_sha256": "1239545b3f9c0c479099f2e6c12de05ae6feb842d5fe0eb00d958da6af9db5ec",
+      "text_file": "pdf-060.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": []
+    },
+    {
+      "pdf_page": 61,
+      "printed_page": 61,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "b53fd9fb569565f55ad3557564b894880af8da5ee481450627f5f2eb414abd4f",
+      "reviewed_text_sha256": "cfa7da119e59c5d53ab1ba2ef5164049222b2ca137199bb2a9e88870a5902d64",
+      "text_file": "pdf-061.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": [
+        "Kiểm lại10giây; giữ hai ảnh vị trí chìa khóa và công tắc phanh."
+      ]
+    },
+    {
+      "pdf_page": 62,
+      "printed_page": 62,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "974682ac6b5e6e0696247e748a02f3c2ea397440365ba50f5d43ec3d37e764ce",
+      "reviewed_text_sha256": "2d600b35142257dfd9fd6444c94a43e23e2fd608bafcc17a84ba81d0518ffd28",
+      "text_file": "pdf-062.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": [
+        "Kiểm dưới3km/h; biểu tượng P giữ trong ảnh, bỏ chữ rác OCR."
+      ]
+    },
+    {
+      "pdf_page": 63,
+      "printed_page": 63,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "59f01627ac344404e8917ea08073ca372179c79b8563502745b4560d8f22ae63",
+      "reviewed_text_sha256": "0584af85b08d4494faff7273ad590e1b3476908f15aa3fc7560f892d0f273b06",
+      "text_file": "pdf-063.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": [
+        "Sửa5lần thành3lần theo nguồn; kiểm hướng1/2 theo ảnh."
+      ]
+    },
+    {
+      "pdf_page": 64,
+      "printed_page": 64,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "39ca2365226de572b49e7c99b7b289279a2bfee1e85415166690f4326cf215d3",
+      "reviewed_text_sha256": "a4e683f0efa0586ebdd18be2c2bf76804825edb5f6e5323e3ce06500ce8bbfd9",
+      "text_file": "pdf-064.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": [
+        "Hộp có tiêu đề Không dùng cần gạt nước khi không có nước trên kính chắn gió nhưng câu bên dưới lại nói đóng băng: giữ đúng nguyên văn PDF, không tự sửa nội dung nguồn."
+      ]
+    },
+    {
+      "pdf_page": 65,
+      "printed_page": 65,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v6",
+      "baseline_text_sha256": "0c6296f8d43b68152eedcc7160a27d4b7ac887abd657f4efe39b680c37154abd",
+      "reviewed_text_sha256": "0080e676e4064b4ea3dfe92766b2249d4a0c6f2951ece2c3b42381a3918cf9a9",
+      "text_file": "pdf-065.txt",
+      "scope": "Đọc toàn bộ phần chữ nội dung, tiêu đề, cảnh báo, bảng với ảnh nguồn. Hình và nhãn nút giữ ở ảnh; không chép chữ dọc trang trí, không suy diễn ý nghĩa icon.",
+      "table_format": null,
+      "notes": [
+        "Giữ nguyên các hình, nhãn nút/cần gạt nằm trong ảnh nguồn; không suy diễn thành hướng dẫn mới."
+      ]
+    },
+    {
+      "pdf_page": 66,
+      "printed_page": 66,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "0b6e276efc17eb2c30f703b6e3f292dfec917676c5b6409133e1eee26af91a3e",
+      "reviewed_text_sha256": "aac9912e22ddbd054b0baa90fc532908434990d3313f01fd2336fcac7a67d955",
+      "text_file": "pdf-066.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa hướng mũi tên5 thành3 theo hình; kiểm ON/OFF và1/2/3."
+      ]
+    },
+    {
+      "pdf_page": 67,
+      "printed_page": 67,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "94b5cef69946c832f3b3d679d065db129616fa610c8d8ad89ba090cb1499d169",
+      "reviewed_text_sha256": "f2bf6d4696061df5433f967b258097dd5c8cdbb1fb3029a0a2569f0c1be87bcc",
+      "text_file": "pdf-067.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Khôi phục3giây, đoạn bị mất về tất cả vòi phun dùng một bình; kiểm cảnh báo chống đông. Câu cuối tiếp PDF68."
+      ]
+    },
+    {
+      "pdf_page": 68,
+      "printed_page": 68,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "b6fbc0fdd4a74d0ff709b45a9766630f64c5094f951690a98550ccf715f08c7b",
+      "reviewed_text_sha256": "0ea558b2ccaf331c3b7e90f44db9acf3fe5bbf0b404b2590727a4689ab1986ef",
+      "text_file": "pdf-068.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Khôi phục tối thiểu1lít; kiểm D/R/N/P và tham chiếuT.56; giữ nguyên hai cảnh báo pha dung dịch theo PDF."
+      ]
+    },
+    {
+      "pdf_page": 69,
+      "printed_page": 69,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "49f1f023f961ee47bf73c17620022311f66fbfbb4b81ab756dfd43a9bdc5c20b",
+      "reviewed_text_sha256": "fcd98f3562d6a8740b27193f1675a5fe34eb67c93621525ea51f9f432e2d60fe",
+      "text_file": "pdf-069.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Giữ hai hình cần số, dòng Press unlock button trong hình không biến thành điều kiện số; sửa Đẩy/Ấn và glyph rác."
+      ]
+    },
+    {
+      "pdf_page": 70,
+      "printed_page": 70,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "96aae7ede8387ad8e312777db1a0f3a2b5e29e2fc02f11d084785b485784a2e9",
+      "reviewed_text_sha256": "f106e6a791d5231705eb01578692697b5f0bfdb754b493393446a01a4220da71",
+      "text_file": "pdf-070.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Kiểm hướng sang số, M1; nối câu qua cột, đưa footer cuối trang."
+      ]
+    },
+    {
+      "pdf_page": 71,
+      "printed_page": 71,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "faeb518d80422aa0d419f7cdc8fb17981cecfd3762c669b2cb36085da7d08fff",
+      "reviewed_text_sha256": "f1fca5272c26b6ac5bc32d5e6fd59b52c27c1351b6971dca06ff4450626b3892",
+      "text_file": "pdf-071.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Khôi phục chú giải1/2 bị bỏ sót. Không trộn số tốc độ/quãng đường minh họa vào văn xuôi; giữ ảnh đồng hồ."
+      ]
+    },
+    {
+      "pdf_page": 72,
+      "printed_page": 72,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "39165fb06d5ac343280827e4362f043b09aca51599d28d9359910bdd83ce60af",
+      "reviewed_text_sha256": "06dbed0220432134c9d8fb36931431afa55778c2c2c0f7997bf4a64a73f77858",
+      "text_file": "pdf-072.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Đối chiếu các tên cảnh báo với ảnh biểu tượng; sửa tiêu đề/dấu tiếng Việt, bỏ glyph giả."
+      ]
+    },
+    {
+      "pdf_page": 73,
+      "printed_page": 73,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "99602a1e519eb2365a132a17b359abd3155d3bd27db808c54d39ed7e273b6966",
+      "reviewed_text_sha256": "e95963d8644af7ffe391c20671d2b2d412619cbf98eb0c79d92dc9403c6a7e45",
+      "text_file": "pdf-073.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Giữ danh mục tên cảnh báo, sửa chỉ/kiểm; bỏ glyph giả của icon. Câu cuối tiếp PDF74."
+      ]
+    },
+    {
+      "pdf_page": 74,
+      "printed_page": 74,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "28c70e0b52178880602c02de7dfcc41803743bc6dbf3b3119f42567afa9ecd90",
+      "reviewed_text_sha256": "f766b45caefa1d49fd2ee60a011db0e805c24ac2ecf8fb0fa69338b1e82a36c8",
+      "text_file": "pdf-074.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Kiểm10/20giây, các bước1–4 và nútOK. Giữ ảnh đồng hồ nhiên liệu; không trộn chữF trong hình vào văn xuôi."
+      ]
+    },
+    {
+      "pdf_page": 75,
+      "printed_page": 75,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "0e259606bef7784348b1bcdffcd5c8ce41311afbdf4f8efa7b64e186c118158b",
+      "reviewed_text_sha256": "b8079138f5682ca88c4df56c536124c342e1f57ee8efa18530cfb12db87cb666",
+      "text_file": "pdf-075.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa T.160, kiểm80km và T.75; giữ nguyên tham chiếuT.75 dù trỏ về chính trang."
+      ]
+    },
+    {
+      "pdf_page": 76,
+      "printed_page": 76,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "212af719f9d5c0e8b8f654f355730c3f63899f0041e6712d6043ae9541dca24e",
+      "reviewed_text_sha256": "b17541b499b78e4257094c28eef2c92d5e5b2f1b0c9425197a0baa6b7b8d2ec2",
+      "text_file": "pdf-076.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Đối chiếu toàn bộ chữ trên cột trái; sửa hiển thị và đồng hồ; không tạo nội dung cho vùng trắng bên phải."
+      ]
+    },
+    {
+      "pdf_page": 77,
+      "printed_page": 77,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "e0db28fc6ec7110051b963ac3bdc1a00e4bf85b948c5cc756b103d05f99c8682",
+      "reviewed_text_sha256": "ecaa87e2c16e0711e3c242d0554b1f5547ccdd3f9eb54c97311d8fed4818726d",
+      "text_file": "pdf-077.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Kiểm30km gần nhất, dưới80km; sửa chi tiết, header và glyph rác."
+      ]
+    },
+    {
+      "pdf_page": 78,
+      "printed_page": 78,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "8c004d6c5f928a936c137b099eaf3a4f75ac281534515d422bf7cd005fdcb278",
+      "reviewed_text_sha256": "42328c39fec18e9ccb52a73855ca246c530a355cb3661f46a362c8e7696ee86a",
+      "text_file": "pdf-078.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": "Markdown; hai cột đúng thứ tự nguồn.",
+      "notes": [
+        "Sửa5loại thành3loại nhật ký; phục hồi đúng hai cột bảng A/B/tổng quãng đường và các bước1–3."
+      ]
+    },
+    {
+      "pdf_page": 79,
+      "printed_page": 79,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "dbc2d467465779866acb0571be1c1eed2d9d7373e3c6d1e06ab9062b0d396c8d",
+      "reviewed_text_sha256": "754780dd9dce5435c13a0adfa52d08cf68f612d4573b05aff677f73fc80897f0",
+      "text_file": "pdf-079.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Chép lại các bước menu múi giờ/thời gian/định dạng bị sai số thứ tự; kiểm5km/h và đủ7bước cài giờ."
+      ]
+    },
+    {
+      "pdf_page": 80,
+      "printed_page": 80,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v7",
+      "baseline_text_sha256": "24bcc077751183d28f5a6277d71a3d79ee2291ab12f88580dcfa12de38e3092d",
+      "reviewed_text_sha256": "22b81cc6c860f7bbcb06e383ebc9b9c95541935276707315e3968d8ff882ddea",
+      "text_file": "pdf-080.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; hình, nhãn nút và icon vẫn giữ trong ảnh. Không suy diễn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Chép lại phần menu ngày/ngôn ngữ/độ sáng bị mất hoặc sai số thứ tự; giữ bước4 tiếp PDF79."
+      ]
+    },
+    {
+      "pdf_page": 81,
+      "printed_page": 81,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "e5bf7401077ff66f1da65c83cf73e4a6bea4adf41e3916c1653bc24fdefd8cce",
+      "reviewed_text_sha256": "b1a519e309d18a8c04d252e979775b629a1784d0df84751709f02fde70a8df83",
+      "text_file": "pdf-081.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Đối chiếu7crop biểu tượng với chú giải trang81–82, thay marker bằng tên trong ngoặc vuông, giữ crop gốc."
+      ],
+      "prior_reviews": [
+        {
+          "status": "source_body_compared_symbols_pending",
+          "baseline_version": "review-v7",
+          "baseline_text_sha256": "6c7e7baa6f1ffa3765c3202396586a044f4dbc7146d1fdaa5531b283fcd56da6",
+          "reviewed_text_sha256": "e5bf7401077ff66f1da65c83cf73e4a6bea4adf41e3916c1653bc24fdefd8cce"
+        }
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 82,
+      "printed_page": 82,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "61bf6a25ff9cce341965f779423811b8a9d8eacba44d357580c770ff0ff92ef7",
+      "reviewed_text_sha256": "2e5557eceaabf296b6af457ccc258f6bf1823ba373c6d14d828a761795364533",
+      "text_file": "pdf-082.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Đối chiếu7crop biểu tượng với chú giải trang81–82, thay marker bằng tên trong ngoặc vuông, giữ crop gốc."
+      ],
+      "prior_reviews": [
+        {
+          "status": "source_body_compared_symbols_pending",
+          "baseline_version": "review-v7",
+          "baseline_text_sha256": "9ed4de798e0737c119db0b9b7dbda87aaf2e943f5fb1f1b5bf3ef64a933d917d",
+          "reviewed_text_sha256": "61bf6a25ff9cce341965f779423811b8a9d8eacba44d357580c770ff0ff92ef7"
+        }
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 83,
+      "printed_page": 83,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "80aa107dd825b9129d67d435e71a3018c35716efb3688645cc9245b370487441",
+      "reviewed_text_sha256": "2245b9f063ff12f2248a7802c3f9415f1aa904214ffdcf9475bf2ca182edbf7b",
+      "text_file": "pdf-083.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Kiểm đủ3bước menu, hướng1/2, chỉ báo xanh lá; sửa Bật/Ấn/chỉ và glyph."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 84,
+      "printed_page": 84,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "b4051f944b596ae07de01ed4742b297eddbe2703507508d1e2e968e93fb9d5a2",
+      "reviewed_text_sha256": "06ec5afc559a886b2fb1b62d6ebe95aed783f7ee22ab0a7b2276b58030d4e2d0",
+      "text_file": "pdf-084.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa5giây thành3giây, kiểm30phút hai lần; sửa tiêu đề, trái, vị trí footer."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 85,
+      "printed_page": 85,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "d64d3767217023d928074ddd455e7de41dd6d071e5ed05862d1b917e572a6301",
+      "reviewed_text_sha256": "dd003859c113b26e3a030a48ded850d87dab06a4f424e65acd312f9574e62f73",
+      "text_file": "pdf-085.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Khôi phục4nhãn túi khí, sửa5giờ thành3giờ; kiểm nguyên văn cấm để trẻ nhỏ ở ghế phụ vì không thể tắt túi khí trước."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 86,
+      "printed_page": 86,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "b1179cffc6192dae7f7aaa97d1fc1ff5301b4267f0942477e5d59f901e319fba",
+      "reviewed_text_sha256": "7ec81d96be243e5577126f2411a2f0a3192963a03a0363254c926de335fd25f8",
+      "text_file": "pdf-086.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Đối chiếu đủ danh mục cảnh báo, sửa dấu/chỉ tiết, footer; câu cuối tiếp PDF87."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 87,
+      "printed_page": 87,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "1c0c29df93bf034e2a2ef2fd4031177bc0b30128f2b44e597234d47e1f993107",
+      "reviewed_text_sha256": "95cb6a1cde0c1825df835d75c7cec1fb812bfc57b275cf0490a592da85a0f50e",
+      "text_file": "pdf-087.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa iFPMS thành iTPMS, chuyển động, dấu cảnh báo; kiểm1–4lốp,2nguyên lý; câu cuối tiếp PDF88."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 88,
+      "printed_page": 88,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "a887dcd525427d81bf37974e3f09866ea640398c4c7e0aa85d37bd546e2a8611",
+      "reviewed_text_sha256": "7f0a8082d9e18b4910f768c6a538ab24707186f0f37fc1b675dd21cf185cf0b3",
+      "text_file": "pdf-088.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa bước5 thành3; kiểm đủ2bước khi lốp thiếu áp suất, bỏ glyph và footer."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 89,
+      "printed_page": 89,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "a0cc158cc0ae4f00036e50a793a50aaf1a02e45f4cb6d9a53109d12d6e6ef8e1",
+      "reviewed_text_sha256": "ffbda5da2f12cdc19ceb8e352f1dd0879123e0e096dca058a429202fad0b4317",
+      "text_file": "pdf-089.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Đọc toàn bộ chữ: không phát hiện lỗi nội dung cần sửa; chỉ chuẩn hóa newline cuối file. Không bịa chữ ở vùng trắng."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 90,
+      "printed_page": 90,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "57c3ed852aa9eb66405d0736198c79d598f47f3aa61b9d1720bac93e43d3dfbd",
+      "reviewed_text_sha256": "7da47790d0ee6c1167d703fdd45325a5dbc19a75d076b499360f90848e00d368",
+      "text_file": "pdf-090.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa tiêu đề và lại; kiểm2bước HAC,1giây trong mô tả/cảnh báo, giữ câu chữ nguồn dù cách viết bất thường."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 91,
+      "printed_page": 91,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "2838d48c0a12408bd2bc84c240127ba400e201683984c70faa4e543b08699f92",
+      "reviewed_text_sha256": "8be41731de6b0c82abced0f1f54ca4a60efb8ddb1f33448bc05fee8aec2afef1",
+      "text_file": "pdf-091.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa đoạn mất dấu, Bật/Tắt, dày; nối qua cột, giữ đủ điều kiện và giới hạn TC."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 92,
+      "printed_page": 92,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "796ad9639d637831d130b1507e05efc76d2f05e3f68e2188920665f3c389ee1b",
+      "reviewed_text_sha256": "fb338561d6a3df12e8360f8da61cf005e25c7a2f5200b3dcd5ad0b46c3f9a864",
+      "text_file": "pdf-092.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa tín hiệu/ổn định và D hoặc R; kiểm kích hoạt dưới30km/h, tự tắt trên40km/h, giữ nội dung nhả ga."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 93,
+      "printed_page": 93,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "bbd1845677dbdc08f257beca5f07fbbb2633c8e7463ff148dc494da77dfc1d7d",
+      "reviewed_text_sha256": "ac3513e7b09a88fbb8cf06a738143118ec044c073270d1a302fa4ca272d3cd01",
+      "text_file": "pdf-093.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Nối câu qua cột, đưa header đầu; kiểm đủ HDC/ROM/ESS/EBD, không sửa lý thuyết theo kiến thức ngoài nguồn."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 94,
+      "printed_page": 94,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "a682b281f315896c7ceae48bd857ac0134500a6bee0333bbbec1bcd3222fcf58",
+      "reviewed_text_sha256": "24c3d3522479c4f41dd85c604680a7ad13a0323df6775eb11310a5a4461d6f2d",
+      "text_file": "pdf-094.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": "Markdown, bảng4hàng; tham chiếu hình hàng trong cột nút.",
+      "notes": [
+        "Chép lại phần cảnh báo xuyên cột và bảng4hàng; nhãn ảnh hàng1–4 trong ngoặc vuông là tham chiếu bổ sung tới bảng nguồn, không phải chữ PDF. Kiểm30–160km/h."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 95,
+      "printed_page": 95,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "3a613ec077f6c334904dca33cc2152e945bc3e4fbb5b5257b64e9e2c750604e5",
+      "reviewed_text_sha256": "1716ddaabc2a00562479318ee2d158d0e7eefba0a394777d471f40221abfc81a",
+      "text_file": "pdf-095.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa1lần, Gián đoạn, Gạt và glyph; nối qua cột, kiểm SET/RES và1km/h, giữ câu tiếp PDF96."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 96,
+      "printed_page": 96,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "b8d30c4d8675e95f7ec26d761e6a46bcd194161f5509a3ecfc00e1a216567b72",
+      "reviewed_text_sha256": "504c003e5703f3984754b7473af81639a48e51f0ed7712e481a3b7367d0feff6",
+      "text_file": "pdf-096.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa khoảng cách tối thiểu30cm thay vì5O; tách55 trong hình ra khỏi câu; kiểm70cm,1,5m/1,50m và màu đèn."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 97,
+      "printed_page": 97,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "5e636bc3f9112867d4a9280e933d61ac54095c55625c11745070c6fea0187ad7",
+      "reviewed_text_sha256": "3dae79b1ab1efed6c7eebea6ad4532cd3c1ef21b24435cc79103559aaf42572e",
+      "text_file": "pdf-097.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa kỹ thuật,40cm, header; giữ câu tiếp PDF98 và các điều kiệnPDC."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 98,
+      "printed_page": 98,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "97e5a157e7f09d518cd2f59e9dbaaf13ac107e16999ef9fdaaa513fa4f880d8c",
+      "reviewed_text_sha256": "78bd86b2005ef1cf2765a30d615bcb28cb6f63e7896d71b00ce4a4b1305672e6",
+      "text_file": "pdf-098.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa5giây thành3giây, vật thể, hiển thị, gồ ghề; giữ10cm, nối danh mục hai cột."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 99,
+      "printed_page": 99,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "62556e84a224cabf8da83c59c11d2787243b6c1fff644edfab5e57cb6a3e4299",
+      "reviewed_text_sha256": "d0cd58f518fa05ce6e65982405540b36c15ddb118f35236fe5496050d54e5dc8",
+      "text_file": "pdf-099.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa50cm thành30cm, Lỗi, tiêu đề Bật/Tắt và Bật tự động; T.185; giữ đúng chữ nguồn về cảm biến."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 100,
+      "printed_page": 100,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "4a978ff791dc8843c821d8e024b768ad6e7d0ea9c44d0a64205f5615563855ec",
+      "reviewed_text_sha256": "ff40c42c9705179fde237cfae486bbf155a206f1fbc4aa0bac959f50aa732a9b",
+      "text_file": "pdf-100.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa bật/tắt và thể, nối qua cột; kiểm15/10km/h,50m,2m,2camera theo bản PDF."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 101,
+      "printed_page": 101,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "2fa30faa47b40a89ecae4007f21bdd66e4a369440dc85caa1d387a972a78fbd0",
+      "reviewed_text_sha256": "6c682e69bfc146f4de195d315a4cab45a98655302074ab6455651cbcc94e6647",
+      "text_file": "pdf-101.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa T.185,50m, vị trí, hai bên và hiển thị; nối câu qua cột; kiểm15/10km/h."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 102,
+      "printed_page": 102,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "b71c84feb671e6c39a12578f3bccc0ac3b2be74314e1c14c11c11f885b81b2b2",
+      "reviewed_text_sha256": "1130312810202ca6af255d982288db8a518fa352a17168a2b9d569fe80d84acd",
+      "text_file": "pdf-102.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa15kmýh thành15km/h, footer; kiểm mũi tên1/2 và chạm2lần."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 103,
+      "printed_page": 103,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "4862706ac300508454443ad7fa226e27a029d816c74121adc6a2e6e7ecdcf372",
+      "reviewed_text_sha256": "d6d8d35e25fe71faa06f7451a283d9aa6c07d04962a81c12a209f5f403f885a0",
+      "text_file": "pdf-103.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa header và bullet lặp; giữ nguyên nguồn mô tả cảm biến siêu âm, không đổi sang radar theo kiến thức ngoài."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 104,
+      "printed_page": 104,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "08c97fe647bc9af48ece8db05939a002fe9f48eb3bc349239c1c07419d591165",
+      "reviewed_text_sha256": "a35752d363b19eb29e9c1687d17f4f80d7c1d9117d35b5b58b3c56502794e3c4",
+      "text_file": "pdf-104.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Đọc toàn bộ chữ ở góc trên trái, sửa dấu mái trong header; không thêm chữ vào vùng trắng."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 105,
+      "printed_page": 105,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "d9cd5dd61af60b3765049cbe8e6e7f35fff4552e52ff6b72d0167e22b609d242",
+      "reviewed_text_sha256": "0a10ec240d0e687258787294ff36979e5ce1e4d7a254c973e5b89e08ca8f8873",
+      "text_file": "pdf-105.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa chú giải5 thành3, Vặn và bullet; giữ ảnh núm và dùng nhãn X trong ngoặc vuông cho biểu tượng đóng."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 106,
+      "printed_page": 106,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "fe319e89166d195ee2942821f8e4df3e5f7318fd858673ca5eaf2a5576451bff",
+      "reviewed_text_sha256": "51a0bc23760992224c28759428b9d610274a074736c430e583556bed910bb0e6",
+      "text_file": "pdf-106.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Đối chiếu chữ UI trong hình, gồm A/C MAX A/C ION RECIRC AUTO SYNC DRIVER PASS OFF. Giá trị11:33 và26.5°C chỉ là ví dụ trên hình, không phải thông số xe. Ngoặc vuông là chú thích reviewer."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 107,
+      "printed_page": 107,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "a70114f89cf719694155140c44fd882384ad27cb6fb4881bece3360bf78cde47",
+      "reviewed_text_sha256": "d63b944262723fc361cfdc6e30436a350f901c8f5ae7e30280bed48a0030f39a",
+      "text_file": "pdf-107.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa TẮT/ĐỒNG BỘ, dấu ngoặc và các bullet; giữ các dòng tiếp PDF108."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 108,
+      "printed_page": 108,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "fe012e1980892d90b92186c183a4769ea0c88ba1f907abfd25d3a75fc3bee91f",
+      "reviewed_text_sha256": "208f0eef1792cfb15267761705139fac1424f5797d59b9e34841c6546d522810",
+      "text_file": "pdf-108.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa TỰ ĐỘNG/ĐIỀU HÒA TỐI ĐA,0,5°C, duy trì, mùi và bullet; kiểm5phút chế độ làm sạch. Cách diễn đạt giảm xuống0,5°C giữ nguyên nguồn."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 109,
+      "printed_page": 109,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "12d2a1f64bbf10937a7a2a99428b377022740bc6d2d15cb84f3116f20697b2b7",
+      "reviewed_text_sha256": "990ca23e3a24829e8a0a3d909a78fda6f2974dfc43968f5eb2de4b393733a812",
+      "text_file": "pdf-109.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa dấu ngoặc và ĐỒNG BỘ, đối chiếu đủ chức năng SYNC/AUTO, không đổi ý nghĩa điều khiển theo suy đoán."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 110,
+      "printed_page": 110,
+      "reviewer": "assistant",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v8",
+      "baseline_text_sha256": "fd0e650e3b2d3bd08639a40a5a8af59e71ebaf33049f5742c2f277172afc2d2c",
+      "reviewed_text_sha256": "9bd63ec08ca974953870ebc1f5fe653b999ae287aaa8392d2da5b477c6f416b9",
+      "text_file": "pdf-110.txt",
+      "scope": "Đối chiếu phần chữ, tiêu đề, cảnh báo, bảng với ảnh PDF; giữ hình nguồn. Ngoặc vuông nếu có là nhãn reviewer, không phải chữ nguyên bản.",
+      "table_format": null,
+      "notes": [
+        "Sửa footer110 bị đọc no, bước5 thành3, Khái niệm/ĐỒNG BỘ; kiểm đủ3vị trí lấy gió."
+      ],
+      "review_date": "2026-11-17"
+    },
+    {
+      "pdf_page": 111,
+      "printed_page": 111,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v9",
+      "baseline_text_sha256": "76971316079b5e59a361cf3d0e0a978ca792ee92395b4dbe1996cda5d325576e",
+      "reviewed_text_sha256": "6c5feae79890ccbd5aa712f3650a724182146e8e9c8b063d5c22022b31785f06",
+      "text_file": "pdf-111.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo với PDF; giữ hình nguồn. Không dùng số hiển thị minh họa làm thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa hướng kính chắn gió5 thành3 đúng hình1/2/3; bỏ glyph ảnh, sửa ĐỒNG BỘ và footer111. Nối câu qua cột."
+      ]
+    },
+    {
+      "pdf_page": 112,
+      "printed_page": 112,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v9",
+      "baseline_text_sha256": "f352d3c0173b8b526ec4b5f5379854bcd1f2ddface8f36edc20fe6ab93704b5b",
+      "reviewed_text_sha256": "7054ba992d32568667aafaefacde0cbaaf21f247303663efcb503b158593d296",
+      "text_file": "pdf-112.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo với PDF; giữ hình nguồn. Không dùng số hiển thị minh họa làm thông số.",
+      "table_format": null,
+      "notes": [
+        "Kiểm nguyên văn16–32°C,5giây hai lần,2vùng; giá trị26.5°C trên hình được ghi rõ là minh họa, không dùng như thông số."
+      ]
+    },
+    {
+      "pdf_page": 113,
+      "printed_page": 113,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v9",
+      "baseline_text_sha256": "4190b17bb7a6d82ec1b1b1904f5b5e777f5e659abd3f71ad7b630fe72d9f37f3",
+      "reviewed_text_sha256": "a41559dd80b944b0ab1ecbc4b6d2d9a7f9f19efc2e317eadc79ea631477833e0",
+      "text_file": "pdf-113.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo với PDF; giữ hình nguồn. Không dùng số hiển thị minh họa làm thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Gạt, dấu ngoặcX; giữ đúng hai kiểu điều chỉnh luồng gió và ảnh."
+      ]
+    },
+    {
+      "pdf_page": 114,
+      "printed_page": 114,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v9",
+      "baseline_text_sha256": "99a8640d54f57463529044aaa31df8cce5bb1a331c77f6070552f66d419ef3ae",
+      "reviewed_text_sha256": "b00015954497013b00dd2e93f76a61137a3874a8ea421b28d7b361fb6f0e62da",
+      "text_file": "pdf-114.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo với PDF; giữ hình nguồn. Không dùng số hiển thị minh họa làm thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Gạt/Vặn, nắp,footer; đối chiếu hai hướng thổi gió và vị trí hàng ghế2/3."
+      ]
+    },
+    {
+      "pdf_page": 115,
+      "printed_page": 115,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v9",
+      "baseline_text_sha256": "fbcf2b686483e6cb6a9c73fc9f41b6419752973c2842432e40e749c231c35074",
+      "reviewed_text_sha256": "2961f1a8ac40ea37bea3e1e15ddff96c0dec725e415f9dacec78e6e0d0165777",
+      "text_file": "pdf-115.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo với PDF; giữ hình nguồn. Không dùng số hiển thị minh họa làm thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa tiêu đề và cảnh báo bị bỏng, glyph; giữ nguyên Đậy lại lắp như nguồn dù từ ngữ bất thường. Kiểm12V."
+      ]
+    },
+    {
+      "pdf_page": 116,
+      "printed_page": 116,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v9",
+      "baseline_text_sha256": "dff976838ba10997a559cfcb07ad10bd41fc03353ce23031548ab93b880bf030",
+      "reviewed_text_sha256": "b8fea2e2d70797bf99dc134f29a3217eaafdfede83774621245d3342ed4a75f0",
+      "text_file": "pdf-116.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo với PDF; giữ hình nguồn. Không dùng số hiển thị minh họa làm thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Gập/nắp/nằm,footer; kiểm tổng140W ở12V, giữ đủ chức năngUSB và câu tiếp PDF117."
+      ]
+    },
+    {
+      "pdf_page": 117,
+      "printed_page": 117,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v9",
+      "baseline_text_sha256": "da611ff90464debf8d98c99166d9532ed9067419ed603950cdad42ff0637f93f",
+      "reviewed_text_sha256": "6daf1e67eb557e3caafc71380ce9c52b176016eb63668ec3264ea8bccc032aa9",
+      "text_file": "pdf-117.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo với PDF; giữ hình nguồn. Không dùng số hiển thị minh họa làm thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa250V thành230V,5VDC và150W theo nguồn; phục hồi cảnh báo kết nốiUSB, ổ cắm loạiE, bỏ glyph rác. Kiểm dây không quá1m."
+      ]
+    },
+    {
+      "pdf_page": 118,
+      "printed_page": 118,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v9",
+      "baseline_text_sha256": "27211023b7df20982f5c68ef15b21eaeb0f5b8d7a71e645fcb73a6f9218b8b21",
+      "reviewed_text_sha256": "e4455c58409937c335635a8bdd38f13e9d3273e56892f15185f5b46808ab3554",
+      "text_file": "pdf-118.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo với PDF; giữ hình nguồn. Không dùng số hiển thị minh họa làm thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa hành lý,glyph/footer; nối cảnh báo bị kẹp qua cột, kiểm40–20–40 và khóa ghế."
+      ]
+    },
+    {
+      "pdf_page": 119,
+      "printed_page": 119,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v9",
+      "baseline_text_sha256": "b45046fdc3ac32ed287c25be8499d18826127607b4a9bc0473fcd86ffcd57948",
+      "reviewed_text_sha256": "52ee6f09e1fab59a5df896f7072222998001175e6a10d719bdf2db20e3d91830",
+      "text_file": "pdf-119.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo với PDF; giữ hình nguồn. Không dùng số hiển thị minh họa làm thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Gập/vị trí,header vàfooter119; kiểm hướng kéo hai hình, không tạo nội dung vùng trắng."
+      ]
+    },
+    {
+      "pdf_page": 120,
+      "printed_page": 120,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v9",
+      "baseline_text_sha256": "6c4e71735faaa512340b4e53090d82eb758b0a7f630c85a1e71bdd2d1e043113",
+      "reviewed_text_sha256": "9f76c8acac8e753fae7aa4acf2978e47c7d0c9ecb72dd67029256f1087e49afd",
+      "text_file": "pdf-120.txt",
+      "scope": "Đối chiếu chữ nội dung/tiêu đề/cảnh báo với PDF; giữ hình nguồn. Không dùng số hiển thị minh họa làm thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Tấm chắn nắng/giá đỡ/Di chuyển,footer; kiểm đủ3bước mở và thứ tự ngược khi đóng."
+      ]
+    },
+    {
+      "pdf_page": 121,
+      "printed_page": 121,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "cdf4ebc807f7f1c08d89bc2cb369af097bb00e1eaec9da808b31b5b7a2847547",
+      "reviewed_text_sha256": "932ad1dac819499184121fbe15cb28cf4bb9972ef1638110e32dea1ea736c7c0",
+      "text_file": "pdf-121.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Chép lại đoạn thiết bị trên xe bị OCR rơi/ghép chữ, khôi phục danh mục6khoang và tiêu đề Ngăn đựng găng tay; kiểm đủ2bước mở."
+      ]
+    },
+    {
+      "pdf_page": 122,
+      "printed_page": 122,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "4bb9bb58f0bccadbe1db47659c497d2ccbdde2eed2aab3909781aa14571196b1",
+      "reviewed_text_sha256": "4aa062749b510e793c462323bb7e5477070e6dccc26c395e9b8887b30e540af3",
+      "text_file": "pdf-122.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa bước5 thành3, Gập/táp pi/thể/Mở; nối với PDF121 và đưa footer cuối."
+      ]
+    },
+    {
+      "pdf_page": 123,
+      "printed_page": 123,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "af5a6edb6aa36955af3f537192d78a8da0aeec7ba7bc7c61a4a8934177703457",
+      "reviewed_text_sha256": "8bfea9610399905b7c4551c69e7c58b2e86072cfcd53b8a7bdd573cfeb40ed50",
+      "text_file": "pdf-123.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Phục hồi tiêu đề, dấu tiếng Việt, tên Ngăn đựng kính; kiểm5VDC vàUSB chỉ sạc/dữ liệu theo nguồn."
+      ]
+    },
+    {
+      "pdf_page": 124,
+      "printed_page": 124,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "627a756d0522e19c71733624f737caf335d1848780d27cee79f95db3fd75c024",
+      "reviewed_text_sha256": "5884c0fb7146603ab6be30e74c69a66a4cd263cb85fd682b7335646421b2424d",
+      "text_file": "pdf-124.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Ngăn để cốc, cụm yên ngựa, nắp đậy và glyph; kiểm cảnh báo nước nóng/bình không phù hợp."
+      ]
+    },
+    {
+      "pdf_page": 125,
+      "printed_page": 125,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "89070a4ee1b31421d9c27827c272aba3cbac693f9a65537aa0890f1fa62baea9",
+      "reviewed_text_sha256": "06408147865c47d924f74d9982a7fb4cae2aa1dce67fbfd5220e5439d7143d2a",
+      "text_file": "pdf-125.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Khôi phục Hàng ghế thứ ba, quần áo, tiêu đề khoang dưới và sàn; giữ ảnh hướng nâng."
+      ]
+    },
+    {
+      "pdf_page": 126,
+      "printed_page": 126,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "ff78d516ab5262f5003b082b92aef33eaf5e956adfd75cabf0c22a3676271fa0",
+      "reviewed_text_sha256": "2e5c07936db6f1ad128a6bf0d2de2283cf40b63bbcf0ca7cbfb61b2f8484cdc8",
+      "text_file": "pdf-126.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Chép lại đoạn bị tab chia sai từ, sửa dấu để/hành lý; kiểm vị trí phải/trái, móc treo."
+      ]
+    },
+    {
+      "pdf_page": 127,
+      "printed_page": 127,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "51c81d2f53b86baeed43a21a051e9bce5b047e717daeb34fd374d4be148898c1",
+      "reviewed_text_sha256": "963c6b5d08ad829e026619c2c83558eda1c294eb1237409a8b72fc66a49f3bb8",
+      "text_file": "pdf-127.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Đối chiếu đủ3dòng chữ và ảnh lưới: không phát hiện lỗi nội dung, chỉ chuẩn hóa newline."
+      ]
+    },
+    {
+      "pdf_page": 128,
+      "printed_page": 128,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "42b5094e1cbc92cb8396c83659410a43ef549cd0e7eaaf4d88cdcb09be71340a",
+      "reviewed_text_sha256": "b8447c6eb8972953f4751d7854e1e49d3a82b047eddeea4b352155dd231d2492",
+      "text_file": "pdf-128.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Trang chuyển chương chỉ có LUX SA2.0 và số128; giữ đúng, không tạo nội dung thêm."
+      ]
+    },
+    {
+      "pdf_page": 129,
+      "printed_page": 129,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "fbd67f609242187ec463fe4ddece181d3ead436a04376c7ea51ce248247bb5b1",
+      "reviewed_text_sha256": "961499b0ba535a39f412ec4392c59ad5c990d1c27584939178c6b609d823e020",
+      "text_file": "pdf-129.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Kỹ năng/quá trình, bỏ chữ và11.33 trong ảnh nội thất khỏi văn xuôi, giữ ảnh nguồn."
+      ]
+    },
+    {
+      "pdf_page": 130,
+      "printed_page": 130,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "077d319a50ca50c00a3a20b7ecbf861caa5c9da4cced24538458a8567b6cbfaa",
+      "reviewed_text_sha256": "a7d9f98c9c03ed77a821866870fbe6f0a1e006a0691d8615322ade190527b981",
+      "text_file": "pdf-130.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Kiểm2.000km,4.500vòng/phút,160km/h,300km lốp,500km phanh; sửa đầy/nhiên và glyph. Không gán các giá trị sang đời/phiên bản khác."
+      ]
+    },
+    {
+      "pdf_page": 131,
+      "printed_page": 131,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "5057984d6c3b7f0692f0f861f0b2a5aab04f8d421c132a03cb86cd5c5cc15dbf",
+      "reviewed_text_sha256": "2ba95ead6cc9391190ca59ab22b4ad804a0bbc53623048ab5ae4ec664ada9dd5",
+      "text_file": "pdf-131.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Kiểm LUX SA2.0 ngập nước tĩnh50cm theo nguồn, giới hạn vận tốc đi bộ; sửa khách/bỏng,glyph,header; câu tiếp PDF132."
+      ]
+    },
+    {
+      "pdf_page": 132,
+      "printed_page": 132,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "306f8f446429b743365f3ade20cd1853d99e550b095b0dd770b2254fd4172ba7",
+      "reviewed_text_sha256": "6ade2075551c857c9b4cfb2369d652300a390e6c7df7164ba601479e27e11e10",
+      "text_file": "pdf-132.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Nối hộp cảnh báo qua cột, bỏ glyph, kiểm số1 và các điều kiện ABS/phanh theo nguyên văn."
+      ]
+    },
+    {
+      "pdf_page": 133,
+      "printed_page": 133,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "d964fea5414802e03c9c23615204b6c8bea9d13ebb02a9437f9f911b9613c872",
+      "reviewed_text_sha256": "8e93e311bb52c4d71c6d517be9358dbd3dc388087d917afbc230fa3a73fdfd25",
+      "text_file": "pdf-133.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Gỉ/Quãng/này,glyph,header; kiểm50%, giữ cả từ được lặp và câu xe tải đúng bản PDF."
+      ]
+    },
+    {
+      "pdf_page": 134,
+      "printed_page": 134,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "508f99d7ea4cfaaae8e0614bc12c931d53a5f087618becb23ac4f9fd5b869710",
+      "reviewed_text_sha256": "6b2a36e2300f6c7ee9be77cdf74ccd0501724f0cb7a5e1ca84a454e12e972dfd",
+      "text_file": "pdf-134.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa55% thành33%, giữ50% và20cm, T.92; ghi rõ câu khoảng sáng gầm không được vượt20cm là nguyên văn, không tự đảo nghĩa."
+      ]
+    },
+    {
+      "pdf_page": 135,
+      "printed_page": 135,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "296ba0f60514b09a4c2a289832fff6334dc72e472581cabbddfe90248fc1e8ea",
+      "reviewed_text_sha256": "db8d798e95ebc2cd694d04b766662fe5586e337df2415ff240b97dd6700eec23",
+      "text_file": "pdf-135.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Khôi phục bước2–5, sửa mất/hàng; kiểm ví dụ450–280=170kg với4người70kg. Giữ nguyên câu bước5 có thể vượt quá như PDF, không tự thêm không."
+      ]
+    },
+    {
+      "pdf_page": 136,
+      "printed_page": 136,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "417dfde46c371a7ab539631545c8fbca80f69a6a60c81a30ded80740e1ab36af",
+      "reviewed_text_sha256": "ad61e5958c3b0ec500041d514b7921ad6aa1518a7a22ff8a7ea1511d128ae94e",
+      "text_file": "pdf-136.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Bỏ glyph của hình tải trọng, giữ nhãn ≤Max.Load trong chú thích ngoặc vuông; sửa Gập vàfooter, kiểm4móc treo."
+      ]
+    },
+    {
+      "pdf_page": 137,
+      "printed_page": 137,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "6de9bc2c6660119fa825ef789033b1f7825929f45b70fb8a5233a9ff69c8d9ae",
+      "reviewed_text_sha256": "72b98b2d30bd5d60234d31cc427cf00b0e40d4fb251f49f626965a2e7f5b92c4",
+      "text_file": "pdf-137.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa chằng/để/vật nặng và; nối cảnh báo qua cột; kiểm4móc,mũi tên1, các giới hạn giá nóc theo nguồn."
+      ]
+    },
+    {
+      "pdf_page": 138,
+      "printed_page": 138,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "4355d554121190fa4e5f41c8ca7dbea117f9cee89ea1a83c4bd874e9f1549c33",
+      "reviewed_text_sha256": "c97725c9bbb16ab059895a8f579e9f0fdc7014c0fe16d41ebb61f62002637575",
+      "text_file": "pdf-138.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa rơ moóc/sàn,glyph,footer; kiểm tối thiểu25kg và ảnh thao tác1–5."
+      ]
+    },
+    {
+      "pdf_page": 139,
+      "printed_page": 139,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "3e98e43f387bf283b95c392794862a3868b2a001bf31befeaf226537ef55dae6",
+      "reviewed_text_sha256": "efabc124d2672d9fb2b80c6c63fb74637cf74cc4a9106bfe39dcf829452e6359",
+      "text_file": "pdf-139.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa rơ moóc/lắc lư vàT.148, bỏ glyph; kiểm80km/h,12%/8%; giữ nguyên điều kiện tải trọng vượt mức cho phép như PDF."
+      ]
+    },
+    {
+      "pdf_page": 140,
+      "printed_page": 140,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v10",
+      "baseline_text_sha256": "5fc3f656b39253710d99e5547cf1ffef099e57de031cb03731439c9a4bcb098e",
+      "reviewed_text_sha256": "4ca71675a6e114b7bfe21a0dc1d1e29b910daa8c065a3245906544bea88dfa3a",
+      "text_file": "pdf-140.txt",
+      "scope": "Đối chiếu chữ nội dung, tiêu đề, cảnh báo với ảnh; giữ hình nguồn; không suy diễn nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Thiết bị/Lốp/áp suất lốp/đi ngay,footer; kiểm ít nhất2lần/tháng; không bỏ lời cảnh báo nguồn."
+      ]
+    },
+    {
+      "pdf_page": 141,
+      "printed_page": 141,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "79673b2fc0d3316f0ca354025a2c4315dde89c6df991155be9ba063842229cf6",
+      "reviewed_text_sha256": "9413e2f8615ffad9e0152a246e346bfa175ae42ec51a3ebbd86b1e5bb6e52299",
+      "text_file": "pdf-141.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Đọc đủ hai cột, chuyển header khỏi giữa danh sách; không đổi lời hướng dẫn xuống dốc theo kiến thức ngoài nguồn."
+      ]
+    },
+    {
+      "pdf_page": 142,
+      "printed_page": 142,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "127f83f3a0fcc2d2cb900a2a4f2f8d84df4cd6fefede1becc985dd861a58b074",
+      "reviewed_text_sha256": "6ad4666ab7f1313b5c49a03a7739d923fb076be556082f851de46d9707afb2ca",
+      "text_file": "pdf-142.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Trang chuyển chương chỉ có LUX SA2.0 và142; không tạo thêm nội dung."
+      ]
+    },
+    {
+      "pdf_page": 143,
+      "printed_page": 143,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "cd1dcc38d8fc9bc3e0908e41daf705bbf5c96498c8a4274a15dd359fab51a69e",
+      "reviewed_text_sha256": "1de1f89e904c395974ab78a23f22411fae9781d9ffef174275db2d9c82c8696a",
+      "text_file": "pdf-143.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Sửa Hoạt động/dung dịch, tách số và chữ trong ảnh nội thất khỏi đoạn mở chương; giữ từ về lặp đúng PDF."
+      ]
+    },
+    {
+      "pdf_page": 144,
+      "printed_page": 144,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "327179202414f83ac3adb2d6b48ac20fa54245328333e754d831d46b8e6b79cc",
+      "reviewed_text_sha256": "42465b193c0e0140e74b1ff49a2fe9bb2c8b43162bb61a31eb78a37ffbb497a3",
+      "text_file": "pdf-144.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Sửa Thiết bị/đi/T.75,footer; kiểm thứ tự3bước mở và1bước đóng tiếp PDF145."
+      ]
+    },
+    {
+      "pdf_page": 145,
+      "printed_page": 145,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "a77cdf8fe5ccb9a77fafddb12aa5a6b22f5a959d6cc72ee9645c6de6367a4c3c",
+      "reviewed_text_sha256": "b5087f9704bde4ff01ca3f32408aa106467d51e3f4e85e6fc3af5e6d6b08957e",
+      "text_file": "pdf-145.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Sửa dấu tiếng Việt trong cả2hộp cảnh báo, dây/nguồn; giữ hướng kéo núm xanh lá theo hình."
+      ]
+    },
+    {
+      "pdf_page": 146,
+      "printed_page": 146,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "e4ededcbfd72ea350c54ef101274828b1bddcea493ffb97a954800c2ebc16eea",
+      "reviewed_text_sha256": "dd3dc21a87d081064672542616e1795fe8fa25daadb738df1b4c92e33533c0c4",
+      "text_file": "pdf-146.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Sửa chì/Chất lượng,glyph,footer; kiểm RON95/E10 đúng PDF, không gán sang xe khác."
+      ]
+    },
+    {
+      "pdf_page": 147,
+      "printed_page": 147,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "f8ebd050f776756b248b0049560e682a0579bda40677bfb0698a9ae1f1afa6f7",
+      "reviewed_text_sha256": "77c1dc80054b66128ab45e0fd4f207751fbc9b104f6f947970f83486dce538f0",
+      "text_file": "pdf-147.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Đọc đủ hộp chữ, sửa tiêu đề Nhiên liệu, không thêm chữ vùng trắng."
+      ]
+    },
+    {
+      "pdf_page": 148,
+      "printed_page": 148,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "a8668f619810b0d87b78d5c87416049788a05aea20626455478f675f2714d79f",
+      "reviewed_text_sha256": "f42d1bf7483c5a4186bc0163d3331bfb6648b4a1e5caf43dcc768f54567ffbe3",
+      "text_file": "pdf-148.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Sửa tuổi thọ/tình trạng/glyph, nối hộp cảnh báo qua cột; kiểm2lần/tháng, không quá2km, ít nhất2giờ."
+      ]
+    },
+    {
+      "pdf_page": 149,
+      "printed_page": 149,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "ec5e5202218c1e2fe022ad7e07a6b4c572951983630ed42271fe2b48854c3255",
+      "reviewed_text_sha256": "6c2ec628055e7a89a9d8e268c8b0b3349d4006f19957ddc08f169c5b51627572",
+      "text_file": "pdf-149.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": "Hai bảngAWD/RWD,4hàng×7cột, giữ vị trí mũi tên và ô trống; không tự suy ra cấu hình trục/lốp.",
+      "notes": [
+        "Phóng2bảng360DPI và chép riêng AWD/RWD với4hàng×7cột mỗi bảng, giữ ô trống và bar/kPa. AWD/RWD khác ô2,4/240 so với2,5/250. Các nhãn mũi tên/hình tải trọng trong ngoặc vuông là diễn giải vị trí, không tự gán tên cầu/trục hay ghép cấu hình. Xem table-evidence.json."
+      ]
+    },
+    {
+      "pdf_page": 150,
+      "printed_page": 150,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "c877287c1d6a9bd97d2d76a369e1d8ec80f16cf771b1c663174aa506cdcf77ff",
+      "reviewed_text_sha256": "fe4f4d2e0492ac5716683d3dba7d10d1cb9671c71be8689e70972efe5c0c2915",
+      "text_file": "pdf-150.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Sửa170/O419, dấu,glyph; gai mùa hè3mm thay vì5mm, mùa đông4mm; kiểm mã tốc độ170/180/190/210/240/270/300km/h, DOT0419 và6năm."
+      ]
+    },
+    {
+      "pdf_page": 151,
+      "printed_page": 151,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "28c50ad6978900aeb84adb0c847da566c9a02068076baec3d44bbd54a986632b",
+      "reviewed_text_sha256": "dda859e168956e6b336ad22614f768409c7003b2a1bcf76723888d0a68e11f70",
+      "text_file": "pdf-151.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Sửa Hỏng lốp/header/glyph, kiểm1,6mm vàTWI, giữ nguyên cảnh báo thay lốp nguồn."
+      ]
+    },
+    {
+      "pdf_page": 152,
+      "printed_page": 152,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "9347f575b47021cf15ae17f4866594ca3aee68577115470cbab6b3ed124c4551",
+      "reviewed_text_sha256": "a1938f28175c39c8279a35113f52b84e0de44663326515ef5b3e2ed9c3355e80",
+      "text_file": "pdf-152.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Sửa500km thành300km chạy rà lốp; đưafooter cuối, giữ tiêu đề hộp cảnh báo Vành và lốp xe."
+      ]
+    },
+    {
+      "pdf_page": 153,
+      "printed_page": 153,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "a71777d2875402a9a25f15a31e856c3aa87faaee4753feaf43559358d9b44262",
+      "reviewed_text_sha256": "883ca8cd66ca402d2f1739db717190e40a00b35dfe8b5b22a23138c890590195",
+      "text_file": "pdf-153.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Đọc toàn bộ chữ, chỉ bỏ glyph4 cuối cảnh báo, giữ nguyên lời nguồn về đảo lốp."
+      ]
+    },
+    {
+      "pdf_page": 154,
+      "printed_page": 154,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "8f7a2b0da9e24e63876211c637c83ec98c79b240d1e763bbdd1f1a9d7c0412ce",
+      "reviewed_text_sha256": "4d71d1fb6748ddd9807cb1319e0b216020292e16007c056745e81e1ac43f88d0",
+      "text_file": "pdf-154.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Khôi phục7chú giải vị trí khoang máy, số4/5/7 bị đọc sai; sửa tiêu đề/chi tiết, loại glyph cảnh báo."
+      ]
+    },
+    {
+      "pdf_page": 155,
+      "printed_page": 155,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "ad085286fbbc714c3298871173f21c8f9a7bf9e0ae69263fa565f12d2fd07b3d",
+      "reviewed_text_sha256": "fc80f0f2a8f011496ffcce1b8c42a30b16e387f3a0d766f02c2765dea77cf390",
+      "text_file": "pdf-155.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Sửa ca pô,header,glyph; kiểm3bước mở và cả2hình cơ cấu."
+      ]
+    },
+    {
+      "pdf_page": 156,
+      "printed_page": 156,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "169a7776ff5b96fb1c62ca3f8ac79660e96a8be9c86a90a183c31affe994c98a",
+      "reviewed_text_sha256": "2cc40116e71f07d9363431a2ab9f723024cc5e65602e4264c3cf3f8b0eb14ac9",
+      "text_file": "pdf-156.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Kiểm40cm, sửa pô/thể/glyph, giữ đủ2cảnh báo đóng nắp."
+      ]
+    },
+    {
+      "pdf_page": 157,
+      "printed_page": 157,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "1d2b5048907ac0da63634cf2efb00ae8cb0d4cf0389016381bde7154ee22108e",
+      "reviewed_text_sha256": "4ddab066495eddc7841a4836e60123a97324d669fe9ecb68aef6142272edb208",
+      "text_file": "pdf-157.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Sửa hiển thị/cảnh báo/Cắm, thay glyphG71 bằng nhãn ký hiệu dầu trong ngoặc vuông; kiểm200km,5phút vàMin/Max."
+      ]
+    },
+    {
+      "pdf_page": 158,
+      "printed_page": 158,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "7af893da1ede9281725f313632c2081f79efcdd34e11e3c57bfdd70e6e04efbb",
+      "reviewed_text_sha256": "8d05e191ddbfb6717adc7e4cb00d43266563105cd47617d25c6fe7ebba452c70",
+      "text_file": "pdf-158.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Sửa glyph/footer; kiểm1lít,4xy lanh,200km và cảnh báo không đổ thừa."
+      ]
+    },
+    {
+      "pdf_page": 159,
+      "printed_page": 159,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "33bb730a80429673f106740606dd2099c67fec25175870b04005ddc484bb715c",
+      "reviewed_text_sha256": "8a0fc8bfee6f92d9123a444ac7041ccc77f429374d2f775619e1448f14db0236",
+      "text_file": "pdf-159.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Phóng đoạn dầu240DPI; sửa LL01, đổ dầu/nhà máy và glyph; kiểmSAE5W-30,APISN,8.000km/1năm, giữ nguyên điều kiện dầu cao hơn của PDF."
+      ]
+    },
+    {
+      "pdf_page": 160,
+      "printed_page": 160,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v11",
+      "baseline_text_sha256": "983c2c2347bbc74d719630ef3d2473a349eb92288e43cf71fe60719450fd26a9",
+      "reviewed_text_sha256": "c83106cc226b0fb078afe9c980fa84b8d7dd2aa4565e98a76a18a3181e80dd25",
+      "text_file": "pdf-160.txt",
+      "scope": "Đối chiếu chữ/tiêu đề/cảnh báo/bảng với ảnh; giữ hình gốc. Không suy diễn tên trục hay mẫu/đời xe từ ô ảnh.",
+      "table_format": null,
+      "notes": [
+        "Sửa Thiết bị/dung dịch/Vặn,glyph, nối qua cột và kiểm3bước nguội/xả áp/Min-Max. Đã phóng ảnh xác nhận câu có có hại là lỗi câu chữ có thật của nguồn, giữ nguyên."
+      ]
+    },
+    {
+      "pdf_page": 161,
+      "printed_page": 161,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "d364d8d3f8f6fcc4103d28da7c5021ff093b0e9a1420b68d059f8056eaffab64",
+      "reviewed_text_sha256": "0bc34995fdc9fd4c019b4ffc51c9ddb785e404ba0bb7f2e729fecc4075c3deb0",
+      "text_file": "pdf-161.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Vặn/dự trữ/dung dịch, nối2cột, kiểm bước4 của đoạn trước và đủ5bước bổ sung/xả thải theo nguồn."
+      ]
+    },
+    {
+      "pdf_page": 162,
+      "printed_page": 162,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "fc4e0a673c28e879bbc4dbc8a31e965925bfde638307bd70fc85383eb3c15d67",
+      "reviewed_text_sha256": "826986d2b854e821f1a181c02a3fc6d9e02b1e1ab6ed036ba078a7e3efb4cf1d",
+      "text_file": "pdf-162.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Khôi phục nhãn SERVICE ENGINE SOON, sửa vị trí OBD ở chứ không phải3; sửa kĩ thuật vàfooter."
+      ]
+    },
+    {
+      "pdf_page": 163,
+      "printed_page": 163,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "6bbb986510fa3e97a3e6efc1e587dfdea40bc55cd135764360411a512d7be40b",
+      "reviewed_text_sha256": "4ee4ee1b41a2e6cf7290dea7afd29189d636010123f0829cca623f7ac1ede9ad",
+      "text_file": "pdf-163.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": "Markdown4cột; giữ○/●, ôgộp và thứtựcột từ đầu bảng163. Ngoặc vuông là chú thích reviewer.",
+      "notes": [
+        "Phóng ảnh đọc từng ô: ○Kiểm tra/●Thay thế; khôi phục cả3ô thay dầu và cácô kiểm tra bị mất. Mốc36tháng không phải56; đai truyền động56.000km giữ đúng nguồn."
+      ]
+    },
+    {
+      "pdf_page": 164,
+      "printed_page": 164,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "ebd7564338b1b6e55e4c29e29c976b7ebbd71abb041608bb235b734d673693c7",
+      "reviewed_text_sha256": "0d500e8925ebbfd323154ee95f8aa245bc404481f66183eb41875112acb9b732",
+      "text_file": "pdf-164.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": "Markdown4cột; giữ○/●, ôgộp và thứtựcột từ đầu bảng163. Ngoặc vuông là chú thích reviewer.",
+      "notes": [
+        "Chép từng ô bảng tiếp: lọc gió động cơ/nhiên liệu thay ở cột3, lọc gió/ga điều hòa thay ở cột2. Phanh24tháng và dầu hộp số100.000km là ô gộp, không nhân thành3lần. Giữ Bổ xung đúng nguồn."
+      ]
+    },
+    {
+      "pdf_page": 165,
+      "printed_page": 165,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "884881b77107fe091e5165c1a2a1e1d79b78d6389d96d3794d234b0c96048b3c",
+      "reviewed_text_sha256": "dd0f98c781039c2bdbddc13758dde420b483864f6e406220e334af63c6cd3eab",
+      "text_file": "pdf-165.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": "Markdown4cột; giữ○/●, ôgộp và thứtựcột từ đầu bảng163. Ngoặc vuông là chú thích reviewer.",
+      "notes": [
+        "Khôi phục9dấu○ bị mất; dầu vi sai trước/sau100.000km là ô gộp. Không thêm chữ vào vùng trắng."
+      ]
+    },
+    {
+      "pdf_page": 166,
+      "printed_page": 166,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "67f8f113fe6f36329b37565600e5faea234ba09376908d35e1f992a0eebbbda2",
+      "reviewed_text_sha256": "7c5857dbd3f98dce464c5a0cc2d07c3caf78562bf6620bc22dc1706fb6f3f761",
+      "text_file": "pdf-166.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa dấu/ca pô/gạt, glyph vàfooter, kiểm2bước lấy bộ dụng cụ và2hộp cảnh báo."
+      ]
+    },
+    {
+      "pdf_page": 167,
+      "printed_page": 167,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "345e3cc28fd6a780822dcb579dbb69fc10b25107b2c0c84fb2a783037088a81e",
+      "reviewed_text_sha256": "a078545bdbb8db5bc66262829b008b5f178d4061d1a5c27ee14fbf599ecb580d",
+      "text_file": "pdf-167.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Trượt lưỡi gạt/vị trí,header; kiểm đủ6bước thay lưỡi gạt và hướng trong3hình."
+      ]
+    },
+    {
+      "pdf_page": 168,
+      "printed_page": 168,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "f1e78890838d64fb178aca03c3f58fb18fff9627d0cb630c7fd947222f30e5b7",
+      "reviewed_text_sha256": "f8cad89ec90b087b4e00d9bea510f6ea3c7fbc1081cf7558b99ad14e4690e4f4",
+      "text_file": "pdf-168.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Đi-ốt/Chú ý/glyph vàfooter; giữ3bước thay gạt sau, câu đènLED tiếp PDF169."
+      ]
+    },
+    {
+      "pdf_page": 169,
+      "printed_page": 169,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "14b7b764d30d14093074be13f663d0ece2021f3b8d68efb7c1a85775505ac969",
+      "reviewed_text_sha256": "6550904b90fcf8c431790dc02cde9c074259fe1aad6d4bbcded2d8c96b00c6d5",
+      "text_file": "pdf-169.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa gây/vài/thể/dẫn,header; kiểm4chú giải đèn và toàn bộ cảnh báoLED, không đổi lời nguồn theo kiến thức ngoài."
+      ]
+    },
+    {
+      "pdf_page": 170,
+      "printed_page": 170,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "ba419449aebfd25d04d731dd4ccaf33a61b2a84cf9efbad66601a53ee11dd61d",
+      "reviewed_text_sha256": "eb3ab9c69f547409f70b7ad3bda46fec75bf5e810ceaa802c25023f33ec30970",
+      "text_file": "pdf-170.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa dẫn/glyph/footer; giữ nguyên câu đèn sương mù phía trước nằm dưới mục Tín hiệu báo rẽ bên như bản nguồn, không tự thay tên."
+      ]
+    },
+    {
+      "pdf_page": 171,
+      "printed_page": 171,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "cc1757d01385be19834de29c808dd9245a154896d54bf27e49c6f9ea8a2786c0",
+      "reviewed_text_sha256": "b52333219ce21f75e923a64894cd39b98267b2ba5f542211f457d12cb38845f4",
+      "text_file": "pdf-171.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Thay thế bánh xe/vị trí vàheader, kiểm7nhãn đèn sau; giữ nguyên câu không trang bị lốp dự phòng theo nguồn."
+      ]
+    },
+    {
+      "pdf_page": 172,
+      "printed_page": 172,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "ec0650d6746451f1adce35ca3c4f2d74797ff7680a0d93bbb7d17bbf8981ad73",
+      "reviewed_text_sha256": "5eaf54cca1b91e65d2ba8f1f78fa2ea2fb48fb889235e1d394cc0eae593f6069",
+      "text_file": "pdf-172.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa và/Chỉ,footer; kiểm đầy đủ cảnh báo kích xe. Hình nhãn1–8 vẫn giữ, chú giải nằm PDF173."
+      ]
+    },
+    {
+      "pdf_page": 173,
+      "printed_page": 173,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "c00528efdd22d224180582f742822252aa7770fd1f284d77c8fa5e9cc0ab5715",
+      "reviewed_text_sha256": "8c33b3b7b306d0613742b868eef7441a121ac8a67ab899d54484be00af690ab0",
+      "text_file": "pdf-173.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa450ml/Rơ moóc/Vặn/Để/T.87,glyph; kiểm8dụng cụ, thứ tự các bước lắp,140Nm."
+      ]
+    },
+    {
+      "pdf_page": 174,
+      "printed_page": 174,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "836afdfda4a78e3ab8587453c60c556dd8d2331a7b5aac5a92576d2e1382c25f",
+      "reviewed_text_sha256": "44d85e6a38ae79ee880a97ad77f3a375ded6c4b5eb9e3cb953de2c7ae5f330d8",
+      "text_file": "pdf-174.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa và/vá/Bật/chi tiết,glyph/footer; kiểm80km/h,4mm và toàn bộ quy tắc an toàn."
+      ]
+    },
+    {
+      "pdf_page": 175,
+      "printed_page": 175,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "c03cb8602594939ddcda2ae3027245a30b713b98de5d9f0cd41e9dbc6078ab4e",
+      "reviewed_text_sha256": "2136d6013849bf4bae32619ee1595f2d8d5e039d08b53e930d9210a6f38820b4",
+      "text_file": "pdf-175.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa ổ điện12V, cụm táp lô/đại lí/Ắc,glyph; nối câu qua cột; kiểm2bar,4–6phút,3km vàT.88."
+      ]
+    },
+    {
+      "pdf_page": 176,
+      "printed_page": 176,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "676411765f88792583db3d9a89b5c0d95d84797fdd3b870d77b892fc287c85a0",
+      "reviewed_text_sha256": "910200d3098dfdf52ec2566806282c0e5f206d6a1e900168eb1a05900107943f",
+      "text_file": "pdf-176.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Khôi phục nhiều đoạn bị mất về sạcắcquy, xả thải và cảnh báo thay cầu chì; T.154, trên1tháng không dùng; giữ đủ các điều kiện và hình vị trí."
+      ]
+    },
+    {
+      "pdf_page": 177,
+      "printed_page": 177,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "5bff3d86c4a82b49c4ba837d23e860259492fed87e88e7630a6a03c5a91bed2c",
+      "reviewed_text_sha256": "f8526dda12fadd740c257db1c5c9bc0a0817909192b5cb7c07416d6f3cdd0bf8",
+      "text_file": "pdf-177.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Chép lại đoạn bị mất: thông tin cầu chì, thiết bị trên xe, toàn bộ mô tả nút cảnh báo nguy hiểm và tiêu đề Tam giác cảnh báo. Không thay các điều kiện khóa xe bằng suy đoán."
+      ]
+    },
+    {
+      "pdf_page": 178,
+      "printed_page": 178,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "caa3bf69c3aec9cc3368a77f202d07385618e9384fceb41dbd7d3d724cad1143",
+      "reviewed_text_sha256": "129161be311064b62f8e797358819ef8902e1d349e8e9a04eab3be9da8a02930",
+      "text_file": "pdf-178.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Bộ sơ cứu,glyph/footer; kiểm12V,3bước chuẩn bị và lời cảnh báo không chạm bộ phận mang điện."
+      ]
+    },
+    {
+      "pdf_page": 179,
+      "printed_page": 179,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "da605e65bc13b1657d81081c92af00d5387df0e93ff26049cb8421ba6a08222b",
+      "reviewed_text_sha256": "f7d98ccc4ce89e471a5430965cf4f67138b6d50b83a23b3b51959ff0852a8fd2",
+      "text_file": "pdf-179.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Đọc đủ5bước nối dây và2bước khởi động, đối chiếu hìnhcực+/−; chỉ chuyểnheader/bỏglyph, không đảo thứ tự cực."
+      ]
+    },
+    {
+      "pdf_page": 180,
+      "printed_page": 180,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v12",
+      "baseline_text_sha256": "b4aedb1f0d62d894dad34c29370b8d612599ccf2408c68e08661589a891ef773",
+      "reviewed_text_sha256": "8550e0a58ef0f79f32d9f5dc567b64ee526bde1a5d1a409b94a8627565bc63ce",
+      "text_file": "pdf-180.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng với ảnh; giữ hình, không suy diễn bước thao tác hoặc biến nhãn hình thành thông số.",
+      "table_format": null,
+      "notes": [
+        "Sửa Nâng/khác/Thông tin/địa,glyph/footer; kiểm3/4bước tiếp khởi động, điều kiện xe kéo và nguyên văn cấm kéo khởi động."
+      ]
+    },
+    {
+      "pdf_page": 181,
+      "printed_page": 181,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "7f4f8825d8cafaf675a4b696f84d9ccd9502c922f858731aee79a925e1f15f0e",
+      "reviewed_text_sha256": "5a078fd0164510c3f8c283e6dfe45132b79df62f63a6fe2b73c3226e2e88462f",
+      "text_file": "pdf-181.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửaheader/glyph, giữ đầy đủ giới hạn thanh kéo/dây kéo và cảnh báo4ý về móc kéo."
+      ]
+    },
+    {
+      "pdf_page": 182,
+      "printed_page": 182,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "312f02544bde68b2343514cc43c5ea52465c8d34ca2c21fdd961d7cd5e255453",
+      "reviewed_text_sha256": "6ba3986fb438e238f7945bef131164b7b61c4819abae92cac9976e429439a13a",
+      "text_file": "pdf-182.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa thể; đọc đủ vị trí móc kéo và cấm kéo khởi động, giữ hai ảnh."
+      ]
+    },
+    {
+      "pdf_page": 183,
+      "printed_page": 183,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "f0945e756ce718fa63154610dfb6acb8705db3e84375c2b4bea0e946094f05f7",
+      "reviewed_text_sha256": "39fadfee63d17ddb4d034d9b889b4d86e0cfc72712a8f4907d2ae7f4008f4e0a",
+      "text_file": "pdf-183.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa Rửa/dẫn/máy,glyph,header; kiểm60°C,30cm,2tháng/lần vàraycao10cm."
+      ]
+    },
+    {
+      "pdf_page": 184,
+      "printed_page": 184,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "8fb2ef427b5b764872948adb49e5b796eb6534158f1cd4633ace8c2542db8e90",
+      "reviewed_text_sha256": "8df28ae2c81a65b5d5b3958cb8b12ba4e07f9ceeac993e79218b6cbea7378b1f",
+      "text_file": "pdf-184.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Khôi phục bước5–8 và10, nối qua cột; giữ riêng2trườnghợp máy rửa, kiểm sốN/P và15phút, không trộn trình tự."
+      ]
+    },
+    {
+      "pdf_page": 185,
+      "printed_page": 185,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "d19a1212e30016a721a3d935eb7a349afa7b503a564137f8a91c2c42e0404da4",
+      "reviewed_text_sha256": "0a2900d766ef6c562858cace08374b48eb05306fbbce7630eb9c8eea6f1a048b",
+      "text_file": "pdf-185.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa han gỉ/glyph,header; đọc toàn bộ2cột về rửa xe/ô-zôn/sơn/da."
+      ]
+    },
+    {
+      "pdf_page": 186,
+      "printed_page": 186,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "24e859a9471c9c097cd5d6dae1306578001e261342d04dc916b65bec107e5296",
+      "reviewed_text_sha256": "3b73e755b0ecccecd6ae0e6a3251489718f4ff159b997a24c99a5327d74ea9e3",
+      "text_file": "pdf-186.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa60°C,đai/dầu,glyph,footer; kiểmpH5–9, giữ đúng danh mục vật liệu và câu tiếp PDF187."
+      ]
+    },
+    {
+      "pdf_page": 187,
+      "printed_page": 187,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "428ffff048c1b70c96081edd6f2f9d6d7fa847cd4330b388f5ad9773e172e3fe",
+      "reviewed_text_sha256": "8dfe6f6da5ecf52387cee21da92b4b5b21203649260f20ba7e98e9dcf0e27d26",
+      "text_file": "pdf-187.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa lưu xe5tháng thành3tháng, dấu/glyph; nối đoạn thảm qua cột và giữ đủ cảnh báo vệ sinh màn hình."
+      ]
+    },
+    {
+      "pdf_page": 188,
+      "printed_page": 188,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "184fb5a0934cba077fe304eaec1d7f4cba153d2a62f1ad36ebd4d306ef250407",
+      "reviewed_text_sha256": "3f51efb681845a51b1f5bdd9132662cf294db5dbc957fc4addabf13b30dbb961",
+      "text_file": "pdf-188.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Trang chuyển chương: chỉLUX SA2.0 và188, không tạo thêm chữ."
+      ]
+    },
+    {
+      "pdf_page": 189,
+      "printed_page": 189,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "d4b7a24b1f837f22b978f4dcd71531525f8744eba9840fc8a99bb10753a455a2",
+      "reviewed_text_sha256": "14771deb6ae47fdb8655d8407332c7923f13c2da8927b6ce91c0c96c49773b5c",
+      "text_file": "pdf-189.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa Tham khảo; bỏ11.33/26/VINFAST trong ảnh khỏi văn xuôi, giữ ảnh nguồn."
+      ]
+    },
+    {
+      "pdf_page": 190,
+      "printed_page": 190,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "babe5ba34e0b90f754663e0d6573999e9dbd893d030b375c7fb8ad4ba73f05f4",
+      "reviewed_text_sha256": "de998d875fe3b10d34d19558db2528187ffa20f8fc91f78851870a21622b512f",
+      "text_file": "pdf-190.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": "Markdown, giữ nhóm/ôgộp và cột nguồn.",
+      "notes": [
+        "Chép từng ô bảng:VF20SUV,350Nm không phải550,1.305kg không phải1505,chiều cao1.773mm không phải1.775,chiều dài cơ sở2.933mm không phải2.955; giữ đơn vị vàRON95/E10 nguyên nguồn. Chưa xác minh năm/phiên bản cho facts."
+      ]
+    },
+    {
+      "pdf_page": 191,
+      "printed_page": 191,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "1935002838d5e7e5abff01a6aa58a6f740f53b046127ec8f79a0472a02eb6527",
+      "reviewed_text_sha256": "aaf31dc9e6513357f8c5b0a53a1c513bdcc80aa45ed67bdced197a45255b8556",
+      "text_file": "pdf-191.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": "Markdown, giữ nhóm/ôgộp và cột nguồn.",
+      "notes": [
+        "Chép riêng dung tích4,75L và85±2L; giữ cộtLoại1/Loại2 trước/sau,offset48/53/40/37; các mãV/T khác mãW/Y ở bảng149 giữ đúng từng nguồn, không tự hòa giải. Kiểm140N.m và bảng lốp mùa đông."
+      ]
+    },
+    {
+      "pdf_page": 192,
+      "printed_page": 192,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "ef84110707895cefa9d0a139fb94eeaca194f0d487c749e5db8aea2940dcdd29",
+      "reviewed_text_sha256": "f6058c774f9f9b2cc75e7b77984cc6198d9ff2d1242ae999eb3858ed34962323",
+      "text_file": "pdf-192.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": "Markdown, giữ nhóm/ôgộp và cột nguồn.",
+      "notes": [
+        "Chép riêng2mãX7B2ALAVN/X7B2ALRVN, ba chu trình; sửa7,18Lít/100km bị mất dấu phẩy, khôi phụcGCN19KDR/000043,000044. Không gộp thành mức tiêu thụ chung."
+      ]
+    },
+    {
+      "pdf_page": 193,
+      "printed_page": 193,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "ea6e4d75d7079f1f61f22aef497a8a4a560c3bc5c75680fbf3c83170db3c048c",
+      "reviewed_text_sha256": "baab8da808b86a4fc36c2e9ad56c4168fcd2b0c269a86f892c3a208376282efa",
+      "text_file": "pdf-193.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Trang chỉlogoLUX SA2.0 và193; bỏglyphA ngoài nguồn."
+      ]
+    },
+    {
+      "pdf_page": 194,
+      "printed_page": 194,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "65d9ecd633e94cc4ca769717c09a09d955dcbc02706e55f3607763a80b324631",
+      "reviewed_text_sha256": "5f33e8050606868bf38d2a45ff816afdcadb28151c7129d6651ffebf3816ec78",
+      "text_file": "pdf-194.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Trang chuyển chương: logo và194, không thêm chữ."
+      ]
+    },
+    {
+      "pdf_page": 195,
+      "printed_page": 195,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "0cb57c039755859eeaff9ad4427314a6eb19181aa4a97a07783f6a8a076a596a",
+      "reviewed_text_sha256": "5186116b117c6637a0021f4154182d63c64e65e3c9853101ba006070eec32dbe",
+      "text_file": "pdf-195.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa Sổ tay người sử dụng, khoảng trắng, bỏsố/nhãn trong ảnh nội thất khỏi văn xuôi."
+      ]
+    },
+    {
+      "pdf_page": 196,
+      "printed_page": 196,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "ddf0792e107a4fa0214473d6cae92c272f17cc5de2c2bfc5a3428ba196fbf894",
+      "reviewed_text_sha256": "465ec6c92de99bb817dd3b5fd0375ddd539a9f84eeeaf1bb9a3a1c6c2bb043d2",
+      "text_file": "pdf-196.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": "Markdown, giữ nhóm/ôgộp và cột nguồn.",
+      "notes": [
+        "Chép lại đủ20mục với số trang, sửaMenu đa phương tiện205 thành203, các tiêu đề vàUSB204bị mất."
+      ]
+    },
+    {
+      "pdf_page": 197,
+      "printed_page": 197,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "d2ae5639a5aba3764fead03253d65fdda14e10bcc268df03e4fa98467f15f70d",
+      "reviewed_text_sha256": "d9e5a338c5ccdad06f948a625c449fdc5c4e38c0e17681d7f2d4b56a9e35e4b5",
+      "text_file": "pdf-197.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Phục hồi câu bị mất trên thiết bị đa phương tiện, chức năng thứ5 liên kết nhanh; ghi tên icon trong ngoặc vuông, giữ ảnh UI."
+      ]
+    },
+    {
+      "pdf_page": 198,
+      "printed_page": 198,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "82cead9dea7d5799c9dc98c26abe55d4c6a7519ba9ee4f96a693d917cf5e2fa7",
+      "reviewed_text_sha256": "e68b33a89db4694e322b84414b2b52e64927fb768bce9e3632530fe9f6412a62",
+      "text_file": "pdf-198.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa25:59 thành23:59,5hìnhnền thành3, dấu/tiêu đề/footer và nútđóng; nhãn ngoặc vuông là diễn giải ký hiệu nguồn."
+      ]
+    },
+    {
+      "pdf_page": 199,
+      "printed_page": 199,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "768c0bc641eeb48649e237e4bb6b2fd8921c789ee52e1bbaaefc9aaa5bcc9983",
+      "reviewed_text_sha256": "9328d61505ed4eacbce5d76c224c315661b12b16416a15f270b36934f88a5b90",
+      "text_file": "pdf-199.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Chép lại chữ qua2cột, phục hồiCẢNH BÁO/Âm lượng, tên nútđóng. Giá trịBass7/MID0/TRE-1 vàcácbăngHz chỉ là nhãn/ví dụ trên ảnh, không phải thông số xe."
+      ]
+    },
+    {
+      "pdf_page": 200,
+      "printed_page": 200,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "3cbb62fd1002da9be3af8410b618a95f1832eb766d8c7b5c316b86b4db4c9a34",
+      "reviewed_text_sha256": "77a1cd477b294a23e4d8328b545a22591e9a8338716030846850985e18fdeb9d",
+      "text_file": "pdf-200.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa tiêu đề/dấu/glyph/footer; kiểm sốP vàkhóa10kmh đúng cách viết nguồn, không tự thay chức năng đèn/cửa."
+      ]
+    },
+    {
+      "pdf_page": 201,
+      "printed_page": 201,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "cec892188562304dcf574c8a69205931b57e233002391dc1032a1a3b1ac28db8",
+      "reviewed_text_sha256": "dfdcde53806bb6796e75878fae679b909913d5bc1d96c39634b9e65d9145ae57",
+      "text_file": "pdf-201.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa50s/50giây thành30s/30giây,không dây/thể và icon tìm kiếm; giữ nguyên mô tả Bluetooth nguồn."
+      ]
+    },
+    {
+      "pdf_page": 202,
+      "printed_page": 202,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "73493089cb64fdb5411cc5a64aa57a69357b9560d86f36c41da56dccd742eb3d",
+      "reviewed_text_sha256": "59d6575e69c0e20392eb9171910b192b8ecbb85d75c89796e923e8de8a77d25c",
+      "text_file": "pdf-202.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa chỉ/dụng/này và dấu; biểu tượng con mắt bị gạch được ghi như nhãn reviewer, không thay vào ký tự=."
+      ]
+    },
+    {
+      "pdf_page": 203,
+      "printed_page": 203,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "147b222feb7895da1e196e583017c67b8de2540c47f408aa76b49c77ed10ef85",
+      "reviewed_text_sha256": "efa026bd4bba076e72b624f451152089b29a02c0c1f44d08b9185e78ab1f8989",
+      "text_file": "pdf-203.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Chép lại doOCRtrộn2cột với chữ tronghình. Kiểm0.05MHz,5kênh,2kênhđangdùng97.5/87.5,vịtrítrống3/4/5; giữ icon và ảnh nguồn."
+      ]
+    },
+    {
+      "pdf_page": 204,
+      "printed_page": 204,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "5058b9ffa12d976a0e6c97809795d3f0ec039aeb6dd3401326c0d79554d79b29",
+      "reviewed_text_sha256": "d94f4fff67b5d938b0e26f79d366ae11476c6916e4a7db045ab01777f7080a43",
+      "text_file": "pdf-204.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Phục hồi số3/4/5,tần số97.5,thayđổi/đổi tên vàT.116; giữ riêngUSB/iPod và chú thích nút."
+      ]
+    },
+    {
+      "pdf_page": 205,
+      "printed_page": 205,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "3e3974d50abd273407df48e1ef3a73f2fbbf067a5630176e7fd6d9738328281e",
+      "reviewed_text_sha256": "1b458f0701c207a391affc27834afd1af7f3a251eee275b4a5c85c8dd3caa7af",
+      "text_file": "pdf-205.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa cổngcắmâmthanh/thiết bị,glyph,header; kiểmBluetooth4–16chữsố,giữ đủđiềukiện ghépđôi."
+      ]
+    },
+    {
+      "pdf_page": 206,
+      "printed_page": 206,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "a00b3c024aadabc53e7c88017efd17891e7516ef60ad5e2a8490feb682363ebc",
+      "reviewed_text_sha256": "408417b378d826374117188ea02f0b12a026a9f010598ef42cac4f7025288d74",
+      "text_file": "pdf-206.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Khôi phục đoạn từphốbịmất,title Tìm kiếm-Menu chính vàcácbước1–4; nối câu qua cột, tênicon/UI trongngoặcvuông giữkèmảnh."
+      ]
+    },
+    {
+      "pdf_page": 207,
+      "printed_page": 207,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "0f5527731273298750920705e6a0601e980dd31f38ee71484864e50949f0a93d",
+      "reviewed_text_sha256": "5f1eb417977db01497fb397f87b2193b91681cb79cb7f71001cfe5eea57825b1",
+      "text_file": "pdf-207.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa5Tìmkiếmthành3,khôi phụcTổngquan mànhìnhvà5chúgiải bảnđồ,giữcácnhãn menu."
+      ]
+    },
+    {
+      "pdf_page": 208,
+      "printed_page": 208,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "0de186a618c372874b9214e299773cfdb05628922dc6535feaab743d382da1c2",
+      "reviewed_text_sha256": "62d82a7170848d8ba4ad16fa02c085994c49486b1f5c9590ebe5b2571f6b76da",
+      "text_file": "pdf-208.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": "Markdown, giữ nhóm/ôgộp và cột nguồn.",
+      "notes": [
+        "Chép8hàng bảngBiểutượng/Chứcnăng, giữ vịtríảnhhàng1–8,bổ sung và; không suy diễn ký hiệu ngoài ảnh."
+      ]
+    },
+    {
+      "pdf_page": 209,
+      "printed_page": 209,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "7e8f88f078f8ede6f605f0e3c297ce60fea154000088e8ef70dc595df1b7a521",
+      "reviewed_text_sha256": "35b741542ffff946fb0aa3191ef70ccd29ac3a1ace3dcbf2f1664fab9149475b",
+      "text_file": "pdf-209.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Phục hồi câu mởđầu,3chứcnăngkhácnhau thayvì5,toàn bộ tên menu vàT.205; không biến số quayvídụ trongảnh thành dữkiện liênhệ."
+      ]
+    },
+    {
+      "pdf_page": 210,
+      "printed_page": 210,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "024884dd14a9c030ad4093268420062e270d0c29c8a46b7ca85339e88f16ff0d",
+      "reviewed_text_sha256": "06064d0e974ca45295925116d9db7886cc86d876f6bb480cebde16ed8d80de7e",
+      "text_file": "pdf-210.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Sửa dấu/tiêuđề/bullet/cácnútđóng,giữ đúng5liênkết chuẩn vàxóa từngmục."
+      ]
+    },
+    {
+      "pdf_page": 211,
+      "printed_page": 211,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "240553a7397005df15a424ab17adf0cfdbc018c3284bb35b4fd44515f7ad02a4",
+      "reviewed_text_sha256": "0a35eb4bdcd83ec105a6a576e06f9ca2a46c234edd569e487f00cb3f6b9c6431",
+      "text_file": "pdf-211.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Chép đủ chỉmụcB/C,văn bản vàsốtrang bịOCRcắt/mất,giữ cấpcha/con."
+      ]
+    },
+    {
+      "pdf_page": 212,
+      "printed_page": 212,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "8254c3f24b6216b45d51dd68dd836715e2ec28eddf21f2c8d1d3e8988e94581b",
+      "reviewed_text_sha256": "8203e7f4394d5a46f14330f5cafa6888024905bc1a5a568e4b93cc2cdfbba874",
+      "text_file": "pdf-212.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Chép đủD/Đ/G; sửa57thành37và các tiêuđềbịmất,giữ cấu trúc mụccon."
+      ]
+    },
+    {
+      "pdf_page": 213,
+      "printed_page": 213,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "cd2c0591730bdc8d3e3927661f2bb76c89a6b96afa6de10e087f4b1b391e7931",
+      "reviewed_text_sha256": "9ce11e918c5d31f058eb2f1682ec286fbc59f3df281a06a4b0b18044ccc88dc6",
+      "text_file": "pdf-213.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Chép đủ mụcghế/gương/H; sửa54/56thành34/36vàphục hồi tiêuđề/cấpcon."
+      ]
+    },
+    {
+      "pdf_page": 214,
+      "printed_page": 214,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "70129afef3861928e1459dd2425ede031566ab23e8c5a2c0acef1c8820c3d5cb",
+      "reviewed_text_sha256": "ece147e34674c37db7f1127bbf35589c98d2323dd5acec27bb0315c60dbcaee7",
+      "text_file": "pdf-214.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Chép đủK,khôi phụcKháiniệm/Mở/Đóng/Côngtắc vàtoàn bộ tên; kiểm25–30và55/58/61."
+      ]
+    },
+    {
+      "pdf_page": 215,
+      "printed_page": 215,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "172a9414256b2fcb4ad10344ba59288e335cfa4efdc4103b8abacfaab674b273",
+      "reviewed_text_sha256": "3c49fb9f07f263ca2bc5a0fe92c69ccf602f42af2bae7a313e10ef53311fb1e0",
+      "text_file": "pdf-215.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Chép đủM/N/O, sửa25thành23và150thành130,phục hồiMóctreoquầnáo vàổcắm117."
+      ]
+    },
+    {
+      "pdf_page": 216,
+      "printed_page": 216,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "c79cd113648a23f9db33f0ba80b56c17aa09005a5c9cc6fa13922cf2400db84e",
+      "reviewed_text_sha256": "80b0ebf2087bf79ddadce082a1a519902e2f81a6ce6a3b2ee787ec2ba2330887",
+      "text_file": "pdf-216.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Chép đủP/Q/R/S/T, giữESDđúngchữnguồn dù phầnchínhnóiEBD; sửa95thành93,tênRửakính vàcácdòngcắt."
+      ]
+    },
+    {
+      "pdf_page": 217,
+      "printed_page": 217,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_text_and_tables_compared",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "95c807ea8d4033d2b9c9b4ecd4e78f9b057a763e25d8606a97f5f9c1fa7ad984",
+      "reviewed_text_sha256": "a8c24983d8130a569994c0b3fcebcc55e7008004e92dca9ff940265efd2605ac",
+      "text_file": "pdf-217.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "Chép đủcuốichỉmục,V/X,phục hồi cácmục/phụmục vàsốtrang; giữ chính tảkĩ/kí/lí/Ắcqui theo nguồn."
+      ]
+    },
+    {
+      "pdf_page": 218,
+      "printed_page": null,
+      "reviewer": "assistant",
+      "review_date": "2026-11-17",
+      "status": "source_title_checked_diagram_unverified",
+      "independent_approval": "pending",
+      "baseline_version": "review-v13",
+      "baseline_text_sha256": "2a7bd6f0bf41a76f5c8fb0a6e630d13adbebb84567810750aaa93c6b44119764",
+      "reviewed_text_sha256": "f953b44de006aac6993033b1d7d4da41692f0edb78e4cc02026717afba67ae6e",
+      "text_file": "pdf-218.txt",
+      "scope": "Đối chiếu chữ/cảnh báo/bảng/chỉmục với ảnh, giữ hình nguồn; không suy diễn số trong ảnh quá nhỏ.",
+      "table_format": null,
+      "notes": [
+        "ChỉxácnhậntiêuđềSƠĐỒCẦUCHÌ; ảnhgốc154×217/155×216px,lặp4lần,khôngcótextgiátrịcầuchìđủđểxácminh. Xemfuse-evidence.json,khônglấysốtừtàiliệukhác."
+      ]
+    }
+  ],
+  "review_complete_for_book": false,
+  "pending_symbol_file": "pending-symbols.json",
+  "next_pdf_page": null,
+  "pending_symbol_count": 0,
+  "unverified_diagrams": [
+    218
+  ],
+  "all_pages_visited": true
+}

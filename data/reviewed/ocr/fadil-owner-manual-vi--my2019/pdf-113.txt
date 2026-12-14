@@ -1,0 +1,75 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 111]
+
+xuống để di chuyển danh sách
+lên hoặc xuống.
+Chạm vào [biểu tượng tìm kiếm] và có thể xuất hiện
+những hiển thị sau:
+Playlists ( Danh sách phát):
+1. Chạm vào để xem danh
+sách phát lưu trong USB.
+2. Chạm vào danh sách phát
+để xem danh sách các bài
+hát trong đó.
+3. Chạm vào một bài hát trong
+danh sách để bắt đầu phát
+lại.
+Các phần mở rộng hỗ trợ danh
+sách phát là m3u, pls.
+Artists (Nghệ sỹ):
+1. Chạm vào để xem danh
+sách các nghệ sỹ được lưu
+trong USB.
+2. Chạm vào vào tên nghệ
+sỹ để xem danh sách các
+album của nghệ sỹ đó.
+3. Để chọn một bài hát, chạm
+vào All Songs ( tất cả các bài
+
+hát) hoặc chạm vào một
+album sau đó chạm vào bài
+hát trong danh sách.
+Songs ( Các bài hát):
+1. Chạm vào để hiển thị danh
+sách tất cả các bài hát trong
+USB.
+2. Để bắt đầu phát lại, chạm
+vào một bài hát trong danh
+sách.
+Albums:
+1. Chạm vào để xem các album
+trong USB.
+2. Chạm vào album để xem
+danh sách tất cả các bài hát
+trong album.
+3. Chạm vào bài hát trong danh
+sách để bắt đầu phát lại.
+Genres ( Thể loại):
+1. Chạm vào để xem các thể
+loại trong USB.
+2. Chạm vào mục thể loại để
+xem danh sách các nghệ sỹ.
+3. Chạm vào một nghệ sỹ để
+
+xem các album của nghệ
+sỹ đó.
+4. Chạm vào một album để
+xem các bài hát trong album
+đó.
+5. Chạm vào một bài hát để
+bắt đầu phát lại.
+Radio iTunes: Chạm để xem
+Radio iTunes trên iPhone để
+thấy danh sách các trạm phát.
+Biên soạn: Chạm để xem Biên
+soạn trên USB.
+Tác giả:
+1. Chạm để xem tác giả trên
+USB.
+2. Chạm vào một tác giả để
+xem một danh sách các
+album của tác giả đó.
+3. Chạm vào một album hoặc
+All Songs ( tất cả bài hát) để
+xem danh sách các bài hát.
+4. Chạm vào một bài hát trong
+danh sách để bắt đầu phát lại.

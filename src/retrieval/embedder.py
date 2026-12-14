@@ -66,7 +66,12 @@ class OpenRouterEmbedder:
         return vectors
 
 
-def make_embedder(settings: Settings) -> OpenRouterEmbedder:
+def make_embedder(
+    settings: Settings,
+    *,
+    timeout: float = 60.0,
+    max_retries: int = 5,
+) -> OpenRouterEmbedder:
     """Embedder theo .env, dùng chung cho build_index (ghi) và run_retrieval (đọc)."""
     api_key = settings.openrouter_api_key
     if api_key is None or not api_key.get_secret_value():
@@ -76,6 +81,8 @@ def make_embedder(settings: Settings) -> OpenRouterEmbedder:
         model_name=settings.embedding_model,
         dim=settings.embedding_dim,
         base_url=settings.embedding_base_url,
+        timeout=timeout,
+        max_retries=max_retries,
     )
 
 

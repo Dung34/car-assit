@@ -1,0 +1,315 @@
+# Số liệu đối chiếu theo trang PDF và cột phiên bản trong từng brochure.
+vf2-brochure-vi--v1:
+  sha256: e349fe44934406547076b9cb80e93d8c90f25bb4dd95f0e2b1b9645325850225
+  page: 2
+  from_image: false
+  variants:
+  - null
+  rows:
+    dimensions:
+      label: DÀI X RỘNG X CAO (mm)
+      cells:
+      - {raw: '3.090 X 1.496 X 1.663,2', values: ['3090', '1496', '1663.2']}
+    wheelbase:
+      label: CHIỀU DÀI CƠ SỞ (mm)
+      cells:
+      - {raw: '2.065', values: ['2065']}
+    ground_clearance:
+      label: KHOẢNG SÁNG GẦM XE KHÔNG TẢI (mm)
+      cells:
+      - {raw: '166,3', values: ['166.3']}
+    motor_power_max:
+      label: CÔNG SUẤT TỐI ĐA (kW)
+      cells:
+      - {raw: '30', values: ['30']}
+    motor_torque_max:
+      label: MÔ MEN XOẮN CỰC ĐẠI (Nm)
+      cells:
+      - {raw: '65', values: ['65']}
+    range_km:
+      label: QUÃNG ĐƯỜNG CHẠY MỘT LẦN SẠC ĐẦY (km) (NEDC)
+      cells:
+      - {raw: '210', values: ['210'], cycle: NEDC}
+vf3-brochure-vi--2026-06:
+  sha256: f2d6407ec62e052b14bcfadde89c1ad18e2c39bf00fc317ca4b56a61dcf789d9
+  page: 9
+  from_image: true
+  variants:
+  - null
+  rows:
+    dimensions:
+      label: Dài x Rộng x Cao (mm)
+      cells:
+      - {raw: 3.190 x 1.679 x 1.652, values: ['3190', '1679', '1652']}
+    wheelbase:
+      label: Chiều dài cơ sở (mm)
+      cells:
+      - {raw: '2.075', values: ['2075']}
+    ground_clearance:
+      label: Khoảng sáng gầm xe không tải (mm)
+      cells:
+      - {raw: '175', values: ['175']}
+    motor_power_max:
+      label: Công suất tối đa (kW)
+      cells:
+      - {raw: '30', values: ['30']}
+    motor_torque_max:
+      label: Mô men xoắn cực đại (Nm)
+      cells:
+      - {raw: '110', values: ['110']}
+    range_km:
+      label: Quãng đường chạy một lần sạc đầy (km)
+      cells:
+      - {raw: Điều kiện tiêu chuẩn NEDC - 215, values: ['215'], cycle: NEDC}
+vf5-brochure-vi--2026-04:
+  sha256: 4692fdbe560368522dc7b19db03129ea33d9e0d7dbfb337e2acea121475684ca
+  page: 12
+  from_image: false
+  variants:
+  - null
+  rows:
+    dimensions:
+      label: Dài x rộng x cao (mm)
+      cells:
+      - {raw: 3.967 x 1.723 x 1.579, values: ['3967', '1723', '1579']}
+    wheelbase:
+      label: Chiều dài cơ sở (mm)
+      cells:
+      - {raw: '2.514', values: ['2514']}
+    ground_clearance:
+      label: Khoảng sáng gầm xe không tải (mm)
+      cells:
+      - {raw: '160', values: ['160']}
+    motor_power_max:
+      label: Công suất tối đa (kW/hp)
+      cells:
+      - {raw: 100/134, values: ['100']}
+    motor_torque_max:
+      label: Mô men xoắn cực đại (Nm)
+      cells:
+      - {raw: '135', values: ['135']}
+    range_km:
+      label: Quãng đường chạy một lần sạc đầy (km) - Điều kiện tiêu chuẩn NEDC*
+      cells:
+      - {raw: '326', values: ['326'], cycle: NEDC}
+vf6-brochure-vi--2026-05:
+  sha256: c0d32299e68489b9c74427c877beb3bbc4826732e8b29fa3cda2b23538343fba
+  page: 11
+  from_image: false
+  variants:
+  - ECO
+  - PLUS
+  rows:
+    dimensions:
+      label: Dài x Rộng x Cao (mm)
+      cells:
+      - {raw: 4.241 x 1.834 x 1.580, values: ['4241', '1834', '1580']}
+      - {raw: 4.241 x 1.834 x 1.580, values: ['4241', '1834', '1580']}
+    wheelbase:
+      label: Chiều dài cơ sở (mm)
+      cells:
+      - {raw: '2.730', values: ['2730']}
+      - {raw: '2.730', values: ['2730']}
+    ground_clearance:
+      label: Khoảng sáng gầm xe không tải (mm)
+      cells:
+      - {raw: '170', values: ['170']}
+      - {raw: '170', values: ['170']}
+    motor_power_max:
+      label: Công suất tối đa (kW)
+      cells:
+      - {raw: '130', values: ['130']}
+      - {raw: '150', values: ['150']}
+    motor_torque_max:
+      label: Mô men xoắn cực đại (Nm)
+      cells:
+      - {raw: '250', values: ['250']}
+      - {raw: '310', values: ['310']}
+    range_km:
+      label: Quãng đường chạy một lần sạc đầy (km) (NEDC)
+      cells:
+      - {raw: '485', values: ['485'], cycle: NEDC}
+      - {raw: '460', values: ['460'], cycle: NEDC}
+vf-mpv7-brochure-vi--2026-02:
+  sha256: 38a3130bea83400a55d74360dbedaa4ebb6e27e4b378cfc976974096a4c02da7
+  page: 7
+  from_image: false
+  variants:
+  - null
+  rows:
+    dimensions:
+      label: Dài x Rộng x Cao (mm)
+      cells:
+      - {raw: 4.740 x 1.872 x 1.734, values: ['4740', '1872', '1734']}
+    wheelbase:
+      label: Chiều dài cơ sở (mm)
+      cells:
+      - {raw: '2.840', values: ['2840']}
+    ground_clearance:
+      label: Khoảng sáng gầm xe không tải (mm)
+      cells:
+      - {raw: '185', values: ['185']}
+    motor_power_max:
+      label: Công suất tối đa (kW)
+      cells:
+      - {raw: '150', values: ['150']}
+    motor_torque_max:
+      label: Mô men xoắn cực đại (Nm)
+      cells:
+      - {raw: '280', values: ['280']}
+    range_km:
+      label: Quãng đường chạy một lần sạc đầy (km) - NEDC
+      cells:
+      - {raw: '450', values: ['450'], cycle: NEDC}
+vf7-brochure-vi--2026-04:
+  sha256: 40cda76a4af50e87b29693cec9e8e6a315502851ae510b0e8ee53e819f63f3fc
+  page: 13
+  from_image: false
+  variants:
+  - Eco
+  - Plus
+  - Plus AWD
+  rows:
+    dimensions:
+      label: Dài x Rộng x Cao (mm)
+      cells:
+      - {raw: '4,545 x 1,890 x 1,635.75', values: ['4545', '1890', '1635.75']}
+      - {raw: '4,545 x 1,890 x 1,635.75', values: ['4545', '1890', '1635.75']}
+      - {raw: '4,545 x 1,890 x 1,635.75', values: ['4545', '1890', '1635.75']}
+    wheelbase:
+      label: Chiều dài cơ sở (mm)
+      cells:
+      - {raw: '2,840', values: ['2840']}
+      - {raw: '2,840', values: ['2840']}
+      - {raw: '2,840', values: ['2840']}
+    ground_clearance:
+      label: Khoảng sáng gầm xe không tải (mm)
+      cells:
+      - {raw: '190', values: ['190']}
+      - {raw: '190', values: ['190']}
+      - {raw: '190', values: ['190']}
+    motor_power_max:
+      label: Công suất tối đa (kW)
+      cells:
+      - {raw: '130', values: ['130']}
+      - {raw: '150', values: ['150']}
+      - {raw: '260', values: ['260']}
+    motor_torque_max:
+      label: Mô men xoắn cực đại (Nm)
+      cells:
+      - {raw: '250', values: ['250']}
+      - {raw: '310', values: ['310']}
+      - {raw: '500', values: ['500']}
+    range_km:
+      label: Quãng đường chạy một lần sạc đầy (km) (NEDC)**
+      cells:
+      - {raw: '440', values: ['440'], cycle: NEDC}
+      - {raw: Cập nhật sau}
+      - {raw: Cập nhật sau}
+vf8-brochure-vi--2026-02:
+  sha256: b7736a7c1705b7e6a98de67f161e30c10301565e3d42926bc4a5804b58e75737
+  page: 18
+  from_image: false
+  variants:
+  - ECO
+  - PLUS
+  rows:
+    dimensions:
+      label: Dài x Rộng x Cao (mm)
+      cells:
+      - {raw: 4.750 x 1.934 x 1.667, values: ['4750', '1934', '1667']}
+      - {raw: 4.750 x 1.934 x 1.667, values: ['4750', '1934', '1667']}
+    wheelbase:
+      label: Chiều dài cơ sở (mm)
+      cells:
+      - {raw: '2.950', values: ['2950']}
+      - {raw: '2.950', values: ['2950']}
+    ground_clearance:
+      label: Khoảng sáng gầm xe không tải (mm)
+      cells:
+      - {raw: '162', values: ['162']}
+      - {raw: '157', values: ['157']}
+    motor_power_max:
+      label: Công suất tối đa (kW/Hp)
+      cells:
+      - {raw: 150/201, values: ['150']}
+      - {raw: 300/402, values: ['300']}
+    motor_torque_max:
+      label: Mô men xoắn cực đại (Nm)
+      cells:
+      - {raw: '310', values: ['310']}
+      - {raw: '620', values: ['620']}
+    range_km:
+      label: Quãng đường chạy một lần sạc đầy (km)
+      cells:
+      - {raw: 562 (NEDC), values: ['562'], cycle: NEDC}
+      - {raw: 457 (WLTP), values: ['457'], cycle: WLTP}
+vf8-new-gen-brochure-vi--2026-05:
+  sha256: aea323d56530112205a74ad58e07c7d47b08c30a0620e91640592cf949e07ff2
+  page: 6
+  from_image: false
+  variants:
+  - null
+  rows:
+    dimensions:
+      label: Dài x Rộng x Cao (mm)
+      cells:
+      - {raw: 4701 x 1872 x 1670 (mm), values: ['4701', '1872', '1670']}
+    wheelbase:
+      label: Chiều dài cơ sở (mm)
+      cells:
+      - {raw: 2840 (mm), values: ['2840']}
+    ground_clearance:
+      label: Khoảng sáng gầm xe không tải (mm)
+      cells:
+      - {raw: 170 (mm), values: ['170']}
+    motor_power_max:
+      label: Công suất tối đa (kW)
+      cells:
+      - {raw: 170 (kW), values: ['170']}
+    motor_torque_max:
+      label: Mô men xoắn cực đại (Nm)
+      cells:
+      - {raw: 330 (Nm), values: ['330']}
+    range_km:
+      label: Quãng đường chạy một lần sạc đầy (km)
+      cells:
+      - {raw: 480 - 500 km (NEDC)***, values: [480–500], cycle: NEDC}
+vf9-brochure-vi--v1:
+  sha256: 9b720899fe5df5df3f2bc97b17f1a14d8bb382d4b83573ae10c6900cf739fc8f
+  page: 14
+  from_image: false
+  variants:
+  - ECO
+  - PLUS
+  rows:
+    dimensions:
+      label: Dài x Rộng x Cao (mm)
+      cells:
+      - {raw: 5.119 x 2.254 x 1.697, values: ['5119', '2254', '1697']}
+      - {raw: 5.119 x 2.254 x 1.697, values: ['5119', '2254', '1697']}
+    wheelbase:
+      label: Chiều dài cơ sở (mm)
+      cells:
+      - {raw: '3.149', values: ['3149']}
+      - {raw: '3.149', values: ['3149']}
+    ground_clearance:
+      label: Khoảng sáng gầm xe không tải (mm)
+      cells:
+      - {raw: '174', values: ['174']}
+      - {raw: '184', values: ['184']}
+    motor_power_max:
+      label: Công suất tối đa (hp/kW)
+      cells:
+      - {raw: 402/300, values: ['300']}
+      - {raw: 402/300, values: ['300']}
+    motor_torque_max:
+      label: Mô men xoắn cực đại (Nm)
+      cells:
+      - {raw: '620', values: ['620']}
+      - {raw: '620', values: ['620']}
+    range_km:
+      label: Quãng đường chạy một lần sạc đầy (km) - Điều kiện tiêu chuẩn châu Âu (WLTP)
+      cells:
+      - {raw: '626', values: ['626'], cycle: WLTP}
+      - {raw: '602', values: ['602'], cycle: WLTP}

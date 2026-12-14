@@ -1,0 +1,83 @@
+Hiển thị trong màn hình thông tin
+Thông tin từ máy tính được thể hiện trong màn
+hình thông tin trên bảng táp lô.
+Tìm thông tin trên màn hình thông tin
+Nhấn nút máy tính trên cần gạt đèn báo rẽ.
+Thông tin được thể hiện trên màn hình thông tin
+của bảng táp lô.
+Thông tin tổng quát
+Nhấn liên tục nút trên cần gạt đèn báo rẽ sẽ hiện
+ra màn hình các thông tin dưới đây:
+Phạm vi đi được còn lại.
+» Mức tiêu thụ nhiên liệu trung bình.
+» Số Km hành trình.
+
+Đối với màn hình điều khiển đa năng.
+» Mức tiêu thụ nhiên liệu hiện tại.
+Đối với màn hình điều khiển đa chức năng.
+» Tốc độ trung bình.
+» Ngày.
+Không dành cho màn hình điều khiển đa năng.
+Thời gian đến.
+Khi kích hoạt chế độ dẫn đường trong hệ thống
+định vị.
+» Khoảng cách tới điểm đến.
+Khi kích hoạt chế độ dẫn đường trong hệ thống
+định vị.
+» Mũi tên của hệ thống định vị.
+Khi kích hoạt chế độ dẫn đường trong hệ thống
+định vị.
+Thông tin chi tiết
+Phạm vi đi được còn lại
+Hiển thị phạm vi đi được ước tính với mức nhiên
+liệu còn lại.
+Phạm vi đi được tính toán dựa trên cách lái xe
+trong vòng 30 km gần nhất.
+Nếu chỉ còn đủ nhiên liệu cho dưới 80 km, màn
+hình thay đổi màu.
+
+Mức tiêu thụ nhiên liệu trung bình
+Mức tiêu thụ nhiên liệu trung bình được tính trong
+khoảng thời gian động cơ đang hoạt động. Mức
+tiêu thụ nhiên liệu trung bình được tính cho đoạn
+đường đã đi từ lần cuối cài đặt trên máy tính.
+Tốc độ trung bình
+Khoảng thời gian xe đỗ khi dừng động cơ sẽ không
+được xét khi tính toán tốc độ trung bình.
+Cài đặt lại giá trị trung bình
+Để cài đặt lại các giá trị trung bình, nhấn nút OK
+trên vô lăng.
+Khoảng cách tới điểm đến
+Khoảng cách còn lại tới điểm đến chỉ được hiển thị
+trên màn hình hệ thống định vị.
+Thời gian đến
+Thời gian đến ước tính được hiển thị nếu điểm đến
+được nhập vào hệ thống định vị trước khi bắt đầu
+xuất phát.
+Thời gian phải được cài đặt chính xác.
+Nhật ký hành trình
+Xe có 3 loại nhật ký hành trình
+» Hành trình A: Giá trị có thể đặt lại khi cần.
+» Hành trình B: Giá trị có thể đặt lại khi cần.
+
+» Tổng quãng đường: Giá trị không thể cài đặt
+lại được.
+Cài đặt lại nhật ký hành trình
+1. Tới hành trình A hoặc hành trình B
+2. Nhấn và giữ nút OK
+3. Tất cả các giá trị đã được cài đặt lại
+Hiển thị trên màn hình điều khiển
+Hiển thị máy tính hoặc nhật ký hành trình trên
+màn hình hiển thị.
+1. “Thông tin xe”
+2. “Thông tin tổng hợp” hoặc “nhật ký hành trình”
+Cài đặt lại mức tiêu thụ nhiên liệu
+1. Tới mức tiêu thụ nhiên liệu
+2. Nhấn và giữ nút OK
+3. Tất cả các giá trị đã được cài đặt lại
+Cảnh báo tốc độ
+Khái niệm
+Hiển thị giới hạn tốc độ mà khi đạt đến tốc độ đó
+hệ thống sẽ phát cảnh báo.
+Cảnh báo được lặp lại nếu tốc độ xe giảm xuống
+dưới mức tốc độ đã cài đặt tối thiểu 5 km/h.

@@ -1,0 +1,28 @@
+Hệ thống điều khiển điều hòa không khí tự động
+Bật lại quạt gió bên lái sẽ kích hoạt cài đặt quạt
+gió đã lưu cho các bên. Chế độ “ĐỒNG BỘ” sẽ tự
+động bật.
+Bật lại quạt gió bên khách sẽ kích hoạt cài đặt
+quạt gió đã lưu chỉ cho bên khách. Chế độ “ĐỒNG
+BỘ” tắt.
+Điều hòa không khí - Chức năng “Điều chỉnh
+gió”
+Khái niệm:
+Có thể điều chỉnh riêng biệt luồng gió thổi vào
+thân dưới (“1”) và thân trên (“2”) cho bên lái và bên
+khách.
+Không thể điều chỉnh riêng luồng gió thổi vào
+
+kính chắn gió (“3”) cho bên lái và bên khách. Bật/
+tắt luồng gió thổi vào kính chắn gió bằng nút này.
+Không ảnh hưởng tới nhiệt độ không khí và
+khoảng cách thổi gió.
+Trong chế độ “ĐỒNG BỘ”, cài đặt luồng gió cho
+bên lái sẽ được thực hiện cho cả bên khách.
+Khi thay đổi cài đặt luồng gió bên khách “1” và/
+hoặc “2” trong chế độ “ĐỒNG BỘ”, chế độ “ĐỒNG
+BỘ” tự động tắt.
+Khi thay đổi cài đặt luồng gió “3” trong chế độ
+“ĐỒNG BỘ”, chế độ “ĐỒNG BỘ” không bị ảnh
+hưởng.
+111

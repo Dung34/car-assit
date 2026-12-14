@@ -1,0 +1,43 @@
+Hệ thống điều khiển điều hòa không khí tự động
+“Chế độ không khí sạch” cho tới khi TẮT chức năng
+hoặc TẮT động cơ. Khi “BẬT”, nút “ION” sẽ sáng.
+Trạng thái này sẽ được duy trì cho đến khi có sự
+thay đổi.
+Ví dụ: trạng thái BẬT & vào chế độ chờ (ACC) chức
+năng ion sẽ khởi động lại với “chế độ làm sạch”.
+Điều hòa không khí - Chức năng “ĐỒNG BỘ”
+SYNC
+Khái niệm
+Ấn nút “ĐỒNG BỘ”, nhiệt độ cài đặt cho bên lái sẽ
+được dùng cho cả bên lái xe và bên khách. Đèn
+báo “ĐỒNG BỘ” trên màn hình bật.
+Ấn lại nút "ĐỒNG BỘ”, nhiệt độ phía bên khách
+giống như đã lưu trước đó và đèn báo “ĐỒNG BỘ”
+trên màn hình sẽ tắt.
+Có thể sử dụng chức năng “ĐỒNG BỘ” trong chế
+độ “TỰ ĐỘNG" và điều hòa “Thủ công”.
+Nút “ĐỒNG BỘ” sẽ sáng khi kích hoạt.
+Khi không bật chức năng “ĐỒNG BỘ”, có thể điều
+chỉnh riêng nhiệt độ phía người lái và hành khách.
+
+Điều hòa không khí - Chức năng “TỰ ĐỘNG”
+AUTO
+Khái niệm
+Cả người lái và hành khách có thể cài đặt chế độ
+tự động riêng biệt (“TỰ ĐỘNG”) cho hệ thống điều
+hòa không khí / sưởi ở phía họ.
+Trong chế độ tự động, có thể cài đặt nhiệt độ khác
+nhau cho người lái và hành khách.
+Có thể kích hoạt chức năng bằng cách ấn nút “TỰ
+ĐỘNG” trên màn hình cho người lái hoặc hành
+khách. Nút “TỰ ĐỘNG” sẽ sáng khi kích hoạt.
+Nhiệt độ đầu ra, mức độ quạt gió và phân phối gió
+được cài đặt phù hợp để đạt nhiệt độ đã đặt.
+Nếu kích hoạt chế độ tự động và khách hàng thay
+đổi điều chỉnh gió hoặc mức độ quạt gió, chế độ
+TỰ ĐỘNG chỉ tắt cho phía tương ứng (người lái
+hoặc hành khách).
+Các chức năng khác sẽ duy trì như đã cài đặt, chỉ
+tính năng điều chỉnh gió và/hoặc quạt gió sẽ thay
+đổi tùy theo khách hàng cài đặt.
+109

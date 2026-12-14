@@ -1,0 +1,77 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 95]
+
+- Nếu điện thoại Bluetooth bị
+ngắt kết nối khi chế độ phát
+Âm thanh qua Bluetooth đang
+hoạt động, nhạc cũng sẽ dừng
+lại.
+« Một số điện thoại di động
+không hỗ trợ âm thanh truyền
+phát qua Bluetooth.
+« Nếu đèn báo Bluetooth không
+hiển thị, tức là không có thiết
+bị Bluetooth nào được kết nối
+hoặc kết nối không đủ chất
+lượng.
+- Hệ thống này có thể ghép đôi
+với tối đa 10 thiết bị Bluetooth.
+Kết nối Bluetooth
+Đăng ký thiết bị Bluetooth
+Đăng ký thiết bị Bluetooth sẽ
+kết nối với hệ thống Thông tin
+giải trí.
+Trước tiên, cài đặt thiết bị
+Bluetooth từ menu cài đặt
+Bluetooth để cho phép các thiết
+bị khác tìm kiếm Bluetooth.
+
+Bấm PHONE để vào chế độ ứng
+dụng điện thoại.
+Để chọn ghép đôi, bấm -.
+Thông tin “ Name: Tên thiết bị/
+PIN: 0000" sẽ xuất hiện trên
+màn hình, sau đó quá trình
+ghép đôi sẽ bắt đầu.
+« Nếu không có thiết bị nào
+được kết nối, sẽ hiển thị trạng
+thái “ No Device Paired”
+(Không có thiết bị nào được
+ghép đôi).
+- Để đổi mã PIN, bấm - và chọn
+New Pin ( Mã PIN mới) trong
+menu ghép đôi. Bật và bấm
+MENU để đổi mã PIN.
+Từ thiết bị Bluetooth, tìm kiếm
+hệ thống và ghép đôi với thiết bị.
+1. Bật Bluetooth trên điện
+thoại của bạn.
+2. Tìm và chọn thiết bị “ Device
+name” ( Tên thiết bị) trên
+menu Bluetooth.
+3. Nhập mục này trên điện
+thoại của bạn.
+
+Để tìm hiểu thêm về cách tìm
+kiếm từ thiết bị Bluetooth và
+ghép đôi, tham khảo sách
+hướng dẫn sử dụng thiết bị
+Bluetooth của bạn.
+Sau đó, thiết bị Bluetooth sẽ tự
+động được đăng ký.
+« Nếu đăng ký thiết bị kết nối với
+hệ thống thành công, thông
+báo “ Bluetooth Connected”
+(Đã kết nối Bluetooth) sẽ xuất
+hiện trên màn hình hiển thị.
+• Sau khi quá trình ghép đôi
+hoàn tất, yêu cầu tải về danh
+bạ sẽ được gửi tới điện thoại
+của bạn. Vui lòng kiểm tra điện
+thoại và chấp nhận yêu cầu tải
+về nếu cần.
+Khi ghép đôi thiết bị thứ hai,
+hãy lặp lại các bước trên.
+« Không thể ghép đôi với thiết
+bị khác sau khi kết nối thiết bị
+Bluetooth. Nếu muốn ghép
+đôi với điện thoại khác, trước

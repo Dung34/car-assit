@@ -1,0 +1,76 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 64]
+
+Màn hình hiển thị menu cài đặt.
+Để chuyển menu cài đặt, vặn
+núm MENU.
+Để chọn menu cài đặt, ấn MENU.
+Để đóng hoặc trở về mục trước
+đó, ấn BACK.
+Chọn “Cài đặt xe”.
+- Cài đặt tiện nghi
+Âm lượng chuông báo: Thay
+đổi âm lượng chuông cảnh báo.
+Tự động gạt kính sau khi cài
+số lùi: Kích hoạt hoặc ngắt
+kích hoạt tự động bật gạt kính
+sau khi cài số lùi.
+Chiếu sáng
+Chiếu sáng khi xuống xe: Bật
+hoặc tắt đèn chiếu sáng khi
+xuống xe và thay đổi thời gian
+chiếu sáng.
+Khóa cửa điện
+Mở khóa cửa chống khóa lại:
+Bật hoặc tắt chức năng khóa
+cửa khi cửa đang mở.
+. Khóa, mở khóa từ xa và đèn
+phản hồi mở khóa từ xa: Bật
+
+hoặc tắt đèn nháy phản hồi
+cảnh báo nguy hiểm khi đang
+mở khóa.
+Phản hồi khóa từ xa: Thay đổi
+kiểu phản hồi khi khóa xe.
+Mở cửa từ xa: Thay đổi cấu
+hình để chỉ mở khóa cửa phía
+người lái hoặc toàn bộ các cửa
+khi đang mở khóa.
+Tự động khóa lại các cửa:
+Bật hoặc tắt chức năng khóa
+tự động sau khi mở khóa mà
+không mở xe.
+Khôi phục cài đặt gốc: Tất các
+cài đặt được khôi phục về thiết
+lập ban đầu.
+Chế độ nhận diện chủ xe
+(Valet mode):
+Nếu bật chế độ nhận diện chủ
+xe (Valet mode), toàn bộ màn
+hình hiển thị sẽ khóa và không
+thể thực hiện thay đổi nào
+trong hệ thống.
+
+Lưu ý
+Các thông báo liên quan tới xe
+sẽ vẫn sáng.
+- Khóa hệ thống: Ấn MENU và
+sau đó chọn menu SETTINGS
+(CÀI ĐẶT).
+Cuộn qua danh sách và chọn
+mục menu chế độ nhận diện
+chủ xe (Valet mode).
+Nhập mã bốn chữ số và chọn
+ENTER.
+Để xác nhận lần nhập đầu
+tiên, nhập lại mã bốn chữ số và
+chọn LOCK. Hệ thống sẽ được
+khóa lại.
+Menu cài đặt riêng (Radio
+màn hình cảm ứng)
+Có thể thực hiện cài đặt với
+khóa khởi động bật và xe không
+di chuyển.
+Dưới đây là toàn bộ các tính
+năng cài đặt riêng. Tùy vào xe,
+một số tính năng có thể không
+có sẵn.

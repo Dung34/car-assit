@@ -1,0 +1,22 @@
+Lái xe
+Kích hoạt chế độ điều khiển bằng tay
+1. Đẩy cần số sang bên trái ra khỏi vị trí D.
+2. Đẩy cần số về phía trước hoặc kéo về phía sau.
+Chế độ điều khiển bằng tay được kích hoạt và
+đổi số.
+Cụm đồng hồ hiển thị số được chọn, ví dụ: M1.
+Một khi động cơ đạt tốc độ vòng quay tối đa, chế
+độ điều khiển bằng tay tự động sang số cao khi
+cần thiết.
+Chuyển sang chế độ điều khiển bằng tay
+» Để sang số thấp: đẩy cần số về phía trước.
+» Để sang số cao: kéo cần số về phía sau.
+Chỉ có thể sang số khi động cơ và xe ở tốc độ phù
+hợp, ví dụ: không thể sang số thấp khi tốc độ vòng
+quay động cơ quá lớn.
+Cụm đồng hồ sẽ hiển thị nhanh số được chọn,
+theo sau là số hiện tại.
+Kết thúc chế độ điều khiển bằng tay
+Ấn cần số về phía bên phải. Số D sẽ hiển thị trên
+cụm đồng hồ.
+70

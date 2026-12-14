@@ -1,0 +1,26 @@
+Khu vực khoang lái
+Thiết bị trên xe
+Tất cả các thiết bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các thiết bị tùy chọn có trong sê-ri xe
+đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia mà một số thiết
+bị được mô tả có thể không có sẵn. Điều này cũng
+được áp dụng đối với các chức năng và hệ thống
+an toàn.
+Vô lăng
+1. Công tắc an toàn cửa kính sau → T.30
+2. Công tắc cửa sổ điện → T.29
+3. Vận hành gương chiếu hậu bên ngoài → T.41
+4. Điều khiển chiếu sáng → T.81
+5. Mở nắp ca pô
+6. Cần gạt bên trái
+    Đèn báo rẽ và đèn báo chuyển làn → T.63
+    Đèn pha, nháy đèn pha → T.83
+    Hiển thị trong màn hình thông tin → T.77
+    Đèn báo đỗ xe bên đường → T.83
+7. Cụm nút bấm trên vô lăng, bên trái
+    Điện thoại
+    Núm điều chỉnh âm lượng lên/xuống
+    Tắt âm:Ấn núm điều chỉnh
+    [SOURCE] Nguồn giải trí
+10

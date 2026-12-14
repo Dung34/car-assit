@@ -1,0 +1,43 @@
+doc_id: vn-inspection-certificate-fee--tt-156-2025
+checksum_sha256: d7dfd6492a28a278bf8b40c612a3b7eb76696a183caff1db74268028c3e74d3f
+doc_family: vn-inspection-certificate-fee--tt-156-2025
+reviewed_by: Duong
+extractor_version: manual-fee-v1
+valid_from: '2026-01-01'
+fee_rules:
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/21/156btcsigned-17689882631501236800531.pdf#page=2
+  source_quote: 'Điều 1, Số TT 4: Giấy chứng nhận ... kiểm định an toàn kỹ thuật và bảo vệ môi trường
+    đối với xe cơ giới, xe máy chuyên dùng: 40.000 (đồng/giấy)'
+  from_image: true
+  fee_type: inspection_certificate_fee
+  vehicle_class: passenger_lt6
+  calc: fixed_vnd
+  amount_vnd: 40000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/21/156btcsigned-17689882631501236800531.pdf#page=2
+  source_quote: 'Điều 1, Số TT 4: Giấy chứng nhận ... kiểm định an toàn kỹ thuật và bảo vệ môi trường
+    đối với xe cơ giới, xe máy chuyên dùng: 40.000 (đồng/giấy)'
+  from_image: true
+  fee_type: inspection_certificate_fee
+  vehicle_class: passenger_6_9
+  calc: fixed_vnd
+  amount_vnd: 40000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/21/156btcsigned-17689882631501236800531.pdf#page=2
+  source_quote: 'Điều 1, Số TT 4: Giấy chứng nhận ... kiểm định an toàn kỹ thuật và bảo vệ môi trường
+    đối với xe cơ giới, xe máy chuyên dùng: 40.000 (đồng/giấy)'
+  from_image: true
+  fee_type: inspection_certificate_fee
+  vehicle_class: pickup
+  calc: fixed_vnd
+  amount_vnd: 40000
+  valid_from: '2026-01-01'
+- source_locator: https://congbaocdn.chinhphu.vn/180507251028987904/2026/1/21/156btcsigned-17689882631501236800531.pdf#page=2
+  source_quote: 'Điều 1, Số TT 4: Giấy chứng nhận ... kiểm định an toàn kỹ thuật và bảo vệ môi trường
+    đối với xe cơ giới, xe máy chuyên dùng: 40.000 (đồng/giấy)'
+  from_image: true
+  fee_type: inspection_certificate_fee
+  vehicle_class: cargo_van
+  calc: fixed_vnd
+  amount_vnd: 40000
+  valid_from: '2026-01-01'

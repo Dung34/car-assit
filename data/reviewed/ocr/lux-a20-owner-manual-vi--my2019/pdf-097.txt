@@ -1,0 +1,45 @@
+Tổng quan các chức năng trên thiết bị đa phương tiện	193
+Các cài đặt chung	194
+Mở cài đặt	194
+Ngôn ngữ	194
+Thời gian và ngày tháng	194
+Màn hình hiển thị	194
+Âm thanh	194
+Âm lượng	195
+Thông tin chung	196
+Bluetooth	197
+WI-FI	197
+Cài đặt mặc định	198
+Menu đa phương tiện	199
+Radio	199
+USB	200
+iPod	200
+Bluetooth	200
+Chỉ đường	202
+Menu điện thoại	205
+Quay số	205
+Liên kết nhanh	206
+
+Hình ảnh dưới đây mô tả màn hình chào mừng
+trên thiết bị đa phương tiện:
+88.7	NW	Pair a phone
+FM
+Từ màn hình chào mừng, bạn có thể truy cập 5
+chức năng khác nhau
+Cài đặt
+Đa phương tiện
+Dẫn đường
+Điện thoại
+
+Hướng dẫn sử dụng Màn hình
+chính trung tâm
+Hình ảnh dưới đây cho biết cách truy cập chức
+năng thứ 5, liên kết nhanh
+[Ảnh giao diện liên kết nhanh: xem nguồn]
+Chạm phía trên màn hình và trượt xuống như hình
+dưới đây. Menu liên kết nhanh mở ra. Chạm
+phía dưới màn hình để đóng liên kết nhanh.
+Khi muốn quay lại màn hình chào mừng, chạm
+[biểu tượng nhà] phía trên màn hình. Đọc mô tả mỗi menu để
+biết thêm thông tin chi tiết.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

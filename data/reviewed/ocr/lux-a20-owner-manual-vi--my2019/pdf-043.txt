@@ -1,0 +1,88 @@
+Thông tin về cách đảm bảo hiệu quả bảo
+vệ tối ưu của túi khí
+Ngồi cách xa túi khí.
+Luôn nắm chặt vành vô lăng, tay nắm
+vào vị trí 3 giờ và 9 giờ để giảm thiểu
+tối đa nguy cơ chấn thương bàn tay
+hoặc cánh tay khi túi khí bung ra.
+>	Không để người, thú nuôi hoặc đồ vật
+giữa túi khí và người.
+>	Không để đồ trên nắp che túi khí bên
+phụ.
+Giữ thông thoáng bảng đồng hồ và
+cửa sổ bên ghế phụ trước, không
+dùng nhãn dính hoặc tấm che phủ,
+không lắp các loại giá đỡ, ví dụ, trang
+bị định vị hoặc điện thoại.
+Đảm bảo hành khách phía trước ngồi
+đúng vị trí, chân để trong sàn để chân,
+nếu không có thể gây chấn thương
+khi túi khí bung ra.
+Không đặt nắp trượt, đệm ghế hoặc đồ
+vật trên ghế phụ trước có lắp túi khí
+Không treo quần áo như áo khoác trên
+tựa lưng.
+
+» Đảm bảo mọi người trên xe giữ đầu
+cách xa túi khí bên và không tựa vào
+túi khí rèm, nếu không có thể gặp
+phải chấn thương khi túi khí bung ra.
+» Không tháo hệ thống túi khí.
+» Không tháo vô lăng.
+» Không bôi các chất kết dính vào tấm
+che túi khí, không che hoặc điều chỉnh
+dưới bất kỳ hình thức nào.
+Không điều chỉnh các chi tiết hoặc bộ
+phận dây điện trong hệ thống túi khí,
+vô lăng, bảng đồng hồ, ghế ngồi, các
+thanh trụ trần và hai bên trần xe.
+Trong một số trường hợp ngay cả khi người dùng
+tuân theo chỉ dẫn nhưng vẫn có thể gặp chấn
+thương khi tiếp xúc với túi khí.
+Tiếng ồn khi kích hoạt và bung túi khí có thể gây
+giảm thính lực tức thời, thậm chí dẫn đến khiếm
+thính tạm thời với những người nhạy cảm.
+
+Trong trường lỗi hệ thống túi khí và sau
+khi túi khí đã bung:
+Không chạm vào các chi tiết ngay sau khi
+túi khí bung, nếu không có thể gây bỏng.
+Chỉ để nhà phân phối được ủy quyền kiểm
+tra, sửa chữa hoặc tháo dỡ túi khí và tháo
+bơm khí.
+Để người không có chuyên môn bảo trì hệ
+thống có thể gây hỏng hóc trong trường
+hợp khẩn cấp hoặc kích hoạt túi khí ngoài
+ý muốn, và có thể gây thương tích.
+Thông tin và cảnh báo về túi khí cũng có trên tấm
+chắn nắng.
+Hệ thống túi khí sẵn sàng hoạt động
+Khi khóa khởi động bật, đèn báo trong cụm
+đồng hồ sáng trong một thời gian ngắn cho biết
+hệ thống túi khí và bộ căng đai đã sẵn sàng hoạt
+động.
+Lỗi hệ thống túi khí
+» Đèn báo không sáng khi bật khóa khởi động.
+» Đèn báo sáng liên tục.
+
+Kiểm tra hệ thống túi khí ngay khi xảy ra
+lỗi nếu không hệ thống sẽ không hoạt
+động chính xác trong trường hợp xảy ra
+tai nạn nghiêm trọng.
+Để chân lên vùng để chân
+Đảm bảo hành khách phía trước để chân
+trong vùng để chân, nếu không túi khí
+bên phụ trước có thể hoạt động không
+đúng cách.
+Hệ thống cảnh báo áp suất lốp gián tiếp iTPMS
+Khái niệm
+iTPMS là hệ thống cảnh báo áp suất lốp gián tiếp,
+để theo dõi được áp suất trong 1-4 lốp xe bằng
+cảm ứng nhiệt và bộ xử lý tín hiệu.
+Hệ thống không đo được áp suất bơm nạp thực tế
+trong các lốp xe.
+iTPMS sử dụng 2 nguyên lý để phát hiện ra lốp bị
+non hơi: thứ nhất là theo dõi thay đổi bán kính
+bánh xe và nguyên lý thứ 2 là theo dõi thay đổi
+đặc tính quang phổ trong chuyển động quay của
+bánh xe. Hệ thống xử lý thông tin từ hai nguyên

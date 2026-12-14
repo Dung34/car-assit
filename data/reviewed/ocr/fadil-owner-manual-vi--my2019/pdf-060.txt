@@ -1,0 +1,27 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 58]
+
+Xoay bánh xe điều chỉnh để
+đánh dấu một tùy chọn menu
+hoặc thiết lập giá trị số.
+Ấn SET/CLR để chọn một chức
+năng hoặc xác nhận tin nhắn
+thông báo.
+
+Menu hành trình
+Đồng hồ đo hành trình nằm
+trong hệ thống trung tâm
+thông tin cho người lái (DIC).
+Đồng hồ cung cấp thông tin
+lái xe cho người lái như: tốc độ
+trung bình, quãng đường đi
+được với lượng nhiên liệu còn
+lại, mức tiêu hao nhiên liệu
+trung bình và thời gian lái xe.
+
+Đồng hồ đo quãng đường
+Đồng hồ đo quãng đường hiển
+thị quãng đường đã ghi kể từ
+khi cài đặt lại.
+Để cài đặt lại, ấn SET/CLR hoặc
+núm điều khiển trong vài giây.
+Phạm vi nhiên liệu

@@ -1,0 +1,2 @@
+# Bản chữ OCR đã duyệt được ghim bằng sha256: giữ LF trên mọi máy
+/reviewed/ocr/** text eol=lf

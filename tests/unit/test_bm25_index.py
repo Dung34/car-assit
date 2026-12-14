@@ -2,7 +2,7 @@ from pathlib import Path
 
 from src.domain.documents import Chunk
 from src.domain.ports import Indexer
-from src.indexing.bm25 import BM25Index
+from src.retrieval.bm25 import BM25Index
 
 FIXTURE = Path(__file__).parents[1] / "fixtures" / "retrieval" / "chunks.jsonl"
 WARRANTY_BATTERY = "fx-vf6-warranty-vi#a1b2c3d4#00001"
@@ -74,9 +74,32 @@ def test_query_without_tokens_scores_zero():
     assert all(s == 0.0 for _, s in index.get_scores("?!..."))
 
 
-
 def test_idf_rare_token_higher_than_common():
     index = BM25Index()
     index.rebuild(_load_chunks())
     assert index.idf("auto") > index.idf("lốp")
     assert index.idf("khôngcótrongcorpus") == 0.0
+
+
+def _chunk(chunk_id: str, text: str) -> Chunk:
+    base = _load_chunks()[0]
+    return base.model_copy(update={"chunk_id": f"{base.doc_id}#a1b2c3d4#{chunk_id}", "text": text})
+
+
+def test_unaccented_query_matches_accented_chunk():
+    index = BM25Index()
+    index.rebuild([_chunk("00001", "áp suất lốp trước"), _chunk("00002", "đèn báo rẽ")])
+    assert _top(index, "ap suat lop").endswith("00001")
+
+
+def test_accented_query_prefers_exact_word_over_unaccented_collision():
+    index = BM25Index()
+    index.rebuild(
+        [
+            _chunk("00001", "đầu sạc cắm vào xe"),
+            _chunk("00002", "dầu phanh loại tốt"),
+            _chunk("00003", "x"),
+        ]
+    )
+    assert _top(index, "dầu").endswith("00002")
+    assert _top(index, "đầu").endswith("00001")

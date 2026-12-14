@@ -1,0 +1,65 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 101]
+
+« Hệ thống chỉ sử dụng thông
+tin đã mã hóa ở dạng UTF-8.
+Quay số bằng bàn phím số
+Bấm PHONE để vào menu
+Phone List (Danh sách điện
+thoại) > xoay MENU để chọn
+Bàn phím số và bấm MENU để
+vào màn hình Bàn phím số.
+« Khi người dùng chọn Bàn
+phím số từ màn hình chính
+của điện thoại, bàn phím quay
+số điện thoại sẽ hiển thị.
++ Người dùng xoay núm để chọn
+tô sáng số muốn bấm và bấm
+núm để chọn số đó.
+Xoay MENU để tô sáng số muốn
+quay và bấm MENU để chọn số
+đó.
+Bạn có thể nhập tối đa 24 số.
++ Nếu người dùng tiếp tục xoay
+núm sau khi đã hết bàn phím
+số, hệ thống sẽ hiện phía bên
+kia của bàn phím số.
+« Các chữ số được hiển thị trên
+
+màn hình chữ số khi được nhập.
+« Nút Call (Gọi) không hoạt động
+cho đến khi người dùng nhập
+một chữ số.
+• Sau khi người dùng đã nhập
+số điện thoại mong muốn,
+bấm - để bắt đầu gọi số đó.
+« Khi kết nối đã được thiết lập,
+hệ thống sẽ hiển thị màn hình
+Cuộc gọi đang thực hiện.
+« Nếu người dùng nhập sai số
+điện thoại, xoay MENU để
+tô sáng Delete ( xóa) và bấm
+núm để xóa số cuối cùng được
+nhập.
+. Bấm và giữ núm trong thời
+gian nhất định trong khi nút
+Delete (xóa) hiện để xóa toàn
+bộ các chữ số đã nhập.
+Xem thiết bị Bluetooth
+Bấm PHONE để vào menu
+Phone (Điện thoại) > xoay MENU
+để chọn Bluetooth Devices ( Các
+thiết bị Bluetooth) > bấm MENU
+
+để vào menu Phone List ( Danh
+sách điện thoại).
+. Danh sách có chứa tên thiết
+bị của toàn bộ các thiết bị
+Bluetooth đã ghép đôi với hệ
+thống.
+« Nếu tên thiết bị nhận để trống,
+bạn sẽ thấy một chuỗi trống.
+« Từ menu Bluetooth Device List
+(Danh sách thiết bị Bluetooth),
+người dùng có thể thêm (ghép
+đôi) thiết bị, xóa một thiết bị,
+và kết nối một thiết bị.

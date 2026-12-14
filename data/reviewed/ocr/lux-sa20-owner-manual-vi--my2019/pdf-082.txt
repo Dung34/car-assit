@@ -1,0 +1,47 @@
+Đèn
+Các đèn báo
+Khi đỗ xe, để công tắc ở vị trí [ký hiệu đèn cốt] hoặc [ký hiệu đèn tự động (A)]: đèn
+báo đỗ xe và đèn nội thất sáng lên nhanh khi mở
+khóa xe tùy theo điều kiện ánh sáng xung quanh.
+Kích hoạt/vô hiệu hóa
+1. “ Thiết lập”
+2. “ Thông tin xe”
+3. “Ánh sáng”
+Tính năng tắt đèn từ từ
+Sau khi tắt công tắc động cơ và bật công tắc nháy
+đèn pha, đèn cốt sẽ sáng thêm một khoảng thời
+gian ngắn.
+Cài đặt khoảng thời gian
+1. “Cài đặt”
+2. “ Thông tin xe”
+3. “Đèn chờ”
+4. Đặt khoảng thời gian
+Điều chỉnh cụm đèn tự động
+Vị trí công tắc [ký hiệu đèn tự động (A)]: đèn cốt bật và tắt tự động, ví dụ
+khi qua đường hầm, lúc mờ sáng hoặc khi có mưa.
+Đèn chỉ báo trong cụm đồng hồ sẽ sáng.
+Khi công tắc đèn ở vị trí đèn TỰ ĐỘNG, đèn hậu và
+cụm đèn pha sẽ tự động BẬT hoặc TẮT tùy theo
+lượng ánh sáng bên ngoài xe.
+Cụm đèn có thể bật khi bầu trời vẫn xanh nhưng
+mặt trời đã xuống thấp.
+Đèn cốt luôn sáng khi bật đèn sương mù.
+Trách nhiệm cá nhân
+Việc điều chỉnh đèn tự động không thể
+thay thế phán đoán cá nhân trong việc xác
+định khi nào nên bật đèn cho phù hợp với
+điều kiện ánh sáng xung quanh.
+Ví dụ, cảm biến sẽ không thể phát hiện
+sương mù hoặc thời tiết xấu. Trong những
+điều kiện thời tiết như vậy, bạn nên luôn
+bật đèn bằng tay để tránh gặp phải những
+rủi ro về an toàn.
+Đèn ban ngày
+Khi mở khóa điện, đèn ban ngày sáng ở vị trí 0, [ký hiệu đèn vị trí] hoặc [ký hiệu đèn tự động (A)].
+Sau khi tắt khóa điện, đèn báo đỗ xe sáng ở vị trí [ký hiệu đèn vị trí]
+Đèn DRL ( đèn ban ngày) sẽ tắt khi:
+» Đèn pha BẬT
+» Động cơ dừng (trừ trường hợp động cơ dừng
+do bật chế độ “Khởi động/Dừng tự động”)
+» Sử dụng phanh tay.
+82

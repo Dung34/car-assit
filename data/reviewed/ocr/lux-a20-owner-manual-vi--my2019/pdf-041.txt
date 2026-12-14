@@ -1,0 +1,60 @@
+Đèn ban ngày
+Khi mở khóa khởi động, đèn ban ngày sáng ở vị trí 0,
+[biểu tượng đèn vị trí] hoặc [biểu tượng đèn tự động]. Sau khi tắt khóa khởi động, đèn đỗ xe
+sáng ở vị trí [biểu tượng đèn vị trí]
+Đèn DRL (đèn ban ngày) sẽ tắt khi:
+»	Đèn pha BẬT
+Động cơ dừng (trừ trường hợp động cơ dừng
+do bật chế độ Khởi động /Dừng tự động).
+» Sử dụng phanh đỗ.
+Kích hoạt/vô hiệu hóa
+Do một số quốc gia yêu cầu lái xe phải bật đèn ban
+ngày, nên có thể không tắt đèn này được.
+1. “Cài đặt”
+2. “Chiếu sáng”
+3. “Đèn ban ngày”
+Các cài đặt này sẽ được lưu trữ cho chế độ sử dụng
+hiện tại.
+
+Đèn báo đỗ xe bên đường
+Xe có thể sáng một bên.
+Bật
+Khi khóa khởi động tắt, gạt cần gạt lên hoặc xuống
+quá điểm giới hạn hành trình trong khoảng 2 giây.
+Tắt
+Gạt nhanh cần gạt về điểm giới hạn hành trình
+theo hướng ngược lại.
+
+Đèn pha
+Bật và tắt đèn pha bằng tay
+» Bật đèn pha, gạt theo hướng 1.
+» Tắt đèn pha / nháy đèn pha, gạt theo hướng 2.
+Bật và tắt đèn pha
+Đèn cốt phải bật. Đẩy cần gạt theo hướng ("1"), đèn
+pha sáng, sau đó chỉ báo đèn pha trên màn hình
+thông tin sẽ sáng màu xanh dương. Cần gạt sẽ trở
+về vị trí thông thường.
+Nháy đèn pha
+Không cần bật đèn (đèn vị trí hoặc đèn cốt).
+Đèn pha và chỉ báo đèn pha màu xanh dương trên
+màn hình thông tin sẽ sáng cho đến khi người lái
+kéo cần gạt.
+Khi nhả, cần gạt sẽ trở về vị trí thông thường.
+
+Đèn sương mù
+Đèn sương mù phía sau
+Phải bật đèn báo đỗ xe hoặc đèn cốt.
+~ Ấn nút. Đèn chỉ báo màu xanh lá cây sáng lên.
+Đèn táp lô
+Điều chỉnh
+Bật đèn báo đỗ xe hoặc đèn cốt để điều chỉnh độ
+sáng.
+Điều chỉnh độ sáng bằng biểu tượng trên màn
+hình trung tâm.
+Đèn nội thất
+Thông tin chung
+Đèn nội thất, đèn dưới chân, đèn lên xe và đèn trần
+đều được điều khiển tự động.
+Độ sáng một số đèn bị ảnh hưởng bởi biểu tượng
+trong bảng điều khiển trên trần xe để chiếu sáng
+táp lô.

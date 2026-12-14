@@ -1,0 +1,46 @@
+[Đầu trang nguồn: Chăm sóc xe | 174]
+
+Số | Mạch
+38 | Mô đun điện tuyến tính (chỉ riêng KOR)
+39 | Logistic/Bộ chuyển đổi DC-DC
+40 | Cửa sổ điện nâng hạ nhanh bên lái
+41 | Mô tơ quạt gió
+42 | Ghế có sưởi trước
+43 | Mô đun HVAC
+44 | Vô lăng có sấy
+45 | Mô đun điều khiển thân xe 2 (Dừng & Khởi động CVT)
+Rơ le
+Số | Mạch
+1 | Rơ le logistic
+2 | Rơ le ACC/RAP
+3 | Rơ le IRAP
+4 | Rơ le RUN
+
+Bộ dụng cụ sửa xe
+Dụng cụ
+Xe có bánh dự phòng
+Kích và bộ dụng cụ xe nằm
+trong khoang chứa đồ.
+Thay lốp xe ➜ T.179.
+Lốp dự phòng ➜ T.183.
+
+Bánh xe và lốp xe
+Bánh xe và lốp xe
+Tình trạng lốp xe, bánh xe
+Nếu có thể hãy lái xe từ từ qua
+các mép và ở góc độ phù hợp.
+Lái xe qua những gờ cạnh sắc
+có thể làm hỏng lốp và bánh xe.
+Không để lốp xe bị kẹt trên lề
+đường khi đỗ xe.
+Thường xuyên kiểm tra bánh
+xe có hư hỏng gì không. Trong
+trường hợp bánh xe bị hỏng
+hoặc mòn bất thường, hãy liên
+hệ với đại lý ủy quyền để được
+hỗ trợ.
+Lốp dùng cho mùa đông
+Chiếc xe này sẽ không được
+trang bị lốp mùa đông theo xe.
+Lốp dùng cho mùa đông được
+thiết kế để làm tăng độ bám

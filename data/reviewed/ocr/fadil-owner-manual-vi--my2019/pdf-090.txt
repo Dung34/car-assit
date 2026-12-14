@@ -1,0 +1,76 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 88]
+
+Duyệt/lập chỉ mục thiết bị
+« Chức năng duyệt không được
+hỗ trợ cho tới khi hoàn thành
+việc lập chỉ mục cho thiết bị
+được kết nối.
+« Nếu chức năng duyệt được
+chọn trong quá trình lập chỉ
+mục, màn hình sẽ hiển thị cửa
+sổ thông báo “ Feature not
+supported during Indexing
+Use folder view to browse
+contents” (tính năng không
+được hỗ trợ trong khi lập chỉ
+mục. Hãy sử dụng dạng xem
+thư mục để duyệt nội dung).
+Nếu kết nối thiết bị độc lập có
+hơn 6.000 bài hát, màn hình
+sẽ hiển thị cửa sổ thông báo
+“Media indexing memory full
+Use folder view or remove
+other device” ( bộ nhớ lập chỉ
+mục đa phương tiện đầy. Hãy
+sử dụng dạng xem thư mục
+hoặc tháo thiết bị).
+
+Sử dụng giao thức truyền đa
+phương tiện (MTP)
+Chỉ sạc: Chọn tùy chọn sạc
+dành cho thiết bị MTP. Thiết bị
+MTP sẽ được sạc, và hệ thống
+sẽ hiển thị cửa sổ thông báo khi
+thiết bị được kết nối.
+« Khi chọn tùy chọn Charge Only
+(chỉ sạc) trong menu Media
+Transfer Protocol ( MTP) Setting
+(Cài đặt giao thức truyền đa
+phương tiện), nguồn âm thanh
+không thay đổi, thiết bị kết nối
+sẽ ở chế độ sạc.
++ Nếu bạn đổi về chế độ USB
+trong khi sạc thiết bị, thông
+báo Charge ( sạc) với đèn báo
+hoạt động sạc được hiển thị
+trên màn hình hiển thị. Trong
+trường hợp này, hệ thống sẽ
+không tiến hành lập chỉ mục
+các tệp trên thiết bị.
+« Một số thiết bị MTP có thể
+không hỗ trợ sạc.
+
+Chế độ chỉ quét thư mục nhạc:
+Chọn tùy chọn Music Folder
+Scan ( chỉ quét thư mục nhạc)
+cho thiết bị MTP.
+Hệ thống có thể hiển thị Tên ca
+sỹ/Tên bài hát/Thời gian đã phát
+liên quan đến bài hát hiện tại và
+truy cập danh sách nhạc trên
+thiết bị MTP.
+Quét tất cả các thư mục:
+Chọn tùy chọn All Folders scan
+(quét tất cả các thư mục) cho
+thiết bị MTP.
+« Lập chỉ mục thiết bị cần thời
+gian lâu hơn cài đặt Music
+Folder Only. Việc này tùy thuộc
+vào điện thoại thông minh và
+tệp/thư mục trên điện thoại
+thông minh.
+« Với một số điện thoại có Giao
+thức truyền đa phương tiện
+(MTP), việc tìm kiếm nhạc có
+thể tốn thời gian lâu hơn.
+« Nếu màn hình điện thoại bị

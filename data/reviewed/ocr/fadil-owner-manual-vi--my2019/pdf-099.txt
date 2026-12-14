@@ -1,0 +1,65 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 97]
+
+âm thanh (AVRCP) được kết nối
+cho thiết bị ban đầu.
+- Nếu thiết bị Bluetooth bị ngắt
+kết nối trong quá trình phát
+nhạc qua Bluetooth, nhạc
+cũng sẽ dừng lại.
+Sau đó, các chức năng phát Nhạc
+qua Bluetooth được thao tác
+tương tự như phát lại qua USB.
+Sử dụng menu Bluetooth music
+Trong khi đang phát, bấm
+MENU để vào menu Bluetooth.
+Xoay MENU để chuyển tới mục
+menu mong muốn, và sau đó
+bấm MENU để chọn mục thích
+hợp hoặc để vào menu chi tiết
+của mục đó.
+- Duyệt “Device name”: Chọn
+một danh sách trong danh
+sách các tên để duyệt. Nếu cấu
+hình Bluetooth không khớp,
+hệ thống sẽ hiển thị thông
+báo “ Action not supported
+by devices” ( thiết bị không hỗ
+
+trợ hoạt động đó). Phiên bản
+cấu hình hỗ trợ: Audio Video
+Remote Control Profile ( AVRCP)
+trên 1.4
+- Trộn: Xoay để bật hoặc tắt tính
+năng trộn.
+- Quản lý thiết bị Bluetooth:
+Vào menu Phone List
+Cuộc gọi khẩn cấp
+[Biểu tượng tam giác cảnh báo] CẢNH BÁO
+Không đảm bảo kết nối trong mọi tình huống. Do đó, bạn không nên chỉ dựa vào điện
+thoại khi cần trao đổi thông tin
+quan trọng ( như gọi cấp cứu).
+Với một số nhà mạng, có thể
+cần lắp thẻ SIM hợp lệ đúng
+cách vào điện thoại di động.
+
+[Biểu tượng tam giác cảnh báo] CẢNH BÁO
+Xin ghi nhớ rằng bạn chỉ có
+thể thực hiện và nhận cuộc
+gọi qua điện thoại di động
+nếu ở trong khu vực có tín
+hiệu đủ mạnh. Trong một số
+trường hợp, không phải mọi
+cuộc gọi khẩn cấp đều được
+thực hiện trên tất cả các mạng
+điện thoại di động, bạn có thể
+không thực hiện được cuộc
+gọi khẩn cấp khi một số dịch
+vụ mạng và/hoặc chức năng
+điện thoại đang hoạt động.
+Bạn nên trao đổi vấn đề này
+với nhà mạng tại địa phương.
+Số điện thoại khẩn cấp có thể
+thay đổi tùy theo khu vực và
+quốc gia. Vui lòng hỏi trước
+số điện thoại khẩn cấp của
+khu vực.

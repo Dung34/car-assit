@@ -1,0 +1,39 @@
+doc_id: vn-inspection-price--qd-1838-2026
+checksum_sha256: 5e37ac3441d09f5c5b681af38400a4388f5d68912373e858a8ba8a699329ea93
+doc_family: vn-inspection-price--qd-1838-2026
+reviewed_by: Duong
+extractor_version: manual-fee-v1
+valid_from: '2026-10-26'
+fee_rules:
+- source_locator: https://moc.gov.vn/Images/FileVanBan/BXD_1838-Q%C4%90-BXD_26102026.pdf#page=3
+  source_quote: 'Biểu giá tối đa (chưa bao gồm thuế giá trị gia tăng), STT 1: Cấp giấy chứng nhận kiểm
+    định, tem kiểm định đối với xe cơ giới, xe máy chuyên dùng được miễn kiểm định lần đầu: 54.500 (đồng/xe)'
+  fee_type: inspection_fee
+  vehicle_class: passenger_lt6
+  calc: fixed_vnd
+  amount_vnd: 54500
+  valid_from: '2026-10-26'
+- source_locator: https://moc.gov.vn/Images/FileVanBan/BXD_1838-Q%C4%90-BXD_26102026.pdf#page=3
+  source_quote: 'Biểu giá tối đa (chưa bao gồm thuế giá trị gia tăng), STT 1: Cấp giấy chứng nhận kiểm
+    định, tem kiểm định đối với xe cơ giới, xe máy chuyên dùng được miễn kiểm định lần đầu: 54.500 (đồng/xe)'
+  fee_type: inspection_fee
+  vehicle_class: passenger_6_9
+  calc: fixed_vnd
+  amount_vnd: 54500
+  valid_from: '2026-10-26'
+- source_locator: https://moc.gov.vn/Images/FileVanBan/BXD_1838-Q%C4%90-BXD_26102026.pdf#page=3
+  source_quote: 'Biểu giá tối đa (chưa bao gồm thuế giá trị gia tăng), STT 1: Cấp giấy chứng nhận kiểm
+    định, tem kiểm định đối với xe cơ giới, xe máy chuyên dùng được miễn kiểm định lần đầu: 54.500 (đồng/xe)'
+  fee_type: inspection_fee
+  vehicle_class: pickup
+  calc: fixed_vnd
+  amount_vnd: 54500
+  valid_from: '2026-10-26'
+- source_locator: https://moc.gov.vn/Images/FileVanBan/BXD_1838-Q%C4%90-BXD_26102026.pdf#page=3
+  source_quote: 'Biểu giá tối đa (chưa bao gồm thuế giá trị gia tăng), STT 1: Cấp giấy chứng nhận kiểm
+    định, tem kiểm định đối với xe cơ giới, xe máy chuyên dùng được miễn kiểm định lần đầu: 54.500 (đồng/xe)'
+  fee_type: inspection_fee
+  vehicle_class: cargo_van
+  calc: fixed_vnd
+  amount_vnd: 54500
+  valid_from: '2026-10-26'

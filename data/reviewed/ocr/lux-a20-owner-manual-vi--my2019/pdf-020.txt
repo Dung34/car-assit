@@ -1,0 +1,75 @@
+Gương
+Gương chiếu hậu bên ngoài
+Tổng quan
+1. Gương trái/phải
+Chọn các công tắc trái - phải để thay đổi gương
+2. Điều chỉnh
+Vị trí gương tương ứng với hướng nút bấm được
+chọn
+3. Gập gương
+Chỉ điều khiển gập gương được với tốc độ xe
+nhỏ hơn 20 km/h. Gương đã được gập sẽ tự
+động mở ra khi xe đạt tốc độ khoảng 20 km/h.
+Thông tin chung
+Gương phía bên hành khách sẽ cong hơn gương
+
+phía bên lái xe.
+Ước lượng khoảng cách chuẩn xác
+Gương bên ngoài phản chiếu các vật thể ở
+kích thước nhỏ hơn. Vật thể được quan sát
+trên thực tế sẽ ở gần hơn ảnh trong gương.
+Không ước lượng khoảng cách phương
+tiện sau bạn dựa trên những gì bạn nhìn
+thấy trong gương, nếu không sẽ làm tăng
+nguy cơ xảy ra tai nạn.
+Tùy vào trang bị của xe, các cài đặt cho gương được
+lưu trữ trên điều khiển từ xa. Khi mở khóa xe bằng
+điều khiển từ xa, gương sẽ tự động khôi phục lại vị
+trí cài đặt nếu cài đặt này vẫn được kích hoạt. Nếu
+như trong hệ thống có cài đặt chức năng này.
+Lựa chọn gương
+[biểu tượng L R]	Bấm nút để chọn gương cần điều chỉnh.
+Điều chỉnh bằng điện
+MIRROR	Vị trí gương tương ứng với hướng nút bấm
+được chọn.
+Điều chỉnh bằng tay
+Dùng tay ấn nhẹ vào mép gương để điều chỉnh
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+trong trường hợp hệ thống điện bị lỗi.
+Quan sát lề đường tự động
+Khái niệm
+Khi cài số lùi, gương phía bên ghế phụ trước sẽ
+xoay nhẹ xuống dưới giúp lái xe quan sát lề đường
+và các vật thể tầm thấp khi đỗ xe được rõ hơn.
+Kích hoạt
+1. Bấm công tắc về phía R.
+2. Chọn số R
+II Ngắt kích hoạt
+Bấm công tắc về vị trí L.
+Gập vào trong và gập ra ngoài
+Nhấn nút để gập gương vào trong. Gương sẽ
+gập vào khi tốc độ xe dưới 20 km/h
+Điều này thuận lợi khi:
+» Khi rửa xe
+» Trên những tuyến phố hẹp
+» Khi gương được gập bằng tay trước đó.
+Gương được gập vào trong sẽ tự động mở ra khi xe
+đạt tốc độ khoảng 40 km/h.
+
+Gập gương khi rửa xe
+Trước khi rửa xe tại trạm rửa xe tự động,
+gập gương ngoài vào trong bằng tay hoặc
+bấm nút, nếu không, gương có thể bị
+hỏng, tùy theo bề rộng của xe.
+Gương chiếu hậu bên ngoài có chức năng sấy
+Khái niệm
+Gương chiếu hậu bên ngoài có chức năng sấy
+sẽ được kích hoạt cùng với cửa kính sau có chức
+năng sấy.
+Sưởi tự động
+Gương ngoài có chức năng sấy sẽ được kích hoạt
+khi bật sấy kính cửa hậu.
+Gương chiếu hậu trong xe, tính năng chống chói
+tự động
+Khái niệm

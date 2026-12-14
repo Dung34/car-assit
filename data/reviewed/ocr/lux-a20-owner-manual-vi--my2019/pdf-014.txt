@@ -1,0 +1,77 @@
+Mở riêng nắp cốp
+Nhấn nút bên ngoài nắp cốp, »T.23
+Thao tác này tương ứng với nhấn nút œ> trên điều
+khiển từ xa.
+Sau khi các cửa và cốp đã đóng, hệ thống sẽ kích
+hoạt chức năng tìm chìa khóa. Trong trường hợp
+chìa khóa được tìm thấy bên trong cốp hoặc trong
+xe và xe đang ở trong tình trạng khóa, hệ thống sẽ
+mở Khóa, do đó có thể mở cốp bằng công tắc mở
+nắp cốp bên ngoài hoặc mở cửa bất kỳ.
+Hệ thống báo động
+Khái niệm
+Hệ thống báo động xe hoạt động khi:
+>» Mở 1 cửa, nắp ca pô hoặc nắp cốp.
+» Gián đoạn điện áp ắc quy.
+Hệ thống báo động phát tín hiệu bằng cách:
+» Phát chuông báo động.
+» Bật hệ thống cảnh báo nguy hiểm.
+» Nhấp nháy đèn ban ngày.
+Kích hoạt và vô hiệu hóa hệ thống báo động
+Thông tin chung
+Khi khóa hoặc mở khóa xe, bằng điều khiển hay
+
+Hệ thống khóa thông minh Comfort Access hoặc
+bằng khóa ở cửa xe, hệ thống báo động sẽ kích
+hoạt hoặc tắt cùng lúc.
+Khóa cửa và kích hoạt hệ thống báo động
+Với một vài phiên bản xe dành cho một số quốc
+gia, mở khóa bằng khóa trên cửa sẽ kích hoạt hệ
+thống báo động
+Để tắt chế độ báo động này, mở xe bằng điều khiển
+từ xa hoặc bật khóa khởi động, nếu cần thiết, sử
+dụng chế độ tìm khẩn cấp trên điều khiển từ xa.
+Nắp cốp và kích hoạt hệ thống báo động
+Có thể mở nắp cốp ngay cả khi hệ thống báo động
+kích hoạt.
+Sau khi nắp cốp đóng lại, nắp cốp sẽ được khóa và
+hệ thống sẽ quan sát xem các cửa đã được khóa
+chưa. Hệ thống cảnh báo nguy hiểm nhấp nháy
+một lần để báo hiệu.
+Tắt báo động
+Để tắt báo động:
+» Mở xe bằng điều khiển từ xa.
+Sử dụng Hệ thống khóa thông minh Comfort
+Access. Nếu mang theo điều khiển từ xa, kéo tay
+nắm cửa bên lái hoặc bên phụ.
+
+Cửa sổ điện
+Thông tin chung
+Luôn giữ điều khiển từ xa bên mình
+Cầm theo điều khiển từ xa khi ra khỏi xe
+để tránh trẻ nhỏ vận hành cửa sổ điện và
+bị thương tích.
+Mở
+Nhấn công tắc đến điểm giới hạn hành
+trình.
+Cửa sổ mở khi giữ công tắc.
+Nhấn công tắc qua điểm giới hạn hành
+trình.
+Cửa sổ tự động mở.
+
+Nhấn lại nút để ngừng chuyển động.
+Mở dễ dàng bằng điều khiển từ xa. →T.19
+Đóng
+Giữ khoảng không đóng thông thoáng.
+Đảm bảo rằng khoảng không đóng cửa
+thông thoáng, nếu không có thể bị thương.
+Kéo công tắc đến điểm giới hạn hành trình.
+Cửa sổ đóng khi giữ công tắc.
+Kéo công tắc qua điểm giới hạn hành trình.
+Cửa sổ tự động đóng.
+Nhấn lại nút để ngừng chuyển động.
+Hệ thống bảo vệ chống kẹp
+Nếu lực đóng cửa lớn hơn giá trị quy định khi đang
+đóng cửa kính, quá trình lên xuống kính sẽ bị gián
+đoạn, cửa kính sẽ xuống lại từ từ.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

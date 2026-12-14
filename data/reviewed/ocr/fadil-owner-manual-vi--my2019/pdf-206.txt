@@ -1,0 +1,14 @@
+[Đầu trang nguồn: Thông số kỹ thuật | 204]
+
+Kích thước xe
+Chiều dài [ mm]	3676
+Chiều rộng không tính gương bên ngoài [mm]	1632
+Chiều rộng tính hai gương bên ngoài [mm]	1876
+Chiều cao [ mm]	1530
+Chiều dài sàn khoang chứa đồ [mm]	486
+Chiều dài khoang chứa đồ khi gập ghế sau [mm]	1109
+Chiều rộng khoang chứa đồ [mm]	968
+Chiều cao khoang chứa đồ [ mm]	499
+Chiều cao khoang chứa đồ khi mở [ mm]	608
+Khoảng cách giữa hai trục bánh xe [ mm]	2385
+Đường kính vòng quay nhỏ nhất [m]	10

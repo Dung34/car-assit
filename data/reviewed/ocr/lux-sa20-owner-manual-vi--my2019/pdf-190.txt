@@ -1,0 +1,23 @@
+Thông số kỹ thuật
+| Thông số Kỹ thuật | Đơn vị | LUX SA2.0 |
+|---|---|---|
+| Thông số động cơ | | |
+| Kiểu động cơ | | VF20SUV |
+| Số lượng xy lanh | | 4 |
+| Thể tích làm việc | [cm3] | 1.997 |
+| Công suất lớn nhất / tốc độ quay | [kW]/[vòng/phút] | 170/5.500 |
+| Mô men xoắn lớn nhất / tốc độ quay | [Nm]/[vòng/phút] | 350/1.750 |
+| Loại nhiên liệu | [Ô gộp2cột] | Xăng không chì có chỉ số octan từ RON95 trở lên. Xe cũng tương thích và có thể sử dụng an toàn với nhiên liệu xăng E10. Ghi chú: Trong quá trình sử dụng xăng E10, có thể xuất hiện một số khác biệt nhỏ về độ nhạy chân ga hoặc mức tiêu hao nhiên liệu. Đây là hiện tượng vận hành bình thường và không phải là lỗi của động cơ. |
+| Tốc độ tối đa | | |
+| Vận tốc lớn nhất khi toàn tải ở tay số cao nhất | [km/h] | 210 |
+| Khối lượng xe | | |
+| Khối lượng bản thân | [kg] | 2.140 |
+| Khối lượng toàn bộ theo thiết kế | [kg] | 2.850 |
+| Khối lượng cho phép lớn nhất trên trục trước | [kg] | 1.305 |
+| Khối lượng cho phép lớn nhất trên trục sau | [kg] | 1.755 |
+| Kích thước xe | | |
+| Kích thước xe (dài x rộng x cao) | [mm] | 4.940x1.960x1.773 |
+| Chiều dài cơ sở | [mm] | 2.933 |
+| Khoảng sáng gầm xe | [mm] | 195 |
+| Bán kính quay vòng nhỏ nhất | [m] | 6,3 |
+190

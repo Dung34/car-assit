@@ -1,0 +1,16 @@
+Lái xe
+Nhấn bàn đạp phanh cho đến khi bắt đầu
+lái xe
+Để ngăn không cho xe chạy sau khi chọn
+số, duy trì áp lực lên bàn đạp phanh cho
+đến khi sẵn sàng khởi động.
+Cài số D, R và N
+Đẩy cần số để cài vị trí số mong muốn
+Sau khi nhả, cần số quay về vị trí chính giữa.
+
+Ấn nút mở khóa để:
+» Cài số R.
+» Thoát số P.
+Cài số P
+Ấn nút P.
+69

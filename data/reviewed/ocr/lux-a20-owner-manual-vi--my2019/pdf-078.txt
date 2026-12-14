@@ -1,0 +1,66 @@
+Nếu mức dầu xuống vạch thấp nhất, màn hình
+điều khiển sẽ hiển thị thông báo cảnh báo
+Nếu đo mức dầu bằng tay, cần tuân thủ các điều
+kiện sau:
+Xe phải ở nhiệt độ vận hành và đỗ trên bề mặt
+bằng phẳng.
+Tắt máy và để nguội trong vòng 5 phút.
+Mở nắp ca pô.
+Kéo que thăm dầu ra, dùng khăn lau sạch
+que.
+Cắm hết que thăm dầu vào lại.
+Kéo que thăm dầu ra và đọc mức dầu. Mức
+dầu phải nằm giữa vạch thấp nhất và vạch
+cao nhất.
+Mức dầu đổ ban đầu tại nhà máy VinFast và đổ
+bảo trì tại trung tâm bảo dưỡng VinFast cho biết
+
+mức dầu trên vạch cao nhất của que thăm dầu.
+Không đo mức dầu khi động cơ đang chạy.
+Bổ sung thêm dầu động cơ
+Thông tin chung
+Tắt khóa khởi động và đỗ xe an toàn trước khi đổ
+thêm dầu động cơ.
+Vị trí bổ sung dầu
+Chỉ bổ sung dầu khi màn hình cụm đồng hồ hiển
+thị thông báo hoặc khi mức dầu sắp chạm vạch
+MIN của que thăm dầu.
+Bổ sung thêm 1 lít đối với động cơ 4 xy lanh:
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Bổ sung thêm dầu
+Bổ sung thêm dầu trong vòng 200 km tiếp
+theo.
+Nếu không, động cơ có thể hư hỏng.
+Không bổ sung quá nhiều dầu động cơ
+Khi đổ quá nhiều dầu, ngay lập tức kiểm
+tra xe, nếu không có thể làm hỏng động
+cơ.
+Bảo vệ trẻ em
+Để dầu, mỡ, vv tránh xa tầm tay trẻ nhỏ
+và chú ý các cảnh báo trên bình để tránh
+nguy hiểm tới sức khỏe.
+Loại dầu khuyên dùng
+wy Gợi ý
+Không sử dụng chất phụ gia
+Các chất phụ gia dầu có thể làm hỏng
+động cơ.
+
+Độ nhớt của dầu động cơ
+Khi lựa chọn dầu động cơ, đảm bảo rằng
+dầu động cơ có độ nhớt SAE 5W-30, nếu
+không có thể gây hư hại hoặc trục trặc
+động cơ.
+Động cơ được đổ dầu Castrol Edge professional
+LL01 5W-30 tại nhà máy. VinFast khuyên dùng dầu
+Castrol Edge professional LL01 5W-30 khi bảo dưỡng.
+Nếu không có loại dầu này tại quốc gia sở tại,
+VinFast khuyến cáo dùng dầu theo tiêu chuẩn API
+SN với độ nhớt 5W- 30 hoặc độ nhớt cao hơn.
+Chất lượng dầu động cơ cực kỳ quan trọng đối với
+tuổi thọ động cơ.
+Thay dầu động cơ
+Chúng tôi khuyên bạn nên để nhà phân phối thay
+dầu động cơ.
+Thời gian thay hoặc kiểm tra dầu là khi xe đạt
+8.000 km hoặc 1 năm tùy điều kiện nào đến trước.

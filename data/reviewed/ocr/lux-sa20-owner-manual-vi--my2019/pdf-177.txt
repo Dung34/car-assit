@@ -1,0 +1,13 @@
+Hỗ trợ trong trường hợp gặp sự cố
+Trong khoang hành lý
+Mở ốp trang trí. Thông tin về loại cầu chì và vị trí có ở trang khác.
+Thiết bị trên xe
+Tất cả các thiết bị tiêu chuẩn, đặc trưng của từng quốc gia và các thiết bị tùy chọn có trong sê-ri xe đều được mô tả trong chương này. Do tính chất tùy chọn hoặc tùy theo quốc gia mà một số thiết bị được mô tả cũng có thể không có sẵn. Điều này được áp dụng đối với các chức năng và hệ thống an toàn.
+Đèn nháy cảnh báo nguy hiểm
+Nút bấm nằm ở bên phải màn hình trung tâm.
+Nút bấm luôn sáng khi kích hoạt hệ thống.
+Khi nút bấm kích hoạt, các biểu tượng chỉ báo trong cụm bảng điều khiển nhấp nháy đồng bộ với đèn báo.
+Nếu xe khóa từ bên ngoài khi hệ thống cảnh báo nguy hiểm được kích hoạt, biểu tượng chỉ báo trong cụm bảng điều khiển sẽ tắt.
+Tam giác cảnh báo
+1. Mở nắp trên ốp trang trí trái.
+177

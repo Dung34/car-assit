@@ -1,0 +1,74 @@
+Ắc quy xe
+Bảo dưỡng
+Ắc quy xe là loại không cần bảo dưỡng.
+Lượng axit bổ sung đủ để duy trì tuổi thọ ắc quy.
+Các thắc mắc liên quan tới ắc quy sẽ được giải đáp
+tại nhà phân phối.
+Thay ắc quy
+Chỉ sử dụng loại ắc quy theo quy định
+Chỉ sử dụng ắc quy khuyên dùng; nếu không,
+có thể gây hỏng hệ thống xe hoặc khiến các
+chức năng hoạt động không đúng.
+Sau khi thay ắc quy, kiểm tra xe tại nhà phân phối
+để đảm bảo có đầy đủ các chức năng, các tiện
+nghi xe và không còn hiển thị tin nhắn kiểm tra lỗi
+hệ thống trên màn hình.
+Sạc ắc quy
+Lưu ý
+Không cắm các thiết bị sạc vào ổ cắm 12V
+trong xe
+Không cắm bộ sạc ắc quy vào ổ cắm 12V
+được lắp đặt sẵn trong xe vì có thể làm
+hỏng ắc quy xe do mức tiêu thụ điện tăng.
+Thông tin chung
+Đảm bảo ắc quy luôn được sạc đầy để có thể sử
+
+dụng hết tuổi thọ ắc quy.
+Cần sạc ắc quy trong các trường hợp sau:
+» Khi lái xe ở các quãng đường ngắn thường xuyên.
+» Nếu không sử dụng xe trên một tháng.
+Cổng/chân hỗ trợ khởi động
+Chỉ sạc ắc quy thông qua cổng/chân hỗ trợ khởi
+động trong khoang động cơ với động cơ tắt
+→T.55.
+Thải loại ắc quy cũ
+Mang ắc quy tới nhà phân phối hoặc trung
+tâm tái chế để xử lý ắc quy cũ.
+Luôn để thẳng ắc quy khi di chuyển và cất trữ.
+Giữ chặt ắc quy để không bị lật trong quá trình di
+chuyển.
+Cầu chì
+Gợi ý
+Thay thế cầu chì
+Không tự thay thế cầu chì bị đứt và không
+thay cầu chì hỏng bằng loại khác màu
+hoặc khác cường độ dòng điện; làm vậy có
+thể dẫn tới quá tải và gây cháy xe.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Nhíp nhựa, thông tin loại cầu chì và các vị trí có
+trong hộp cầu chì trong khoang hành lý.
+Trong hộp đựng găng tay
+Trong khoang hành lý
+Mở nắp trên ốp trang trí phải. Thông tin về cầu chì
+và vị trí có ở trang khác.
+
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong series
+xe đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia mà một số trang
+bị được mô tả cũng có thể không có sẵn. Điều này
+cũng được áp dụng đối với các chức năng và hệ
+thống an toàn.
+Đèn nháy cảnh báo nguy hiểm
+Nút bấm nằm ở giữa bảng điều khiển.
+Nút bấm luôn sáng khi kích hoạt hệ thống thông
+tin.
+Khi nút bấm kích hoạt, các biểu tượng chỉ báo
+trong cụm đồng hồ bảng táp lô (IPC) nhấp nháy
+đồng bộ với chỉ báo.
+Nếu xe khóa từ bên ngoài khi đèn nháy cảnh báo
+nguy hiểm được kích hoạt, biểu tượng chỉ báo
+trong IPC tắt và chỉ công tắc cảnh báo nhấp nháy.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

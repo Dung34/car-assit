@@ -1,0 +1,77 @@
+1.	Hướng di chuyển
+2.	Tựa đầu
+3.	Móc cài dây giữ phía trên
+4. Điểm/mắt cài
+5.	Kệ trên cửa kính sau
+6.	Tựa lưng ghế
+7. Dây giữ phía trên
+Nối dây giữ phía trên với điểm lắp
+1. Tháo nắp điểm lắp.
+2. Nâng tựa đầu. Không được thay đổi đệm tựa
+đầu giữa.
+3. Dẫn hướng dây giữ phía trên vào giữa các trụ đỡ
+đệm tựa đầu.
+4. Nối các móc của dây giữ phía trên với các mắt cài.
+5. Kéo dây giữ xuống để siết chặt dây
+6. Hạ thấp và khóa các đệm tựa đầu khi cần thiết.
+
+Khóa các cửa lên xuống xe và cửa kính
+Các cửa sau
+Khi khóa ở vị trí 1, có thể mở cửa sau từ bên trong
+và bên ngoài.
+Ở vị trí 2, chỉ có thể mở cửa sau từ bên ngoài.
+Công tắc an toàn cho cửa kính sau
+Ấn nút trên cửa xe bên lái để khóa bộ điều
+chỉnh lên xuống kính trên các cửa sau
+Hành khách ở hàng ghế sau sẽ không điều chỉnh
+lên xuống được các cửa kính sau. Ấn công tắc an
+toàn khi có trẻ nhỏ trên xe, nếu không có thể gây
+thương tích cho trẻ khi lên xuống cửa kính mà
+không quan sát.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong series
+xe đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia... mà một số trang
+bị được mô tả cũng có thể không có sẵn trên xe
+của bạn. Điều này cũng được áp dụng đối với các
+chức năng và hệ thống an toàn.
+Công tắc động cơ (Engine Start/Stop)
+Khái niệm
+ENGINE
+START
+STOP
+Nhấn công tắc động cơ để bật khóa điện.
+Khởi động động cơ bằng cách đạp phanh và nhấn
+công tắc động cơ.
+Bật khóa điện
+Nhấn công tắc động cơ nhưng không đạp phanh.
+Tất cả các hệ thống của xe đã sẵn sàng hoạt động.
+Hầu hết các đèn cảnh báo và chỉ báo trong cụm
+đồng hồ táp lô sẽ sáng trong khoảng thời gian
+
+khác nhau.
+Để tiết kiệm ắc quy khi động cơ không hoạt động,
+tắt khóa điện và các hệ thống điện tử hoặc các
+trang bị tiêu thụ điện không cần thiết.
+Tắt khóa điện
+Nhấn công tắc động cơ nhưng không đạp phanh
+Tất cả các đèn chỉ báo trong cụm đồng hồ tắt.
+Để tiết kiệm ắc quy khi tắt động cơ, tắt khóa điện
+và các hệ thống điện tử hoặc các trang bị tiêu thụ
+điện không cần thiết.
+Vị trí số P khi tắt khóa điện
+Hệ thống tự động cài vị trí số P khi tắt
+khóa điện. Ví dụ khi rửa xe tự động, người
+dùng không được tắt khóa điện một cách
+ngẫu nhiên.
+Khóa điện tự động tắt khi xe đứng yên, động cơ
+dừng, và:
+» Khi khóa xe, và bật đèn cốt.
+» Ngay trước khi ắc quy hết điện, để vẫn có thể
+khởi động được động cơ. Chức năng này chỉ
+hoạt động khi tắt đèn cốt.
+» Khi mở hoặc đóng cửa bên lái, nếu dây đai an
+toàn của lái xe bị tháo ra và đèn cốt tắt.

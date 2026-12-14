@@ -1,0 +1,78 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 94]
+
+- Hệ thống không hỗ trợ ghép
+đôi thiết bị Bluetooth và sử
+dụng các tính năng Bluetooth
+khi xe đang chuyển động. Do
+đó, xin vui lòng đỗ xe trước.
+« Quá trình tải về danh bạ có thể
+khác nhau tùy thuộc vào điện
+thoại.
+Tham khảo hướng dẫn của nhà
+sản xuất điện thoại di động, để
+tìm hiểu thêm về các trường
+hợp không được miêu tả trong
+sách hướng dẫn này.
+- Vì kết nối không dây Bluetooth
+có phạm vi phủ sóng lên tới
+10m, thiết bị Bluetooth của
+bạn có thể sẽ tự động kết nối
+ngay cả khi thiết bị không ở
+trong xe. Vui lòng cân nhắc
+điều này, đặc biệt khi ghép
+đôi thiết bị Bluetooth với Hệ
+thống thông tin giải trí khi các
+thiết bị Bluetooth khác ở trong
+vùng phủ sóng.
+- Thiết bị này sử dụng hệ thống
+
+giảm ồn và tiếng dội kỹ thuật
+số để mang lại âm thanh rõ
+nét, mà ít hoặc không bị méo
+tiếng, trong một vài trường
+hợp, có thể vẫn có tiếng dội và
+tiếng ồn bên trong xe. Chúng
+tôi khuyên người dùng đóng
+kín cửa ô tô khi thực hiện cuộc
+gọi để có kết quả tối ưu.
+Thiết bị này sử dụng các cấu
+hình Bluetooth sau:
+— Cấu hình truy cập danh bạ
+(PBAP)
+— Cấu hình rảnh tay (HFP)
+— Cấu hình phân phối âm
+thanh nâng cao ( A2DP)
+— Cấu hình điều khiển từ xa
+video âm thanh ( AVRCP)
+Nếu cấu hình Bluetooth không
+phù hợp, hệ thống sẽ hiển
+thị thông báo “Thiết bị này
+không hỗ trợ thao tác” trên
+màn hình hiển thị ( ví dụ như
+thiết bị không thể kiểm soát
+MENU).
+
+- Hệ thống có thể vận hành
+không chính xác nếu kết nối
+với thiết bị lạ.
+Trước khi sử dụng chế độ phát
+nhạc Bluetooth
++ Chỉ có thể sử dụng chế độ
+phát nhạc qua Bluetooth sau
+khi kết nối thiết bị âm thanh
+có Bluetooth.
++ Nếu sau khi chuyển sang chế
+độ truyền phát âm thanh (Âm
+thanh qua Bluetooth) hoặc sau
+khi bấm Play trên thiết bị di
+động, hệ thống vẫn không thể
+phát nhạc từ thiết bị di động,
+hãy thử tiến hành lại bằng cách
+bấm nút Play ( Phát) lần nữa.
+« Kiểm tra xem nhạc có được
+phát từ thiết bị Bluetooth
+không sau khi chuyển sang
+chế độ truyền phát âm thanh.
+Một số điện thoại di động
+không hỗ trợ chức năng
+Truyền phát âm thanh.

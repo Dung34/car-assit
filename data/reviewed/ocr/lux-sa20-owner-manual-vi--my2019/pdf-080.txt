@@ -1,0 +1,42 @@
+Máy tính tích hợp trên xe
+4. Lựa chọn định dạng mong muốn.
+Định dạng thời gian đã được lưu.
+Cài đặt thời gian tự động
+Tùy vào phiên bản, thời gian, ngày và múi giờ sẽ được tự động cập nhật nếu cần thiết.
+1. “Thiết lập”
+2. “Thời gian/Ngày”
+3. “Cài đặt thời gian tự động”
+Ngày
+Cài đặt ngày
+1. “Thiết lập”
+2. “Thời gian/Ngày”
+3. “Ngày:”
+4. Nhấn nút tiến/lùi trên vô lăng cho đến khi hiển thị ngày mong muốn.
+5. Nhấn bộ điều khiển.
+6. Thực hiện cài đặt cần thiết đối với tháng và năm.
+Ngày đã được lưu.
+Cài đặt định dạng ngày tháng
+1. “Thiết lập”
+2. “Thời gian/Ngày”
+3. “Định dạng:”
+4. Lựa chọn định dạng mong muốn.
+Định dạng ngày tháng đã được lưu.
+Ngôn ngữ
+Cài đặt ngôn ngữ
+Để cài đặt ngôn ngữ trên Màn hình điều khiển:
+1. “Thiết lập”
+2. “Ngôn ngữ/Đơn vị”
+3. “Ngôn ngữ:”
+4. Lựa chọn ngôn ngữ mong muốn.
+Cài đặt được lưu lại cho chìa khóa điều khiển từ xa đang sử dụng.
+Cài đặt hội thoại bằng giọng nói
+Hội thoại bằng giọng nói đối với hệ thống kích hoạt giọng nói.
+Độ sáng
+Cài đặt độ sáng
+Để cài đặt độ sáng trên Màn hình điều khiển:
+1. “Thiết lập”
+2. “Màn hình điều khiển”
+3. “Độ sáng”
+4. Nhấn nút tiến/lùi trên vô lăng cho đến khi đạt được độ sáng mong muốn.
+5. Nhấn OK để kết thúc.
+80

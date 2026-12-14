@@ -1,0 +1,256 @@
+sources:
+- doc_id: ec-van-dealer-profile-vi--2026-11-11
+  title: 'VinFast EC Van: Giá 285 triệu, thông số, tải trọng, bảo hành & đặt cọc'
+  source_uri: https://vinfastvn.vn/vinfast-ec-van/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: VF EC VAN
+  model_year: null
+  vehicle_group: VAN
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 0b38af967c8c2cea674792fbaaa87f5d936b995dfc1d25f8d1b4a6e22cbae620
+  retrieved_at: '2026-11-06T12:26:40+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: herio-green-dealer-profile-vi--2026-11-11
+  title: VinFast Herio Green
+  source_uri: https://vinfastvn.vn/vinfast-herio-green/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: Herio Green
+  model_year: null
+  vehicle_group: SUV
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 9ea1fc2445e37e4f05b88861cb2a4696c24df62bfefaed5a0b1c5b9eabb24230
+  retrieved_at: '2026-11-06T12:26:43+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: limo-green-dealer-profile-vi--2026-11-11
+  title: 'VinFast Limo Green: MPV điện 7 chỗ, pin 60,13 kWh, tầm xa 450 km, sạc nhanh 30 phút & giá mới nhất'
+  source_uri: https://vinfastvn.vn/vinfast-limo-green/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: Limo Green
+  model_year: null
+  vehicle_group: MPV
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: f0f941e6debb3441cd2540d5ea03b89193a18dbcfb5c349d057419d71b9fa326
+  retrieved_at: '2026-11-06T12:26:51+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: minio-green-dealer-profile-vi--2026-11-11
+  title: VinFast MiniO Green 2025 - Giá Xe Thông Số & Ưu Đãi Mới Nhất
+  source_uri: https://vinfastvn.vn/vinfast-minio-green/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: Minio Green
+  model_year: null
+  vehicle_group: MINICAR
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 25ec3fc1f0990ede568d74c312986ce168ef474fb8d687430ce0f210602c302e
+  retrieved_at: '2026-11-06T12:26:54+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: nerio-green-dealer-profile-vi--2026-11-11
+  title: VinFast Nerio Green
+  source_uri: https://vinfastvn.vn/vinfast-nerio-green/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: Nerio Green
+  model_year: null
+  vehicle_group: SUV
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: b1a32b1a8d8d6840536c2c1fb55f926cf6915d18e20595e4333dfe18fed710cf
+  retrieved_at: '2026-11-06T12:26:47+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: vf2-dealer-profile-vi--2026-11-11
+  title: 'Vinfast VF 2 lộ diện: Ưu đãi lớn cho khách hàng đăng ký ngay!'
+  source_uri: https://vinfastvn.vn/vinfast-vf-2/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: VF 2
+  model_year: null
+  vehicle_group: MINICAR
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: d67ff904a202dcee6e607c84b224199bf1e69c1f2c35f8ebf7f621b3ae03135f
+  retrieved_at: '2026-11-06T12:26:24+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: vf3-dealer-profile-vi--2026-11-11
+  title: 'VinFast VF 3: Giá mới nhất, thông số, ưu đãi & lái thử'
+  source_uri: https://vinfastvn.vn/vinfast-vf-3/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: VF 3
+  model_year: null
+  vehicle_group: MINICAR
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: c1ef8a1c5a429d36b49b1a4d7bd0c318a02a2b30bc7131b756cacd42fc200fcf
+  retrieved_at: '2026-11-06T12:26:58+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: vf5-dealer-profile-vi--2026-11-11
+  title: 'VinFast VF 5: Giá 529 triệu, thông số, pin–tầm xa, sạc nhanh & bảo hành'
+  source_uri: https://vinfastvn.vn/vinfast-vf-5/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: VF 5
+  model_year: null
+  vehicle_group: SUV
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: a82fe68d4a9fdda797a4985c601322be280a5908d67b890e555751c746d5ae5d
+  retrieved_at: '2026-11-06T12:27:05+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: vf6-dealer-profile-vi--2026-11-11
+  title: 'VinFast VF 6: Giá 689–745 triệu, thông số, pin 59,6 kWh, tầm xa 480 km & bảo hành'
+  source_uri: https://vinfastvn.vn/vinfast-vf-6/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: VF 6
+  model_year: null
+  vehicle_group: SUV
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: f2dc4bba885532bf1e31c2c03879c8c1dc0ec10f36f300820971d83def4f7635
+  retrieved_at: '2026-11-06T12:27:02+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: vf7-dealer-profile-vi--2026-11-11
+  title: 'VinFast VF 7: Giá 789–969 triệu, thông số, pin 59,6–75,3 kWh, tầm xa 504 km & bảo hành 10 năm'
+  source_uri: https://vinfastvn.vn/vinfast-vf-7/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: VF 7
+  model_year: null
+  vehicle_group: SUV
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 0b884a1659f27509b0cc6a21f76e2b6e360553efadc045ea3bb8e112e02db094
+  retrieved_at: '2026-11-06T12:27:09+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: vf8-dealer-profile-vi--2026-11-11
+  title: 'VinFast VF 8: Giá 1,019–1,199 tỷ, thông số, pin 87,7 kWh, tầm xa & bảo hành 10 năm'
+  source_uri: https://vinfastvn.vn/vinfast-vf-8/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: VF 8
+  model_year: null
+  vehicle_group: SUV
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: f120f19547b316c7530b892492569bf7e19b7af404ca608e01ab947fb7b4820b
+  retrieved_at: '2026-11-06T12:27:13+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: vf8-new-gen-dealer-profile-vi--2026-11-11
+  title: Vinfast VF 8 All New - Bảng Giá, Ưu Đãi Mới Tháng 11
+  source_uri: https://vinfastvn.vn/vinfast-vf-8-all-new/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: VF 8
+  model_year: null
+  vehicle_group: SUV
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: a356935e011cc5e72bcf3ac32acd7e8aebece98409af706c9de65baba8d6d7f4
+  retrieved_at: '2026-11-06T12:26:28+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: vf9-dealer-profile-vi--2026-11-11
+  title: 'VinFast VF 9: Giá 1,499–1,699 tỷ, 6–7 chỗ, pin 123 kWh, tầm xa & bảo hành 10 năm'
+  source_uri: https://vinfastvn.vn/vinfast-vf-9/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: VF 9
+  model_year: null
+  vehicle_group: SUV
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: fdcb57b715d11cf6698b87d54c304d82fb834bbe62a13f52c995435bb6ded62e
+  retrieved_at: '2026-11-06T12:27:16+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: vf-mpv7-dealer-profile-vi--2026-11-11
+  title: Đặt Cọc VinFast VF MPV 7 | Xe Điện 7 Chỗ Giá 819 Triệu
+  source_uri: https://vinfastvn.vn/vinfast-vf-mpv-7/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: VF MPV 7
+  model_year: null
+  vehicle_group: MPV
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: b92bbd8f51253b235f78732afb261ea4918bad6c61942942595db33f965986c0
+  retrieved_at: '2026-11-06T12:26:36+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.
+- doc_id: vf-wild-dealer-profile-vi--2026-11-11
+  title: VinFast VF Wild 2026 - Cập Nhật Giá Bán, Ưu Đãi Mới Nhất
+  source_uri: https://vinfastvn.vn/vinfast-vf-wild/
+  format: markdown
+  doc_type: vehicle_profile
+  brand: VinFast
+  model: VF Wild
+  model_year: null
+  vehicle_group: PICKUP
+  trim: null
+  market: VN
+  language: vi
+  effective_date: null
+  version: null
+  checksum_sha256: 4751fb51395050a6df19b40f8a11ce833eae770ce4672bb395ad3fb110f3eccf
+  retrieved_at: '2026-11-06T12:26:32+07:00'
+  license_note: Nguồn phân phối vinfastvn.vn; ứng viên để đối chiếu, chưa duyệt vào corpus trả lời.

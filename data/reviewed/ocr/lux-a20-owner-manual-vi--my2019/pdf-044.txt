@@ -1,0 +1,54 @@
+lý nêu trên, sau đó sẽ truyền tín hiệu chính xác để
+phát hiện ra tình trạng non hơi trên các bánh xe.
+Các yêu cầu chức năng
+Kích hoạt hệ thống sau khi áp suất lốp đang ở mức
+tiêu chuẩn, nếu không tín hiệu báo lốp non hơi sẽ
+không chính xác. Khởi động lại hệ thống sau mỗi
+lần điều chỉnh áp suất lốp và sau mỗi lần thay lốp
+hoặc thay bánh xe.
+Khởi tạo
+Quá trình khởi tạo sử dụng áp suất lốp làm giá trị
+tham chiếu để phát hiện lốp xịt. Hệ thống bắt đầu
+khởi tạo bằng cách xác nhận áp suất lốp.
+Không khởi tạo hệ thống khi đang lái xe có sử
+dụng bộ xích chạy đường tuyết.
+Chỉ cài đặt lại khi xe đứng yên.
+Cài đặt lại hệ thống sau mỗi lần hiệu chỉnh áp suất
+lốp hoặc sau mỗi lần thay lốp hoặc thay bánh xe.
+Để thực hiện cài đặt lại cảnh báo áp suất lốp:
+1. Cài đặt của xe
+2. Cài đặt lại cảnh báo áp suất lốp
+3. Ấn “OK” để kết thúc.
+Quá trình khởi tạo sẽ hoàn tất khi lái xe, và có thể
+bị gián đoạn bất kỳ lúc nào.
+
+Quá trình khởi tạo tự động tiếp tục khi tiếp tục lái xe.
+Cảnh báo không đủ áp suất lốp
+[biểu tượng cảnh báo áp suất lốp] Đèn cảnh báo vàng sáng. Màn hình hiển thị
+thông báo kiểm soát lỗi. Có lốp xịt hoặc non hơi.
+1. Giảm tốc độ và dừng xe cẩn thận.
+Tránh phanh và đánh lái đột ngột.
+2. Kiểm tra lốp xe.
+Không tiếp tục lái khi thiếu áp suất lốp vì
+có thể dẫn đến đến tai nạn nghiêm trọng.
+Hạn chế của hệ thống
+Hỏng lốp đột ngột
+Không thể báo trước hiện tượng hỏng lốp
+đột ngột do ảnh hưởng từ bên ngoài.
+Hệ thống có thể trì hoãn hoặc trục trặc trong các
+trường hợp sau:
+» Khi hệ thống không được khởi tạo.
+» Khi lái xe trên đường tuyết hoặc trơn trượt.
+» Phong cách lái xe thể thao: trượt bánh xe,
+chạy xe trên các bánh bên.
+» Khi lái xe có sử dụng bộ xích chạy đường tuyết.
+
+Biện pháp khi lốp bị xì hơi
+1. Xác định lốp hư hỏng.
+Thực hiện kiểm tra áp suất lốp trên cả 4 lốp xe.
+Nếu áp suất lốp ở cả 4 lốp vẫn đúng, màn hình
+giám sát lốp có thể chưa được khởi tạo. Trong
+trường hợp này, khởi tạo hệ thống.
+Nếu không thể xác định được sự cố, hãy liên hệ
+nhà phân phối.
+2. Sửa chữa lốp hỏng (nếu có).

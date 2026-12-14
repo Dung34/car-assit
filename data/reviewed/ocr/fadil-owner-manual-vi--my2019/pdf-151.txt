@@ -1,0 +1,55 @@
+[Đầu trang nguồn: Vận hành và lái xe | 149]
+
+Hệ thống điều khiển cân
+bằng điện tử (ESC)
+Điều khiển cân bằng điện tử
+giúp tăng độ ổn định khi lái xe
+khi cần, với mọi mặt đường hay
+loại rãnh lốp xe. Đồng thời giúp
+ngăn các bánh xe bị quay vòng.
+Ngay sau khi xe bắt đầu chệch
+hướng (trượt đầu, văng đuôi),
+công suất động cơ giảm và từng
+bánh xe sẽ được phanh lại. Việc
+này cải thiện đáng kể khả năng
+của xe khi đi trên bề mặt đường
+trơn trượt.
+ESC hoạt động ngay sau khi đèn
+báo điều khiển [biểu tượng xe trượt] tắt.
+Khi ESC hoạt động, đèn báo [biểu tượng xe trượt]
+nhấp nháy.
+
+[Biểu tượng tam giác cảnh báo] CẢNH BÁO
+Không để tính năng an toàn
+đặc biệt này làm bạn mất
+cảnh giác và gặp nguy hiểm
+khi lái xe.
+Điều chỉnh tốc độ của xe
+theo điều kiện đường xá.
+Đèn báo điều khiển [biểu tượng xe trượt]. Đèn báo
+hệ thống điều khiển cân bằng
+điện tử (ESC) ➜ T.55
+Ngắt kích hoạt
+
+Khi lái xe với hiệu suất lớn, có
+thể ngắt kích hoạt ESC bằng
+cách: Bấm và giữ [nút xe trượt OFF] trong
+khoảng 5 giây. Đèn báo điều
+khiển [biểu tượng ESC tắt] sáng.
+Bấm [nút xe trượt OFF] để ngắt kích hoạt ESC
+lần nữa. Nếu đã tắt hệ thống TC
+trước đó, cả TC và ESC sẽ được
+kích hoạt lại.
+ESC cũng được kích hoạt lại
+vào lần mở khóa khởi động tiếp
+theo.
+Lỗi
+Nếu hệ thống xảy ra lỗi, đèn báo
+điều khiển [biểu tượng xe trượt] phát sáng liên tục
+và Hệ thống Trung tâm thông
+tin dành cho lái xe xuất hiện
+tin nhắn thông báo hoặc mã
+cảnh báo. Hệ thống không hoạt
+động.
+Liên hệ ngay xưởng sửa chữa để
+khắc phục sự cố.

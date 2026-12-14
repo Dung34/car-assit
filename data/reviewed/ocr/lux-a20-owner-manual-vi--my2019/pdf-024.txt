@@ -1,0 +1,34 @@
+[Trang sách 46 — Đảm bảo an toàn cho trẻ trên xe]
+Hàng ghế thứ hai- ghế giữa
+Không thể lắp hệ thống ISOFIX và I-SIZE
+Được phép lắp ghế trẻ nhỏ cài dây đai trên ghế giữa.
+
+Phân loại theo cân nặng | Nhóm kích thước | Cơ chế | Ghế ngoài phía sau | Ghế giữa phía sau
+Có dây đai:
+Nhóm 0+ tới 13 kg | | Gabarit | U, L | U, L
+Nhóm I /II 9 kg tới 25 kg | | Gabarit | U, L | U, L
+Nhóm II 15 kg tới 25 kg | | Gabarit | U, L | U, L
+Nhóm III 22 kg tới 36 kg | | Gabarit | U, L | U, L
+Isofix:
+Kèm cũi trẻ em [gộp 2 hàng] | F | ISO/L1 | x | x
+ | G | ISO/L2 | x | x
+0- Lên tới 10 kg | E | ISO/R1 | IL | x
+0+ Lên tới 13 kg [gộp 3 hàng] | E | ISO/R1 | IL, I-U | x
+ | D | ISO/R2 | IL, I-U | x
+ | C | ISO/R3 | IL, I-U | x
+
+[Trang sách 47 — bảng tiếp]
+I- 9 tới 18 kg [gộp 5 hàng] | D | ISO/R2 | IL, I-U | x
+ | C | ISO/R3 | IL, I-U | x
+ | B | ISO/F2 | IUF, I-U | x
+ | B1 | ISO/F2x | IUF, I-U | x
+ | A | ISO/F3 | IUF, I-U | x
+II- 15 tới 25 kg | i-size | ISO/R2; ISO/F2x; Chân đỡ | I-U | x
+III- 22 tới 36 kg | i-size | ISO/R2; ISO/F2x; Chân đỡ | I-U | x
+
+X= Vị trí ghế không phù hợp cho ghế trẻ em ở nhóm này.
+U= Phù hợp với dây đai loại “phổ thông” được phép dùng cho nhóm cân nặng này.
+L= Phù hợp với hệ thống dây đai bán phổ thông dùng cho nhóm cân nặng này.
+IL= Phù hợp với dây đai loại “isofix” được phép dùng cho nhóm cân nặng này.
+IUF= Phù hợp với dây đai loại “ “isofix” phổ thông” được phép dùng cho nhóm cân nặng này.
+i-U: Phù hợp với dây đai loại “i-size” được phép dùng cho nhóm cân nặng này.

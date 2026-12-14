@@ -1,0 +1,66 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-charging-offer-2026-02-vi--v1
+checksum_sha256: 7942a3680c734862e7401b2c7664c92ae75f9ea7640bbb8262cc6716d609886b
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-f8ae1b30ccc5
+  section: '1. Đối tượng áp dụng: Với các xe mua từ ngày 10/02/2026:'
+  valid_from: null
+  valid_to: '2029-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '- Ưu đãi: Tất cả Khách hàng được ưu đãi miễn phí 10 lần sạc/xe/tháng tại trụ sạc V-Green cho đến hết ngày 10/02/2029.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-1148bf21b933
+  section: '1. Đối tượng áp dụng: Với các xe mua từ ngày 10/02/2026:'
+  valid_from: null
+  valid_to: '2027-06-30'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: o Từ ngày mua đến ngày 30/6/2027, ưu đãi sạc theo chính sách ưu đãi sạc xe mua trước ngày 10/02/2026 (không giới hạn số lần sạc).
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-3f581ee9ed58
+  section: '1. Đối tượng áp dụng: Với các xe mua từ ngày 10/02/2026:'
+  valid_from: '2027-07-01'
+  valid_to: '2029-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: o Từ ngày 01/07/2027 đến hết ngày 10/02/2029, ưu đãi sạc theo chính sách ưu đãi sạc xe mua từ ngày 10/02/2026 (có giới hạn số lần sạc).
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-953b48960d83
+  section: '1. Đối tượng áp dụng: Với các xe mua từ ngày 10/02/2026:'
+  valid_from: '2026-02-10'
+  valid_to: null
+  end_condition: unspecified
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: o Từ ngày 01/07/2027 đến hết ngày 10/02/2029, ưu đãi sạc theo chính sách ưu đãi sạc xe mua từ ngày 10/02/2026 (có giới hạn số lần sạc).
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-658199700b4b
+  section: '2. Đối tượng áp dụng: Với các xe mua trước ngày 10/02/2026.'
+  valid_from: null
+  valid_to: '2027-06-30'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: o Áp dụng tới hết ngày 30/06/2027 theo chính sách Ưu đãi sạc pin phát hành ngày 27/01/2026 (ưu đãi sạc không giới hạn số lần sạc/ tháng).
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.

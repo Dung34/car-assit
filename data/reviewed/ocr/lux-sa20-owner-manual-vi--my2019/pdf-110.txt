@@ -1,0 +1,44 @@
+Hệ thống điều khiển điều hòa không khí tự động
+Trong chế độ TỰ ĐỘNG, ấn lại nút TỰ ĐỘNG sẽ
+không làm thay đổi chức năng nào. Chế độ tự
+động vẫn giữ bật (nút bấm để bật chức năng “TỰ
+ĐỘNG”).
+Trong chế độ “TỰ ĐỘNG”, ấn nút “RECIRC” trên
+màn hình, chức năng sẽ vẫn ở chế độ TỰ ĐỘNG,
+chỉ phải thay đổi trạng thái tuần hoàn không khí.
+Điều hòa không khí - Chức năng “Tuần hoàn
+không khí”
+RECIRC
+Khái niệm
+Trong chế độ “THỦ CÔNG”, có hai chế độ tuần
+hoàn không khí:
+1. Lấy gió trong
+2. Lấy gió ngoài
+Mỗi lần ấn nút “ RECIRC”, luồng gió thay đổi giữa
+chế độ lấy gió ngoài và lấy gió trong. Bật/tắt nút
+“RECIRC” trong màn hình điều khiển trung tâm để
+biết trạng thái tuần hoàn không khí thực tế.
+Trong chế độ “TỰ ĐỘNG”, chế độ tuần hoàn không
+khí phải thay đổi tự động.
+
+Có ba vị trí cánh tuần hoàn không khí:
+1. Lấy gió trong
+2. Lấy gió ngoài một phần
+3. Lấy gió ngoài
+Điều hòa không khí - Chức năng “Cài đặt quạt
+gió & TẮT quạt gió”
+OFF
+Khái niệm
+Có thể điều chỉnh riêng các quạt gió cho bên lái
+và bên khách.
+Trong chế độ “ĐỒNG BỘ”, cài đặt quạt gió cho bên
+lái sẽ được thực hiện cho cả bên khách.
+Khi thay đổi cài đặt quạt gió bên khách trong chế
+độ “ĐỒNG BỘ”, chế độ “ĐỒNG BỘ” sẽ tự động tắt.
+Có thể tắt riêng quạt gió bằng cách ấn một trong
+các nút “TẮT quạt gió”.
+“Trong chế độ ĐỒNG BỘ”:
+Tắt quạt gió bên lái sẽ tắt tất cả các bên.
+Khi quạt gió ở các bên tắt, máy nén điều hòa tự
+động tắt.
+110

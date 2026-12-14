@@ -1,0 +1,25 @@
+[Đầu trang nguồn: Thông tin khách hàng | 210]
+
+đích nghiên cứu, khi nhu cầu
+là rõ ràng và dữ liệu cần dùng
+không liên quan đến đến một
+chủ sở hữu xe hoặc một chiếc
+xe cụ thể nào.
+Nhận dạng tần số radio
+(RFID)
+Công nghệ RFID được sử dụng
+trong một số xe nhằm thực hiện
+các chức năng như giám sát áp
+suất lốp và bảo mật hệ thống
+khởi động, cũng như liên quan
+đến các tiện ích như bộ truyền
+phát khóa điều khiển thông
+minh từ xa để khóa/mở khóa
+cửa từ xa và khởi động từ xa,
+và bộ truyền phát trong xe cho
+thiết bị mở cửa gara. Công nghệ
+RFID trên các xe VINFAST không
+sử dụng hoặc ghi lại các thông
+tin cá nhân hoặc liên kết với bất
+kỳ hệ thống VINFAST nào khác
+có chứa thông tin cá nhân.

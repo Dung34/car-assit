@@ -1,0 +1,49 @@
+Thanh chức năng
+Biểu tượng Chức năng
+Bắt đầu dẫn hướng từ đích đến
+mong muốn.
+Hủy dẫn hướng từ đích đến mong
+muốn.
+Chuyển sang tìm kiếm menu chính
+Dừng dẫn hướng từ đích đến
+mong muốn.
+Màn hình sẽ hiển thị các thông tin
+như chỉ phí, thời gian đến, khoảng
+cách và hướng.
+Thay đổi tham số quan trọng khi
+nhập đích đến.
+Khu vực đã chọn không còn trong
+tuyến đường bạn muốn điều
+hướng
+Thông tin giao thông: màn hình
+hiển thị thông tin về lưu lượng giao
+thông ở chế độ xem bản đồ.
+
+Quay số
+Hình dưới đây cho biết chế độ xem tiêu chuẩn của
+mục Quay số.
+[Hình bàn phím số và nhãn giao diện: Dial | Recents | Contacts | BT settings; xem PDF nguồn]
+Từ màn hình Quay số, bạn có thể truy cập 3 chức
+năng khác nhau:
+= -	Cuộc gọi gần đây
+Trong cài đặt cuộc gọi gần đây, bạn sẽ
+thấy các cuộc gọi đã thực hiện trong điện
+thoại. Có thể chuyển giữa hai tùy chọn.
+Tất cả cuộc gọi
+Bạn có thể xem toàn bộ cuộc
+gọi đã thực hiện.
+
+Cuộc gọi nhỡ
+Bạn có thể xem các cuộc gọi
+không trả lời.
+Danh bạ
+Hiển thị toàn bộ danh bạ trong điện
+thoại.
+Cập nhật
+Cập nhật danh bạ từ điện
+thoại trong thiết bị đa phương
+tiện.
+Cài đặt Bluetooth
+Tham khảo Bluetooth trong sách Hướng
+dẫn sử dụng, >T.197.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

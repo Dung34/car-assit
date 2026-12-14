@@ -1,0 +1,72 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 81]
+
+« Âm lượng được giảm xuống
+mức 0 không tương đương với
+chế độ tắt tiếng.
+« Khi bật Hệ thống thông tin
+giải trí, âm lượng phát sẽ ở
+mức được lựa chọn trước đó
+(nếu thấp hơn âm lượng tối đa
+khi khởi động).
+Điều khiển tắt tiếng
+Bấm [biểu tượng nguồn] để bật tắt tiếng.
+- Biểu tượng tắt tiếng [biểu tượng loa tắt] sẽ
+hiển thị ở vùng trạng thái và
+âm thanh sẽ bị tắt
+- Bấm [biểu tượng nguồn] lần nữa hoặc xoay [núm nguồn]
+để khôi phục âm thanh.
+« Ở chế độ USB/iPod, nhạc
+Bluetooth và MTP, khi hệ
+thống bị tắt tiếng, chế độ phát
+lại sẽ dừng.
+Cài đặt âm báo
+Bấm TONE để vào màn hình Cài
+đặt âm báo.
+Hoặc bấm MENU > chọn
+Settings > chọn Tone Settings để
+
+vào màn hình Cài đặt âm báo.
+. Xoay MENU để chọn chế độ
+Cài đặt âm báo. Sử dụng
+MENU để thay đổi giữa Bass
+(âm trầm) - Midrange ( dải
+trung) = Treble ( âm bổng) -
+Fade ( mờ âm) « Balance ( cân
+bằng) « EQ.
+- Đánh dấu lựa chọn tùy chỉnh
+âm thanh mong muốn và
+bấm MENU để có thể thay
+đổi giá trị hiện tại.
+. Xoay MENU sẽ thay đổi giá trị
+điều chỉnh âm thanh và thay
+đổi đó sẽ được hiển thị trên
+thanh đồ họa trên màn hình.
+Bấm MENU để lưu cài đặt mới
+và quay trở lại màn hình cài đặt
+âm báo.
+
+Menu cài đặt âm báo
+- Âm trầm (Bass): Cài đặt mức
+độ âm trầm.
+- Âm trung ( Midrange): Cài
+đặt mức độ âm trung.
+- Âm bổng (Treble): Cài đặt
+mức độ âm bổng.
+- Mờ âm (Fade) (nếu có loa mờ
+âm): Cài đặt hiệu ứng mờ âm
+giữa loa trước và loa sau.
+- Cân bằng (Balance): Cài đặt
+cân bằng âm thanh giữa loa
+phải và loa trái.
+« EQ: Cài đặt một trong 7
+phong cách EQ ( Custom ( tùy
+chỉnh), Pop ( nhạc Pop), Rock
+(nhạc Rock), Country ( nhạc
+đồng quê), Jazz (nhạc Jazz),
+Talk (Đàm thoại), Classical
+(nhạc cổ điển)).
+« Phạm vi giá trị cài đặt âm báo
+nằm trong khoảng - 12 và + 12.
+Cài đặt cho Bass, Midrange,
+Treble, và EQ có thể sẽ khác nhau
+ở mỗi chế độ (FM/AM/USB/MTP/

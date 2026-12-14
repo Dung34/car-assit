@@ -1,0 +1,15 @@
+# Hướng dẫn sử dụng VF EC VAN, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+sources:
+  - doc_id: ec-van-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast VF EC VAN
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=EC%20VAN&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: VF EC VAN
+    model_year: 2026
+    vehicle_group: VAN
+    language: vi
+    checksum_sha256: e9e5c467e05c3f82af2e9a84cd973db383c8e8c1f51651644f88d2736c4f8358
+    retrieved_at: "2026-11-06T17:11:42+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

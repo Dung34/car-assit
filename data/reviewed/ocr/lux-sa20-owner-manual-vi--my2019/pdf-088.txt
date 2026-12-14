@@ -1,0 +1,46 @@
+An toàn
+thống sau mỗi lần điều chỉnh áp suất lốp hoặc sau
+mỗi lần thay lốp hoặc thay bánh xe.
+Màn hình hiển thị trạng thái
+Trạng thái hiện tại của Hệ thống theo dõi áp suất
+lốp có thể hiển thị trên Màn hình điều khiển, cho
+dù hệ thống theo dõi áp suất lốp có được kích
+hoạt hay không.
+“Thông tin xe”
+“Hệ thống theo dõi áp suất lốp”
+Trạng thái được hiển thị trên màn hình.
+Thiết lập lại
+Quá trình khởi tạo sử dụng áp suất lốp hiện tại
+làm giá trị tham chiếu để phát hiện lốp không đủ
+áp suất. Hệ thống bắt đầu khởi tạo bằng cách xác
+nhận áp suất lốp.
+Không thiết lập lại hệ thống khi lái xe với lốp được
+trang bị xích mùa đông.
+Thiết lập lại khi xe ở trạng thái đứng yên.
+Thực hiện cài đặt lại cảnh báo áp suất lốp xe:
+1. Thiết lập của xe
+2. Thiết lập lại cảnh báo áp suất lốp
+3. Nhấn “OK” để kết thúc.
+
+Quá trình thiết lập lại sẽ hoàn tất trong quá trình
+lái xe, và có thể bị gián đoạn bất cứ lúc nào. Quá
+trình thiết lập sẽ tiếp tục khi tiếp tục lái xe.
+Cảnh báo không đủ áp suất lốp
+Đèn cảnh báo màu vàng sáng. Màn hình
+hiển thị tin nhắn kiểm soát lỗi. Lốp xe
+không đủ áp suất bị xịt lốp hoặc non hơi.
+1. Giảm tốc độ và dừng xe cẩn thận.
+Tránh phanh gấp và bẻ lái đột ngột.
+2. Kiểm tra lốp xe.
+Lái xe với lốp không đủ áp suất có thể tăng
+nguy cơ xảy ra tai nạn nghiêm trọng.
+Hạn chế của hệ thống
+Hỏng lốp đột ngột
+Không thể báo trước hiện tượng hỏng lốp
+đột ngột do ảnh hưởng từ bên ngoài.
+Hệ thống có thể phản hồi chậm hoặc bị lỗi trong
+các trường hợp sau:
+» Khi hệ thống chưa được thiết lập.
+» Khi lái xe trên mặt đường phủ tuyết hoặc trơn
+trượt.
+88

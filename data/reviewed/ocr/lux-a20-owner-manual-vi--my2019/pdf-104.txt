@@ -1,0 +1,48 @@
+Liên kết nhanh
+5 liên kết nhanh được lưu ở dạng tiêu chuẩn:
+Tắt LCD — Màn hình LCD sẽ tắt. Chạm lại màn
+hình, màn hình sẽ kích hoạt trở lại.
+Cài đặt hiển thị.
+Cài đặt âm thanh.
+Sách hướng dẫn sử dụng.
+BLIS (Hệ thống cảnh báo điểm mù).
+Bạn cũng có thể thêm các liên kết nhanh dưới
+dạng danh sách yêu thích. Nhấp vào “+Thêm” và
+màn hình mở ra menu. Chọn chức năng muốn
+thêm vào yêu thích, hoặc nhấp vào “hủy”. Sau khi
+thêm mục yêu thích, bạn sẽ tìm thấy ngay khi
+nhấp vào liên kết.
+Nếu muốn xóa 1 chức năng ra khỏi danh sách yêu
+thích, chạm và giữ ấn chức năng đó cho tới khi màn
+hình hiển thị [biểu tượng X].
+Nhấp vào [biểu tượng X] và mục yêu thích sẽ bị hủy khỏi
+danh sách. Bạn chỉ có thể xóa từng mục yêu thích.
+Để đóng menu liên kết nhanh, chạm [biểu tượng mũi tên lên].
+
+B
+Báo động	26
+Khái niệm	26
+Kích hoạt và vô hiệu hóa hệ thống báo động	26
+Bộ sưởi ghế trước	33
+Bảo dưỡng	158
+C
+Chìa khóa điều khiển từ xa	18
+Tổng quan	18
+Chìa khóa cơ tích hợp	18
+Thay pin	19
+Sử dụng điều khiển từ xa	19
+Cửa sổ điện	27
+Mở	27
+Đóng	27
+Hệ thống bảo vệ chống kẹp	27
+Công tắc an toàn	28
+Công tắc động cơ	53
+Cụm đồng hồ trên xe	68
+Cảnh báo tốc độ	75
+Cài đặt màn hình điều khiển	76
+Cảnh báo áp suất lốp gián tiếp iTPMS	85
+Cân bằng điện tử ESC	88
+Chống bó cứng ABS	88
+Cảnh báo phanh khẩn cấp (ESS)	90
+Cảnh báo điểm mù	100
+Cổng kết nối USB	113

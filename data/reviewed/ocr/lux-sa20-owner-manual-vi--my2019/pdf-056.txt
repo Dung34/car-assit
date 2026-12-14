@@ -1,0 +1,27 @@
+Lái xe
+Thiết bị trên xe
+Tất cả các thiết bị tiêu chuẩn, đặc trưng của từng quốc gia và các thiết bị tùy chọn có trong sê-ri xe đều được mô tả trong chương này. Do tính chất tùy chọn hoặc tùy theo quốc gia mà một số thiết bị được mô tả có thể không có sẵn. Điều này được áp dụng đối với các chức năng và hệ thống an toàn.
+Công tắc động cơ
+Khái niệm
+Đảm bảo rằng cần số ở vị trí P. Nhấn và giữ bàn đạp phanh
+Nhấn nút công tắc động cơ để khởi động.
+Bật khóa điện
+Nhấn nút công tắc động cơ nhưng không đạp phanh.
+Tất cả các hệ thống của xe đã sẵn sàng hoạt động.
+Hầu hết các đèn cảnh báo và chỉ báo trong cụm đồng hồ sẽ sáng lên trong khoảng thời gian khác nhau.
+Để tiết kiệm ắc quy khi động cơ không hoạt động, hãy tắt khóa điện và các hệ thống điện tử hoặc các thiết bị tiêu thụ điện không cần thiết.
+
+Tắt khóa điện
+Ấn nút công tắc động cơ lần nữa nhưng không đạp phanh.
+Tất cả các đèn chỉ báo trong cụm đồng hồ tắt.
+Để tiết kiệm ắc quy khi động cơ không hoạt động, tắt khóa điện và các hệ thống điện tử hoặc các thiết bị tiêu thụ điện không cần thiết.
+Hộp số vị trí P với khi tắt khóa điện
+Xe tự động vào số P khi tắt khóa điện. Ví dụ khi rửa xe tự động, hãy chắc chắn rằng bạn không vô tình tắt khóa điện
+Khóa điện tự động tắt khi xe không chuyển động và động cơ dừng và:
+▸ Khi khóa xe, và khi đèn cốt bật.
+▸ Ngay trước khi ắc quy phóng điện hoàn toàn, vẫn có thể khởi động được động cơ. Chức năng này chỉ hoạt động khi tắt đèn cốt.
+▸ Khi mở hoặc đóng cửa bên lái, dây đai an toàn ghế lái không được cài và đèn cốt tắt.
+▸ Khi dây đai an toàn của ghế lái không được cài, nếu cửa bên lái mở và đèn cốt tắt.
+▸ Đèn cốt chuyển sang đèn báo đỗ xe sau khoảng 15 phút không sử dụng.
+Khi tắt khóa điện, mở hoặc đóng cửa bên lái, tháo
+56

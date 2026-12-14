@@ -1,0 +1,29 @@
+[Đầu trang nguồn: Đèn | 72]
+
+Các đèn sau đây sẽ được bật
+thêm khi cửa phía lái xe mở:
+• Các công tắc
+• Hệ thống trung tâm thông
+tin cho người lái
+Chiếu sáng khi xuống xe
+Khi trời tối hoặc tại các khu vực
+thiếu sáng, một số đèn ngoài xe
+sáng sau khi rút chìa ra khỏi ổ
+khóa.
+Đèn trần xe vẫn sáng sau khi
+rút chìa khỏi ổ khóa. Đèn ngoài
+xe và đèn trần xe sáng sau khi
+đóng cửa xe một khoảng thời
+gian, sau đó sẽ tự động tắt.
+Vị trí khởi động ➜ T.137.
+Để tắt đèn ngoài xe, tắt công
+tắc điều khiển đèn ngoài xe.
+Bạn có thể thay đổi tính năng này.
+Cài đặt riêng của xe ➜ T.63.
+
+Bảo vệ điện ắc quy
+Tắt các đèn điện
+Sau khi tắt khóa khởi động, một
+số đèn trong xe sẽ tự động tắt
+sau một khoảng thời gian để
+tránh ắc quy xả điện.

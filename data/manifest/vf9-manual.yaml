@@ -1,0 +1,15 @@
+# Hướng dẫn sử dụng VF 9, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+sources:
+  - doc_id: vf9-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast VF 9
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF9&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: VF 9
+    model_year: 2026
+    vehicle_group: SUV
+    language: vi
+    checksum_sha256: 0d7318a1edd36d39341c2bd360fbc0fe53f97958c7a7c10461b9255511a11d47
+    retrieved_at: "2026-11-10T10:02:15+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

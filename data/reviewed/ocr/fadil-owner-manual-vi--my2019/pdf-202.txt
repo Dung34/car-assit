@@ -1,0 +1,15 @@
+[Đầu trang nguồn: 200]
+
+Thông số kỹ thuật
+Nhận dạng xe — 201
+Mã số nhận dạng (VIN) — 201
+Mã nhận dạng động cơ — 201
+Tấm nhận dạng — 201
+Thông số xe — 202
+Thông số động cơ — 202
+Tốc độ tối đa [km/h] — 203
+Trọng lượng xe — 203
+Kích thước xe — 204
+Dung tích và thông số kỹ thuật — 205
+Áp suất lốp — 205
+Mức tiêu thụ nhiên liệu — 206

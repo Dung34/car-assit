@@ -1,0 +1,67 @@
+Hệ thống cảnh báo điểm mù
+Khái niệm
+6 cảm biến siêu âm khoảng cách được lắp trên
+cản trước và sau quan sát khu vực phía sau và bên
+cạnh xe ở tốc độ trên 15 km/h. Hệ thống báo liệu có
+xe nào ở trong điểm mù hay không (như vùng thể
+hiện theo hướng mũi tên 1) hoặc đang đến từ phía
+sau ở làn đường bên cạnh (như vùng thể hiện theo
+hướng mũi tên 2).
+Đèn tam giác lắp trên gương ngoài sẽ sáng mờ.
+Trước khi bạn chuyển làn sau khi đã bật đèn báo
+rẽ, hệ thống sẽ phát cảnh báo trong các trường
+hợp mô tả nêu trên. Đèn hình tam giác lắp trên
+gương ngoài sẽ sáng lên lờ mờ.
+
+Trách nhiệm cá nhân
+Hệ thống không thay thế được sự phán
+đoán cá nhân của lái xe trong tình huống
+giao thông.
+Cần phải luôn nắm bắt được tình hình giao
+thông và các phương tiện xung quanh,
+nếu không vẫn có thể xảy ra tai nạn cho
+dù đã có các cảnh báo.
+Tổng quan
+Lựa chọn tính năng trong menu xe
+Cảm biến siêu âm
+Cảm biến siêu âm được lắp trên cản trước và sau xe.
+Bật/Tắt tính năng
+Trong menu của xe, có thể bật hoặc tắt tính năng
+BSM theo ý muốn.
+Màn hình
+Phần thông tin
+Đèn hình tam giác lắp trên gương ngoài nháy báo
+khi có các phương tiện đi vào trong điểm mù hoặc
+đang tiến đến gần.
+
+Cảnh báo
+Nếu bật đèn báo rẽ khi có xe khác đang ở trong
+vùng cảnh báo, đèn tam giác sẽ nhấp nháy đồng
+thời cảnh báo bằng âm thanh.
+Cảnh báo sẽ dừng khi tắt đèn báo rẽ hoặc các
+phương tiện khác rời khỏi vùng cảnh báo.
+Hạn chế hệ thống
+Hệ thống có thể không hoạt động hết tính năng
+trong các trường hợp sau:
+»	Khi có 1 phương tiện đang đến gần với vận tốc
+lớn hơn xe của bạn.
+Trong trường hợp sương mù dày đặc, mưa to
+hoặc tuyết rơi nhiều.
+Ở những khúc cua gấp hoặc những làn đường
+hẹp.
+» Nếu cản trước và sau bị bẩn hoặc bị đóng
+
+băng, hoặc cảm biến bị dán đè.
+Nếu xe đang di chuyển với vận tốc lớn hơn 140
+km/h.
+Nếu vô lăng bẻ lái với góc lớn hơn 120 độ ở mọi
+hướng.
+Thông báo Kiểm tra sẽ hiện lên khi hệ thống không
+thực hiện được hết các tính năng.
+Chế độ kéo
+Nếu hệ thống phát hiện đầu kéo, chức năng cảnh
+báo điểm mù sẽ không hoạt động, cả 2 đèn hình
+tam giác sẽ bật và không có cảnh báo bằng âm
+thanh. Chức năng cảnh báo điểm mù có thể được
+vô hiệu hóa trong phần cài đặt để tránh đèn cảnh
+báo bật sáng mãi.

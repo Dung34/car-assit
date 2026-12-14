@@ -1,0 +1,28 @@
+Màn hình
+Đèn vị trí
+Hệ thống điều khiển cân bằng điện tử ESC
+Đèn chỉ báo lỗi động cơ
+Phanh
+Cảnh báo áp suất lốp
+Cảnh báo dây đai an toàn
+Đèn cảnh báo túi khí
+Cảnh báo hệ thống trợ lực lái
+Cảnh báo hệ thống chống bó cứng phanh
+ABS
+
+Cảnh báo hộp số
+Cảnh báo sắp hết nhiên liệu
+Cảnh báo hệ thống sạc điện
+Cảnh báo nhiệt độ nước làm mát
+Đèn cảnh báo mức dầu động cơ
+Hệ thống kiểm soát hành trình
+Có ít nhất 1 thông báo kiểm tra được hiển
+thị hoặc lưu trữ
+Thông báo bằng chữ
+Thông báo bằng chữ kèm theo biểu tượng trên
+cụm đồng hồ đi kèm với ý nghĩa của các đèn cảnh
+báo và hiển thị.
+Thông báo phụ bằng chữ
+Có thể tra cứu thông tin bổ sung như nguyên
+nhân gây lỗi hoặc biện pháp khắc phục thông qua
+73

@@ -1,0 +1,15 @@
+# Hướng dẫn sử dụng VF 5, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+sources:
+  - doc_id: vf5-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast VF 5
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF5&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: VF 5
+    model_year: 2026
+    vehicle_group: SUV
+    language: vi
+    checksum_sha256: deec3611f47d7bba4f922e1989b005d2fc8857b60b6ed9f194d20aa6fffb47df
+    retrieved_at: "2026-11-10T09:56:19+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

@@ -1,0 +1,57 @@
+[Đầu trang nguồn: Vận hành và lái xe | 150]
+
+Hệ thống hỗ trợ lái xe
+Hệ thống hỗ trợ đỗ xe
+(nếu có)
+[Biểu tượng tam giác cảnh báo] CẢNH BÁO
+Lái xe là người chịu trách
+nhiệm hoàn toàn trong việc
+đỗ xe.
+Luôn kiểm tra xung quanh khi
+lùi xe và sử dụng hệ thống hỗ
+trợ đỗ xe.
+
+Hệ thống hỗ trợ đỗ xe phía sau
+giúp dễ dàng đỗ xe bằng cách
+đo khoảng cách từ xe tới vật
+cản sau. Hệ thống thông báo và
+cảnh báo lái xe bằng cách phát
+tín hiệu âm thanh và hiển thị
+hình ảnh.
+Hệ thống có 3 cảm biến siêu âm
+hỗ trợ đỗ xe ở cản sau.
+Lưu ý
+Các bộ phận gắn thêm vào vùng
+cảm biến có thể làm hỏng hệ
+thống.
+Kích hoạt
+Khi về số lùi, hệ thống được
+kích hoạt tự động. Có âm thanh
+thông báo vật cản.
+Âm thanh cảnh báo phát ra liên
+tục khi xe tới gần vật cản. Âm
+thanh liên tục phát khi xe cách
+vật cản dưới 50 cm.
+
+[Biểu tượng tam giác cảnh báo] CẢNH BÁO
+Trong một số trường hợp, bề
+mặt phản chiếu trên đồ vật
+hoặc vải vóc cũng như âm
+thanh bên ngoài khiến cho hệ
+thống không xác định được
+vật cản. Đặc biệt chú ý các vật
+cản có vị trí thấp vì có thể làm
+hư hại phần dưới của cản xe.
+Ngắt kích hoạt
+Hệ thống tự động tắt khi nhả
+số lùi.
+Hệ thống có thể không phát
+hiện ra vật cản nếu xe di chuyển
+với tốc độ trên 9 km/h.
+Lỗi
+Trong trường hợp hệ thống xảy
+ra lỗi, đèn [biểu tượng hỗ trợ đỗ xe] hiển thị.
+Ngoài ra, nếu hệ thống không
+hoạt động do một số điều kiện
+nhất thời như tuyết che phủ
+cảm biến, đèn [biểu tượng hỗ trợ đỗ xe] hiển thị.

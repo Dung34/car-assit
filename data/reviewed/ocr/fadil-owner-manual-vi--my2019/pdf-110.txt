@@ -1,0 +1,71 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 108]
+
+Truy cập Direct Tune bằng cách
+chạm vào [biểu tượng Direct Tune] trên màn hình
+hiển thị thông tin giải trí tới
+nguồn AM, FM và hiển thị bàn
+phím số.
+Duyệt lên xuống tất cả các tần
+số bằng cách sử dụng ⏮ hoặc ⏭. Trực tiếp nhập đài phát hoặc
+kênh bằng cách dùng bàn phím
+số. Khi nhập đài phát hoặc kênh
+mới, thông tin về đài phát hoặc
+kênh đó sẽ hiển thị ở phía bên
+phải. Thông tin này sẽ được cập
+nhật với mỗi tần số mới. Chạm
+vào ☆ để lưu đài phát vào mục
+ưa thích.
+Bàn phím số sẽ chuyển màu
+xám và không giúp tìm kiếm
+tần số hợp lệ và sẽ tự động hiển
+thị dấu phẩy giữa số tần số.
+Chạm vào (X) để xóa từng số
+một lần. Chạm vào và giữ (X) để
+xóa tất cả các số.
+
+Đài phát AM hoặc FM khả dụng
+sẽ tự động phát âm báo tới
+tần số mới nhưng không đóng
+lại cửa sổ hiển thị Direct Tune.
+Chạm vào biểu tượng Back (trở
+lại) hoặc X trên màn hình thông
+tin giải trí để thoát Direct Tune.
+Mũi tên dò đài ở phía bên phải
+của màn hình Direct Tune sẽ dò
+từng đài phát cho mỗi lần chạm
+trong tổng số danh sách các đài
+phát. Thao tác chạm và giữ sẽ
+giúp dò các đài nhanh chóng.
+Lưu đài phát radio ưa thích
+Mục ưa thích hiển thị ở vùng
+trên của màn hình.
+Đài phát radio AM, FM: Chạm
+vào và giữ đài phát hoặc kênh cài
+đặt sẵn để lưu vào mục ưa thích.
+Chạm vào một mục đã lưu trong
+Ưa thích để mở lại đài phát ưa
+thích.
+Có thể lưu vào mục ưa thích
+
+bằng cách chạm vào ☆ ở danh
+sách đài phát. Thông báo đã lưu
+vào mục ưa thích sẽ hiện sáng.
+Số mục ưa thích hiển thị được
+điều chỉnh mặc định, người
+dùng có thể điều chỉnh bằng
+tay trong phần Settings (Cài đặt)
+ở tab System (Hệ thống) bên
+dưới mục Ưa thích, sau đó là Set
+Number of Audio Favorites ( Cài
+đặt số cho Audio ưa thích). Cũng
+có thể điều chỉnh trong Settings
+(Cài đặt) trong tab Apps (Ứng
+dụng) bên dưới Audio, sau đó là
+Set Number of Audio Favorites
+(Cài đặt số cho Audio ưa thích).
+Thu sóng radio
+Rút các thiết bị điện tử từ phụ
+kiện ổ cắm điện nếu radio bị
+nhiễu sóng hoặc nhiễu âm.
+FM
+Tín hiệu FM chỉ đạt khoảng 16

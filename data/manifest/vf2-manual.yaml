@@ -1,0 +1,15 @@
+# Hướng dẫn sử dụng VF 2, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+sources:
+  - doc_id: vf2-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast VF 2
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF2&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: VF 2
+    model_year: 2026
+    vehicle_group: MINICAR
+    language: vi
+    checksum_sha256: 7718361cb8ded4d7b717c1cd129148cc65cb7463acbd11733c2cf7c671cca513
+    retrieved_at: "2026-11-10T09:54:57+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

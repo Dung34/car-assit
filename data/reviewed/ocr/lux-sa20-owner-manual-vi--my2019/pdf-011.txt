@@ -1,0 +1,19 @@
+Khu vực khoang lái
+Trước/tiếp theo
+Điều khiển giọng nói
+8. Cụm đồng hồ → T.71
+9. Cụm nút bấm trên vô lăng, bên phải
+    Bật/tắt hệ thống kiểm soát hành trình
+    [SET] Giữ tốc độ bằng cách đẩy núm điều chỉnh xuống
+    [RES] Lấy lại tốc độ bằng cách đẩy núm điều chỉnh lên
+    Tăng/giảm tốc độ bằng cách đẩy núm điều chỉnh lên/xuống
+    [OK] Kiểm soát màn hình cụm đồng hồ
+    Trở lại
+10. Cần gạt, bên phải
+    Cần gạt nước kính chắn gió → T.64
+    Cảm biến mưa → T.65
+    Rửa kính chắn gió → T.65
+    [REAR] Cần gạt nước cửa kính sau → T.66
+    Rửa kính sau
+11. Còi
+11

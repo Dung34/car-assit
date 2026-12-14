@@ -1,0 +1,63 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 56]
+
+vào lề đường, dừng động cơ và
+kiểm tra mức dầu.
+1. Nhấn ly hợp.
+2. Chọn số trung gian, gạt cần
+chọn sang N.
+3. Nhanh chóng di chuyển xe
+khỏi làn đường giao thông
+để tránh gây cản trở cho các
+phương tiện khác.
+4. Tắt khóa khởi động.
+[Biểu tượng tam giác cảnh báo] CẢNH BÁO
+Khi động cơ tắt, cần thêm lực
+để phanh và đánh lái.
+Không rút chìa khóa cho đến
+khi xe đứng yên, nếu không
+vô lăng có thể bị khóa ngoài ý
+muốn.
+Kiểm tra mức dầu trước khi yêu
+cầu sự hỗ trợ từ xưởng sửa chữa.
+Dầu động cơ ➜ T.157.
+
+Đèn cảnh báo mức nhiên
+liệu thấp
+[Biểu tượng bơm nhiên liệu] sáng hoặc nháy màu vàng.
+Sáng khi bật khóa khởi động và
+tắt ngay sau khi động cơ khởi
+động.
+Phát sáng
+Mức nhiên liệu trong bình còn
+quá ít.
+Nháy đèn
+Đã hết nhiên liệu. Đổ nhiên liệu
+ngay lập tức. Không bao giờ để
+cạn sạch nhiên liệu.
+Bộ trung hòa khí xả ➜ T.140.
+Đèn báo khóa động cơ
+[Biểu tượng xe và ổ khóa] nháy màu vàng.
+Sáng khi bật khóa khởi động và
+tắt ngay sau khi động cơ khởi
+động.
+Lỗi hệ thống khóa động cơ.
+Không thể khởi động động cơ.
+
+Đèn báo công suất động
+cơ giảm
+[Biểu tượng động cơ và mũi tên xuống] sáng màu vàng.
+Sáng khi bật khóa khởi động và
+tắt ngay sau khi động cơ khởi
+động.
+Công suất động cơ hạn chế.
+Tham khảo ý kiến xưởng sửa chữa.
+Đèn báo đạp chân phanh
+[Biểu tượng bàn chân đạp bàn đạp] sáng hoặc nháy màu vàng.
+Vận hành bàn đạp ly hợp hoặc
+bàn đạp phanh để khởi động
+động cơ.
+Đèn báo đèn pha bật
+[Biểu tượng đèn pha] sáng màu xanh da trời.
+Phát sáng khi bật đèn pha và
+trong khi đèn pha nháy sáng.
+Bộ điều khiển đèn ngoài ➜ T.68.

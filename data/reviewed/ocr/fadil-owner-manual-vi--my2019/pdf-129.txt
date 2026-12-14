@@ -1,0 +1,60 @@
+[Đầu trang nguồn: Hệ thống điều hòa không khí | 127]
+
+Điều khiển hệ thống
+điều hòa không khí
+Hệ thống điều hòa không khí
+Hệ thống điều hòa không khí
+điều khiển:
++ Nhiệt độ
+« Phân phối gió
+« Tốc độ quạt
+« Làm tan hơi nước đọng và
+làm tan băng
++ Tuần hoàn không khí
++ Điều hòa không khí
+
+Nhiệt độ
+Xoay núm để điều chỉnh nhiệt độ.
+Đỏ : Sưởi
+Xanh : Làm mát
+Chế độ sưởi sẽ không đạt hiệu
+quả tối đa cho đến khi động cơ
+đạt tới nhiệt độ vận hành thông
+thường.
+Phân phối gió
+[Biểu tượng gió vùng đầu]: Tới vùng đầu qua cửa gió có
+chớp chỉnh hướng
+[Biểu tượng gió vùng đầu và chân]: Tới vùng đầu và sàn để chân
+[Biểu tượng gió sàn]: Tới sàn để chân, với một lượng
+gió nhỏ hướng lên kính chắn gió,
+cửa sổ cửa trước và cửa gió bên
+cạnh.
+[Biểu tượng kính chắn gió và chân]: Tới kính chắn gió và sàn để
+chân, với một lượng gió nhỏ
+hướng lên cửa sổ cửa trước và
+cửa gió bên cạnh.
+[Biểu tượng khử băng kính trước]: Tới kính chắn gió và cửa sổ
+cửa trước, với một lượng gió nhỏ
+hướng sang các cửa gió bên
+cạnh.
+
+Tốc độ quạt
+Xoay núm điều chỉnh quạt đến
+tốc độ mong muốn để điều
+chỉnh lưu lượng gió.
+Chế độ làm mát
+Nhấn A/C để bật chế độ làm
+mát. Đèn LED báo kích hoạt.
+Chế độ làm mát chỉ hoạt động
+khi động cơ chạy và quạt điều
+hòa không khí bật. Ấn lại A/C để
+tắt chế độ làm mát. Hệ thống
+điều hòa không khí sẽ làm mát
+và khử ẩm không khí (sấy khô)
+ngay khi nhiệt độ bên ngoài cao
+hơn một chút so với điểm đóng
+băng. Vì vậy có thể có nước nhỏ
+giọt do ngưng tụ từ khu vực
+gầm xe. Nếu không cần làm
+mát hoặc sấy khô, tắt chế độ
+làm mát để tiết kiệm nhiên liệu.

@@ -1,0 +1,63 @@
+Khởi động hệ thống định vị
+1.	Navi	Ấn nút trên màn hình HMU.
+2. “Điều hướng”
+Nhập đích đến
+Nhập đích đến thủ công
+Thông tin chung
+Hệ thống hỗ trợ nhập tên thành phố hoặc đường
+phố tự động. Có thể gọi nhanh tên thị trấn/thành
+phố và đường phố đã lưu trong Cài đặt “Go Home/
+Go Company".
+Chức năng dẫn hướng điểm đến bắt đầu
+từ trung tâm thành phố/thị trấn nếu không
+nhập tên đường phố.
+Nếu một phần địa chỉ chưa được nhập hoặc
+nhập không rõ ràng, màn hình hiển thị danh
+sách các tùy chọn tương ứng sau khi đã chọn
+đích đến.
+“Bắt đầu dẫn hướng”
+Lộ trình hiển thị trên Màn hình điều khiển.
+Khoảng cách tới đích đến/điểm trung gian và
+thời gian đến ước tính hiển thị ở chế độ xem
+bản đồ.
+
+» Sau khi bắt đầu tính năng dẫn hướng đích
+đến, màn hình hiển thị tin nhắn có các tuyến
+đường quan trọng nhất.
+Tìm kiếm - Menu chính
+[Chữ đọc trong ảnh menu]
+Address	Category	Search Around
+Cross road	History	Favorites
+1 Nhập địa chỉ
+1. "Tìm kiếm địa điểm hoặc địa chỉ"
+2. Nhập đường phố /thị trấn /thành phố
+Danh sách sẽ giảm dần với mỗi mục.
+3. "OK"
+4. Chọn đích đến từ danh sách.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+2 Hạng mục
+Trong menu này, các điểm yêu thích
+được phân chia theo hạng mục.
+3 Tìm kiếm xung quanh
+Có thể chọn các điểm yêu thích gần đó
+được liệt kê trong menu này.
+4 Phối hợp
+Trong tùy chọn này, có thể điều hướng
+bản đồ bằng cách trượt ngón tay để
+chọn một điểm cụ thể trên bản đồ.
+5 Lịch sử
+Trong menu này, bạn có thể tìm thấy
+đích đến đã từng tìm kiếm trước đó.
+6 Yêu thích
+Bạn có thể tìm kiếm đích đến đã đặt
+trong danh sách yêu thích.
+
+Xem bản đồ
+Tổng quan màn hình hiển thị
+[Chữ đọc trong ảnh giao diện: Search | Stop guidance | Traffic info | Route info]
+1. Thanh chức năng
+2. Trường trạng thái phía trên
+3. Trường trạng thái phía dưới
+4. Vị trí hiện tại
+5. Lộ trình kế hoạch

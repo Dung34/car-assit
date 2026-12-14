@@ -1,0 +1,18 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-gas-to-ev-conversion-2026-03-vi--v1
+checksum_sha256: b1d6428a808ef3145e29a2cfa58732bc1b14adc5436bc6cf608d45bc91f596b7
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-7179e53b18be
+  section: '2. Điều kiện:'
+  valid_from: '2026-03-11'
+  valid_to: '2026-03-31'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '• Thời gian áp dụng: Từ ngày 11/03/2026 đến hết ngày 31/03/2026 theo ngày xuất hóa đơn.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.

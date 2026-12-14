@@ -1,0 +1,89 @@
+động cơ. Khi “BẬT”, nút “ION” sẽ sáng.
+Trạng thái này sẽ được duy trì cho lần khởi động tiếp
+theo.
+Ví dụ: chức năng ion bật và sau đó tắt máy, nghĩa
+là chức năng ion hóa sẽ tự động được kích hoạt ở
+lần khởi động tiếp theo với “chế độ làm sạch”.
+Điều hòa không khí - Chức năng “Đồng bộ”
+(SYNC)
+SYNC
+Khái niệm
+Ấn nút “Đồng bộ”, nhiệt độ cài đặt cho bên lái sẽ
+được dùng cho cả bên lái xe và bên khách. Đèn
+báo “Đồng bộ” trong màn hình trung tâm bật.
+Ấn lại nút “Đồng bộ”, nhiệt độ phía bên khách giống
+như đã lưu trước đó và đèn báo “Đồng bộ” trong
+màn hình trung tâm tắt.
+Chức năng “Đồng bộ” có thể được sử dụng trong
+cả 2 chế độ “Tự động” và “Thủ công”.
+Nút “Đồng bộ” sẽ sáng khi kích hoạt.
+Khi không bật chức năng “Đồng bộ”, có thể điều
+chỉnh riêng nhiệt độ phía người lái và hành khách.
+
+Điều hòa không khí - Chế độ “Tự động”
+(AUTO)
+AUTO
+Cả người lái và hành khách có thể cài đặt chế độ tự
+động riêng biệt (“Tự động”) cho hệ thống điều hòa
+không khí/ sưởi ở phía họ.
+Trong chế độ tự động, có thể chọn nhiệt độ khác
+nhau cho người lái và hành khách.
+Có thể kích hoạt chức năng bằng cách ấn nút “Tự
+động” trên màn hình trung tâm cho người lái hoặc
+hành khách. Nút “Tự động” sẽ sáng khi kích hoạt.
+Nhiệt độ đầu ra, mức độ quạt gió và điều chỉnh gió
+được cài đặt phù hợp để đạt nhiệt độ đã đặt.
+Nếu kích hoạt chế độ tự động và khách hàng thay
+đổi điều chỉnh gió hoặc mức độ quạt gió, chế độ
+“Tự động” chỉ tắt cho phía tương ứng có thay đổi
+(người lái hoặc hành khách).
+Các chức năng khác sẽ duy trì như đã cài đặt, chỉ
+tính năng điều chỉnh gió và/hoặc quạt gió sẽ thay
+đổi tùy theo khách hàng cài đặt.
+Trong chế độ “Tự động”, ấn lại nút “Tự động” sẽ
+không làm thay đổi chức năng nào. Chế độ tự
+
+động vẫn giữ bật (chỉ sử dụng nút bấm để bật
+chức năng “Tự động”).
+Trong chế độ “Tự động”, ấn nút “Tuần hoàn không
+khí” trong màn hình trung tâm, chức năng sẽ vẫn
+ở chế độ tự động, chỉ thay đổi trạng thái tuần hoàn
+không khí.
+Điều hòa không khí - chức năng “Tuần hoàn
+không khí” (RECIRC)
+G03
+RECIRC
+Khái niệm
+Trong chế độ “Thủ công”, có hai chế độ tuần
+hoàn không khí:
+1. Lấy gió trong
+2. Lấy gió ngoài
+Mỗi lần ấn nút “Tuần hoàn không khí”, luồng gió
+thay đổi giữa lấy gió ngoài và lấy gió trong. Bật/tắt
+nút “Tuần hoàn không khí” trong màn hình trung
+tâm để biết trạng thái tuần hoàn không khí thực tế.
+Trong chế độ “Tự động”, chế độ tuần hoàn
+không khí phải thay đổi tự động.
+
+Có ba chế độ tuần hoàn không khí:
+1. Lấy gió trong
+2. Lấy gió ngoài một phần
+3. Lấy gió ngoài
+Điều hòa không khí - Chức năng “Cài đặt quạt
+gió & TẮT quạt gió”
+xX
+OFF
+Khái niệm
+Có thể điều chỉnh riêng 7 bước quạt gió cho bên
+lái và bên khách.
+Trong chế độ “Đồng bộ”, cài đặt quạt gió cho bên
+lái sẽ được thực hiện cho cả bên khách.
+Khi thay đổi cài đặt quạt gió bên khách trong chế
+độ “Đồng bộ”, chế độ “Đồng bộ” sẽ tắt.
+Có thể tắt riêng quạt gió bằng cách ấn một trong
+các nút “TẮT quạt gió”.
+Trong chế độ Đồng bộ:
+Tắt quạt gió bên lái sẽ tắt tất cả các bên.
+Khi quạt gió ở các bên tắt, máy nén điều hòa tự
+động tắt.
+Bật lại quạt gió bên lái sẽ kích hoạt cài đặt quạt

@@ -11,7 +11,6 @@ import pytest
 import yaml
 
 from scripts import collect_manual_html, collect_manual_pdfs
-from scripts.scape.common.paths import source_path
 from scripts.scape.inputs import load_manifest
 from scripts.scape.manuals import api, discovery
 from scripts.scape.manuals import cli as manuals
@@ -19,6 +18,7 @@ from scripts.scape.manuals.storage import document_id, load_survey
 from scripts.scrape import main
 from src.ingestion.chunkers.fixed import FixedSizeChunker
 from src.ingestion.parsers.markdown import MarkdownParser
+from src.ingestion.source_paths import source_path
 
 PDF_URL = "https://om.vinfastauto.com/synthetic-manual.pdf"
 PDF = b"%PDF-1.4\nSynthetic manual used only for downloader tests\n"
@@ -154,8 +154,8 @@ def test_collect_groups_outputs_and_registers_complete_ingestable_documents(coll
     assert {doc.format for doc in documents} == {"pdf", "markdown"}
     markdown = next(doc for doc in documents if doc.format == "markdown")
     path = source_path(root / "raw", markdown)
-    assert path == root / "raw/manuals/html" / f"{markdown.doc_id}.md"
-    assert list((root / "raw/manuals/html").iterdir()) == [path]
+    assert path == root / "processed/manuals/markdown" / f"{markdown.doc_id}.md"
+    assert list((root / "processed/manuals/markdown").iterdir()) == [path]
     text = path.read_text()
     for content in (
         "Sổ tay / An toàn",
@@ -221,7 +221,7 @@ def test_new_incomplete_manual_never_exports_partial_markdown(collector, monkeyp
 
     monkeypatch.setattr(api, "request_json", fail)
     assert main(["manuals", "collect", "--kind", "html"]) == 1
-    assert not (collector.root / "raw/manuals/html").exists()
+    assert not (collector.root / "processed/manuals/markdown").exists()
     assert load_manifest(collector.root / "manifest/manuals.yaml") == []
 
 
@@ -346,7 +346,7 @@ def test_invalid_chapter_ids_never_export_markdown(collector, monkeypatch, chapt
     }
     monkeypatch.setattr(api, "request_json", lambda *a: payload)
     assert main(["manuals", "collect", "--kind", "html"]) == 1
-    assert not (collector.root / "raw/manuals/html").exists()
+    assert not (collector.root / "processed/manuals/markdown").exists()
 
 
 def test_group_manifests_and_survey_validate_for_ingestion():

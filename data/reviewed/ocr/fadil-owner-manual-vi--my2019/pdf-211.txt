@@ -1,0 +1,77 @@
+[Đầu trang nguồn: Thông tin khách hàng | 209]
+
+hành an toàn của xe, hãy dừng
+vận hành xe và liên hệ với đại lý
+của bạn.
+Thiết bị lưu trữ dữ liệu sự
+kiện
+Chiếc xe này được trang bị bộ
+ghi dữ liệu sự kiện (EDR). Mục
+đích chính của EDR là ghi lại
+những dữ liệu hỗ trợ xác định
+các hệ thống trên xe đã hoạt
+động như thế nào trong các
+tình huống va chạm hoặc suýt
+va chạm nhất định, như bung
+túi khí hoặc đâm phải chướng
+ngại vật bên đường. EDR được
+thiết kế để ghi lại các dữ liệu liên
+quan đến động lực học và hệ
+thống an toàn của xe trong một
+khoảng thời gian ngắn, thường
+là 30 giây hoặc ít hơn. EDR trong
+chiếc xe này được thiết kế để ghi
+lại những dữ liệu như:
+. Cách thức hoạt động của các
+
+hệ thống khác nhau trên xe.
+. Dây an toàn của lái xe và hành
+khách có được khóa/cài chặt
+hay không;
+- Lái xe đã nhấn chân ga và/
+hoặc chân phanh đến mức
+nào; và
+. Tốc độ xe đã chạy là bao nhiêu.
+Những dữ liệu này có thể giúp
+hiểu rõ hơn về những tình huống
+xảy ra va chạm và thương tích.
+Lưu ý
+Dữ liệu EDR chỉ được xe ghi lại
+trong trường hợp xảy ra va chạm
+nghiêm trọng. EDR sẽ không ghi
+dữ liệu trong các điều kiện lái xe
+thông thường cũng như không
+ghi các dữ liệu cá nhân (như tên,
+giới tính, tuổi và vị trí xảy ra va
+chạm).
+Tuy nhiên, các bên khác như cơ
+quan hành pháp có thể kết hợp dữ
+liệu EDR với loại dữ liệu nhận dạng
+danh tính cá nhân thường thu
+thập được khi điều tra va chạm.
+
+Cần sử dụng thiết bị đặc biệt
+và tiếp cận với xe hoặc EDR để
+có thể đọc được các dữ liệu do
+EDR ghi lại. Ngoài nhà sản xuất
+xe, các bên khác như cơ quan
+hành pháp được trang bị thiết
+bị đặc biệt này đều có thể đọc
+được thông tin nếu họ được tiếp
+cận với xe hoặc EDR.
+VINFAST sẽ không sử dụng hoặc
+chia sẻ những dữ liệu này với
+người khác trừ khi: có sự đồng
+ý của chủ xe, hoặc người thuê
+xe nếu là xe thuê; để đáp ứng
+yêu cầu chính thức của cảnh sát
+hoặc cơ quan chính phủ tương
+đương; là một phần của hành
+động phòng vệ chống kiện tụng
+của VINFAST; hoặc theo yêu
+cầu của pháp luật. Những dữ
+liệu mà VINFAST thu thập hoặc
+nhận được cũng có thể được sử
+dụng cho nhu cầu nghiên cứu
+của VINFAST hoặc được cung
+cấp cho người khác vì các mục

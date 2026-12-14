@@ -2,8 +2,9 @@
 
 from __future__ import annotations
 
+from collections.abc import Sequence
 from pathlib import Path
-from typing import Protocol, runtime_checkable
+from typing import Any, Protocol, runtime_checkable
 
 from pydantic import BaseModel, ConfigDict
 
@@ -16,6 +17,7 @@ from src.domain.documents import (
     RetrievedChunk,
     SearchFilter,
 )
+from src.domain.figures import Figure, Icon
 
 
 @runtime_checkable
@@ -45,7 +47,13 @@ class DocumentStore(Protocol):
     def add(self, document: Document, chunks: list[Chunk]) -> bool: ...  # True nếu tạo bộ chunk
 
     def write(
-        self, document: Document, chunks: list[Chunk], *, update_metadata: bool = False
+        self,
+        document: Document,
+        chunks: list[Chunk],
+        *,
+        figures: Sequence[Figure] = (),
+        icons: Sequence[Icon] = (),
+        update_metadata: bool = False,
     ) -> DocumentWriteResult: ...
 
     def get_document(self, doc_id: str) -> Document | None: ...
@@ -81,7 +89,7 @@ class Embedder(Protocol):
 class Indexer(Protocol):
     """Owner: Retrieval. Gọi sau khi Ingestion đã lưu chunk; upsert theo chunk_id."""
 
-    def index(self, chunks: list[Chunk]) -> None: ...
+    def index(self, chunks: list[Chunk]) -> dict[str, int]: ...
 
     def delete_doc(self, doc_id: str) -> None: ...
 
@@ -97,6 +105,18 @@ class Retriever(Protocol):
     ) -> list[RetrievedChunk]: ...
 
 
+@runtime_checkable
+class Reranker(Protocol):
+    """Owner: Retrieval. Chấm điểm liên quan của từng chunk với query; điểm càng cao càng liên quan.
+
+    Trả đúng `len(chunks)` điểm theo thứ tự đầu vào; lỗi gọi dịch vụ → RetrievalError.
+    """
+
+    model: str
+
+    def score(self, query: str, chunks: list[Chunk]) -> list[float]: ...
+
+
 class LLMResponse(BaseModel):
     model_config = ConfigDict(frozen=True)
 
@@ -104,6 +124,41 @@ class LLMResponse(BaseModel):
     model: str
     input_tokens: int = 0
     output_tokens: int = 0
+
+
+class ToolCall(BaseModel):
+    """Một lời gọi tool LLM yêu cầu; `arguments` là chuỗi JSON chưa kiểm tra."""
+
+    model_config = ConfigDict(frozen=True)
+
+    id: str
+    name: str
+    arguments: str
+    # Dữ liệu provider bắt gửi lại nguyên vẹn ở lượt sau (Gemini: thought_signature)
+    extra_content: dict[str, Any] | None = None
+
+
+class ChatTurn(BaseModel):
+    """Một lượt chat có tool: hoặc `tool_calls`, hoặc `text` là câu trả lời cuối."""
+
+    model_config = ConfigDict(frozen=True)
+
+    text: str | None
+    tool_calls: list[ToolCall]
+    model: str
+    input_tokens: int = 0
+    output_tokens: int = 0
+
+
+@runtime_checkable
+class ImageDescriber(Protocol):
+    """Owner: Generation. Ingestion gọi qua đây để không import src/generation."""
+
+    model: str
+
+    def describe_image(
+        self, prompt: str, png: bytes, schema: dict[str, Any], *, max_tokens: int = ...
+    ) -> str: ...
 
 
 @runtime_checkable

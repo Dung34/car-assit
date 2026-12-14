@@ -1,4 +1,4 @@
-"""Collector source entries and atomic catalog writes."""
+"""Collector source entries, atomic catalog writes và danh mục xe từ bản export registry."""
 
 import os
 import tempfile
@@ -8,7 +8,9 @@ from pathlib import Path
 import yaml
 from pydantic import Field, model_validator
 
+from src.domain.catalog import catalog_of
 from src.domain.documents import Document
+from src.domain.registry import Registry
 
 
 class SourceEntry(Document):
@@ -51,3 +53,13 @@ def write_source_manifest(path: Path, payload: dict) -> None:
     finally:
         if temporary is not None:
             Path(temporary).unlink(missing_ok=True)
+
+
+def vehicle_catalog(data_dir: Path) -> list[dict]:
+    """Danh mục xe từ `registry/registry.yaml` cho báo cáo độ phủ của script; thiếu file thì rỗng.
+    Code chạy thật đọc DB hoặc snapshot."""
+    path = data_dir / "registry" / "registry.yaml"
+    if not path.is_file():
+        return []
+    registry = Registry.model_validate(yaml.safe_load(path.read_text(encoding="utf-8")))
+    return catalog_of(registry.vehicles)[0]

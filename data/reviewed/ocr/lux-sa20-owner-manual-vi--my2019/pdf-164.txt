@@ -1,0 +1,22 @@
+Bảo dưỡng
+[Bảng tiếp PDF163; nhãn chu kỳ trong ngoặc vuông kế thừa đầu bảng ở PDF163. ○:Kiểm tra; ●:Thay thế.]
+| Hạng mục | [8.000km hoặc12tháng] | [16.000km hoặc24tháng] | [24.000km hoặc36tháng] |
+|---|---|---|---|
+| Lọc gió động cơ | ○ | ○ | ● |
+| Lọc nhiên liệu | ○ | ○ | ● |
+| Bộ hấp thụ khí xả & đường ống hơi | ○ | ○ | ○ |
+| KHUNG GẦM VÀ THÂN XE | | | |
+| Lọc gió điều hòa | ○ | ● | ○ |
+| Bổ xung ga điều hòa | ○ | ● | ○ |
+| Ống xả và giá đỡ | ○ | ○ | ○ |
+| Nắp bình nhiên liệu, kết nối đường nhiên liệu | ○ | ○ | ○ |
+| Dầu phanh | [Ô gộp3cột: Thay thế sau mỗi24tháng] | | |
+| Phanh và đường ống nối (bao gồm trợ lực phanh) | ○ | ○ | ○ |
+| Má phanh và đĩa phanh | ○ | ○ | ○ |
+| Bu lông/ đai ốc khung gầm, mỡ bôi trơn trục truyền động | ○ | ○ | ○ |
+| Khớp cầu và cao su chắn bụi trục láp | ○ | ○ | ○ |
+| Giảm xóc trước và sau | ○ | ○ | ○ |
+| Vô lăng và các đăng lái | ○ | ○ | ○ |
+| Dầu trợ lực lái | ○ | ○ | ○ |
+| Dầu hộp số tự động | [Ô gộp3cột: Thay thế sau mỗi100.000km] | | |
+164

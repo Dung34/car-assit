@@ -1,0 +1,24 @@
+Bản đồ dẫn đường
+Khởi động hệ thống dẫn đường
+1. [Biểu tượng dẫn đường] Ấn nút trên màn hình trung tâm.
+2. “Điều hướng”
+Nhập đích đến
+Nhập đích đến thủ công
+Thông tin chung
+Hệ thống hỗ trợ nhập tên thành phố hoặc đường phố tự động. Có thể gọi nhanh tên thị trấn/thành phố và đường phố đã lưu trong
+Cài đặt “Go Home/Go Company”.
+▸ Chức năng dẫn hướng điểm đến bắt đầu từ trung tâm thành phố/thị trấn nếu không nhập tên đường phố.
+▸ Nếu một phần địa chỉ chưa được nhập hoặc nhập không rõ ràng, màn hình hiển thị danh sách các tùy chọn tương ứng sau khi đã chọn đích đến.
+▸ “Chỉ đường”
+▸ Lộ trình hiển thị trên Màn hình điều khiển.
+▸ Khoảng cách tới đích đến/điểm trung gian và thời gian đến ước tính hiển thị ở chế độ xem bản đồ.
+▸ Sau khi bắt đầu tính năng dẫn hướng đích đến, màn hình hiển thị tin nhắn có các tuyến đường quan trọng nhất.
+Tìm kiếm-Menu chính
+[Hình minh họa:Back;Search;Search for place,address,phone;Address;Category;Search Around;Cross road;History;Favorites]
+1 Nhập địa chỉ
+1. “Tìm kiếm địa điểm hoặc địa chỉ”
+2. Nhập đường phố/thị trấn/thành phố
+Danh sách sẽ giảm dần với mỗi mục.
+3. “OK”
+4. Chọn đích đến từ danh sách.
+206

@@ -1,0 +1,14 @@
+[Đầu trang nguồn: Thông số kỹ thuật | 202]
+
+Thông số xe
+Thông số động cơ
+Ký hiệu sản phẩm | 1.4
+Mã nhận dạng động cơ | LV7
+Số lượng xy lanh | 4
+Dung tích xy lanh [cm³] | 1399
+Công suất động cơ [kW] theo vòng/phút | 73 kW / 6200
+Momen xoắn [Nm] theo vòng/phút (MT, CVT) | 120 N•m / 4400, 128 N•m / 4400
+Chỉ số Octane RON (1) | [ô không có giá trị riêng]
+Khuyến nghị | 91 hoặc hơn
+Loại nhiên liệu | Xăng
+(1) Nhãn nhiên liệu được quy định bởi từng quốc gia (nếu có) trên cửa nạp nhiên liệu có thể thay thế các thông số về nhiên liệu.

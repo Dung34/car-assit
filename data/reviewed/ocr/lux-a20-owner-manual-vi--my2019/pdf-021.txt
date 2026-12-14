@@ -1,0 +1,28 @@
+Mắt cảm quang kiểm soát:
+»	Trong kính gương
+» Phía sau lưng gương
+Khi gương đang ở chế độ chống chói mà vào số lùi
+“R”, hiệu ứng chống chói sẽ bị tắt.
+Tính năng chống chói tự động
+Gương chiếu hậu trong xe có chức năng chống
+chói tự động. Hệ thống sử dụng mắt cảm quang
+để điều khiển gương chiếu hậu trong xe.
+Yêu cầu chức năng:
+Để vận hành ổn định:
+Vệ sinh mắt cảm quang sạch sẽ
+Không che phủ khu vực giữa gương chiếu hậu
+bên trong và kính chắn gió.
+Vô lăng
+Thông tin chung
+Không điều chỉnh khi đang lái xe.
+Không điều chỉnh vô lăng khi đang lái xe,
+nếu không, xe có thể chuyển động đột
+ngột và gây ra tai nạn.
+
+Điều chỉnh vô lăng thủ công
+1. Giữ vô lăng và ấn cần xuống
+2. Điều chỉnh vị trí lý tưởng bằng việc di chuyển
+vô lăng theo chiều lên xuống và tiến lùi.
+3. Sau khi điều chỉnh xong, kéo cần gạt lên trên
+để định vị vô lăng
+

@@ -1,0 +1,56 @@
+Tắt cần gạt nước và gạt nước nhanh
+Kéo cần gạt nước xuống.
+Khi nhả, cần gạt sẽ tự động trở về vị trí ban đầu.
+Gạt nước nhanh: kéo xuống một lần
+Để tắt gạt nước thông thường: kéo xuống một lần.
+>» Để tắt gạt nước nhanh: kéo xuống hai lần.
+Cảm biến mưa
+Khái niệm
+Cảm biến mưa tự động kiểm soát thời gian giữa
+các lần gạt nước dựa vào cường độ nước mưa.
+Cảm biến mưa nằm trên kính chắn gió, ngay sau
+gương chiếu hậu bên trong xe.
+
+Kích hoạt/vô hiệu hóa
+Nhấn nút trên cần gạt nước để bật. Nhấn một lần
+nữa để tắt.
+Đèn LED cần gạt nước sáng và cần gạt nước bắt
+đầu hoạt động.
+Cần gạt nước sẽ không hoạt động khi có băng
+trên kính chắn gió.
+Vô hiệu hóa cảm biến mưa khi rửa xe
+Tắt cảm biến mưa khi xe đi qua máy rửa
+xe tự động, nếu không có thể gây hư hỏng
+khi kích hoạt gạt nước ngoài ý muốn.
+Độ nhạy cảm biến mưa
+Độ nhạy cảm biến mưa
+
+Vặn núm điều chỉnh.
+Rửa kính chắn gió
+Kéo cần gạt nước.
+Hệ thống phun nước rửa lên trên kính chắn gió và
+kích hoạt gạt nước nhanh.
+
+Không sử dụng hệ thống rửa kính ở nhiệt
+độ đóng băng
+Không sử dụng hệ thống rửa kính nếu
+thấy dung dịch nước rửa sẽ đóng băng
+trên kính chắn gió, nếu không có thể gây
+che khuất tầm nhìn. Vì vậy hãy sử dụng
+chất chống đông.
+Tránh sử dụng hệ thống rửa kính khi bình
+đựng nước rửa kính trống rỗng, nếu không
+có thể làm hỏng bơm.
+Vòi phun nước rửa kính chắn gió
+Vòi phun nước rửa kính chắn gió tự động được sấy
+nóng khi bật khóa khởi động.
+Đưa cần gạt nước về vị trí sửa chữa
+Phải gập cần gạt nước khi thay các lưỡi gạt nước
+hoặc trong điều kiện băng giá.
+1. Bật công tắc khởi động, sau đó tắt.
+2. Đảm bảo các lưỡi cần gạt không bị đóng băng
+trên kính chắn gió trong điều kiện băng giá.
+3. Nhấn cần gạt nước quá điểm giới hạn và giữ
+khoảng 3 giây cho đến khi cần gạt nước nằm ở
+vị trí gần như thẳng đứng.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

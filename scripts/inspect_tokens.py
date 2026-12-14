@@ -38,13 +38,10 @@ def _print_overlap(chunks: list[dict], query_text: str, top: int) -> None:
         print(f"{rank}. [{len(matched)}] {c['chunk_id']}\n   khớp: {matched}\n   {c['text']}")
 
 
-def _print_bm25(
-    chunks: list[dict], query_text: str, top: int, doc_ids: list[str] | None
-) -> None:
+def _print_bm25(chunks: list[dict], query_text: str, top: int, doc_ids: list[str] | None) -> None:
     # Import muộn để chế độ overlap vẫn chạy khi chưa cài rank-bm25/pydantic
     from src.domain.documents import Chunk, SearchFilter
-    from src.indexing.bm25 import BM25Index
-    from src.retrieval.bm25 import BM25Retriever
+    from src.retrieval.bm25 import BM25Index, BM25Retriever
 
     index = BM25Index()
     index.rebuild(Chunk.model_validate(c) for c in chunks)

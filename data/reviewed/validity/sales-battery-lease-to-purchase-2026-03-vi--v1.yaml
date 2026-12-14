@@ -1,0 +1,18 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-battery-lease-to-purchase-2026-03-vi--v1
+checksum_sha256: fa4cea69c1c2854ac2fdcdebdd71ba7ce4de4f3abb7aec2a62bfe8355d2919f4
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-0f4d10ae8910
+  section: '2. Chính sách cho Khách hàng chuyển đổi pin thuê sang pin mua các dòng xe điện VinFast tại thị trường Việt Nam:'
+  valid_from: null
+  valid_to: '2026-04-30'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: '• Thời gian áp dụng: Đến hết ngày 30/4/2026. Sau ngày 30/4/2026 VinFast sẽ dừng chương trình chuyển đổi từ pin thuê sang pin mua.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.

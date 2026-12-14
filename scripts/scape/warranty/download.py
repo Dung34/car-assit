@@ -5,8 +5,8 @@ from pathlib import Path
 
 from scripts.scape.common.catalog import SourceEntry
 from scripts.scape.common.http import download_source
-from scripts.scape.common.paths import source_path
 from scripts.scape.warranty.schema import is_warranty_pdf
+from src.ingestion.source_paths import source_path
 from src.ingestion.validate import checksum_file
 
 

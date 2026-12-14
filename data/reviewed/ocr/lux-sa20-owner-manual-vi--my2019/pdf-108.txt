@@ -1,0 +1,45 @@
+Hệ thống điều khiển điều hòa không khí tự động
+đổi mức quạt gió, không thay đổi các chức năng
+khác.
+• Chế độ điều chỉnh gió => tắt chế độ “TỰ ĐỘNG”,
+chỉ thay đổi chế độ điều chỉnh gió, không thay
+đổi các chức năng khác.
+• Điều chỉnh nhiệt độ:
+Bên lái: duy trì ở chế độ “TỰ ĐỘNG”, tắt chế độ
+“ĐIỀU HÒA TỐI ĐA”,
+Bên khách: duy trì ở chế độ “TỰ ĐỘNG”, tắt
+“ĐIỀU HÒA TỐI ĐA” và giảm nhiệt độ bên lái
+xuống “0,5” °C.
+• Chế độ tuần hoàn không khí => duy trì ở chế độ
+“TỰ ĐỘNG”.
+• Nút điều hòa không khí trên màn hình=> tắt chế
+độ “TỰ ĐỘNG”, chỉ thay đổi tình trạng điều hòa
+không khí.
+Chuyển sang chế độ “ĐIỀU HÒA TỐI ĐA” khi
+đang sử dụng chế độ “THỦ CÔNG”
+• Mức quạt gió => duy trì chế độ “THỦ CÔNG”, chỉ
+thay đổi mức quạt gió, không thay đổi các chức
+năng khác.
+Chế độ điều chỉnh gió => duy trì chế độ “THỦ
+CÔNG”, chỉ thay đổi chế độ điều chỉnh gió, không
+thay đổi các chức năng khác.
+Điều chỉnh nhiệt độ:
+Bên lái: duy trì ở chế độ “THỦ CÔNG”.
+Bên khách: duy trì ở chế độ “THỦ CÔNG”, bật
+chức năng “ĐỒNG BỘ”, giảm nhiệt độ bên lái
+xuống “0,5” °C.
+• Chế độ tuần hoàn không khí => duy trì ở chế độ
+“THỦ CÔNG”,
+• Nút điều hòa không khí trên màn hình => duy trì
+chế độ “THỦ CÔNG”, chỉ thay đổi tình trạng điều
+hòa không khí.
+Điều hòa không khí - Chức năng “ion hóa”
+ION
+Khái niệm
+Chức năng ion hóa làm sạch và tươi mát không
+khí bên trong xe. Quá trình ion hóa không khí bên
+trong xe không gây mùi.
+BẬT/TẮT chức năng
+Khi bật, chức năng ion hóa sẽ chạy “Chế độ làm
+sạch” trong 5 phút. Sau đó chức năng ion sẽ về
+108

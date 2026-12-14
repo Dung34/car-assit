@@ -1,0 +1,57 @@
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong series
+xe đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia mà một số trang
+bị được mô tả cũng có thể không có sẵn. Điều này
+cũng được áp dụng đối với các chức năng và hệ
+thống an toàn.
+Gợi ý
+Nguy cơ bỏng từ động cơ nóng
+Không mở hệ thống làm mát khi động cơ
+đang nóng; dung dịch làm mát thoát ra
+ngoài có thể gây bỏng.
+Các chất phụ gia phù hợp
+Chỉ sử dụng các chất phụ gia phù hợp;
+nếu không có thể gây hư hại động cơ.
+Chất phụ gia trong nước làm mát có hại
+cho sức khỏe của bạn.
+Dung dịch nước làm mát bao gồm nước và các
+chất phụ gia. Không phải tất cả các chất phụ gia
+bán trên thị trường đều phù hợp với xe. Thông
+
+tin về các chất phụ gia phù hợp đều có sẵn ở nhà
+phân phối.
+Mức dung dịch làm mát
+Thông tin chung
+Nếu không có vạch Min. và Max. trong cổ bình dự
+trữ dung dịch nước làm mát, hãy để nhà phân
+phối kiểm tra mức dung dịch nước làm mát và đổ
+thêm dung dịch nước làm mát nếu cần.
+Kiểm tra
+1. Để động cơ nguội.
+2. Vặn nhẹ nắp bình dự trữ dung dịch làm mát
+ngược chiều kim đồng hồ để xả áp suất dư, và
+sau đó mở nắp.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+3. Mức dung dịch nước làm mát phù hợp nếu
+nằm giữa vạch thấp nhất và vạch cao nhất.
+Thêm dung dịch nước làm mát
+1. Để động cơ nguội.
+2. Vặn nhẹ nắp bình dự trữ dung dịch nước làm
+mát ngược chiều kim đồng hồ để xả áp suất
+dư, và sau đó mở nắp.
+
+3. Nếu mức dung dịch nước làm mát thấp, từ từ
+đổ thêm tới mức quy định; không đổ tràn.
+4. Vặn nắp cho tới khi nghe thấy tiếng cách.
+Mũi tên trên bình dự trữ dung dịch nước làm
+mát và nắp phải hướng vào nhau.
+5. Khắc phục nguyên nhân gây thất thoát dung
+dịch nước làm mát càng sớm càng tốt.
+Xả thải
+Tuân thủ quy định bảo vệ môi trường liên
+quan khi xả thải dung dịch nước làm mát và các
+chất phụ gia.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

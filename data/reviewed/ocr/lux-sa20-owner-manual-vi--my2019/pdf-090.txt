@@ -1,0 +1,42 @@
+Hệ thống kiểm soát ổn định lái
+Thiết bị trên xe
+Tất cả các thiết bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các thiết bị tùy chọn có trong sê-ri xe
+đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia mà một số thiết
+bị được mô tả cũng có thể không có sẵn. Điều này
+cũng được áp dụng đối với các chức năng và hệ
+thống an toàn.
+Hệ thống chống bó cứng phanh ABS
+ABS ngăn ngừa bó cứng bánh xe khi phanh
+Đối với xe được trang bị hệ thống ABS, xe vẫn có
+thể đánh lái trong quá trình phanh
+ABS hoạt động ngay sau khi khởi động động cơ.
+Hệ thống hỗ trợ phanh (BA)
+Khi phanh gấp, hệ thống này sẽ tự động gia tăng
+thêm lực phanh. Từ đó quãng đường phanh ngắn
+lại . Không giảm áp lực lên bàn đạp phanh trong
+suốt quá trình phanh.
+Hệ thống hỗ trợ khởi hành ngang dốc (HAC)
+Hệ thống này hỗ trợ lái xe trên đường dốc. Không
+cần dùng phanh tay.
+
+1. Dùng phanh chân để giữ xe dừng.
+2. Nhả phanh chân và lái xe đi ngay.
+Sau khi nhả phanh chân, xe sẽ được giữ tại chỗ
+trong khoảng 1 giây.
+Tùy theo tải trọng xe hoặc khi đang sử dụng moóc,
+xe có thể bị kéo nhẹ về phía sau.
+Lái xe đi ngay
+Sau khi nhả phanh chân, bắt đầu lái xe đi
+ngay do hệ thống hỗ trợ lái xe sẽ không
+giữ được xe tại chỗ quá 1 giây quá đó và xe
+sẽ lăn ngược lại.
+Hệ thống điều khiển cân bằng điện tử ESC
+Khái niệm
+Hệ thống ESC cân bằng lực kéo trên các bánh xe,
+việc trang bị hệ thống này giúp chuyển động của
+xe ổn định hơn. Tùy theo điều kiện vận hành, ESC
+giúp giữ cho xe chạy ổn định bằng cách giảm tốc
+độ động cơ và phanh từng bánh xe.
+90

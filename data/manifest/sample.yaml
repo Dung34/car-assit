@@ -1,8 +1,8 @@
 # Bộ tài liệu mẫu để cả team dựng cùng một snapshot khi phát triển Generation, UI và Eval.
-# Xem docs/QUICKSTART.md. Không thay cho sources.yaml (nguồn chính thức).
+# Bộ mẫu tuần 1 (sách Theon). Không thay cho sources.yaml (nguồn chính thức).
 # Giữ nguyên checksum_sha256 và retrieved_at: hai trường này quyết định snapshot_id.
 sources:
-  - doc_id: vinfast-theon-2021-manual-vi
+  - doc_id: theon-owner-manual-vi--my2021
     title: Hướng dẫn sử dụng xe máy điện VinFast Theon
     source_uri: https://static-cms-prod.vinfastauto.com/theon-2021.pdf
     format: pdf

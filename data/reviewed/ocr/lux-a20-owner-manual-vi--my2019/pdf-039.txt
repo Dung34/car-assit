@@ -1,0 +1,92 @@
+Hiển thị, cài đặt hoặc thay đổi giới hạn
+1. “Cài đặt”
+2. “Tốc độ”
+3. “Cảnh báo tại mức:”
+4. Xoay bộ điều khiển cho đến khi hiển thị giới hạn
+mong muốn
+5. Ấn nút OK. Giới hạn tốc độ đã được lưu
+Bật/Tắt giới hạn
+1. “Cài đặt”
+2. “Tốc độ”
+3. “Cảnh báo”
+4. Nhấn chọn để kết thúc
+Cài đặt tốc độ hiện tại làm giới hạn
+1. “Cài đặt”
+2. “Tốc độ”
+3. “Lựa chọn tốc độ hiện tại”
+4. Nhấn chọn để kết thúc
+Tốc độ hiện tại của xe được lưu làm tốc độ giới hạn
+Cài đặt trên màn hình điều khiển
+Thời gian
+Cài đặt múi giờ
+1. “Cài đặt”
+
+2. “Thời gian/Ngày”
+3. “Múi giờ”
+4. Lựa chọn múi giờ mong muốn.
+Múi giờ đã được lưu.
+Cài đặt thời gian
+1. “Cài đặt”
+2. “Thời gian/Ngày”
+3. “Thời gian:”
+4. Xoay bộ điều khiển cho đến khi hiển thị số giờ
+mong muốn.
+5. Nhấn chọn để kết thúc
+6. Xoay bộ điều khiển cho đến khi hiển thị số phút
+mong muốn.
+7. Nhấn chọn để kết thúc
+Thời gian đã được lưu.
+Cài đặt định dạng thời gian
+1. “Cài đặt”
+2. “Thời gian/Ngày”
+3. “Định dạng ngày tháng:”
+4. Lựa chọn định dạng ngày tháng mong muốn.
+Định dạng thời gian được lưu.
+Cài đặt thời gian tự động
+Tùy theo phiên bản trang bị, thời gian, ngày và,
+nếu cần thiết, múi giờ sẽ được tự động cập nhật.
+
+1. “Cài đặt”
+2. “Thời gian/Ngày”
+3. “Cài đặt thời gian tự động”
+Ngày
+Cài đặt ngày
+1. “Cài đặt”
+2. “Thời gian/Ngày”
+3. Ngày
+4. Xoay bộ điều khiển cho đến khi hiển thị ngày
+mong muốn
+5. Nhấn chọn để kết thúc
+6. Thực hiện cài đặt cần thiết đối với tháng và năm
+Ngày được lưu
+Cài đặt định dạng ngày tháng
+1. “Cài đặt”
+2. “Thời gian/Ngày”
+3. “Kiểu ngày tháng”
+4. Lựa chọn kiểu ngày tháng mong muốn
+Kiểu ngày tháng được lưu
+Ngôn ngữ
+■	Cài đặt ngôn ngữ
+Để cài đặt ngôn ngữ trên Màn hình điều khiển
+1. “Cài đặt”
+
+2. “Ngôn ngữ/Đơn vị”
+3. Ngôn ngữ
+4. Lựa chọn ngôn ngữ mong muốn
+Cài đặt được lưu lại cho điều khiển từ xa đang sử
+dụng.
+Cài đặt hội thoại bằng giọng nói
+Hội thoại bằng giọng nói đối với hệ thống kích
+hoạt bằng giọng nói.
+Độ sáng
+Cài đặt độ sáng
+Để cài đặt độ sáng trên Màn hình điều khiển
+1. “Cài đặt”
+2. “Màn hình điều khiển”
+3. “Độ sáng”
+4. Xoay bộ điều khiển cho đến khi đạt được độ sáng mong muốn.
+5. Nhấn chọn để kết thúc
+Cài đặt được lưu lại cho điều khiển từ xa đang sử
+dụng.
+Tùy theo điều kiện ánh sáng, việc chỉnh độ sáng có
+thể không nhìn rõ.

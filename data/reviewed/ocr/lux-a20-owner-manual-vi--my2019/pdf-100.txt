@@ -1,0 +1,59 @@
+sách mạng khả dụng được tạo ra.
+Chọn một trong số mạng liệt kê, và thử kết nối.
+Nếu cần mật khẩu, màn hình hiện ra bàn phím.
+Gõ mật khẩu và chạm OK. Chạm [biểu tượng ẩn ký tự] nếu muốn
+ẩn ký tự.
+Cài đặt mặc định
+Có thể cài đặt lại toàn bộ cài đặt về cài đặt ban đầu.
+Có hai tùy chọn cài đặt lại: Cài đặt mặc định đa
+phương tiện và cài đặt mặc định của xe. Chạm cài
+đặt để cài đặt một trong các cài đặt về mặc định
+và thực hiện xác nhận.
+
+Radio
+Hình dưới đây cho biết chế độ xem tiêu chuẩn
+trong menu Radio. Chọn AM hoặc FM bằng cách
+chạm nút tương ứng.
+87.50
+MHz
+|4	<	>
+STATION	FM	AM
+<	LIST
+97.5	87.5	3	4	5
+()	z
+Radio	UsB	iPod	Music
+Có thể chuyển sang chế độ xem từng phần bằng
+cách chạm [biểu tượng mở rộng]. Khi muốn trở lại chế độ xem tiêu
+chuẩn từ chế độ xem từng phần, chạm [biểu tượng thu gọn]. Để
+đóng chức năng radio và trở lại màn hình chính,
+chạm [biểu tượng X] phía bên cạnh, hoặc chạm [biểu tượng nhà] phía
+trên cùng.
+Dò đài
+Có thể dò đài thủ công bằng [biểu tượng >>]. Có thể tăng tần
+số đã chọn theo đơn vị 0.05 MHz.
+Chạm [biểu tượng tới kênh tiếp] để nâng tần số tự động. Đài bắt đầu
+tìm kiếm đài phát khả dụng và dò kênh.
+
+Cũng có thể liệt kê toàn bộ đài phát khả dụng ở vị
+trí hiện tại. Chạm STATION LIST và toàn bộ tần số khả dụng
+được liệt kê, màn hình hiện ra cửa sổ mới.
+Lưu các đài phát yêu thích
+Có thể lưu 5 đài phát giúp bạn truy cập nhanh trên
+màn hình. Hình dưới đây cho biết đài phát 97.5,
+87.5, 3, 4, 5 ở giữa. 2 đài phát đầu tiên 97.5 và 87.5
+đang được dùng, vị trí 3, 4 và 5 không được dùng.
+87.50
+MHz
+K	<
+A	LL	|	AM
+A
+97.5	87.5	3	4	5
+X	®	0	Z2
+Radio	USB	iPod	Music
+Lưu đài phát ở nơi không dùng đến (3, 4, 5 trên hình)
+Dò sang đài phát muốn lưu. Sử dụng chức năng
+dò thủ công hoặc tự động, hoặc chọn STATION LIST để tìm
+kiếm toàn bộ đài phát, và chọn một từ danh sách
+trong cửa sổ thông báo.
+Để lưu đài phát vào số 3, 4 hoặc 5, ấn nút tương
+ứng, ví dụ	3	và giữ cho tới khi đài phát được lưu.

@@ -1,0 +1,39 @@
+doc_id: vn-compulsory-insurance--nd-67-2023
+checksum_sha256: 19a1de3a974866c90498f3478597798a08892ed6f73d4c461c3f1ef5f41253c8
+doc_family: vn-compulsory-insurance--nd-67-2023
+reviewed_by: Duong
+extractor_version: manual-fee-v1
+valid_from: '2023-09-06'
+fee_rules:
+- source_locator: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf#page=63
+  source_quote: 'Phụ lục I, A (phí 1 năm, chưa bao gồm thuế giá trị gia tăng), IV Xe ô tô không kinh doanh
+    vận tải: 1 Loại xe dưới 6 chỗ 437.000'
+  fee_type: compulsory_insurance_1y
+  vehicle_class: passenger_lt6
+  calc: fixed_vnd
+  amount_vnd: 437000
+  valid_from: '2023-09-06'
+- source_locator: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf#page=63
+  source_quote: 'Phụ lục I, A (phí 1 năm, chưa bao gồm thuế giá trị gia tăng), IV Xe ô tô không kinh doanh
+    vận tải: 2 Loại xe từ 6 đến 11 chỗ 794.000'
+  fee_type: compulsory_insurance_1y
+  vehicle_class: passenger_6_9
+  calc: fixed_vnd
+  amount_vnd: 794000
+  valid_from: '2023-09-06'
+- source_locator: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf#page=63
+  source_quote: 'Phụ lục I, A (phí 1 năm, chưa bao gồm thuế giá trị gia tăng), IV Xe ô tô không kinh doanh
+    vận tải: 5 Xe vừa chở người vừa chở hàng (Pickup, minivan) 437.000'
+  fee_type: compulsory_insurance_1y
+  vehicle_class: pickup
+  calc: fixed_vnd
+  amount_vnd: 437000
+  valid_from: '2023-09-06'
+- source_locator: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2023/9/40096/46430-1-20231017-101867-2023-nd-cp.pdf#page=64
+  source_quote: 'Phụ lục I, A (phí 1 năm, chưa bao gồm thuế giá trị gia tăng), VI Xe ô tô chở hàng (xe
+    tải): 1 Dưới 3 tấn 853.000'
+  fee_type: compulsory_insurance_1y
+  vehicle_class: cargo_van
+  calc: fixed_vnd
+  amount_vnd: 853000
+  valid_from: '2023-09-06'

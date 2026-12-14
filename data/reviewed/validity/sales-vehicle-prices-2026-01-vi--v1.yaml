@@ -1,0 +1,19 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-vehicle-prices-2026-01-vi--v1
+checksum_sha256: b10813424a5cbbcd88051306d5a2c4450265bcd67ec49755f584a994893b532b
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-abc788a4f440
+  section: '1. Thời gian áp dụng: Áp dụng từ tháng 01/2026.'
+  valid_from: '2026-01-01'
+  valid_to: null
+  end_condition: unspecified
+  date_basis: unspecified
+  models: []
+  date_precision: month
+  date_derivation: month_start
+  evidence:
+    page: 1
+    text: '1. Thời gian áp dụng: Áp dụng từ tháng 01/2026.'
+  review_notes: Nguồn ghi 'từ tháng'; valid_from được chuẩn hóa thành ngày đầu tiên của tháng, không phải ngày viết nguyên văn trong PDF.

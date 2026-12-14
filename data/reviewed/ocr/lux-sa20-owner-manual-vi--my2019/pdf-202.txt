@@ -1,0 +1,19 @@
+Các cài đặt chung
+WI-FI
+Sử dụng WI-FI
+WI-FI chỉ khả dụng khi chọn tùy chọn này.
+Kết nối mạng.
+Khi đã chọn menu WI-FI, danh sách mạng khả
+dụng sẽ được tạo tự động, đợi cho tới khi danh
+sách mạng khả dụng được tạo ra.
+Chọn một trong số mạng liệt kê, và thử kết nối.
+Nếu cần mật khẩu, màn hình hiện ra bàn phím.
+Gõ mật khẩu và chạm OK. Chạm [biểu tượng con mắt bị gạch] nếu muốn
+ẩn ký tự.
+Cài đặt mặc định
+Có thể cài đặt lại toàn bộ cài đặt về cài đặt ban đầu.
+Có hai tùy chọn cài đặt lại: Cài đặt mặc định đa
+phương tiện và cài đặt mặc định của xe. Chạm cài
+đặt để cài đặt một trong các cài đặt về mặc định
+và thực hiện xác nhận.
+202

@@ -13,7 +13,12 @@ from pathlib import Path
 
 from pydantic import AwareDatetime, TypeAdapter
 
-from src.domain.locations import KNOWN_LOCATION_TYPES, Location, LocatorProvenance
+from src.domain.locations import (
+    KNOWN_LOCATION_TYPES,
+    NOT_INGESTED_TYPES,
+    Location,
+    LocatorProvenance,
+)
 
 NORMALIZER_VERSION = "1"
 _DATETIME = TypeAdapter(AwareDatetime)
@@ -97,6 +102,33 @@ def _clock(value, field: str, issues: list[str]) -> str | None:
     except ValueError:
         issues.append(f"invalid_time:{field}")
         return None
+
+
+HASHED_FIELDS = (
+    "entity_id",
+    "name",
+    "address",
+    "type_codes",
+    "latitude",
+    "longitude",
+    "hotline",
+    "service_hotline",
+    "is_active",
+    "hours",
+    "attributes",
+    "source_admin_codes",
+    "needs_review",
+    "quality_issues",
+)
+
+
+def location_hash(fields: dict) -> str:
+    """Mã băm nội dung của một địa điểm; `attributes._provenance` không tính."""
+    values = {k: fields[k] for k in HASHED_FIELDS}
+    values["attributes"] = {k: v for k, v in values["attributes"].items() if k != "_provenance"}
+    return hashlib.sha256(
+        json.dumps(values, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+    ).hexdigest()
 
 
 def normalize_location(row: dict, provenance: LocatorProvenance) -> Location:
@@ -237,9 +269,7 @@ def normalize_location(row: dict, provenance: LocatorProvenance) -> Location:
         "needs_review": bool(issues),
         "quality_issues": sorted(set(issues)),
     }
-    digest = hashlib.sha256(
-        json.dumps(fields, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
-    ).hexdigest()
+    digest = location_hash(fields)
     attributes["_provenance"] = {
         "snapshot_sha256": provenance.checksum_sha256,
         "normalizer_version": NORMALIZER_VERSION,
@@ -261,11 +291,15 @@ class PreparedLocations:
     source_rows: int
     duplicate_rows: int
     provenance: LocatorProvenance
+    out_of_scope: int = 0  # Điểm chỉ thuộc NOT_INGESTED_TYPES, bỏ qua
 
 
 def prepare_locations(path: Path, provenance_path: Path) -> PreparedLocations:
-    raw = path.read_bytes()
     provenance = LocatorProvenance.model_validate_json(provenance_path.read_bytes())
+    return prepare_rows(path.read_bytes(), provenance)
+
+
+def prepare_rows(raw: bytes, provenance: LocatorProvenance) -> PreparedLocations:
     if hashlib.sha256(raw).hexdigest() != provenance.checksum_sha256:
         raise ValueError("Locator source checksum does not match provenance")
     rows = load_rows(raw)
@@ -273,12 +307,15 @@ def prepare_locations(path: Path, provenance_path: Path) -> PreparedLocations:
         raise ValueError("Locator row count does not match provenance")
     records: dict[str, Location] = {}
     row_numbers: dict[str, int] = {}
-    rejected, conflicting, duplicate_rows = [], set(), 0
+    rejected, conflicting, duplicate_rows, out_of_scope = [], set(), 0, 0
     for index, row in enumerate(rows, 1):
         try:
             record = normalize_location(row, provenance)
         except ValueError as exc:
             rejected.append({"row": index, "reason": str(exc), "raw_payload": row})
+            continue
+        if set(record.type_codes) <= NOT_INGESTED_TYPES:
+            out_of_scope += 1
             continue
         if record.entity_id in conflicting:
             rejected.append(
@@ -305,8 +342,37 @@ def prepare_locations(path: Path, provenance_path: Path) -> PreparedLocations:
             del records[record.entity_id]
             conflicting.add(record.entity_id)
     return PreparedLocations(
-        list(records.values()), rejected, len(rows), duplicate_rows, provenance
+        list(records.values()), rejected, len(rows), duplicate_rows, provenance, out_of_scope
     )
+
+
+def locator_rows(raw: bytes, source_uri: str, retrieved_at) -> tuple[dict, list[str]]:
+    """File locator upload trên trang admin → (bảng dòng nháp, cảnh báo). Dòng không
+    `needs_review` được đánh dấu đã đối chiếu sẵn."""
+    provenance = LocatorProvenance(
+        source=source_uri,
+        source_rows=len(load_rows(raw)),
+        checksum_sha256=hashlib.sha256(raw).hexdigest(),
+        retrieved_at=retrieved_at,
+    )
+    prepared = prepare_rows(raw, provenance)
+    rows = [
+        {
+            "values": r.model_dump(mode="json", exclude={"raw_payload"}),
+            "checked": not r.needs_review,
+        }
+        for r in prepared.records
+    ]
+    warnings = [
+        f"{label}: {count}"
+        for label, count in (
+            ("Dòng bị loại (thiếu id/tên, trùng id khác nội dung)", len(prepared.rejected)),
+            ("Dòng trùng hoàn toàn", prepared.duplicate_rows),
+            ("Điểm ngoài phạm vi (xe máy, đổi pin)", prepared.out_of_scope),
+        )
+        if count
+    ]
+    return {"locations": rows}, warnings
 
 
 def locator_provenance_path(path: Path) -> Path:

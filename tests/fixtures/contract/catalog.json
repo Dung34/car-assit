@@ -1,0 +1,192 @@
+{
+ "vehicles": [
+  {
+   "model": "EB 10",
+   "group": "E-BUS",
+   "aliases": [
+    "EB10",
+    "VinFast EB 10",
+    "xe buýt EB 10"
+   ]
+  },
+  {
+   "model": "EB 6",
+   "group": "E-BUS",
+   "aliases": [
+    "EB6",
+    "VinFast EB 6",
+    "xe buýt EB 6"
+   ]
+  },
+  {
+   "model": "EB 8",
+   "group": "E-BUS",
+   "aliases": [
+    "EB8",
+    "VinFast EB 8",
+    "xe buýt EB 8"
+   ]
+  },
+  {
+   "model": "Fadil",
+   "group": "CUV",
+   "aliases": [
+    "VinFast Fadil"
+   ]
+  },
+  {
+   "model": "Herio Green",
+   "group": "SUV",
+   "aliases": [
+    "Herio"
+   ]
+  },
+  {
+   "model": "LUX A2.0",
+   "group": "SEDAN",
+   "aliases": [
+    "LUX A 2.0",
+    "Lux A",
+    "LUX A2"
+   ]
+  },
+  {
+   "model": "LUX SA 2.0",
+   "group": "SUV",
+   "aliases": [
+    "LUX SA2.0",
+    "Lux SA",
+    "LUX S2.0"
+   ]
+  },
+  {
+   "model": "Limo Green",
+   "group": "MPV",
+   "aliases": [
+    "Limo"
+   ]
+  },
+  {
+   "model": "Lạc Hồng 900 LX",
+   "group": "SUV",
+   "aliases": [
+    "Lạc Hồng",
+    "Lac Hong",
+    "Lạc Hồng 900"
+   ]
+  },
+  {
+   "model": "Minio Green",
+   "group": "MINICAR",
+   "aliases": [
+    "Minio"
+   ]
+  },
+  {
+   "model": "Nerio Green",
+   "group": "SUV",
+   "aliases": [
+    "Nerio"
+   ]
+  },
+  {
+   "model": "President V8",
+   "group": "SUV",
+   "aliases": [
+    "President",
+    "VinFast President"
+   ]
+  },
+  {
+   "model": "VF 2",
+   "group": "MINICAR",
+   "aliases": [
+    "VF2"
+   ]
+  },
+  {
+   "model": "VF 3",
+   "group": "MINICAR",
+   "aliases": [
+    "VF3"
+   ]
+  },
+  {
+   "model": "VF 5",
+   "group": "SUV",
+   "aliases": [
+    "VF5"
+   ]
+  },
+  {
+   "model": "VF 6",
+   "group": "SUV",
+   "aliases": [
+    "VF6"
+   ]
+  },
+  {
+   "model": "VF 7",
+   "group": "SUV",
+   "aliases": [
+    "VF7"
+   ]
+  },
+  {
+   "model": "VF 8",
+   "group": "SUV",
+   "aliases": [
+    "VF8"
+   ]
+  },
+  {
+   "model": "VF 8 thế hệ mới",
+   "group": "SUV",
+   "aliases": [
+    "VF 8 All New",
+    "VF 8 The All New",
+    "VF8 All New",
+    "VF8NP"
+   ]
+  },
+  {
+   "model": "VF 9",
+   "group": "SUV",
+   "aliases": [
+    "VF9"
+   ]
+  },
+  {
+   "model": "VF EC VAN",
+   "group": "VAN",
+   "aliases": [
+    "EC Van",
+    "VF EC"
+   ]
+  },
+  {
+   "model": "VF MPV 7",
+   "group": "MPV",
+   "aliases": [
+    "MPV 7",
+    "VF MPV7"
+   ]
+  },
+  {
+   "model": "VF Wild",
+   "group": "PICKUP",
+   "aliases": [
+    "VFWild",
+    "VF Wild 2026"
+   ]
+  },
+  {
+   "model": "VF e34",
+   "group": "SUV",
+   "aliases": [
+    "VFe34",
+    "e34"
+   ]
+  }
+ ]
+}

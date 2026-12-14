@@ -20,14 +20,18 @@ class Citation(_Frozen):
     """Trích dẫn ứng với marker [n] trong answer; n là vị trí 1-based trong context đưa cho LLM."""
 
     marker: int = Field(ge=1)
-    chunk_id: str
-    doc_id: str
+    chunk_id: str | None = None
+    doc_id: str | None = None
+    ref: str | None = None
+    kind: str = "chunk"
+    locator: str | None = None
     title: str
     page_start: int | None = None
     page_end: int | None = None
     section_path: list[str] = Field(default_factory=list)
     quote: str = Field(max_length=QUOTE_MAX_CHARS)  # Đoạn ngắn trích từ chunk.text
     source_uri: str
+    version: str | None = None  # "bản my2022, hiệu lực 01/03/2022" (domain/versions.py)
 
 
 class Usage(_Frozen):

@@ -1,0 +1,85 @@
+Màn hình hiển thị trong cụm đồng hồ táp lô
+Hiển thị này cho biết tính năng ngắt động cơ
+tự động đã sẵn sàng để hoạt động.
+(a)
+OF	Hiển thị này cho biết chưa đủ điều kiện để
+dừng động cơ tự động.
+Lưu ý
+Động cơ sẽ không được tự động ngắt trong các
+trường hợp sau:
+»	Nhiệt độ bên ngoài quá thấp
+»	Nhiệt độ bên ngoài cao và hệ thống điều khiển
+điều hòa không khí tự động đang chạy ở mức
+cao.
+Khoang lái chưa được làm ấm hoặc làm mát
+đến mức yêu cầu.
+Động cơ chưa đạt đến nhiệt độ hoạt động.
+Bánh xe đang xoay hoặc vô lăng đang được
+đánh lái.
+Sau khi lái ở số lùi hoặc dừng đỗ xe ở vị trí P
+Làm tan sương trên các cửa kính khi bật điều
+hòa không khí tự động.
+Ắc quy của xe đang phóng điện mạnh.
+» Nắp ca pô đang mở.
+
+Khởi động động cơ:
+Động cơ tự khởi động lại khi nhả bàn đạp phanh.
+Sau khi động cơ khởi động, tăng tốc như bình
+thường.
+Chế độ an toàn
+Động cơ ngắt tự động sẽ không tự khởi động lại
+trong các trường hợp dưới đây:
+Dây đai an toàn bên lái không được thắt hoặc
+cửa bên lái mở.
+Một số đèn sẽ nháy sáng theo mức thời gian khác
+nhau.
+Động cơ chỉ có thể được khởi động bằng công tắc
+động cơ.
+Lưu ý
+Cho dù người lái không có ý định lái xe đi tiếp,
+động cơ đã ngắt tự động sẽ khởi động lại trong
+các trường hợp sau:
+» Khoang hành khách quá nóng trong khi chức
+năng làm mát đang được bật
+» Vô lăng được đánh lái
+» Vị trí cần số được thay đổi từ D sang N, R
+» Vị trí cần số được thay đổi từ P sang N,D
+hoặc R.
+
+> Xe bắt đầu lăn bánh
+»	Sương mù trên kính cửa sổ khi đang bật hệ
+thống điều khiển điều hòa không khí tự động
+Ắc quy của xe đang xả điện nhanh
+Khoang hành khách quá lạnh trong khi chức
+năng sưởi đang được bật
+Áp lực chân không của phanh thấp, điều này
+có thể xảy ra nếu như đạp phanh nhiều lần
+liên tiếp.
+Tránh động cơ dừng tự động
+Khái niệm
+Để có thể lái xe ngay, ví dụ như đang ở nút giao,
+phòng tránh việc dừng động cơ tự động.
+Ngăn động cơ dừng tự động bằng việc sử dụng
+bàn đạp phanh
+Có thể tránh việc dừng động cơ trong vòng 1 giây
+sau khi xe dừng chuyển động.
+» Ngay sau khi xe dừng, nhấn mạnh bàn đạp
+phanh.
+Sau đó đạp bàn đạp phanh bằng lực thông
+thường.
+
+Kích hoạt/tắt hệ thống bằng tay
+Sử dụng nút bấm
+Ấn nút [biểu tượng A OFF].
+»	Đèn báo chuyển sang màu đỏ: Chức năng
+Khởi động/Dừng động cơ tự động được ngắt
+Khi chức năng này đang được kích hoạt, động
+cơ sẽ tự khởi động ngay sau khi ngắt chức năng
+này.
+Trong trường hợp bình thường, động cơ sẽ được
+khởi động thông qua công tắc động cơ.
+» Đèn báo màu xanh: Chức năng ngắt động cơ
+tự động được kích hoạt.
+Dừng hẳn xe khi chức năng dừng động cơ tự
+động được kích hoạt
+Ở chế độ dừng động cơ tự động, bạn có thể dừng

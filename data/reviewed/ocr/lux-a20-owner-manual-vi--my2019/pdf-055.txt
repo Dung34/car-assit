@@ -1,0 +1,63 @@
+gió đã lưu cho các bên. Chế độ “Đồng bộ” sẽ duy
+trì bật.
+Bật lại quạt gió bên khách sẽ kích hoạt cài đặt quạt
+gió đã lưu chỉ cho bên khách. Chế độ “Đồng bộ” tắt.
+Điều hòa không khí - Chức năng “Điều
+chỉnh gió”
+3
+2
+1
+Khái niệm:
+Có thể điều chỉnh riêng luồng gió thổi vào thân
+dưới (“1”) và thân trên (“2”) cho bên lái và bên khách.
+Không thể điều chỉnh riêng luồng gió thổi vào
+kính chắn gió (“3”) cho bên lái và bên khách. Bật/
+Tắt luồng gió thổi vào kính chắn gió bằng nút này.
+Không ảnh hưởng tới nhiệt độ không khí và
+khoảng cách thổi gió.
+
+Trong chế độ “Đồng bộ”, cài đặt luồng gió cho bên
+lái sẽ được thực hiện cho cả bên khách.
+Khi thay đổi cài đặt luồng gió bên khách “1” và/hoặc
+“2” trong chế độ “Đồng bộ”, chế độ “Đồng bộ” tắt.
+Khi thay đổi cài đặt luồng gió "3” trong chế độ
+“Đồng bộ”, chế độ “Đồng bộ” không bị ảnh hưởng.
+Điều hòa không khí - Chức năng “Cài đặt
+nhiệt độ”
++
+26.5
+Khái niệm
+Với hệ thống điều hòa tự động 2 vùng độc lập,
+khách hàng có thể điều chỉnh nhiệt độ phía bên
+lái và bên khách từ mức “THẤP” (=16°C) đến mức
+“CAO” (=32°C).
+Hành khách trong khoang sau không thể cài đặt
+
+nhiệt độ. Nhiệt độ và luồng gió luôn phụ thuộc vào
+cài đặt của bên lái và bên phụ.
+Trong chế độ “Tự động”, nhiệt độ sẽ được điều khiển
+tự động theo nhu cầu.
+Trong chế độ “Thủ công”, có thể cài đặt nhiệt độ
+khác nhau cho người lái và hành khách. Khách
+hàng sẽ là người điều khiển nhiệt độ.
+Để cài đặt nhiệt độ, chạm biểu tượng “+/-" hiển thị
+để thay đổi nhiệt độ. 5 giây sau thao tác cuối cùng,
+màn hình thông báo sẽ biến mất.
+Chế độ “Đồng bộ”:
+Nhiệt độ cài đặt cho bên lái sẽ được cài đặt
+cho cả bên khách.
+Cài đặt nhiệt độ riêng cho bên khách sẽ tắt chế độ
+“Đồng bộ”.
+Để cài đặt nhiệt độ khi đang không ở màn hình
+thao tác điều hòa không khí, chạm nhiệt độ hiển
+thị và màn hình thông báo xuất hiện cùng biểu
+tượng “+/-” để thay đổi nhiệt độ.
+5 giây sau thao tác cuối cùng, màn hình thông báo
+sẽ biến mất.
+
+Điều chỉnh cửa gió
+Cửa gió phía trước
+Hoạt động của cửa gió ra
+Gió thổi trực tiếp sang bên trái hoặc phải, lên trên
+hoặc xuống dưới.
+Gạt cần sang hết hướng “X” để đóng cửa thông gió.

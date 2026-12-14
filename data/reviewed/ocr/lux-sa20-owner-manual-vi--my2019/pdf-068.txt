@@ -1,0 +1,48 @@
+Lái xe
+của nhà sản xuất.
+Pha nước rửa kính theo đúng tỉ lệ được khuyến
+cáo trước khi đổ vào bình chứa.
+Không thêm nước rửa kính chắn gió cô đặc và
+chất chống đông chưa pha loãng và không đổ
+nước tinh khiết vào bình chứa, nếu không có thể
+làm hỏng hệ thống gạt nước.
+Không pha trộn nước rửa kính của nhiều nhà sản
+xuất, nếu không có thể gây tắc vòi phun nước rửa
+kính chắn gió.
+Đổ vào bình chứa tối thiểu: 1 lít.
+Hộp số tự động Steptronic
+Vị trí cần số
+D: số tiến, vị trí tự động
+Vị trí số dùng trong điều kiện lái xe thông thường.
+Có thể tiến lên mọi số.
+R: số lùi
+Chỉ cài số lùi khi xe đứng yên.
+N: số trung gian
+Ví dụ, xe có thể lăn khi cài số trung gian trong
+nhà rửa xe tự động.
+Khi tắt khóa điện → T.56, xe tự động cài số P.
+
+P: Đỗ xe
+Chỉ cài khi xe đứng yên. Các bánh xe sẽ bị khóa.
+Tự động cài vị trí P:
+» Sau khi tắt động cơ khi xe đang ở trạng thái chờ
+hoặc khi tắt khóa điện và khi đang cài số R hoặc
+D.
+» Khi tắt khóa điện, nếu đang cài số N.
+» Nếu dây đai an toàn được tháo khóa, cửa bên lái
+mở và không nhấn bàn đạp phanh trong khi xe
+đang đứng yên và cài số D hoặc R.
+Trước khi ra khỏi xe, đảm bảo xe ở vị trí cần số P
+trên hộp số tự động. Nếu không xe có thể tự lăn
+bánh.
+Chế độ tăng tốc tức thời
+Nhấn bàn đạp ga đến hết hành trình tại vị trí
+bướm ga mở hoàn toàn.
+Cài vị trí cần số
+» Khi xe đứng yên và không nhấn bàn đạp phanh,
+không thể cài sang số khác khi xe đang cài số P
+» Khi xe đứng yên, nhấn bàn đạp phanh trước khi
+chuyển số từ vị trí P hoặc N, nếu không sẽ không
+thể thực hiện lệnh sang số: xe vẫn ở trạng thái
+khóa sang số.
+68

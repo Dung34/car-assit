@@ -1,0 +1,68 @@
+Mở cài đặt
+Chạm [biểu tượng cài đặt]	trên màn hình. Menu cài đặt hiện ra.
+Ngôn ngữ
+Trong menu cài đặt, có thể chọn ngay tiếng Anh
+hoặc tiếng Việt cũng như tiếng Anh hoặc tiếng
+Nga bằng cách chạm nút tương ứng.
+Chạm biểu tượng quay lại để trở lại cài đặt, hoặc
+đóng menu cài đặt bằng ©.
+Cài đặt thời gian và ngày tháng
+Có thể chọn giữa định dạng 24 giờ và 12 giờ. Chọn
+định dạng 24 giờ nếu muốn hiển thị thời gian ở
+dạng 23:59.
+Để cài đặt ngày tháng và thời gian, sử dụng màn
+hình cảm ứng và trượt cho tới khi thiết lập năm,
+tháng, ngày giờ và phút. Lựa chọn múi giờ.
+Cũng có thể lựa chọn Tự động. Nếu chọn Tự động,
+bạn không thể cài đặt thời gian thủ công, thời gian
+sẽ được thiết lập qua GPS.
+Chạm biểu tượng quay lại để trở lại cài đặt, hoặc
+đóng menu cài đặt bằng ®
+
+Màn hình hiển thị
+Độ sáng
+Xe - thiết lập độ sáng cho đèn nội thất bằng +
+hoặc -.
+Màn hình cảm ứng- thiết lập độ sáng cho thiết bị
+đa phương tiện ở giữa.
+Đồng hồ - thiết lập độ sáng cho cụm đồng hồ.
+Để thiết lập cài đặt mặc định cho độ sáng, chạm
+biểu tượng Mặc định.
+Nền
+Chọn một trong 3 hình nền tích hợp sẵn.
+Âm thanh
+Hình dưới đây cho biết chế độ xem tiêu chuẩn
+trong menu này.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Chạm và di chuyển biểu tượng	‹®©› bằng cách lướt
+sang bất kỳ vị trí nào trong hình vuông. Di chuyển
+biểu tượng sang bên trái, loa bên trái sẽ to hơn so
+với loa bên phải. Di chuyển biểu tượng lên trên, loa
+sau sẽ giảm.
+Dùng cài đặt mặc định bằng cách chạm vào biểu
+tượng Mặc định.
+Dùng + và - để điều chỉnh âm cao, âm trung và âm
+trầm như hình vẽ bên dưới:
+Bass	7
+MID	0
+TRE	-1
+Dùng cài đặt nâng cao cho âm thanh bằng cách
+chạm [biểu tượng bộ chỉnh âm]. Màn hình hiện ra cửa sổ mới.
+
+63 Hz	400 Hz 1000 Hz 2500 Hz 6300 Hz
+Flat	Pop	Rock	Jazz	Classic Vocal Custom
+Có thể sử dụng cài đặt tùy chỉnh bằng cách điều
+chỉnh riêng từng âm, hoặc có thể sử dụng cấu
+hình cài đặt sẵn như Pop, Rock, Jazz, v.v.
+Chạm biểu tượng quay lại để trở lại cài đặt, hoặc
+đóng cài đặt nâng cao bằng [biểu tượng X].
+Âm lượng
+CẢNH BÁO
+Âm lượng quá lớn có thể gây tổn thương
+thính giác. Có nguy cơ thương tích. Không
+điều chỉnh âm lượng quá cao.
+Âm lượng tổng
+Mức tốc độ - đây là cài đặt điều chỉnh âm lượng
+theo tốc độ để tăng âm lượng theo tốc độ lái, bù
+vào tiếng ồn lái xe.

@@ -1,0 +1,43 @@
+doc_id: vn-registration-tax--nd-51-2025
+checksum_sha256: 5212bbf7d169849114e261c06d8bc3988c7bd0f1138fd63c8f40420c24e63d19
+doc_family: vn-registration-tax--nd-51-2025
+reviewed_by: Duong
+extractor_version: manual-fee-v1
+valid_from: '2025-03-01'
+fee_rules:
+- source_locator: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/3/44397/55344-1-2025493-49451-2025-nd-cp.pdf#page=1
+  source_quote: 'c) Ô tô điện chạy pin: Kể từ ngày Nghị định này có hiệu lực thi hành đến hết ngày 28
+    tháng 02 năm 2027: nộp lệ phí trước bạ lần đầu với mức thu là 0%'
+  fee_type: registration_tax
+  vehicle_class: passenger_lt6
+  calc: rate_of_price
+  rate: '0'
+  valid_from: '2025-03-01'
+  valid_to: '2027-02-28'
+- source_locator: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/3/44397/55344-1-2025493-49451-2025-nd-cp.pdf#page=1
+  source_quote: 'c) Ô tô điện chạy pin: Kể từ ngày Nghị định này có hiệu lực thi hành đến hết ngày 28
+    tháng 02 năm 2027: nộp lệ phí trước bạ lần đầu với mức thu là 0%'
+  fee_type: registration_tax
+  vehicle_class: passenger_6_9
+  calc: rate_of_price
+  rate: '0'
+  valid_from: '2025-03-01'
+  valid_to: '2027-02-28'
+- source_locator: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/3/44397/55344-1-2025493-49451-2025-nd-cp.pdf#page=1
+  source_quote: 'c) Ô tô điện chạy pin: Kể từ ngày Nghị định này có hiệu lực thi hành đến hết ngày 28
+    tháng 02 năm 2027: nộp lệ phí trước bạ lần đầu với mức thu là 0%'
+  fee_type: registration_tax
+  vehicle_class: pickup
+  calc: rate_of_price
+  rate: '0'
+  valid_from: '2025-03-01'
+  valid_to: '2027-02-28'
+- source_locator: https://congbaocdn.chinhphu.vn/CongBaoCP/VanBan/2025/3/44397/55344-1-2025493-49451-2025-nd-cp.pdf#page=1
+  source_quote: 'c) Ô tô điện chạy pin: Kể từ ngày Nghị định này có hiệu lực thi hành đến hết ngày 28
+    tháng 02 năm 2027: nộp lệ phí trước bạ lần đầu với mức thu là 0%'
+  fee_type: registration_tax
+  vehicle_class: cargo_van
+  calc: rate_of_price
+  rate: '0'
+  valid_from: '2025-03-01'
+  valid_to: '2027-02-28'

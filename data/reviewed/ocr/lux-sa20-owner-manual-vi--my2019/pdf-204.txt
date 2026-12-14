@@ -1,0 +1,16 @@
+Menu đa phương tiện
+dò thủ công hoặc tự động, hoặc chọn [STATION LIST] để tìm kiếm toàn bộ đài phát, và chọn một từ danh sách trong cửa sổ thông báo.
+Để lưu đài phát vào số 3, 4 hoặc 5, ấn nút tương ứng, ví dụ [3] và giữ cho tới khi đài phát được lưu. Nút [3] sẽ chuyển thành [97.5].
+Thay thế, đổi tên hoặc xóa đài phát đã lưu (97.5 và 87.5 trên hình)
+Chạm và giữ ấn nút bấm đài phát mong muốn đã lưu, ví dụ [97.5]. Màn hình hiện ra cửa sổ mới có tùy chọn thay thế, đổi tên, xóa hoặc hủy. Chạm biểu tượng thay thế nếu muốn lưu đài phát mới trên vị trí này. Bạn cũng có thể đổi tên đài phát bằng cách chạm biểu tượng đổi tên. Màn hình hiện ra bàn phím, và bạn có thể viết tên mới cho đài phát đã chọn. Viết tên mới, và sau đó chạm ok. Tên sẽ hiện ra thay cho 97.5.
+USB
+Cổng âm thanh USB
+Thông tin chung
+Để biết thông tin và lưu ý về cổng kết nối USB → T.116.
+Kết nối thiết bị USB qua cổng cắm âm thanh USB
+Sử dụng cáp chuyển đổi để kết nối để không làm hư hại cổng âm thanh USB và thiết bị USB. Nên dùng cáp chuyển đổi đi kèm thiết bị USB.
+Kết nối thiết bị USB với cổng cắm âm thanh USB cho các thiết bị ngoài.
+iPod
+Kết nối Apple iPod/iPhone qua cổng cắm âm thanh USB
+Sử dụng cáp chuyển đổi để kết nối, ví dụ: cáp chuyển đổi iPod/iPhone nguyên bản.
+204

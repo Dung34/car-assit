@@ -2,7 +2,7 @@ import json
 import unicodedata
 from pathlib import Path
 
-from src.retrieval.tokenize import normalize, tokenize
+from src.retrieval.tokenize import bm25_terms, normalize, strip_accents, tokenize
 
 FIXTURE = Path(__file__).parents[1] / "fixtures" / "retrieval" / "chunks.jsonl"
 
@@ -74,3 +74,21 @@ def test_fixture_query_matches_chunk_token_overlap():
 
     best = max(chunks, key=overlap)
     assert best["chunk_id"] == "fx-vf6-warranty-vi#a1b2c3d4#00001"
+
+
+def test_strip_accents_handles_d_with_stroke():
+    assert strip_accents("đèn") == "den"
+    assert strip_accents("ắc") == "ac"
+    assert strip_accents("smart") == "smart"
+
+
+def test_bm25_terms_add_bigrams_and_unaccented_forms():
+    assert bm25_terms("áp suất") == ["áp", "suất", "áp_suất", "ap", "suat", "ap_suat"]
+
+
+def test_bm25_terms_skip_unaccented_duplicates():
+    assert bm25_terms("smart key") == ["smart", "key", "smart_key"]
+
+
+def test_bm25_terms_of_empty_text():
+    assert bm25_terms("") == []

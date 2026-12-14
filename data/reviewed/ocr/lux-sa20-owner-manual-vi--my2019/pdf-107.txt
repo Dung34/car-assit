@@ -1,0 +1,44 @@
+Hệ thống điều khiển điều hòa không khí tự động
+Điều hòa không khí - Chức năng “BẬT/TẮT
+điều hòa”
+A/C
+Tổng quan về điều hòa không khí
+Ở chế độ thủ công (“AUTO” tắt), ấn nút “A/C” sẽ
+BẬT máy nén điều hòa không khí. Nút “A/C” sáng,
+chế độ thủ công đang hoạt động.
+Ấn lại nút “A/C” sẽ TẮT máy nén điều hòa không
+khí.
+Nút “A/C” không sáng nữa, chế độ “thủ công” vẫn
+đang hoạt động.
+Ở chế độ “Tự động/AUTO”, ấn nút “A/C” sẽ TẮT máy
+nén điều hòa không khí. Nút điều hòa không khí
+không sáng, nhưng chế độ “Tự động” vẫn hoạt
+động.
+Sau khi vào chế độ chờ (ACC) điều hòa không khí
+được kích hoạt lại theo mặc định và khách hàng
+phải ấn lại nút “ A/C” nếu không muốn dùng chức
+năng điều hòa không khí.
+
+Điều hòa không khí - Chức năng “Điều hòa
+tối đa”
+MAX
+A/C
+Khái niệm “Điều hòa tối đa”:
+Trong cả chế độ “TỰ ĐỘNG” và “THỦ CÔNG”, khách
+hàng có thể chọn vận hành làm mát tối đa bằng
+cách điều chỉnh giá trị nhiệt độ bên trong về mức
+nhỏ nhất.
+Nút “MAX A/C” sẽ sáng khi kích hoạt.
+Có thể kích hoạt chức năng này ở phía bên lái và
+bên khách và hệ thống tự động thực hiện tiếp các
+điều chỉnh sau:
+• Tốc độ quạt gió tối đa.
+• Chế độ phân phối gió ở vùng thân.
+• Bật chế độ tuần hoàn không khí.
+• Chức năng “ĐỒNG BỘ” tắt
+• Bật máy nén điều hòa không khí
+Chuyển sang chế độ “ĐIỀU HÒA TỐI ĐA” khi
+đang sử dụng chế độ “TỰ ĐỘNG”, hệ thống sẽ
+thay đổi như sau:
+• Mức quạt gió => tắt chế độ “TỰ ĐỘNG”, chỉ thay
+107

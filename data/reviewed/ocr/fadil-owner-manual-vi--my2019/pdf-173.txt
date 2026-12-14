@@ -1,0 +1,40 @@
+[Đầu trang nguồn: Chăm sóc xe | 171]
+
+Số | Mạch
+13 | –
+14 | Mô đun điều khiển động cơ/Mô đun điều khiển hộp số
+15 | Mô đun điều khiển phun nhiên liệu/Máy khởi động
+16 | Mô tơ bơm nhiên liệu
+17 | Mô-đun điều khiển động cơ 1
+18 | Mô-đun điều khiển động cơ 2
+19 | Kim phun, khóa khởi động
+20 | Hệ thống điều hòa không khí
+21 | Cảm biến ắc quy thông minh
+22 | Khóa trụ lái điện
+23 | Chế độ gió thấp
+24 | Cảm biến hệ thống khóa ảo
+25 | Công tắc gương chiếu hậu ngoài
+26 | Mô-đun điều khiển động cơ/Hộp số sàn tự động
+27 | Van điện từ thông hơi bầu lọc
+28 | –
+29 | Cảm biến ghế bên phụ
+30 | Mô tơ cân bằng đèn pha
+31 | Còi
+32 | Đèn sương mù phía trước
+33 | Đèn pha trái
+34 | Đèn pha phải
+35 | Máy ion hóa chất lượng không khí
+36 | Mô tơ cần gạt nước sau
+37 | Đèn cua trái
+38 | Mô tơ bơm nước rửa
+39 | Đèn cua phải
+40 | –
+41 | Cảm biến hệ thống khóa ảo
+42 | Máy khởi động 2
+43 | Trung tâm điện gắn trong bảng táp lô
+44 | Hộp số sàn tự động/bộ chuyển đổi DC-DC
+45 | Máy khởi động 1
+46 | Bơm hệ thống chống bó cứng phanh
+47 | Chế độ gió cao
+48 | Mô tơ cần gạt nước trước
+49 | Phụ kiện trung tâm điện gắn trong bảng táp lô/Nguồn RAP

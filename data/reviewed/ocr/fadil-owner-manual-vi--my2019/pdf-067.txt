@@ -1,0 +1,78 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 65]
+
+[Biểu tượng ngôi nhà] (Trang chủ) : Ấn để truy cập
+menu trang chủ
+▲ hoặc ▼: Nhấn để cuộn qua
+các menu hoặc mục thiết lập.
+[Biểu tượng mũi tên quay lại]: Nhấn để thoát hoặc trở lại
+màn hình hoặc menu trước đó.
+Để truy cập menu:
+1. Ấn [biểu tượng ngôi nhà].
+2. Ấn cài đặt.
+3. Ấn cài đặt mong muốn.
+Ấn mục menu để chọn menu.
+Mỗi menu gồm các thông tin
+dưới đây.
+Các menu cài đặt và chức năng
+có thể khác nhau tùy vào tùy
+chọn của xe.
+Cài đặt
+- Chất lượng không khí
+Tốc độ quạt tự động: Tự động
+điều chỉnh mức gió trong
+cabin.
+Chống sương mù tự động: Hỗ
+trợ khử ẩm kính chắn gió bằng
+cách tự động chọn các cài đặt
+
+cần thiết và chế độ điều hòa
+không khí tự động.
+Chống sương mù phía sau tự
+động: Tự động bật kính chắn
+gió phía sau có sấy.
+Ion hóa: Giúp cải thiện chất
+lượng không khí khi kích hoạt
+hệ thống kiểm soát ion hóa.
+Hệ thống phát hiện / Va chạm
+Hệ thống hỗ trợ đỗ xe: Bật
+hoặc tắt hệ thống hỗ trợ đỗ xe
+bằng sóng siêu âm.
+Biểu tượng hỗ trợ đỗ xe bằng
+camera lùi: Ngắt hoặc bật biểu
+tượng hỗ trợ đỗ xe bằng camera
+lùi.
+Âm lượng chuông báo và
+tiện nghi: Thay đổi âm lượng
+chuông cảnh báo.
+Tự gạt nước khi xe cài số lùi:
+Kích hoạt hoặc ngắt kích hoạt
+tự động bật gạt kính sau khi
+cài số lùi.
+. Chiếu sáng
+Chiếu sáng khi xuống xe: Bật
+
+hoặc tắt và thay đổi thời gian
+chiếu sáng khi xuống xe.
+- Khóa cửa điện
+Mở khóa cửa chống khóa lại:
+Bật hoặc tắt chức năng khóa
+cửa khi cửa đang mở.
+Khóa cửa tự động: Bật hoặc
+tắt chức năng khóa cửa tự
+động khi cần số không ở vị trí
+đỗ.
+Chế độ chờ khóa cửa: Bật
+hoặc tắt chức năng chờ khóa
+cửa. Chức năng này trì hoãn
+khóa cửa cho tới khi toàn bộ
+cửa đóng lại.
+. Khóa từ xa, mở khóa, đèn
+phản hồi mở khóa từ xa:
+Bật hoặc tắt đèn nháy phản
+hồi cảnh báo nguy hiểm trong
+khi đang mở khóa.
+Phản hồi mở khóa từ xa:
+Thay đổi dạng mở khóa từ xa
+khi khóa xe.
+Mở cửa từ xa: Thay đổi cấu
+hình để chỉ mở khóa cửa phía

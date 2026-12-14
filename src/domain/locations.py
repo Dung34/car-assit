@@ -18,6 +18,9 @@ LOCATION_GROUPS = {
     "battery_swap_stations": {"5841": "battery_swap"},
 }
 KNOWN_LOCATION_TYPES = frozenset(code for group in LOCATION_GROUPS.values() for code in group)
+# Điểm đổi pin và trạm sạc xe máy điện: ngoài phạm vi trợ lý ô tô (tài liệu xe máy đã retire),
+# chiếm khoảng 2/3 locator nên không nạp vào DB.
+NOT_INGESTED_TYPES = frozenset({"5841", "2445"})
 
 
 class LocatorProvenance(BaseModel):
@@ -53,7 +56,13 @@ class Location(BaseModel):
     content_hash: str = Field(pattern=r"^[0-9a-f]{64}$")
     needs_review: bool = False
     quality_issues: list[str] = Field(default_factory=list)
-    raw_payload: dict[str, JsonValue]
+    raw_payload: dict[str, JsonValue]  # Chỉ để báo cáo lúc chuẩn bị; không lưu DB
+
+
+class LocationRow(Location):
+    """Dòng địa điểm trên bảng duyệt của trang admin: không mang payload gốc."""
+
+    raw_payload: dict[str, JsonValue] = Field(default_factory=dict)
 
 
 @dataclass(frozen=True)

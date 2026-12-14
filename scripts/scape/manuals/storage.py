@@ -12,8 +12,8 @@ from pathlib import Path
 import yaml
 
 from scripts.scape.common.catalog import SourceEntry, write_source_manifest
-from scripts.scape.common.paths import artifact_path
 from src.domain.documents import DOC_ID_PATTERN, Document
+from src.ingestion.source_paths import artifact_path
 from src.ingestion.validate import checksum_file
 
 from .api import is_manual_pdf

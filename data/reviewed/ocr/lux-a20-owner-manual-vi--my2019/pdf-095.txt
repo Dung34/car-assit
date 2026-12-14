@@ -1,0 +1,8 @@
+Mức tiêu thụ nhiên liệu
+	Chu trình đô thị cơ bản	Chu trình đô thị phụ	Chu trình tổ hợp
+LUX A2.0 / S5B1ALRVN*	11,11 Lít/100km	6,9 Lít/100km	8,39 Lít/100km
+LUX A2.0 / S5B2ALRVN**	10,83 Lít/100km	6,82 Lít/100km	8,32 Lít/100km
+*Theo số GCN: 19KDR/000042 được chứng nhận bởi Cục Đăng Kiểm Việt Nam.
+**Theo số GCN: 19KDR/000041 được chứng nhận bởi Cục Đăng Kiểm Việt Nam.
+
+LUX A2.0

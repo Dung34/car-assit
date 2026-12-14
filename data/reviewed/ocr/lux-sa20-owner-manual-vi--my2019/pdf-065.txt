@@ -1,0 +1,23 @@
+Lái xe
+› Để tắt chế độ gạt nước nhanh: kéo xuống hai lần
+Cảm biến mưa
+Khái niệm
+Cảm biến mưa tự động kiểm soát thời gian giữa
+các lần gạt nước dựa vào cường độ mưa. Cảm
+biến mưa nằm trên kính chắn gió, ngay sau gương
+chiếu hậu bên trong xe.
+Kích hoạt/vô hiệu hóa
+Nhấn nút trên cần gạt nước để bật. Nhấn một lần
+nữa để tắt.
+Đèn LED sáng và cần gạt nước bắt đầu hoạt động.
+Cần gạt nước sẽ không hoạt động khi có băng
+trên kính chắn gió.
+
+Tắt cảm biến mưa khi rửa xe
+Tắt cảm biến mưa khi xe đi qua máy rửa
+xe tự động, nếu không có thể gây hư hỏng
+khi kích hoạt gạt nước ngoài ý muốn.
+Độ nhạy cảm biến mưa
+Vặn núm điều chỉnh.
+Rửa kính chắn gió
+65

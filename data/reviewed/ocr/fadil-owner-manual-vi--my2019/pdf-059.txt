@@ -1,0 +1,44 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 57]
+
+Đèn sương mù phía trước
+[Biểu tượng đèn sương mù trước] sáng màu lục.
+Đèn sương mù phía trước ➜ T.69.
+Đèn nhắc bật đèn
+[Biểu tượng đèn vị trí] sáng màu lục.
+Bộ điều khiển đèn ngoài ➜ T.68.
+Đèn báo nắp ca pô chưa
+đóng chặt
+[Biểu tượng nắp capô mở] sáng khi nắp ca pô mở.
+Đèn báo cửa chưa đóng
+chặt
+[Biểu tượng cửa xe mở] sáng màu đỏ.
+Sáng khi bật khóa khởi động và
+tắt ngay sau khi động cơ khởi
+động.
+Cửa hoặc cửa hậu mở.
+
+Màn hình hiển thị
+thông tin
+Hệ thống trung tâm thông
+tin cho người lái (DIC)
+Hệ thống trung tâm thông tin
+cho người lái (DIC) nằm trong
+bảng điều khiển.
+Chọn trang menu bằng cách ấn
+MENU trên cần gạt đèn báo rẽ.
+Các trang menu có thể chọn trong
+màn hình hiển thị tầm trung:
+- Menu hành trình, xem bên dưới
+- Menu xe, xem bên dưới
+
+Một số chức năng hiển thị khác
+khi chạy xe hoặc đứng yên. Một
+số chức năng chỉ có sẵn khi xe
+đứng yên.
+Chọn menu và chức năng
+Có thể chọn menu và chức năng
+qua các nút trên cần gạt đèn
+báo rẽ.
+Ấn MENU để chuyển đổi giữa
+các menu hoặc trở lại từ menu
+phụ tới menu cao hơn kế tiếp.

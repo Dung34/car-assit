@@ -30,7 +30,7 @@ from urllib.request import Request, urlopen
 from urllib.robotparser import RobotFileParser
 
 from src.core.config import get_settings
-from src.ingestion.export import _atomic_write
+from src.core.files import atomic_write
 
 SITE = "https://vinfastvn.vn"
 PRODUCTS_API = f"{SITE}/wp-json/wc/store/v1/products"
@@ -402,7 +402,7 @@ def main(argv: list[str] | None = None) -> int:
         help="Chỉ xuất danh sách URL xe, không tải từng trang xe",
     )
     parser.add_argument(
-        "--out", type=Path, default=settings.data_dir / "processed" / "vinfast_cars"
+        "--out", type=Path, default=settings.data_dir / "processed" / "vinfastvn"
     )
     args = parser.parse_args(argv)
     if args.list_urls and args.urls:
@@ -420,7 +420,7 @@ def main(argv: list[str] | None = None) -> int:
 
     if not args.urls:
         args.out.mkdir(parents=True, exist_ok=True)
-        _atomic_write(
+        atomic_write(
             args.out / "car_urls.json", json.dumps(urls, ensure_ascii=False, indent=2) + "\n"
         )
     if args.list_urls:
@@ -445,10 +445,10 @@ def main(argv: list[str] | None = None) -> int:
         output.mkdir(parents=True, exist_ok=True)
         markdown = to_markdown(page)
         markdown_path = raw_dir / f"vinfastvn-{slug}.md"
-        _atomic_write(raw_dir / f"vinfastvn-{slug}.html", raw.decode("utf-8"))
-        _atomic_write(markdown_path, markdown)
-        _atomic_write(output / "sections.json", json.dumps(page, ensure_ascii=False, indent=2))
-        _atomic_write(output / "sections.md", markdown)
+        atomic_write(raw_dir / f"vinfastvn-{slug}.html", raw.decode("utf-8"))
+        atomic_write(markdown_path, markdown)
+        atomic_write(output / "sections.json", json.dumps(page, ensure_ascii=False, indent=2))
+        atomic_write(output / "sections.md", markdown)
         counts = {key: len(item["paragraphs"]) for key, item in page["sections"].items()}
         images = sum(len(item["images"]) for item in page["sections"].values())
         tables = sum(len(item["tables"]) for item in page["sections"].values())

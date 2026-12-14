@@ -1,0 +1,86 @@
+Bật
+Nhấn nút trên vô lăng
+Sau khi bật công tắc, hệ thống kiểm soát hành
+trình ở chế độ chờ.
+Tắt
+Hệ thống bị ngừng hoặc gián đoạn
+Nếu hệ thống bị ngừng hoặc gián đoạn,
+hãy chủ động phanh, đánh lái, nếu không
+sẽ có nguy cơ gây tai nạn.
+Nhấn nút trên vô lăng
+Nếu chế độ hoạt động hoặc chế độ chờ: nhấn 1 lần.
+Màn hình tắt. Tốc độ mong muốn được lưu bị xóa.
+Gián đoạn
+Hệ thống sẽ tự động gián đoạn nếu:
+Phanh xe.
+Cần số bị gạt khỏi vị trí D.
+ESC đang kiểm soát độ ổn định của xe.
+II Gạt công tắc xuống
+Ở chế độ chờ, nhấn nhẹ SET để lấy tốc độ thực tế
+Ở chế độ hoạt động, nhấn nhẹ để giảm tốc độ
+thực tế xuống khoảng 1 km/h.
+
+Ở chế độ hoạt động, nhấn lâu để giảm tốc độ liên
+tục.
+Gạt công tắc lên
+Nếu hệ thống kiểm soát hành trình ở chế độ chờ
+và đã có tốc độ được lưu trữ, nhấn nhẹ RES để xe
+tăng tốc hoặc giảm tốc đến tốc độ đã được lưu trữ.
+Ở chế độ hoạt động, nhấn nhẹ để tăng tốc độ thực
+tế lên khoảng 1 km/h.
+Ở chế độ hoạt động, nhấn lâu để tăng tốc độ liên tục.
+Nhấn công tắc
+Nếu hệ thống kiểm soát hành trình đang ở chế độ
+hoạt động, nhấn công tắc để cài đặt hệ thống ở chế
+độ chờ.
+Tốc độ được lưu trữ vẫn còn.
+Chế độ vượt
+Nếu bạn đang lái xe và tăng tốc bằng chân, xe sẽ
+thực hiện theo chỉ thị của bạn. Khi bỏ chân ra khỏi
+chân ga trong một khoảng thời gian nhất định,
+chế độ kiểm soát hành trình sẽ thiết lập lại tốc độ
+đã được lưu trữ. Khi bạn để chân lên bàn đạp chân
+ga quá một khoảng thời gian nhất định, chế độ
+kiểm soát hành trình sẽ được đặt ở chế độ chờ.
+
+Màn hình hiển thị trong cụm táp lô
+Đèn LED chỉ báo
+Tùy theo trang bị của xe, đèn LED chỉ báo
+trên bảng táp lô sẽ báo hệ thống đã được bật chưa.
+Tốc độ mong muốn
+Đèn sáng màu xanh: chế độ đang hoạt động.
+Đèn sáng màu cam: chế độ đang bị gián đoạn.
+Đèn báo không sáng: hệ thống đã bị tắt.
+ex	Với màn hình điều khiển: Biểu tượng hiển thị
+trên đồng hồ đo tốc độ tương tự như điểm đánh
+dấu tốc độ mong muốn.
+Màn hình trạng thái tóm tắt
+55	Tốc độ mong muốn đã được lựa chọn
+Nếu màn hình hiển thị thông báo kiểm tra xuất
+hiện, có thể bạn chưa đáp ứng được các yêu cầu
+để vận hành hệ thống.
+
+PDC- Hệ thống hỗ trợ đỗ xe
+Khái niệm
+PDC hỗ trợ khi đỗ xe. Từ từ tiếp cận đối tượng phía
+sau hoặc phía trước với trang bị PDC thích hợp, xe
+của bạn sẽ ra tín hiệu bằng:
+»	Chuông tín hiệu
+» Màn hình hiển thị
+Thông tin chung
+Việc đo lường được thực hiện bởi cảm biến siêu
+âm lắp trên cản và lưới tản nhiệt phía trước. Tùy
+theo chướng ngại vật và điều kiện môi trường, cự
+ly vào khoảng 1,5m.
+Cảnh báo âm thanh sẽ được phát ra đầu tiên bởi:
+» 2 cảm biến góc phía trước xe và 2 cảm biến
+góc sau xe ở khoảng 70 cm.
+Cảm biến giữa phía đầu và đuôi xe trong
+khoảng 1,5m.
+»	Để đảm bảo sự hoạt động của toàn bộ hệ thống:
+Không che cảm biến bằng hình dán, giá đỡ xe
+đạp hoặc những vật dụng tương tự.
+>» Giữ cho bộ phận cảm biến sạch sẽ.
+» Khi rửa xe bằng vòi cao áp, không xịt vào cảm biến
+quá lâu và giữ khoảng cách tối thiểu là 30 cm.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

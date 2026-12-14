@@ -6,10 +6,10 @@ import pytest
 import yaml
 
 from scripts import download_sources
-from scripts.scape.common.paths import source_path
 from scripts.scape.manuals import api, cli
 from scripts.scape.manuals.storage import load_documents
 from src.core.config import get_settings
+from src.ingestion.source_paths import source_path
 
 
 @pytest.mark.parametrize("mode", ["environment", "absolute", "relative", "manifest"])

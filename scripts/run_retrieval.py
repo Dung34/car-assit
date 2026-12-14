@@ -1,14 +1,12 @@
 """CLI: chạy bộ câu hỏi eval qua bm25 / dense / hybrid_rrf, ghi mỗi method một run file.
 
-Chạy từ thư mục gốc repo (dense và hybrid_rrf cần OPENROUTER_API_KEY trong .env). Mặc định đọc
-snapshot Ingestion export ở data/processed/ (snapshot_id lấy từ snapshot.json):
+Chạy từ thư mục gốc repo. Dense và hybrid_rrf cần OPENROUTER_API_KEY (embed câu hỏi) và DATABASE_URL
+(vector trong pgvector, tạo bằng scripts.build_index). Mặc định đọc snapshot Ingestion export ở
+data/processed/ (snapshot_id lấy từ snapshot.json):
     python -m scripts.run_retrieval --questions evals/datasets/<snapshot_id>.jsonl
 
-    # Chỉ BM25, không cần API key:
+    # Chỉ BM25, không cần DB hay API key:
     python -m scripts.run_retrieval --questions ... --methods bm25
-
-    # Dense đọc vector từ pgvector (cần DATABASE_URL) thay cho file .npz:
-    python -m scripts.run_retrieval --questions ... --vector-store pg
 
     # File chunk không kèm snapshot.json (vd. fixture):
     python -m scripts.run_retrieval --chunks <file>.jsonl --snapshot-id <id> --questions ...
@@ -59,18 +57,6 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--config", type=Path, default=settings.config_path)
     parser.add_argument("--out-dir", type=Path, default=DEFAULT_OUT_DIR)
-    parser.add_argument(
-        "--vector-store",
-        choices=["file", "pg"],
-        default="file",
-        help="Nơi lưu vector cho dense: file .npz (offline) hoặc bảng chunk_embeddings",
-    )
-    parser.add_argument(
-        "--embeddings-cache",
-        type=Path,
-        default=settings.data_dir / "indexes" / "embeddings.npz",
-        help="File .npz lưu embedding (--vector-store file); chạy lại không gọi API cho chunk cũ",
-    )
     args = parser.parse_args(argv)
     if bool(args.chunks) != bool(args.snapshot_id):
         parser.error("--chunks và --snapshot-id phải dùng cùng nhau")
@@ -95,12 +81,7 @@ def main(argv: list[str] | None = None) -> int:
 
     try:
         with load_retrievers(
-            settings,
-            config=config,
-            snapshot=snapshot,
-            methods=methods,
-            vector_store=args.vector_store,
-            embeddings_cache=args.embeddings_cache,
+            settings, config=config, snapshot=snapshot, methods=methods
         ) as retrievers:
             return _write_runs(
                 retrievers.by_method,

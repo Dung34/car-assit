@@ -17,8 +17,10 @@ class FakeClient:
         content: str | None = "Trả lời [1]",
         error: Exception | None = None,
         finish_reason: str = "stop",
+        tool_calls: list | None = None,
     ):
         self.content = content
+        self.tool_calls = tool_calls
         self.finish_reason = finish_reason
         self.error = error
         self.calls: list[dict] = []
@@ -28,7 +30,7 @@ class FakeClient:
         self.calls.append(kwargs)
         if self.error:
             raise self.error
-        message = SimpleNamespace(content=self.content)
+        message = SimpleNamespace(content=self.content, tool_calls=self.tool_calls)
         return SimpleNamespace(
             choices=[SimpleNamespace(message=message, finish_reason=self.finish_reason)],
             model="provider/served-model",
@@ -100,3 +102,57 @@ def test_make_llm_uses_provider_base_url(provider):
 def test_make_llm_requires_config(override, message):
     with pytest.raises(LLMError, match=message):
         make_llm(_settings(**override))
+
+
+def test_describe_image_sends_png_and_returns_text():
+    client = FakeClient(content='{"description_vi": "Hình"}')
+    result = _llm(client).describe_image("mô tả", b"png", {"type": "object"})
+    assert result == '{"description_vi": "Hình"}'
+    call = client.calls[0]
+    text, image = call["messages"][0]["content"]
+    assert text == {"type": "text", "text": "mô tả"}
+    assert image["image_url"]["url"] == "data:image/png;base64,cG5n"
+    assert call["response_format"]["json_schema"]["strict"] is True
+    _llm(client).describe_image("mô tả", b"png", {"type": "object"}, max_tokens=16000)
+    assert [c["max_tokens"] for c in client.calls] == [2048, 16000]
+
+
+def test_describe_image_wraps_api_error():
+    with pytest.raises(LLMError, match="gọi VLM thất bại"):
+        _llm(FakeClient(error=OpenAIError("boom"))).describe_image("p", b"x", {})
+
+
+def test_chat_returns_tool_calls_without_text():
+    call = SimpleNamespace(
+        id="c1", function=SimpleNamespace(name="search_docs", arguments='{"query": "lốp"}')
+    )
+    client = FakeClient(content=None, finish_reason="tool_calls", tool_calls=[call])
+    turn = _llm(client).chat([{"role": "user", "content": "q"}], tools=[{"type": "function"}])
+    assert turn.text is None
+    assert [(c.id, c.name, c.arguments) for c in turn.tool_calls] == [
+        ("c1", "search_docs", '{"query": "lốp"}')
+    ]
+    assert (turn.input_tokens, turn.output_tokens) == (12, 3)
+    assert client.calls[0]["tool_choice"] == "auto"
+    assert client.calls[0]["temperature"] == 0.0
+
+
+def test_chat_keeps_provider_extra_content_of_tool_calls():
+    # Gemini trả thought_signature trong extra_content; phải gửi lại ở lượt sau
+    signed = SimpleNamespace(
+        id="c1",
+        function=SimpleNamespace(name="search_docs", arguments="{}"),
+        model_extra={"extra_content": {"google": {"thought_signature": "sig"}}},
+    )
+    client = FakeClient(content=None, finish_reason="tool_calls", tool_calls=[signed])
+    [call] = _llm(client).chat([{"role": "user", "content": "x"}], tools=[]).tool_calls
+    assert call.extra_content == {"google": {"thought_signature": "sig"}}
+
+
+def test_chat_final_text_and_truncation_error():
+    client = FakeClient(content="Trả lời [1]")
+    turn = _llm(client).chat([], tools=[], tool_choice="none")
+    assert (turn.text, turn.tool_calls) == ("Trả lời [1]", [])
+    assert client.calls[0]["tool_choice"] == "none"
+    with pytest.raises(LLMError, match="max_tokens"):
+        _llm(FakeClient(finish_reason="length")).chat([], tools=[])

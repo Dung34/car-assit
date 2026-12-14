@@ -1,0 +1,72 @@
+hẳn xe bằng cách thực hiện các bước sau, ví dụ
+như khi rời khỏi xe
+1. Tắt công tắc động cơ. Chức năng Khởi động/
+Dừng động cơ tự động tắt
+Hộp số tự động gài số P
+2. Đặt phanh tay.
+Sau đó, động cơ có thể khởi động bình thường
+thông qua công tắc động cơ.
+Tắt tự động
+Vì mục đích an toàn trong một số trường hợp, tính
+năng Khởi động/Dừng động cơ tự động tắt vì lý
+do an toàn, như khi hệ thống phát hiện người lái
+rời khỏi xe.
+Lỗi
+Tính năng Khởi động/Dừng động cơ tự động
+không điều khiển động cơ ngắt tự động. Khi đó,
+màn hình hiển thị thông báo cần kiểm tra. Vẫn có
+thể tiếp tục lái xe nhưng cần kiểm tra lại hệ thống
+Khởi động/Dừng động cơ tự động.
+Khởi động động cơ khẩn cấp
+Khởi động động cơ bằng chế độ khẩn cấp trên
+điều khiển từ xa.
+
+Nếu màn hình hiển thị thông báo kiểm tra (ví dụ
+như pin chìa khóa yếu), đặt điều khiển từ xa như
+hình dưới đây
+Nhấn công tắc động cơ trong vòng 10 giây trong
+khi nhấn bàn đạp phanh.
+Nếu hệ thống không bắt được tín hiệu điều khiển
+từ xa: từ từ thay đổi vị trí của điều khiển từ xa và lặp
+lại quy trình trên.
+Phanh tay
+Khái niệm
+Phanh tay được sử dụng để ngăn xe không lăn
+bánh khi đỗ xe.
+
+Cài đặt
+Kéo công tắc. Đèn LED bật và đèn báo trên cụm
+đồng hồ sáng. Phanh tay đã được cài đặt
+Cài phanh tay và các biện pháp an toàn khác nếu
+cần thiết.
+Khi lên dốc hoặc xuống dốc, lưu ý bẻ vô
+lăng theo hướng của lề đường.
+Trong khi lái xe
+Sử dụng trong khi lái xe làm tính năng phanh
+khẩn cấp:
+Kéo công tắc và giữ. Xe sẽ phanh từ từ khi kéo
+công tắc.
+Đèn báo màu đỏ, có chuông tín hiệu và đèn phanh
+sáng.
+
+Nếu xe giảm tốc xuống dưới 3km/h, phanh tay
+được kích hoạt.
+Nhả phanh
+Khi công tắc động cơ bật:
+Nhấn nhẹ công tắc trong khi đạp phanh hoặc
+cần số ở vị trí P
+Đèn LED và đèn báo trên cụm đồng hồ tắt
+Phanh tay đã được nhả
+Nhả tự động
+Để nhả tự động, hãy sử dụng bàn đạp ga/chân ga
+Khi nhả phanh tay, đèn LED và đèn báo trên cụm
+đồng hồ tắt. Với các điều kiện dưới đây, phanh tay
+sẽ tự động nhả bằng việc sử dụng bàn đạp ga/
+chân ga:
+»	Động cơ đang chạy.
+» Vào số.
+» Đai an toàn của lái xe được cài và các cửa đóng.
+Sơ ý vận hành bàn đạp ga/chân ga
+Đảm bảo rằng không sử dụng bàn đạp ga/
+chân ga một cách không chủ ý, nếu không,
+xe sẽ di chuyển và có nguy cơ gây tai nạn.

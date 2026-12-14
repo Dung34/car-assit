@@ -1,0 +1,61 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 63]
+
+Khi khởi động động cơ
+hoặc khi xe đang chạy
+« Nếu chưa thắt dây an toàn.
+« Nếu chưa đóng hết cửa xe
+hoặc cửa hậu khi khởi động.
+« Nếu vượt quá tốc độ và dùng
+phanh tay.
+« Nếu vượt quá tốc độ lập trình.
+« Nếu hiển thị thông báo cảnh
+báo hoặc mã cảnh báo trong
+hệ thống Trung tâm thông tin
+cho người lái.
+« Nếu cảm biến lùi phát hiện ra
+các vật ở gần.
++ Nếu cài số lùi và mở bệ đỡ đuôi xe.
+« Nếu phát hiện thấy lỗi trong
+hệ thống khóa tự động.
+Khi đỗ xe và/hoặc cửa xe
+phía người lái mở
+« Khi chìa khóa đang tra vào ổ
+khóa.
+. Với đèn chiếu sáng bên ngoài bật.
+Điện áp ắc quy
+Khi điện áp ắc quy yếu, thông
+
+báo cảnh báo hoặc mã cảnh
+báo 174 sẽ hiển thị trong hệ
+thống Trung tâm thông tin cho
+người lái.
+1. Tắt ngay mọi thiết bị điện
+tiêu dùng không cần để lái
+xe an toàn, ví dụ: sưởi ghế,
+kính chắn gió phía sau có
+sấy hoặc bất kỳ thiết bị tiêu
+dùng khác.
+2. Sạc ắc quy xe bằng cách lái
+xe liên tục trong một thời
+gian hoặc dùng thiết bị sạc.
+Thông báo cảnh báo hoặc mã
+cảnh báo sẽ biến mất sau khi
+khởi động động cơ hai lần liên
+tục mà không gặp tình trạng
+sụt điện áp.
+Nếu không thể sạc lại ắc quy xe,
+hãy liên hệ xưởng sửa chữa để
+khắc phục lỗi.
+
+Cài đặt riêng của xe
+Cài đặt riêng của xe
+Bạn có thể cài đặt riêng cho xe
+bằng cách thay đổi cài đặt trong
+màn hình hệ thống thông tin-
+giải trí.
+Tùy thuộc vào loại xe, một trong
+số các chức năng mô tả dưới
+đây có thể không có.
+Ấn MENU, bật khóa khởi động
+và kích hoạt hệ thống thông tin
+giải trí.

@@ -1,0 +1,21 @@
+[Đầu trang nguồn: Chăm sóc xe | 172]
+
+Rơ le
+Số | Mạch
+1 | Rơ le khử sương kính sau
+2 | Rơ le TCM
+3 | Rơ le mô tơ bơm nhiên liệu
+4 | Rơ le STRTR SOL2
+5 | Rơ le ly hợp điều hòa không khí
+6 | –
+7 | Rơ le quạt thấp
+8 | Rơ le RUN/CRNK
+9 | Rơ le PWR/TRN
+10 | Rơ le STRTR SOL1
+11 | Rơ le quạt cao
+12 | Rơ le đèn sương mù phía trước
+
+Hộp cầu chì bảng táp lô
+Trong các xe tay lái thuận, hộp cầu chì nằm sau khoang hành khách trong bảng táp lô.
+Mở khoang chứa đồ, ép các vấu khóa, gập khoang xuống và tháo ra.
+[Mô tả biên tập hình hộp cầu chì bảng táp lô: đã đối chiếu các nhãn 1–45 và RLY1–RLY4 với ảnh nguồn phóng riêng. Phần trên gồm các nhóm dọc 1–3, 4–10, 11–17, 18–20; RLY1/RLY3 ở giữa trên, RLY2/RLY4 ở giữa dưới. Phần dưới có 21–27 bên trái, 28–37 ở cột kế, 38–40 ở giữa và 41–45 bên phải. Không suy dòng điện định mức; xem ảnh nguồn để xác định vị trí vật lý.]

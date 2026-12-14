@@ -8,10 +8,10 @@ instructions:
 - Chỉ đặt review_status của tài liệu thành reviewed khi mọi khoảng đã được xử lý.
 - Chạy lệnh apply --dry-run trước khi cập nhật sales_policies.yaml.
 documents:
-- doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-4cd0333adb
+- doc_id: sales-ev-sales-promotion-2026-10-vi--v1
   title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 10/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-4cd0333adb.pdf
+  local_path: raw/sale-policies/sales-ev-sales-promotion-2026-10-vi--v1.pdf
   checksum_sha256: d9551590e76652707a5fa1395dfdd7e49f60bdb630a87af87d40172d3bc6ea4e
   review_status: reviewed
   extraction_status: extracted
@@ -302,10 +302,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-b4a57a88e1
+- doc_id: sales-vehicle-prices-2026-09-vi--v1
   title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 09/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-b4a57a88e1.pdf
+  local_path: raw/sale-policies/sales-vehicle-prices-2026-09-vi--v1.pdf
   checksum_sha256: 384d459d9b62cd6913c42a92abb7a6198ff4b8eb8bd52b0ab2eadf3a5d2d8455
   review_status: reviewed
   extraction_status: extracted
@@ -343,10 +343,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-916e630a3d
+- doc_id: sales-ev-sales-promotion-2026-09-vi--v1
   title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 09/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-916e630a3d.pdf
+  local_path: raw/sale-policies/sales-ev-sales-promotion-2026-09-vi--v1.pdf
   checksum_sha256: dfb2c43ccadd419525a5594cd107d04570bedecef0e9d140fb0bd0fc144a2a42
   review_status: reviewed
   extraction_status: extracted
@@ -684,10 +684,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-khach-hang-than-thiet-vi-bf24bc1508
+- doc_id: sales-vinclub-loyalty-2026-09-vi--v1
   title: Thông báo Chính sách Khách hàng thân thiết VinClub Tháng 09/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-khach-hang-than-thiet-vi-bf24bc1508.pdf
+  local_path: raw/sale-policies/sales-vinclub-loyalty-2026-09-vi--v1.pdf
   checksum_sha256: 0be3fe591c42585e975180a470b7289e83bf79b0914312548b4c836db1735386
   review_status: reviewed
   extraction_status: extracted
@@ -740,10 +740,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-0f34b78655
+- doc_id: sales-charging-offer-2026-09-vi--v1
   title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 09/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-0f34b78655.pdf
+  local_path: raw/sale-policies/sales-charging-offer-2026-09-vi--v1.pdf
   checksum_sha256: 8c158dc02e70d587b8a2af7710e1c0fd42018d42dee8fb8e25cc23ade0db25d6
   review_status: reviewed
   extraction_status: extracted
@@ -993,10 +993,10 @@ documents:
     review_status: rejected
     review_notes: Mốc này mô tả phân bổ chi phí hoặc bên tài trợ, không phải thời hạn khách hàng được áp dụng chính sách.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-khach-hang-than-thiet-vi-d28142778a
+- doc_id: sales-vinclub-loyalty-2026-08-vi--v1
   title: Thông báo Chính sách Khách hàng thân thiết VinClub Tháng 08/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-khach-hang-than-thiet-vi-d28142778a.pdf
+  local_path: raw/sale-policies/sales-vinclub-loyalty-2026-08-vi--v1.pdf
   checksum_sha256: e7664b8213276f3b498b6c12db47ee1d6ff5656a4bcabe4bb64df1826a746798
   review_status: reviewed
   extraction_status: extracted
@@ -1034,10 +1034,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-39d07131ec
+- doc_id: sales-ev-sales-promotion-2026-08-vi--v1
   title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 08/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-39d07131ec.pdf
+  local_path: raw/sale-policies/sales-ev-sales-promotion-2026-08-vi--v1.pdf
   checksum_sha256: b71dcff0b11341cad55b9dc9aeb314639ea995b9f74c8f5dcaa02da6b55b5547
   review_status: reviewed
   extraction_status: extracted
@@ -1315,10 +1315,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-a15e3c1799
+- doc_id: sales-discontinued-models-sales-2026-07-vi--v1
   title: Thông báo Chính sách bán hàng cho các dòng xe điện VinFast đã dừng sản xuất Tháng 07/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-a15e3c1799.pdf
+  local_path: raw/sale-policies/sales-discontinued-models-sales-2026-07-vi--v1.pdf
   checksum_sha256: 7471b5f963e08af5d106777b929011ab2dd11f393047581cb5cf2c1fa4ab2382
   review_status: reviewed
   extraction_status: no_candidates
@@ -1326,10 +1326,10 @@ documents:
   text_character_count: 2162
   effective_periods: []
   review_notes: PDF không nêu ngày bắt đầu hoặc kết thúc hiệu lực rõ ràng; không suy diễn từ tên tài liệu.
-- doc_id: sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-3f69ca713b
+- doc_id: sales-vehicle-prices-2026-07-vi--v1
   title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 07/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-3f69ca713b.pdf
+  local_path: raw/sale-policies/sales-vehicle-prices-2026-07-vi--v1.pdf
   checksum_sha256: b82e77f3f46a14cbd94a4cc26a63f2d448ab70d944cd683a13971becc6ebaa93
   review_status: reviewed
   extraction_status: extracted
@@ -1367,10 +1367,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-53039682d1
+- doc_id: sales-ev-sales-promotion-2026-07-vi--v1
   title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 07/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-53039682d1.pdf
+  local_path: raw/sale-policies/sales-ev-sales-promotion-2026-07-vi--v1.pdf
   checksum_sha256: 8db8d0849bb5e5986f4c27e8bae4de25d4166e59bab5bc7b8097b06048138a57
   review_status: reviewed
   extraction_status: extracted
@@ -1719,10 +1719,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-gia-ban-phan-mem-vf-esto-c0a398fda7
+- doc_id: sales-estore-software-prices-2026-07-vi--v1
   title: Thông báo Chính sách Giá bán Phần mềm VF eStore VinFast Tháng 07/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-gia-ban-phan-mem-vf-esto-c0a398fda7.pdf
+  local_path: raw/sale-policies/sales-estore-software-prices-2026-07-vi--v1.pdf
   checksum_sha256: ddab4f3ece5dc2686fc6b41fbbef7167cb5d0a2ced3d20ffa7dba071c0cfa787
   review_status: reviewed
   extraction_status: extracted
@@ -1745,10 +1745,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-be26498873
+- doc_id: sales-ev-sales-promotion-2026-06-vi--v1
   title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 06/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-be26498873.pdf
+  local_path: raw/sale-policies/sales-ev-sales-promotion-2026-06-vi--v1.pdf
   checksum_sha256: d3fd2b813178e7e2180b01bc4bfedf4c9dbd78a4c69577359a5ac3e50eee307b
   review_status: reviewed
   extraction_status: extracted
@@ -2113,10 +2113,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-236a5af441
+- doc_id: sales-vehicle-prices-2026-05-vi--v1
   title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 05/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-236a5af441.pdf
+  local_path: raw/sale-policies/sales-vehicle-prices-2026-05-vi--v1.pdf
   checksum_sha256: 425bbdf786ced44842ddb83ec503feeae941c23fa9b25de3c4a6d1de16c5fafa
   review_status: reviewed
   extraction_status: extracted
@@ -2140,10 +2140,10 @@ documents:
     date_derivation: month_start
     review_notes: Nguồn ghi 'từ tháng'; valid_from được chuẩn hóa thành ngày đầu tiên của tháng, không phải ngày viết nguyên văn trong PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-4c0a5ec50e
+- doc_id: sales-ev-sales-promotion-2026-05-vi--v1
   title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 05/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-4c0a5ec50e.pdf
+  local_path: raw/sale-policies/sales-ev-sales-promotion-2026-05-vi--v1.pdf
   checksum_sha256: 09b98720a5257b8e2f8f0aab11df1447a029c0ec960015b3ec091bc538365cba
   review_status: reviewed
   extraction_status: extracted
@@ -2493,10 +2493,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-a8016a4bc7
+- doc_id: sales-charging-offer-2026-04-vi--v1
   title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 04/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-a8016a4bc7.pdf
+  local_path: raw/sale-policies/sales-charging-offer-2026-04-vi--v1.pdf
   checksum_sha256: b7b4070e6796bad5fb0ab51bd922d1664b275fb0e84651ca5e8d497a9970c238
   review_status: reviewed
   extraction_status: extracted
@@ -2671,10 +2671,10 @@ documents:
     review_status: rejected
     review_notes: Mốc này mô tả phân bổ chi phí hoặc bên tài trợ, không phải thời hạn khách hàng được áp dụng chính sách.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-c305c05b3a
+- doc_id: sales-ev-sales-promotion-2026-04-vi--v1
   title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 04/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-c305c05b3a.pdf
+  local_path: raw/sale-policies/sales-ev-sales-promotion-2026-04-vi--v1.pdf
   checksum_sha256: d4f72cf4511bc0cd682ab9ee6ba3a3c30e30453a9589bf7598cc6088587df2fc
   review_status: reviewed
   extraction_status: extracted
@@ -2910,10 +2910,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-0e24678fa3
+- doc_id: sales-charging-offer-2026-03-vi--v1
   title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 03/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-0e24678fa3.pdf
+  local_path: raw/sale-policies/sales-charging-offer-2026-03-vi--v1.pdf
   checksum_sha256: fc206805a2cefade478ce46239e92296edd3f4f08d452516c77475dbb838aacc
   review_status: reviewed
   extraction_status: extracted
@@ -3073,10 +3073,10 @@ documents:
     review_status: rejected
     review_notes: Mốc này mô tả phân bổ chi phí hoặc bên tài trợ, không phải thời hạn khách hàng được áp dụng chính sách.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-59c51b6a36
+- doc_id: sales-ev-sales-promotion-2026-03-vi--v1
   title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 03/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-59c51b6a36.pdf
+  local_path: raw/sale-policies/sales-ev-sales-promotion-2026-03-vi--v1.pdf
   checksum_sha256: a9f43ef255f93f840940586894e5b032ab7745adc2c3fa1855da7ffebab80703
   review_status: reviewed
   extraction_status: extracted
@@ -3327,10 +3327,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-6b8ce77e00
+- doc_id: sales-discontinued-models-sales-2026-03-vi--v1
   title: Thông báo Chính sách bán hàng cho các dòng xe điện VinFast đã dừng sản xuất Tháng 03/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-6b8ce77e00.pdf
+  local_path: raw/sale-policies/sales-discontinued-models-sales-2026-03-vi--v1.pdf
   checksum_sha256: db7cad9900427a31551d06edbfb662077eba908da587127b955b80b76b073a06
   review_status: reviewed
   extraction_status: extracted
@@ -3401,10 +3401,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-ho-tro-khach-hang-chuyen-0a7f032861
+- doc_id: sales-gas-to-ev-conversion-2026-03-vi--v1
   title: Thông báo Chính sách hỗ trợ Khách hàng chuyển đổi xe xăng sang xe điện VinFast Tháng 03/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-ho-tro-khach-hang-chuyen-0a7f032861.pdf
+  local_path: raw/sale-policies/sales-gas-to-ev-conversion-2026-03-vi--v1.pdf
   checksum_sha256: b1d6428a808ef3145e29a2cfa58732bc1b14adc5436bc6cf608d45bc91f596b7
   review_status: reviewed
   extraction_status: extracted
@@ -3427,10 +3427,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-ho-tro-khach-hang-chuyen-488850a649
+- doc_id: sales-battery-lease-to-purchase-2026-03-vi--v1
   title: Thông báo Chính sách hỗ trợ Khách hàng chuyển đổi pin thuê sang pin mua các dòng ô tô VinFast Tháng 03/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-ho-tro-khach-hang-chuyen-488850a649.pdf
+  local_path: raw/sale-policies/sales-battery-lease-to-purchase-2026-03-vi--v1.pdf
   checksum_sha256: fa4cea69c1c2854ac2fdcdebdd71ba7ce4de4f3abb7aec2a62bfe8355d2919f4
   review_status: reviewed
   extraction_status: extracted
@@ -3453,10 +3453,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-716883200d
+- doc_id: sales-vehicle-prices-2026-02-vi--v1
   title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 02/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-716883200d.pdf
+  local_path: raw/sale-policies/sales-vehicle-prices-2026-02-vi--v1.pdf
   checksum_sha256: 42697f6ee62431324cd980923664822040e30fbea8f006e9f5df3fc663d48527
   review_status: reviewed
   extraction_status: extracted
@@ -3480,10 +3480,10 @@ documents:
     date_derivation: month_start
     review_notes: Nguồn ghi 'từ tháng'; valid_from được chuẩn hóa thành ngày đầu tiên của tháng, không phải ngày viết nguyên văn trong PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-388780c1a3
+- doc_id: sales-charging-offer-2026-02-vi--v1
   title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 02/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-388780c1a3.pdf
+  local_path: raw/sale-policies/sales-charging-offer-2026-02-vi--v1.pdf
   checksum_sha256: 7942a3680c734862e7401b2c7664c92ae75f9ea7640bbb8262cc6716d609886b
   review_status: reviewed
   extraction_status: extracted
@@ -3566,10 +3566,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-88a6cc8fc8
+- doc_id: sales-ev-sales-promotion-2026-02-vi--v1
   title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 02/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-88a6cc8fc8.pdf
+  local_path: raw/sale-policies/sales-ev-sales-promotion-2026-02-vi--v1.pdf
   checksum_sha256: 4a92534615f3b48c8296f52af034c434459f477a1b969437d7eacde8337561a5
   review_status: reviewed
   extraction_status: extracted
@@ -3821,10 +3821,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-026d5d85fd
+- doc_id: sales-vehicle-prices-2026-01-vi--v1
   title: Thông báo Chính sách Giá bán các dòng xe VinFast Tháng 01/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-gia-ban-cac-dong-xe-vinf-026d5d85fd.pdf
+  local_path: raw/sale-policies/sales-vehicle-prices-2026-01-vi--v1.pdf
   checksum_sha256: b10813424a5cbbcd88051306d5a2c4450265bcd67ec49755f584a994893b532b
   review_status: reviewed
   extraction_status: extracted
@@ -3848,10 +3848,10 @@ documents:
     date_derivation: month_start
     review_notes: Nguồn ghi 'từ tháng'; valid_from được chuẩn hóa thành ngày đầu tiên của tháng, không phải ngày viết nguyên văn trong PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-547676f47c
+- doc_id: sales-discontinued-models-sales-2026-01-vi--v1
   title: Thông báo Chính sách bán hàng cho các dòng xe điện VinFast đã dừng sản xuất Tháng 01/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-ban-hang-cho-cac-dong-xe-547676f47c.pdf
+  local_path: raw/sale-policies/sales-discontinued-models-sales-2026-01-vi--v1.pdf
   checksum_sha256: c64a05764fd431be5f48ab9ced641754e305945cec3dbb389d7800c4e51f9472
   review_status: reviewed
   extraction_status: extracted
@@ -3905,10 +3905,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-877e77e029
+- doc_id: sales-charging-offer-2026-01-vi--v1
   title: Thông báo Chính sách ưu đãi sạc pin cho các dòng xe ô tô điện VinFast tại Việt Nam Tháng 01/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-uu-ai-sac-pin-cho-cac-do-877e77e029.pdf
+  local_path: raw/sale-policies/sales-charging-offer-2026-01-vi--v1.pdf
   checksum_sha256: 726c21cca0908561aa5660f3f7b74963fdf22abac7967228bb55093f9fe6925e
   review_status: reviewed
   extraction_status: extracted
@@ -3976,10 +3976,10 @@ documents:
     review_status: rejected
     review_notes: Mốc này mô tả phân bổ chi phí hoặc bên tài trợ, không phải thời hạn khách hàng được áp dụng chính sách.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-c95ed9f8f0
+- doc_id: sales-ev-sales-promotion-2026-01-vi--v1
   title: Thông báo Chính sách thúc đẩy bán hàng ô tô điện VinFast Tháng 01/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-thuc-ay-ban-hang-o-to-ie-c95ed9f8f0.pdf
+  local_path: raw/sale-policies/sales-ev-sales-promotion-2026-01-vi--v1.pdf
   checksum_sha256: 2c63e37350102c1f23cc415f8bbd87f4ca908a7e4aa173e2ae20f2d1f3ee70b9
   review_status: reviewed
   extraction_status: extracted
@@ -4247,10 +4247,10 @@ documents:
     review_status: reviewed
     review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-uu-ai-vi-thu-o-trong-xan-50af14fc65
+- doc_id: sales-green-city-offer-2026-01-vi--v1
   title: Thông báo Chính sách ưu đãi Vì Thủ Đô trong xanh và Sài Gòn Xanh dành cho ô tô điện Tháng 01/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-uu-ai-vi-thu-o-trong-xan-50af14fc65.pdf
+  local_path: raw/sale-policies/sales-green-city-offer-2026-01-vi--v1.pdf
   checksum_sha256: 09968ff5bbc2908a694cf6f22be8e2e1a43157b23e395b8d79c68308492b227d
   review_status: reviewed
   extraction_status: extracted
@@ -4303,10 +4303,10 @@ documents:
     review_status: reviewed
     review_notes: Nguồn PDF in mốc kết thúc sai định dạng 'tháng DD/MM/YYYY'; chỉ lưu ngày bắt đầu và không tự đoán ngày kết thúc.
   review_notes: 'Rà soát tự động bảo thủ: đối chiếu từng ngày với evidence; loại mốc tài trợ/chi phí; không suy diễn ngày bị thiếu hoặc sai định dạng trong nguồn.'
-- doc_id: sales-2026-thong-bao-chinh-sach-ho-tro-cho-khach-hang-ch-16ddd008b2
+- doc_id: sales-gas-to-ev-conversion-2026-01-vi--v1
   title: Thông báo Chính sách hỗ trợ cho Khách hàng chuyển đổi xe xăng sang xe điện VinFast Tháng 01/2026
   archive_year: 2026
-  local_path: raw/sale-policies/sales-2026-thong-bao-chinh-sach-ho-tro-cho-khach-hang-ch-16ddd008b2.pdf
+  local_path: raw/sale-policies/sales-gas-to-ev-conversion-2026-01-vi--v1.pdf
   checksum_sha256: 6396074e0b728f4031b95b30c23416e485078351157142c85a02ec581b0002fb
   review_status: reviewed
   extraction_status: extracted

@@ -1,0 +1,4 @@
+[Đầu trang nguồn: Giới thiệu | 5]
+
+Tổng quan về bảng táp lô
+[Hình bảng táp lô với các đường chỉ dẫn đến vị trí: hàng trên 1–12; hàng dưới từ trái sang phải 23, 22, 21, 20, 19, 18, 17, 16, 15, 14, 13. Chú giải tương ứng ở trang PDF 8; giữ ảnh nguồn để xác định vị trí.]

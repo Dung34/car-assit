@@ -1,0 +1,40 @@
+[Đầu trang nguồn: Đèn | 71]
+
+Đèn trong xe
+Trong quá trình vào xe hoặc
+xuống xe, đèn chiếu sáng cửa
+trước sẽ tự động bật, sau đó tắt
+sau một khoảng thời gian.
+Lưu ý
+Trong trường hợp xảy ra tai nạn
+và túi khí được kích hoạt, đèn
+chiếu sáng cửa trước xe sẽ tự
+động bật khi công tắc ở vị trí [biểu tượng cửa mở].
+Đèn chiếu sáng cửa trước
+
+Nhấn công tắc chuyển đổi.
+[Biểu tượng cửa mở]: Tự động sáng khi mở cửa.
+Bấm [biểu tượng đèn bật]: Bật
+Bấm [biểu tượng đèn tắt]: Tắt
+
+Tính năng chiếu sáng
+Đèn hộc giữa
+Đèn rọi kết hợp với đèn trong xe
+bật sáng khi bật đèn cốt.
+Đèn chiếu sáng khi lên xe
+Chiếu sáng khi lên xe
+Đèn ngoài xe, đèn trên bảng táp
+lô và đèn trong xe sẽ bật trong
+một khoảng thời gian ngắn sau
+khi bấm nút mở khóa [biểu tượng ổ khóa mở] trên
+bộ điều khiển từ xa 2 lần. Chức
+năng này chỉ hoạt động khi trời
+tối và hỗ trợ tìm vị trí của xe.
+Đèn sẽ tắt ngay khi xoay chìa
+khóa khởi động về vị trí 1.
+Vị trí khởi động ➜ T.137.
+Có thể thay đổi việc bật hoặc
+tắt chức năng này trong menu
+Cài đặt trong màn hình hiển thị
+thông tin. Cài đặt riêng của xe
+➜ T.63.

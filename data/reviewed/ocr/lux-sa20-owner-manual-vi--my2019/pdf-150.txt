@@ -1,0 +1,37 @@
+Vành và lốp xe
+R= tối đa 170 km/h
+S= tối đa 180 km/h
+T= tối đa 190 km/h
+H= tối đa 210 km/h
+V = tối đa 240 km/h
+W = tối đa 270 km/h
+Y = tối đa 300 km/h
+Số nhận dạng lốp xe
+Mã số DOT: DOT xxxx xxx 0419
+xxxx: mã nhà sản xuất lốp
+xxx: kích thước và cấu trúc lốp
+0419: thời gian sản xuất lốp
+Thời gian sản xuất lốp
+DOT ... 0419: lốp được sản xuất vào tuần thứ 4 của
+năm 2019.
+Khuyến nghị
+Nên thay lốp 6 năm/lần, không kể độ hao mòn lốp.
+Phân hạng chất lượng lốp
+Mức chất lượng của lốp có thể được tìm thấy trên
+mặt bên của lốp, giữa vai lốp và phần rộng nhất
+nếu có.
+
+Gai lốp
+Lốp dùng cho mùa hè
+Khuyến nghị: Không lái xe khi chiều cao hoa lốp
+dưới 3 mm.
+Nếu chiều cao hoa lốp dưới 3 mm sẽ làm tăng
+nguy cơ trượt khi đi trên đường có nước.
+Lốp dùng cho mùa đông - có thể không áp
+dụng cho một số thị trường
+Không lái xe khi hoa lốp xe sâu dưới 4 mm.
+Chiều cao hoa lốp dưới 4 mm không phù hợp với
+điều kiện vận hành mùa đông.
+Chiều cao hoa lốp tối thiểu
+Chỉ báo mòn nằm trên lốp xe. Chiều cao tối thiểu
+150

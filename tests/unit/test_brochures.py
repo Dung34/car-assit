@@ -11,9 +11,9 @@ import yaml
 
 from scripts.scape import brochures
 from scripts.scape.common.http import download_source, is_vinfast_url
-from scripts.scape.common.paths import source_path
 from scripts.scape.inputs import load_manifest
 from scripts.scrape import main
+from src.ingestion.source_paths import source_path
 
 URL = "https://static-cms-prod.vinfastauto.com/synthetic-brochure.pdf"
 PDF = b"%PDF-1.4\nsynthetic brochure for downloader tests only\n"

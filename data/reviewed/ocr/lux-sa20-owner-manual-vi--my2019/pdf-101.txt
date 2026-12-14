@@ -1,0 +1,47 @@
+Chế độ lái Comfort (thoải mái)
+thể kém đi do bụi bẩn.
+Lau thấu kính → T.185.
+Bật/Tắt
+Bật tự động
+Khi động cơ đang hoạt động, cài cần số vào vị trí R.
+Hình ảnh từ trên cao và phía sau xe sẽ hiện ra nếu
+hệ thống được bật.
+Tự động tắt khi đang di chuyển về phía trước
+Hệ thống sẽ tắt khi vượt quá tốc độ (15km/h) hoặc
+khoảng cách lái xe nhất định (50m).
+Bật lại hệ thống nếu cần thiết.
+Tự động tắt khi đang di chuyển lùi
+Hệ thống tắt khi vượt quá tốc độ nhất định (15
+km/h) và bật lại khi tốc độ xe nhỏ hơn một tốc độ
+nhất định (10 km/h).
+Bật/Tắt thủ công
+Ấn nút.
+» Bật: Đèn LED sáng.
+» Tắt: Đèn LED tắt.
+Màn hình
+Cảnh báo
+Việc xe tiếp cận một vật thể nào đó có thể được
+hiển thị trên màn hình điều khiển. Cảnh báo của
+hệ thống PDC sẽ được thể hiện bên dưới hình ảnh
+camera nếu PDC đang hoạt động.
+Màn hình sẽ xuất hiện ngay khi kích hoạt hệ
+thống quan sát quanh xe.
+Khi hệ thống hoạt động, có thể chuyển đổi tầm
+nhìn giữa các bên, đầu và đuôi xe một cách thủ
+công hoặc tự động.
+Lựa chọn tầm nhìn tự động
+Đẩy cần số sang vị trí R. Màn hình hiển thị quan
+sát phía trên và phía sau.
+Nếu cần số không ở vị trí R và không bật tín hiệu
+rẽ: Màn hình hiển thị quan sát phía trên và hai bên
+Nếu cần số không ở vị trí R và bật tín hiệu rẽ: Màn
+hình hiển thị quan sát phía trên và phía trước.
+Lựa chọn tầm nhìn thủ công
+Chạm hình ảnh dưới hình ảnh của camera để lựa
+chọn tầm nhìn mong muốn bằng tay và bỏ chế
+độ lựa chọn tầm nhìn tự động.
+Chạm khu vực phía trước xe: Hiển thị quan sát từ
+phía trên và phía trước
+Chạm khu vực phía sau xe: Hiển thị quan sát từ
+phía trên và phía sau
+101

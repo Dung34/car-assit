@@ -1,0 +1,14 @@
+Menu đa phương tiện
+Radio
+Hình dưới đây cho biết chế độ xem tiêu chuẩn trong menu Radio. Chọn AM hoặc FM bằng cách chạm nút tương ứng.
+[Hình minh họa:87.50MHz; STATION LIST;FM;AM;97.5;87.5;3;4;5;Radio;USB;iPod;Music]
+Có thể chuyển sang chế độ xem từng phần bằng cách chạm [biểu tượng trong hình phóng toàn màn hình]. Khi muốn trở lại chế độ xem tiêu chuẩn từ chế độ xem từng phần, chạm [biểu tượng trong hình thu màn hình]. Để đóng chức năng radio và trở lại màn hình chính, chạm [biểu tượng X trong vòng tròn] phía bên cạnh, hoặc chạm [biểu tượng ngôi nhà] phía trên cùng.
+Dò đài
+Có thể dò đài thủ công bằng [biểu tượng hai mũi tên sang phải]. Có thể tăng tần số đã chọn theo đơn vị 0.05 MHz.
+Chạm [biểu tượng mũi tên phải kèm vạch] để nâng tần số tự động. Đài bắt đầu tìm kiếm đài phát khả dụng và dò kênh.
+Cũng có thể liệt kê toàn bộ đài phát khả dụng ở vị trí hiện tại. Chạm [STATION LIST] và toàn bộ tần số khả dụng được liệt kê, màn hình hiện ra cửa sổ mới.
+Lưu các đài phát yêu thích
+Có thể lưu 5 kênh giúp bạn truy cập nhanh trên màn hình. Hình dưới đây cho biết đài phát 97.5, 87.5, 3, 4, 5 ở giữa. 2 đài phát đầu tiên 97.5 và 87.5 đang được dùng, vị trí 3, 4 và 5 không được dùng.
+Lưu đài phát ở nơi không dùng đến (3,4,5 trên hình)
+Dò sang đài phát muốn lưu. Sử dụng chức năng
+203

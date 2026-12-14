@@ -1,0 +1,14 @@
+Hệ thống điều khiển điều hòa không khí tự động
+[Hình minh họa giao diện: chữ trên hình bên trái]
+USB; iPOD; AUTO
+Màn hình điều khiển điều hòa không khí
+[Hình minh họa giao diện: các nhãn và giá trị ví dụ trong ảnh, không phải thông số xe]
+LTE; 11:33; SUNDAY
+A/C; MAX A/C
+ION; RECIRC
+DRIVER; PASS
+OFF; AUTO; SYNC; AUTO; OFF
+Dấu − và +
+26.5°C; 26.5°C
+[Biểu tượng X trong vòng tròn ở cạnh dưới]
+106

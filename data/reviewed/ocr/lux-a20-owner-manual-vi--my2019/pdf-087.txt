@@ -1,0 +1,65 @@
+Tam giác cảnh báo
+Tam giác cảnh báo nằm trong thùng chứa bên
+trong nắp cốp xe.
+Vặn đai ốc để mở.
+Bình cứu hỏa- tính năng này có thể không
+áp dụng cho một số thị trường
+Nằm trong hộp đựng đồ bên phải.
+Bộ sơ cứu
+Lưu ý
+Một số vật dụng có tuổi thọ ngắn hạn. Thường
+xuyên kiểm tra ngày hết hạn và thay thế vật dụng
+hết hạn.
+
+Vị trí cất trữ
+Hỗ trợ khởi động
+Lưu ý
+Nếu ắc quy hết điện, có thể dùng hai dây mồi khởi
+động để khởi động động cơ bằng ắc quy của xe
+khác. Chỉ sử dụng dây mồi khởi động có tay kẹp
+cách nhiệt.
+Tuyệt đối tuân thủ quy trình sau để tránh thương
+tích cá nhân hoặc hư hại xe.
+Không chạm vào các bộ phận mang điện.
+Để tránh nguy cơ chấn thương gây tử
+vong, không tiếp xúc với các bộ phận điện
+khi động cơ đang chạy.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Chuẩn bị
+1. Kiểm tra ắc quy xe khác có điện áp 12V không.
+Thông tin này có trên ắc quy.
+2. Tắt động cơ xe hỗ trợ khởi động.
+3. Tắt bất kỳ hệ thống/thiết bị tiêu thụ điện ở cả
+hai xe.
+Thân xe tiếp xúc với nhau.
+Đảm bảo rằng thân hai xe không tiếp xúc với
+nhau; nếu không, có nguy cơ đoản mạch.
+Cổng /chân hỗ trợ khởi động
+Thứ tự nối
+Nối dây mồi khởi động theo đúng thứ tự;
+nếu không có nguy cơ thương tích từ mồi
+lửa.
+Thiết bị đầu cuối hỗ trợ khởi động trong
+khoang động cơ hoạt động như cực
+dương ắc quy.
+Cực còn lại có thể là đai ốc trên thân xe
+hoạt động như cực âm ắc quy.
+Nối dây sạc
+1. Mở nắp bảo vệ đầu cực.
+
+2. Gắn một kẹp đầu nối dây mồi khởi động cực
+dương vào cực dương ắc quy, hoặc vào thiết bị
+hỗ trợ khởi động tương ứng của xe hỗ trợ.
+3. Gắn kẹp đầu nối còn lại của dây sạc vào cực
+dương ắc quy, hoặc vào thiết bị hỗ trợ khởi
+động tương ứng của xe nhận hỗ trợ.
+4. Gắn một kẹp đầu nối dây mồi khởi động cực
+âm vào cực âm ắc quy, hoặc điểm tiếp mát
+thân xe hỗ trợ.
+5. Gắn kẹp đầu nối thứ hai vào cực âm ắc quy,
+hoặc điểm tiếp mát thân xe của xe nhận hỗ trợ.
+Khởi động động cơ
+Không phun chất lỏng để khởi động động cơ.
+1. Khởi động động cơ xe hỗ trợ và để chạy trong
+vài phút ở tốc độ không tải.

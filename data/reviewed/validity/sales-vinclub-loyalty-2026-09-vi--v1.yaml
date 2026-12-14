@@ -1,0 +1,42 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-vinclub-loyalty-2026-09-vi--v1
+checksum_sha256: 0be3fe591c42585e975180a470b7289e83bf79b0914312548b4c836db1735386
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-0108dd8ba32f
+  section: '1. Thời gian áp dụng: Áp dụng từ ngày 01/08/2024 cho đến khi có thông báo mới.'
+  valid_from: '2024-08-01'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '1. Thời gian áp dụng: Áp dụng từ ngày 01/08/2024 cho đến khi có thông báo mới.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-86ee0e7abec0
+  section: '2. Nội dung chính sách ưu đãi:'
+  valid_from: '2026-08-01'
+  valid_to: '2026-10-31'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: '• Khách lẻ thông thường: Áp dụng đối với xe được xuất hóa đơn trong thời gian từ ngày 01/08/2026 đến hết ngày 31/10/2026.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-161a316ed97a
+  section: '2. Nội dung chính sách ưu đãi:'
+  valid_from: '2026-08-30'
+  valid_to: '2026-10-31'
+  end_condition: fixed_date
+  date_basis: purchase_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: '• Tài x ế mua xe qua D oanh nghi ệp vận tải: Từ ngày 30/08/2026 đến hết ngày 31/10/2026 theo ngày xu ất hóa đơn bán xe cho tài x ế.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.

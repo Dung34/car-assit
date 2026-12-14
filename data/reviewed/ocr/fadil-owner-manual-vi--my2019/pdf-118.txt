@@ -1,0 +1,78 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 116]
+
+- Quá trình ghép đôi tắt khi
+xe chuyển động.
+- Chỉ cần thực hiện ghép đôi
+một lần, trừ khi thông tin
+ghép đôi trên điện thoại
+thay đổi hoặc xóa điện thoại
+ra khỏi hệ thống.
+Nếu có nhiều điện thoại
+ghép đôi trong hệ thống,
+hệ thống sẽ kết nối với điện
+thoại được cài đặt First to
+Connect ( kết nối trước). Nếu
+không có điện thoại nào
+được cài đặt Kết nối trước,
+hệ thống sẽ liên kết với điện
+thoại đã kết nối gần nhất.
+Để kết nối với điện thoại
+ghép đôi khác, xem “Kết nối
+với điện thoại khác” ở phần
+sau.
+Ghép đôi với điện thoại
+1. Đảm bảo đã bật Bluetooth
+trên điện thoại trước khi bắt
+đầu ghép đôi.
+
+2. Chạm vào biểu tượng
+Phone (Điện thoại) trên
+trang chủ hoặc biểu tượng
+điện thoại trên khay phím
+tắt ở cuối màn hình.
+3. Chạm vào Phones (điện
+thoại) trên cùng màn hình
+hiển thị thông tin giải trí.
+Giữa màn hình hiển thị Điện
+thoại sẽ có tùy chọn Kết
+nối điện thoại tạo phím tắt
+vào menu Phone List ( Danh
+sách điện thoại).
+4. Chạm vào Add Phone
+(Thêm điện thoại).
+5. Chọn tên xe xuất hiện trên
+danh sách cài đặt Bluetooth
+trên điện thoại.
+6. Thực hiện theo hướng dẫn
+trên điện thoại để xác nhận
+mã 6 chữ số xuất hiện trên
+màn hình hiển thị thông
+tin giải trí và chạm vào Pair
+(ghép đôi). Cần xác nhận
+mã trên điện thoại và màn
+
+hình thông tin giải trí để
+ghép đôi thành công.
+7. Bắt đầu quá trình ghép đôi
+trên điện thoại với xe. Xem
+hướng dẫn sử dụng điện
+thoại để biết thêm thông
+tin về quá trình này. Khi điện
+thoại đã ghép đôi, điện thoại
+hiển thị dạng Connected
+(Đã kết nối).
+8. Nếu xe không hiển thị trên
+điện thoại, bắt đầu lại quá
+trình ghép đôi.
+- Tắt điện thoại và mở lại.
+- Quay lại phần đầu của
+menu Phone (Điện thoại)
+trên màn hình thông tin
+giải trí và khởi động lại
+quá trình ghép đôi.
+- Khởi động lại điện thoại,
+nhưng chỉ thực hiện khi
+không còn cách nào khác.
+9. Nếu điện thoại yêu cầu chấp
+nhận kết nối hoặc cho phép
+tải xuống sổ tay điện thoại,

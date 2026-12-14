@@ -1,0 +1,25 @@
+Tải trọng
+Tải trọng
+[Hình minh họa hành khách cộng hành lý; cả3hàng có giới hạn ≤ Max. Load]
+Tải trọng tối đa là tổng trọng lượng của hành
+khách trên xe và hành lý.
+Hành khách càng nặng thì xe càng được chở ít
+hàng hóa.
+Xếp hành lý
+» Che phủ các cạnh sắc nhọn của hành lý.
+» Hành lý nặng: hạn chế xếp gần phía trước, xếp
+ngay sau và dưới tựa lưng ghế phụ sau.
+» Hành lý rất nặng: khi không có người ngồi ở
+hàng ghế sau, cố định dây đai an toàn ngoài vào
+móc khóa đối diện.
+» Gập lưng ghế sau xuống để xếp hành lý nếu cần
+thiết.
+» Không xếp hành lý lên mép trên của tựa lưng
+ghế.
+
+Cố định hành lý
+Móc treo trong khoang hành lý
+Sử dụng 4 móc treo trong khoang hành lý để cố
+định hành lý.
+Móc treo trong khoang hành lý có thanh trượt
+136

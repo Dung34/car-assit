@@ -1,0 +1,15 @@
+# Hướng dẫn sử dụng VF e34, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+sources:
+  - doc_id: vf-e34-owner-manual-vi--my2024
+    title: Hướng dẫn sử dụng xe VinFast VF e34
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF%20e34&year=2024
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: VF e34
+    model_year: 2024
+    vehicle_group: SUV
+    language: vi
+    checksum_sha256: fd9a3eea42f812bb1499f371e904090fc56ac7620f61ca9ef15cd68204eb19e0
+    retrieved_at: "2026-11-06T17:07:07+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

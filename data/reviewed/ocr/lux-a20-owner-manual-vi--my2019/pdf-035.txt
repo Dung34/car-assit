@@ -1,0 +1,48 @@
+[Trang sách 68 — Màn hình]
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng quốc gia và các trang bị tùy chọn có trong series xe đều được mô tả trong chương này. Do tính chất tùy chọn hoặc tùy theo quốc gia... mà một số trang bị được mô tả cũng có thể không có sẵn trên xe của bạn. Điều này cũng được áp dụng đối với các chức năng và hệ thống an toàn.
+
+Cụm đồng hồ táp lô
+Tổng quan, cụm đồng hồ táp lô
+[Hình cụm đồng hồ: xem ảnh nguồn]
+1. Đồng hồ đo tốc độ
+2. Màn hình LCD
+3. Đồng hồ đo số vòng quay động cơ
+4. Đồng hồ mức nhiên liệu
+5. Đèn chỉ báo
+6. Nhiệt độ nước làm mát động cơ
+Tổng quan, Màn hình LCD
+[Hình màn hình LCD: xem ảnh nguồn]
+1. Màn hình cảnh báo
+2. Nhiệt độ bên ngoài
+
+[Trang sách 69 — Màn hình, tiếp]
+3. Menu
+4. Hệ thống thông tin cho người lái
+5. Thời gian
+6. Đồng hồ đo quãng đường
+7. Vị trí cần số
+8. Đồng hồ đo hành trình
+Khu vực 4 có thể hiện các đèn hiển thị như sau:
+- Hệ thống kiểm soát lực kéo
+- Hệ thống Khởi động/Dừng động cơ tự động
+- Hệ thống nhắc cài dây đai an toàn
+- Hệ thống kiểm soát hành trình
+[Biểu tượng tương ứng nằm bên trái từng dòng trong PDF]
+
+Hệ thống tự động kiểm tra
+Khái niệm
+Hệ thống kiểm tra sẽ theo dõi các tính năng trong xe và thông báo cho bạn về tình trạng lỗi của hệ thống được theo dõi.
+Thông báo lỗi kết hợp với đèn báo hoặc đèn cảnh báo và tin nhắn bằng chữ trong cụm đồng hồ.
+Ngoài ra, sẽ có thể phát tín hiệu âm thanh và thông báo bằng chữ xuất hiện trên màn hình điều khiển.
+Đèn chỉ báo/Đèn cảnh báo
+Đèn chỉ báo và đèn cảnh báo trong cụm đồng hồ có thể cùng sáng lên với màu sắc khác nhau.
+Khi khởi động động cơ hoặc bật khóa khởi động, một số đèn chức năng sẽ sáng lên và chỉ sáng tạm thời sau một thời gian nhất định.
+Tổng quan: Đèn chỉ báo/Đèn cảnh báo
+Biểu tượng tính năng hoặc hệ thống
+- Đèn báo rẽ
+- Phanh tay
+- Đèn sương mù phía sau
+- Đèn pha
+- Đèn vị trí
+[Biểu tượng tương ứng xem ảnh PDF; không chuyển hình đèn thành chữ số]

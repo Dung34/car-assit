@@ -11,10 +11,10 @@ import yaml
 
 from scripts.scape.common.catalog import SourceEntry, write_source_manifest
 from scripts.scape.common.http import download_source, is_vinfast_url
-from scripts.scape.common.paths import source_path
 from src.core.config import get_settings
+from src.core.files import atomic_write
 from src.domain.documents import Document
-from src.ingestion.export import _atomic_write
+from src.ingestion.source_paths import source_path
 from src.ingestion.validate import checksum_file
 
 APP_DIR = Path(__file__).resolve().parents[2]
@@ -56,7 +56,7 @@ def _load_brochures(path: Path) -> dict:
 
 def _write_json(path: Path, payload: dict) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    _atomic_write(path, json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
+    atomic_write(path, json.dumps(payload, ensure_ascii=False, indent=2) + "\n")
 
 
 def _collect(source: dict, data_dir: Path) -> dict:

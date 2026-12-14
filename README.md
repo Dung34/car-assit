@@ -4,17 +4,17 @@
 
 Trợ lý mua và sử dụng xe (VinFast) dựa trên Agentic RAG. Khởi đầu từ đồ án nhóm 4.1 khóa Agentic RAG (AI20K), nay phát triển riêng.
 
-**Trạng thái:** đã triển khai ingestion PDF/Markdown, PostgreSQL storage, export JSONL/snapshot,
-retrieval BM25 / dense (pgvector) / hybrid RRF và run file cho Eval (migration `0001`–`0002`).
-**Bắt đầu từ [Quickstart](docs/QUICKSTART.md)**: cài đặt và tạo dữ liệu mẫu chung cho cả team.
-Gọi retrieval từ code: [docs/RETRIEVAL.md](docs/RETRIEVAL.md). Chi tiết ingestion:
-[docs/INGESTION.md](docs/INGESTION.md).
-Generation (OpenAI / OpenRouter / Gemini, prompt `answer.v2`, citation `[n]`) đã có:
-[docs/GENERATION.md](docs/GENERATION.md). API (FastAPI) và UI (Streamlit) đã nối service thật; cách chạy ở phần dưới.
+**Trạng thái:** đã port từ nhóm 4.1 pipeline ingest theo registry (PDF, HTML, Markdown; brochure
+VLM, reviewed OCR), agent loop (prompt `configs/prompts/agent.v13.md`) và 7 tool đọc
+(`search_docs`, `get_vehicle_info`, `filter_vehicles`, `estimate_on_road_cost`,
+`estimate_installment`, `find_location`, `maintenance_schedule`) trên snapshot dữ kiện.
+Không có lịch sử hội thoại, UI hay trang admin quản lý phiên bản; API chỉ có `/agent/chat`.
+**Bắt đầu từ [Quickstart](docs/QUICKSTART.md).** Gọi retrieval từ code:
+[docs/RETRIEVAL.md](docs/RETRIEVAL.md). Chi tiết ingestion: [docs/INGESTION.md](docs/INGESTION.md).
 
 ## Stack
 
-Python 3.11 · FastAPI · Streamlit (UI) · Supabase (PostgreSQL + pgvector; local qua Docker là tùy chọn, chỉ đổi `DATABASE_URL`) · BM25 tính trong Python · cài dependency bằng `pip install -r requirements.txt`.
+Python 3.11 · FastAPI · Supabase (PostgreSQL + pgvector; local qua Docker là tùy chọn, chỉ đổi `DATABASE_URL`) · BM25 tính trong Python · cài dependency bằng `pip install -r requirements.txt`.
 
 ## Cấu trúc thư mục
 
@@ -34,34 +34,29 @@ car-assistant/
 │   ├── domain/                 # Model thuần, không import layer nào khác
 │   │   ├── documents.py        # Document, Chunk, Provenance
 │   │   └── citations.py
-│   ├── ingestion/              # file local → validate → parse → chunk
-│   │   ├── locations.py        # Chuẩn hóa snapshot địa điểm local
-│   │   ├── parsers/            # pdf, markdown; html, csv (tuần 2)
-│   │   ├── chunkers/           # fixed-size; table-aware (tuần 3)
-│   │   ├── validate.py
-│   │   └── pipeline.py         # Ghép các bước lại
-│   ├── indexing/               # Ghi index: bm25.py, vector.py
-│   ├── retrieval/              # Đọc index: bm25.py, dense.py, hybrid.py (RRF), factory.py
-│   ├── generation/
-│   │   ├── llm/                # openai_compat.py: OpenAI / OpenRouter / Gemini
-│   │   ├── prompts.py          # Load configs/prompts/*.vN.md, format context [n]
-│   │   ├── citation.py         # Parse marker [n] → Citation, quyết định behavior
-│   │   └── answer.py           # answer_question: context → Answer
-│   ├── storage/                # db.py (engine/session) + repositories/
-│   └── api/                    # FastAPI
-│       ├── main.py
-│       ├── deps.py
-│       ├── routes/             # chat.py, ingest.py
-│       └── schemas/            # Request/response Pydantic (tách khỏi domain)
+│   ├── ingestion/              # file local → validate → parse → mask PII → chunk → DB (+ embed)
+│   │   ├── source_paths.py     # Doc → đường dẫn file nguồn trong data/raw, data/processed
+│   │   ├── parsers/, chunkers/, brochure/, figures/
+│   │   ├── wiring.py           # build_ingestion: dựng pipeline theo config
+│   │   └── pipeline.py
+│   ├── retrieval/              # bm25, dense (pgvector), hybrid RRF, rerank, factory.py
+│   ├── generation/             # llm/openai_compat.py, prompts.py, citation.py
+│   ├── agent/                  # Agent loop: gọi tool, kiểm citation, behavior
+│   ├── tools/                  # 7 tool đọc + registry, runtime
+│   ├── review/facts.py         # Nạp bundle dữ kiện đã duyệt
+│   ├── storage/                # db.py + repositories/ (documents, registry, facts, snapshots...)
+│   └── api/                    # FastAPI: routes health, search, agent (/agent/chat)
 ├── scripts/
 │   ├── scrape.py               # CLI thu thập 6 nhóm
-│   ├── ingest.py               # Ghép adapter file local với pipeline
+│   ├── registry.py             # import / download / status / validity danh mục phiên bản
+│   ├── ingest.py               # Ingest phiên bản theo doc_id hoặc --pending
+│   ├── tool_data.py            # Dữ kiện bảng → snapshot active
+│   ├── ask_agent.py            # Hỏi agent từ terminal
 │   └── scape/
 │       ├── inputs.py           # Catalog → (Path, Document), chỉ đọc local
-│       ├── common/             # HTTP, SourceEntry, catalog atomic, đường dẫn raw
+│       ├── common/             # HTTP, SourceEntry, catalog atomic
 │       │   ├── http.py
-│       │   ├── catalog.py
-│       │   └── paths.py
+│       │   └── catalog.py
 │       ├── locators.py         # Địa điểm VinFast
 │       ├── vinfastvn.py        # Trang xe
 │       ├── brochures.py
@@ -69,26 +64,28 @@ car-assistant/
 │       ├── warranty/           # cli.py, schema.py, discovery.py, download.py
 │       └── sales/              # cli.py, schema.py, discovery.py, download.py
 ├── configs/
-│   ├── base.yaml               # Chunking, top_k, RRF, generation
-│   └── prompts/answer.v1.md    # Prompt có version
+│   ├── base.yaml               # Chunking, top_k, RRF, rerank, agent
+│   └── prompts/agent.v13.md    # Prompt agent có version
 ├── migrations/versions/        # Alembic migration (thêm khi dựng schema)
-├── ui/                         # Giao diện chat + raw chunks
 ├── tests/
 │   ├── unit/                   # Cấu trúc giống src/
 │   ├── integration/            # Cần DB (Supabase hoặc docker compose)
 │   └── fixtures/               # Tài liệu nhỏ, giả lập
-└── docs/adr/                   # Quyết định kỹ thuật, ví dụ ADR-0002: UI Streamlit
+└── docs/
 ```
 
-Quy tắc import (chỉ đi theo chiều mũi tên; `core` dùng được ở mọi nơi; `domain` không import module nào khác):
+Quy tắc import (kiểm bằng `tests/unit/test_architecture.py`; `core` dùng được ở mọi nơi; `domain` không import module nào khác; `api` là điểm vào, không giới hạn):
 
 ```text
-api       ─► retrieval, generation ─► storage ─► domain
-ingestion ─► indexing              ─► storage ─► domain
+agent ─► tools, generation
+tools ─► retrieval, review, storage
+review ─► ingestion, storage
+ingestion, retrieval ─► storage ─► domain
 ```
 
 Thư mục liên quan ở cấp repo:
 
+- [data/registry/registry.yaml](data/registry/registry.yaml): danh mục xe, họ tài liệu và phiên bản (checksum ghim) mà ingest và agent dùng; nạp bằng `python -m scripts.registry import`. `data/reviewed/` chứa dữ kiện đã duyệt (phí, thông số, OCR, hiệu lực).
 - [data/manifest/brochures.yaml](data/manifest/brochures.yaml): brochure PDF riêng; chạy `python -m scripts.scrape brochures`.
 - [data/manifest/manuals.yaml](data/manifest/manuals.yaml): hướng dẫn PDF/HTML; chạy `python -m scripts.scrape manuals collect`.
 - [data/manifest/warranty_books.yaml](data/manifest/warranty_books.yaml): sổ bảo hành PDF; chạy `python -m scripts.scrape warranty collect`.
@@ -97,7 +94,6 @@ Thư mục liên quan ở cấp repo:
 - [evals/datasets/](evals/datasets): bộ câu hỏi ≥10 câu/bộ tài liệu, theo schema trong [docs/EVALUATION.md](docs/course/EVALUATION.md).
 - [evals/results/](evals/results): kết quả Recall@5/MRR@5 theo commit + config.
 
-Cấu trúc trên là phạm vi tuần 1. Module sau tuần 1 chỉ thêm khi đến tuần tương ứng: `ingestion/dedup.py`, `ingestion/pii.py`, `indexing/snapshot.py` (tuần 2); `retrieval/filters.py` (tuần 3); `agent/`, `tools/`, `review/`, `tracing/` (tuần 4–5).
 
 Thu thập nguồn ngoài do `scripts/scape/` quản lý: discovery, HTTP/browser, tải file,
 ghép HTML thành Markdown và cập nhật catalog. Adapter `scripts/scape/inputs.py`
@@ -127,8 +123,7 @@ Mọi lệnh chạy từ thư mục gốc repo; code import theo dạng `from sr
 ```bash
 python -m alembic upgrade head       # Schema documents, chunks, chunk_embeddings, locations
 python -m scripts.ingest --help      # CLI ingestion
-uvicorn src.api.main:app --reload   # API
-streamlit run ui/app.py             # UI (terminal khác), mở http://localhost:8501
+uvicorn src.api.main:app --reload   # API: POST /api/v1/agent/chat
 python -m pytest tests/unit -q       # Không cần DB
 ```
 
@@ -252,13 +247,13 @@ Lần crawl ngày 06/11/2026 đã tải 15/15 trang xe, có 15 HTML và 15 Markd
 được tổng hợp sau crawl; CLI hiện không tự tạo/cập nhật `crawl-report.json`.
 Raw/processed được gitignore nên các kết quả này chỉ có trên máy đã chạy scraper.
 
-## Demo UI
+## Agent
 
-Chạy demo UI không cần DB hay API key (service giả đọc `tests/fixtures/contract/`):
+Luồng dữ liệu đầy đủ ở [Quickstart](docs/QUICKSTART.md). Hỏi agent:
 
 ```bash
-USE_FAKES=1 uvicorn src.api.main:app --reload     # Windows PowerShell: $env:USE_FAKES=1
-streamlit run ui/app.py
+python -m scripts.ask_agent "VF 3 bảo hành bao lâu?" [--debug]
+uvicorn src.api.main:app --reload   # POST /api/v1/agent/chat {"question": "..."}
 ```
 
-UI có 3 tab: **Hỏi đáp** (chat + trạng thái trả lời + nguồn dẫn và bằng chứng), **So sánh truy xuất** (BM25 | Dense | RRF cạnh nhau), **Tài liệu** (upload + danh sách). Quyết định stack UI: [ADR-0002](docs/adr/0002-ui-streamlit.md).
+Mỗi câu hỏi độc lập (không lưu lịch sử). Trace mỗi lượt vẫn ghi vào bảng `traces`.

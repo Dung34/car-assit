@@ -1,0 +1,48 @@
+1. BẬT/TẮT đèn đọc sách bên trái
+2. BẬT/TẮT đèn đọc sách bên phải
+3. BẬT/TẮT tự động đèn nội thất (được nối với cửa
+xe trước)
+4. BẬT/TẮT đèn nội thất
+Đèn đọc sách sẽ tự động tắt sau 30 phút nếu người
+dùng tắt động cơ nhưng vẫn bật đèn.
+Bật và tắt đèn nội thất
+Ấn nút.
+Để tắt hẳn: ấn và giữ nút khoảng 3 giây.
+Bật đèn: ấn nút để bật.
+Đèn đọc sách
+Ấn nút.
+Đèn đọc sách nằm ở hàng ghế trước và sau.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong model
+xe đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia mà một số trang
+bị được mô tả cũng có thể không có sẵn. Điều này
+cũng được áp dụng đối với các chức năng và hệ
+thống an toàn.
+Hệ thống túi khí
+1. Túi khí trước, bên ghế lái
+
+2.	Túi khí bên
+3.	Túi khí bên phụ
+4.	Túi khí rèm
+Túi khí trước
+Túi khí trước giúp bảo vệ người lái và hành khách
+phía trước khỏi các va chạm ở mặt trước mà dây
+đai an toàn không đủ để giúp hành khách tránh
+khỏi chấn thương.
+Do không thể tắt hệ thống túi khí nên
+không để trẻ nhỏ ngồi ở ghế phụ trước.
+Túi khí bên
+Khi có va chạm bên thân xe, túi khí bên giúp bảo
+vệ vùng ngực và đùi hai bên thân.
+Túi khí rèm
+Khi có va chạm bên thân xe, túi khí rèm giúp bảo
+vệ đầu.
+Tác dụng bảo vệ
+Túi khí sẽ không bung ra trong mọi tình huống
+va chạm, ví dụ khi có va chạm nhẹ hoặc va chạm
+đằng sau xe.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

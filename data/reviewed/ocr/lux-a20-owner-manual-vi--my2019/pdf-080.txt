@@ -1,0 +1,51 @@
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong series
+xe đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia mà một số trang
+bị được mô tả cũng có thể không có sẵn. Điều này
+cũng được áp dụng đối với các chức năng và hệ
+thống an toàn.
+Ổ cắm cho hệ thống chẩn đoán lỗi OBD
+Lưu ý
+Ổ cắm cho hệ thống chẩn đoán lỗi
+Chỉ nhà phân phối hoặc xưởng sửa chữa
+vận hành theo tiêu chuẩn của nhà sản
+xuất có nhân viên được đào tạo hoặc ủy
+quyền mới được dùng ổ cắm cho hệ thống
+chẩn đoán lỗi. Nếu không, có thể gây lỗi
+vận hành cho xe.
+
+Vị trí
+Ổ cắm OBD nằm phía bên lái dùng để kiểm tra
+các bộ phận chính trong các hệ thống của xe.
+Hệ thống khí xả
+Đèn cảnh báo sáng: Khí xả biến chất. Kiểm tra xe càng sớm càng tốt.
+Đèn cảnh báo nhấp nháy trong các trường
+hợp sau:
+Điều này cho biết hiện tượng bỏ lửa quá mức trong
+động cơ.
+Giảm tốc độ xe và kiểm tra hệ thống ngay lập tức;
+động cơ bỏ máy nghiêm trọng trong thời gian
+ngắn có thể gây hư hỏng các bộ phận kiểm soát
+khí xả, đặc biệt là bộ trung hòa khí xả.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Hạng mục bảo dưỡng	Kilomet hoặc thời gian theo tháng, tùy điều kiện nào đến trước
+○ Kiểm tra	x1.000 km	8	16	24
+● Thay thế	Thời gian (tháng)	12	24	36
+ĐỘNG CƠ
+Dầu động cơ & Lọc dầu động cơ	●	●	●
+Hệ thống sưởi, làm mát	○	○	○
+	Dung dịch nước làm mát động cơ	Thay thế sau mỗi 100.000 km hoặc 36 tháng
+Ống và đường nối dung dịch làm mát động cơ		○	○	○
+Đường dẫn & đường nối nhiên liệu	○	○	○
+Đai truyền động	Kiểm tra sau mỗi 8.000 km hoặc 12 tháng Thay thế sau mỗi 56.000 km hoặc 36 tháng
+Xích cam	○	○	○
+HỆ THỐNG KHỞI ĐỘNG
+Ắc quy	○	○	○
+Bugi	○	○	●
+HỆ THỐNG KIỂM SOÁT KHÍ XẢ VÀ NHIÊN LIỆU
+Lọc gió động cơ	○	○	●
+Lọc nhiên liệu	○	○	●
+Bộ hấp thụ khí xả & đường ống hơi	○	○	○

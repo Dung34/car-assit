@@ -1,0 +1,44 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 62]
+
+22. Kiểm tra đèn vị trí bên phải
+23. Lỗi đèn lùi xe
+24. Lỗi đèn soi biển số
+25. Kiểm tra đèn báo rẽ trước bên trái
+26. Lỗi đèn báo rẽ sau bên trái
+27. Kiểm tra đèn báo rẽ trước bên phải
+28. Kiểm tra đèn báo rẽ sau bên phải
+35. Thay pin chìa khóa điều khiển từ xa
+36. Khởi động Stabilitrak
+39. Chức năng hỗ trợ lái giảm, lái xe thận trọng
+50. Thiết lập lại nắp capô – xem hướng dẫn sử dụng
+52. Thay đai dẫn động trục cam
+53. Siết chặt nắp chụp xăng/Xe điện
+59. Mở, rồi đóng cửa kính phía người lái
+60. Mở, rồi đóng cửa kính phía hành khách
+61. Mở, rồi đóng cửa kính sau bên trái
+62. Mở, rồi đóng cửa kính sau bên phải
+63. Mở, rồi đóng kính cửa hông với thùng xe
+64. Mở, rồi đóng kính cửa hậu (chỉ phần để đồ)
+65. Có người cố lấy trộm xe
+66. Bảo dưỡng hệ thống báo động trộm
+67. Bảo dưỡng khóa trụ lái
+68. Bảo dưỡng trợ lực lái, lái xe thận trọng
+70. Bảo dưỡng hệ thống cân bằng
+75. Bảo dưỡng hệ thống điều hòa không khí
+78. Bảo dưỡng hệ thống bảo vệ người đi bộ
+79. Dầu động cơ ở mức thấp - thêm dầu
+81. Bảo dưỡng hộp số
+82. Thay dầu động cơ sớm
+84. Công suất động cơ giảm
+89. Bảo dưỡng xe trong thời gian sớm nhất
+94. Sang số để đỗ xe
+95. Bảo dưỡng túi khí
+99. Tắt hệ thống bảo vệ người đi bộ
+120. Giảm tốc độ để điều khiển xuống dốc
+145. Nước rửa kính ở mức thấp - thêm nước
+151. Nhấn ly hợp để khởi động
+174. Điện ắc quy thấp
+
+Chuông cảnh báo
+Mỗi lần chỉ phát một tiếng chuông cảnh báo.
+Chuông cảnh báo chưa thắt dây an toàn được ưu tiên so với bất kỳ chuông cảnh báo nào khác.

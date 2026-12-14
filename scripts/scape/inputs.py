@@ -6,10 +6,10 @@ from pathlib import Path
 import yaml
 
 from scripts.scape.common.catalog import SourceEntry
-from scripts.scape.common.paths import source_path
 from scripts.scape.sales.schema import SalesManifest
 from scripts.scape.warranty.schema import WarrantyManifest
 from src.domain.documents import Document
+from src.ingestion.source_paths import source_path
 
 logger = logging.getLogger(__name__)
 

@@ -1,0 +1,58 @@
+[Đầu trang nguồn: Vận hành và lái xe | 151]
+
+[Biểu tượng tam giác cảnh báo] CHÚ Ý
+Hệ thống giảm hiệu suất vận
+hành khi cảm biến bị che khuất,
+ví dụ: băng tuyết che khuất.
+Hệ thống hỗ trợ đỗ xe có thể hoạt
+động không tốt khi xe chở nặng.
+Áp dụng cho những trường
+hợp đặc biệt nếu có xe cao
+hơn ở khu vực đỗ xe (ví dụ xe
+địa hình, các dòng xe đa dụng,
+xe kéo đầu móc hoặc xe tải).
+Không đảm bảo việc xác định
+vật cản và khoảng cách chính
+xác ở phần trên của những
+phương tiện này.
+Hệ thống có thể cũng không
+phát hiện được những vật có
+tiết diện phản xạ nhỏ như các
+đồ vật có kích thước nhỏ hẹp
+hoặc làm từ chất liệu mềm.
+Hệ thống hỗ trợ đỗ xe không
+phát hiện được vật cản nằm
+ngoài phạm vi cảm biến.
+
+Nhiên liệu
+Nhiên liệu (dùng cho
+động cơ xăng)
+Chỉ sử dụng nhiên liệu không
+chì tuân theo tiêu chuẩn DIN
+EN 228.
+Có thể dùng loại nhiên liệu tiêu
+chuẩn tương đương với ethanol
+có hàm lượng thể tích tối đa 10%.
+Sử dụng nhiên liệu có chỉ số
+octan khuyến cáo. Chỉ số octan
+thấp hơn có thể làm giảm công
+suất động cơ và mô men, đồng
+thời tăng nhẹ mức tiêu thụ
+nhiên liệu.
+
+[Biểu tượng tam giác cảnh báo] CHÚ Ý
+Không dùng nhiên liệu hoặc
+chất phụ gia nhiên liệu có
+chứa hợp chất kim loại như
+phụ gia gốc mangan. Chất
+này có thể làm hỏng động cơ.
+[Biểu tượng tam giác cảnh báo] CHÚ Ý
+Sử dụng nhiên liệu có chỉ số
+octan quá thấp có thể gây
+cháy và làm hỏng động cơ.
+Yêu cầu cụ thể về chỉ số octan
+của động cơ có trong phần
+thông số động cơ. Thông số
+động cơ ➜ T.202. Thông tin có
+thể có trên nhãn dành riêng cho
+từng quốc gia tại nắp đổ xăng.

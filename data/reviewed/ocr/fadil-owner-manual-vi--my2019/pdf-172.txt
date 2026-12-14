@@ -1,0 +1,39 @@
+[Đầu trang nguồn: Chăm sóc xe | 170]
+
+Đặt kìm nhổ cầu chì ở phía trên
+hoặc bên cạnh các loại cầu chì
+và rút cầu chì ra.
+[Biểu tượng tam giác cảnh báo] CẢNH BÁO
+Lắp đặt và sử dụng các loại
+cầu chì không đúng thông số
+kĩ thuật là rất nguy hiểm. Cầu
+chì có thể lỗi và gây ra hỏa
+hoạn. Bạn và những người
+xung quanh có thể bị thương
+và xe có thể bị hư hỏng nặng.
+Hộp cầu chì khoang động cơ
+
+Hộp cầu chì ở phía trước bên
+trái khoang động cơ.
+Gỡ nắp đậy, nâng lên và tháo ra.
+Sau khi thay cầu chì hỏng, đóng
+nắp hộp cầu chì và ấn cho đến
+khi vào khớp.
+Nếu không đóng nắp hộp cầu chì
+đúng cách, có thể gây ra sự cố.
+
+Số | Mạch
+1 | Chốt khóa cửa hậu
+2 | Cảm biến tốc độ đầu ra hộp số
+3 | Khử sương kính sau
+4 | Bộ sấy gương chiếu hậu ngoài
+5 | Cửa nóc
+6 | Mô đun điều khiển hộp số biến thiên vô cấp
+7 | Cảm biến lưu lượng gió
+8 | –
+9 | Van hệ thống chống bó cứng phanh
+10 | Điều khiển điện áp đã điều chỉnh
+11 | Camera lùi
+12 | Mô đun điều khiển điện trung tâm
+
+[Mô tả biên tập hình hộp cầu chì khoang động cơ: đã đối chiếu các nhãn 1–49 và RLY1–RLY12 với ảnh nguồn phóng riêng. Hàng trên có 44, 46, 48; hàng sát đáy có 8, 20, 23, 26. Các nhóm 1–6, 9–12, 13–17, 32–34, 38–39, 40–41 xếp dọc; các nhãn còn lại và relay nằm tại vị trí trong hình nguồn. Không suy dòng điện định mức vì hình này không ghi định mức.]

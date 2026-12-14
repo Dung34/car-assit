@@ -1,0 +1,78 @@
+Nước rửa kính
+Thông tin chung
+Chất chống đông nước rửa kính
+Chất chống đông dễ cháy và có thể gây
+thương tích nếu không được sử dụng
+đúng cách.
+Vì vậy, để chất chống đông cách xa các
+nguồn đánh lửa.
+Để chất chống đông trong hộp đựng kín
+ban đầu và cách xa tầm với của trẻ nhỏ.
+Tuân theo các lưu ý và chỉ dẫn trên hộp
+đựng.
+Bình chứa nước rửa kính
+Thêm nước rửa kính
+Chỉ thêm nước rửa khi động cơ mát, sau đó
+đóng kín nắp bình chứa để ngăn nước rửa
+tiếp xúc với các chi tiết nóng của động cơ.
+Nước rửa kính bị đổ ra có thể gây hỏa hoạn
+và thương tích.
+
+Tất cả các vòi phun nước rửa đều lấy nước từ một
+bình chứa.
+Đổ vào bình chứa hỗn hợp dung dịch nước rửa
+kính chắn gió cô đặc và nước tinh khiết nếu cần
+thiết, bổ sung thêm chất chống đông theo khuyến
+nghị của nhà sản xuất.
+Pha nước rửa kính theo đúng tỷ lệ được khuyến
+cáo trước khi đổ vào bình chứa.
+Không thêm nước rửa kính chắn gió cô đặc và
+chất chống đông chưa pha loãng và không đổ
+nước tinh khiết vào bình chứa, nếu không có thể
+làm hỏng hệ thống gạt nước.
+Không pha trộn nước rửa kính của nhiều nhà sản
+xuất, nếu không có thể gây tắc vòi phun nước rửa
+kính chắn gió.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Đổ vào bình chứa tối thiểu: 1 lít.
+Hộp số tự động Steptronic
+Vị trí cần số
+D: số tiến, vị trí tự động
+Vị trí số dùng trong điều kiện lái xe thông thường.
+Có thể tiến lên mọi số.
+R: số lùi
+Chỉ cài khi xe đã đứng yên.
+N: Số trung gian
+Sử dụng khi rửa xe tự động, để xe có thể lăn
+Khi tắt khóa điện, →T.53, xe tự động cài cần số
+vị trí P.
+P: Đỗ xe
+Chỉ cài khi xe đứng yên. Các bánh xe sẽ bị khóa
+Xe tự động vào số P khi:
+Ngắt động cơ khi xe đang ở chế độ chờ, hoặc
+tắt khóa điện khi xe đang ở số R hoặc D.
+»	Khi tắt khóa điện, nếu đang cài cần số vị trí N.
+»	Nếu dây đai an toàn được tháo khóa, cửa bên
+lái mở và không nhấn bàn đạp phanh trong
+khi xe đang đứng yên và đã cài vị trí D hoặc R.
+
+Trước khi ra khỏi xe, đảm bảo xe ở vị trí cần số P
+trên hộp số tự động. Nếu không xe có thể tự lăn
+bánh.
+Chế độ tăng tốc tức thời
+Nhấn bàn đạp ga đến hết hành trình tại vị trí bướm
+ga mở hoàn toàn.
+Cài vị trí cần số
+» Khi xe đứng yên và không nhấn bàn đạp
+phanh, không thể cài số khác khi xe đang cài
+số P.
+»	Khi xe đứng yên, nhấn bàn đạp phanh trước
+khi chuyển ra khỏi vị trí P hoặc N, nếu không
+sẽ không thể thực hiện lệnh sang số: Xe vẫn ở
+trạng thái khóa sang số.
+Nhấn bàn đạp phanh cho đến khi bắt đầu
+lái xe
+Để ngăn không cho xe chạy sau khi chọn
+số, duy trì áp lực lên bàn đạp phanh cho
+đến khi sẵn sàng khởi động.

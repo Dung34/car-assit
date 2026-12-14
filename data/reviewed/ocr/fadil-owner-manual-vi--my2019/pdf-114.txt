@@ -1,0 +1,74 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 112]
+
+Thư mục:
+1. Chạm để xem thư mục trên
+USB.
+2. Chạm vào một thư mục để
+xem danh sách tất cả các tệp.
+3. Chạm vào một tệp trong
+danh sách để bắt đầu phát lại.
+Podcast:
+Chạm để xem các podcast trên
+USB và xem danh sách các tập
+của podcast đó.
+Sách âm thanh:
+1. Chạm để xem các sách âm
+thanh trên USB.
+2. Chạm vào một cuốn sách
+âm thanh để xem danh
+sách các chương.
+3. Chạm vào một chương trong
+danh sách để bắt đầu phát.
+Đặt tên và Hệ thống tệp
+Các hệ thống tệp được USB hỗ trợ:
+« FAT32
+« HFS+
+
+Các bài hát, nghệ sỹ, album và
+thể loại lấy từ thông tin các tệp
+bài hát và chỉ hiển thị nếu có.
+Radio hiển thị tên tệp là tên bài
+hát nếu không có thông tin về
+bài hát đó.
+Lưu trữ và mở lại đa phương
+tiện ưa thích
+Để lưu trữ đa phương tiện ưa
+thích, chạm vào Trình duyệt để
+hiển thị danh sách đa phương
+tiện.
+Chọn một trong các tùy chọn
+Trình duyệt sau đây để lưu ưa
+thích:
+Playlists ( Danh sách phát):
+Chạm vào ☆ bên cạnh bất cứ
+danh sách phát nào để lưu danh
+sách phát đó vào mục ưa thích.
+Chạm vào mục ưa thích đã lưu
+để mở lại danh sách phát ưa
+thích. Bài hát đầu tiên trong
+danh sách phát sẽ bắt đầu phát.
+
+Artists (Nghệ sỹ): Chạm vào ☆
+bên cạnh bất cứ nghệ sỹ nào
+để lưu nghệ sỹ đó vào mục ưa
+thích. Chạm mục ưa thích đã
+lưu để mở lại một nghệ sỹ ưa
+thích. Bài hát đầu tiên trong
+danh sách của nghệ sỹ đó sẽ
+bắt đầu phát.
+Songs (Bài hát): Chạm vào ☆
+bên cạnh bất cứ bài hát nào để
+lưu bài hát đó vào mục ưa thích.
+Chạm vào mục ưa thích đã lưu
+để mở lại bài hát ưa thích.
+Albums: Chạm vào ☆ bên cạnh
+bất cứ album nào để lưu album
+đó vào mục ưa thích. Chạm vào
+mục ưa thích đã lưu để mở lại
+album ưa thích. Bài hát đầu tiên
+trong danh sách album sẽ bắt
+đầu phát.
+Genres (Thể loại): Chạm vào ☆
+bên cạnh bất cứ thể loại nào để
+lưu thể loại đó vào mục ưa thích.
+Chạm vào mục ưa thích đã lưu

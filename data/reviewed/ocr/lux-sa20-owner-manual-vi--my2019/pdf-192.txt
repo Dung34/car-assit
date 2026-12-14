@@ -1,0 +1,8 @@
+Mức tiêu thụ nhiên liệu
+| | Chu trình đô thị cơ bản | Chu trình đô thị phụ | Chu trình tổng hợp |
+|---|---|---|---|
+| LUX SA2.0/X7B2ALAVN* | 15,81 Lít/100km | 8,01 Lít/100km | 10,92 Lít/100km |
+| LUX SA2.0/X7B2ALRVN** | 10,46 Lít/100km | 7,18 Lít/100km | 8,39 Lít/100km |
+*Theo số GCN:19KDR/000043 được chứng nhận bởi Cục Đăng Kiểm Việt Nam
+**Theo số GCN:19KDR/000044 được chứng nhận bởi Cục Đăng Kiểm Việt Nam
+192

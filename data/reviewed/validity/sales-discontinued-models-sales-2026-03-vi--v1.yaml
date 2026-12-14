@@ -1,0 +1,57 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-discontinued-models-sales-2026-03-vi--v1
+checksum_sha256: db7cad9900427a31551d06edbfb662077eba908da587127b955b80b76b073a06
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-4bc4aa993d1c
+  section: 1. Giảm giá
+  valid_from: '2026-03-07'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models:
+  - Minio Green
+  - EC Van
+  date_precision: day
+  evidence:
+    page: 1
+    text: Minio Green/ EC Van 6.000.000 VN Đ Từ ngày 07/03/2026 đến khi có thông báo mới theo ngày
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-9a680dd0295c
+  section: 1. Giảm giá
+  valid_from: '2026-01-05'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models:
+  - VF 3
+  date_precision: day
+  evidence:
+    page: 1
+    text: VF 3 10.000.000 VNĐ Từ ngày 05/01/2026 đến khi có thông báo mới theo ngày
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-9b1902121e4a
+  section: 2. Tặng 2 năm bảo hiểm có quy đổi tiền mặt
+  valid_from: '2025-12-13'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: '- Tặng 2 năm bảo hiểm vật chất. Gói bảo hiểm Từ ngày 13/12/2025 đến khi có thông báo mới.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-ade8e80ec42b
+  section: '2. 2. Chính sách bán hàng cho xe VIN 2022, VIN 2023, VIN 2024:'
+  valid_from: '2025-07-14'
+  valid_to: null
+  end_condition: until_further_notice
+  date_basis: purchase_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: Thời gian áp dụng cho Khách hàng mua xe từ ngày 14/07/2025 đến khi có thông báo mới.
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.

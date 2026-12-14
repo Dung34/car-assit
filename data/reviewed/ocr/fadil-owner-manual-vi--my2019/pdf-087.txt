@@ -1,0 +1,71 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 85]
+
+thích, và do kết nối với đầu đọc
+bộ nhớ hoặc bộ chia cổng USB
+không được hỗ trợ. Vui lòng
+kiểm tra hoạt động của thiết bị
+trong xe trước khi sử dụng.
+Khi kết nối các thiết bị như đầu
+phát nhạc MP3 hoặc máy ảnh
+kỹ thuật số qua ổ di động, thiết
+bị có thể không hoạt động
+bình thường.
+Không rút thiết bị lưu trữ USB
+khi đang phát dữ liệu.
+Làm vậy có thể làm hư hại
+hoặc ảnh hưởng tới hiệu suất
+của thiết bị.
+Ngắt kết nối thiết bị lưu trữ
+USB khi khóa điện của xe tắt.
+Nếu khóa điện mở trong khi
+thiết bị lưu trữ USB vẫn đang
+kết nối, thiết bị có thể bị hư hại
+hoặc không hoạt động bình
+thường.
+
+[Biểu tượng tam giác cảnh báo] CHÚ Ý
+Chỉ cắm thiết bị lưu trữ USB
+vào xe để phát nhạc.
+Bạn không nên dùng đầu cắm
+USB của xe để sạc thiết bị có ổ
+cắm USB vì nhiệt lượng phát
+ra khi sử dụng đầu cắm USB
+có thể gây hư hại hoặc ảnh
+hưởng tới hoạt động của sản
+phẩm.
+„ Khi thiết bị USB được chia
+thành nhiều phân vùng, chỉ
+những tệp tin ở phân vùng
+đầu tiên mới có thể được phát
+dưới dạng tệp nhạc. Đây là lí
+do nên lưu các tệp nhạc muốn
+phát trong phân vùng đầu tiên
+của thiết bị. Các tệp nhạc trên
+một số thiết bị lưu trữ USB
+nhất định cũng có thể không
+phát được như bình thường
+nếu USB đó được chia thành
+nhiều phân vùng ổ đĩa khác
+
+nhau bên trong.
+« Không thể phát được các tệp
+nhạc áp dụng DRM ( Quản lý
+quyền kỹ thuật số).
+« Sản phẩm này có thể hỗ trợ
+thiết bị lưu trữ USB có dung
+lượng lên tới 16 GB với giới hạn
+là 6.000 tệp, 100 thư mục và 8
+cấu trúc cấp thư mục. Chúng
+tôi không thể đảm bảo hoạt
+động bình thường của các
+thiết bị lưu trữ vượt quá giới
+hạn này.
+- Nếu thời gian tải thiết bị lâu
+hơn bình thường, hãy định
+dạng USB thành dạng FAT
+16/32 rồi mới sử dụng.
+Chú ý khi sử dụng các tệp
+nhạc USB
+« Các tệp nhạc bị hỏng có thể bị
+ngắt trong khi phát lại hoặc có
+thể không phát được.

@@ -1,0 +1,20 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 45]
+
+Cần gạt nước kính chắn gió/Rửa kính
+Cần gạt nước kính chắn gió
+HI: Gạt liên tục, tốc độ nhanh.
+LO: Gạt liên tục, tốc độ thấp.
+[Biểu tượng gạt kính gián đoạn]: Hoạt động gián đoạn.
+OFF: Tắt hệ thống.
+1x: Chức năng sương mù.
+Để gạt từng cái một khi tắt gạt nước kính chắn gió, nhấn cần xuống vị trí 1x.
+Không sử dụng chức năng này nếu kính chắn gió bị đóng băng. Tắt chức năng này khi rửa xe.
+
+Rửa kính chắn gió
+Kéo cần điều khiển. Nước rửa kính được xịt lên kính chắn gió và cần gạt sẽ gạt vài lần.
+
+Cần gạt nước kính sau/Rửa kính
+Nhấn công tắc chuyển đổi để kích hoạt cần gạt nước kính sau:
+• Vị trí phía trên: Khoảng cách gạt ngắn
+• Vị trí phía dưới: Khoảng cách gạt dài
+• Vị trí ở giữa: Tắt

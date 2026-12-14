@@ -1,0 +1,17 @@
+Menu điện thoại
+Quay số
+Hình dưới đây cho biết chế độ xem tiêu chuẩn của mục Quay số.
+[Hình minh họa màn hình quay số và các nút:Dial;Recents;Contacts;BT settings]
+Từ màn hình Quay số, bạn có thể truy cập 3 chức năng khác nhau:
+Cuộc gọi gần đây
+Trong cài đặt cuộc gọi gần đây, bạn sẽ thấy các cuộc gọi đã thực hiện trong điện thoại. Có thể chuyển giữa hai tùy chọn.
+Tất cả cuộc gọi
+Bạn có thể xem toàn bộ cuộc gọi đã thực hiện.
+Cuộc gọi nhỡ
+Bạn có thể xem các cuộc gọi không trả lời.
+Danh bạ
+Cập nhật
+Cập nhật danh bạ từ điện thoại trong thiết bị đa phương tiện.
+Cài đặt Bluetooth
+Tham khảo Bluetooth trong sách Hướng dẫn sử dụng → T.205.
+209

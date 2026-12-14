@@ -1,6 +1,6 @@
 # Fixture retrieval
 
-Dữ liệu **giả lập** (không phải nội dung tài liệu VinFast thật), prefix `fx-`, cho unit test của tokenizer, BM25 và RRF. Schema `Chunk` theo [DATA-CONTRACT](../../../docs/DATA-CONTRACT.md); fixture dùng chung giữa các module vẫn ở [`../contract/`](../contract/README.md).
+Dữ liệu **giả lập** (không phải nội dung tài liệu VinFast thật), prefix `fx-`, cho unit test của tokenizer, BM25 và RRF. Schema `Chunk` theo [DATA](../../../docs/DATA.md); fixture dùng chung giữa các module vẫn ở [`../contract/`](../contract/README.md).
 
 `chunks.jsonl` gồm 28 chunk, 6 tài liệu. Mỗi tài liệu tiếng Việt có một bản tiếng Anh song song: cùng nội dung, cùng trang hoặc mục, cùng thứ tự `seq` (vd. `manual-vi#…#00004` và `manual-en#…#00004` đều là AUTO HOLD).
 

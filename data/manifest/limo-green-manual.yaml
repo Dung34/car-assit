@@ -1,0 +1,15 @@
+# Hướng dẫn sử dụng Limo Green, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+sources:
+  - doc_id: limo-green-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast Limo Green
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=Limo%20Green&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: Limo Green
+    model_year: 2026
+    vehicle_group: MPV
+    language: vi
+    checksum_sha256: a25a88d68181f5ff80590ee77765424ba85cacb744cc78b9dd8c595e6b0d671c
+    retrieved_at: "2026-11-09T09:26:48+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

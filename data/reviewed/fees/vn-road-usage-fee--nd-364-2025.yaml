@@ -1,0 +1,43 @@
+doc_id: vn-road-usage-fee--nd-364-2025
+checksum_sha256: 165bfca004faf31f022288445ea358212f748e701f1ebb222fa5ff221c6cef33
+doc_family: vn-road-usage-fee--nd-364-2025
+reviewed_by: Duong
+extractor_version: manual-fee-v1
+valid_from: '2026-01-01'
+fee_rules:
+- source_locator: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/364-ndcp.signed.pdf#page=15
+  source_quote: 'Phụ lục I, 1. Mức thu phí (nghìn đồng), cột 12 tháng: 1 Xe chở người đến 8 chỗ (không
+    kể chỗ của người lái xe) không hoạt động kinh doanh vận tải: 1.560'
+  from_image: true
+  fee_type: road_maintenance_fee_1y
+  vehicle_class: passenger_lt6
+  calc: fixed_vnd
+  amount_vnd: 1560000
+  valid_from: '2026-01-01'
+- source_locator: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/364-ndcp.signed.pdf#page=15
+  source_quote: 'Phụ lục I, 1. Mức thu phí (nghìn đồng), cột 12 tháng: 1 Xe chở người đến 8 chỗ (không
+    kể chỗ của người lái xe) không hoạt động kinh doanh vận tải: 1.560'
+  from_image: true
+  fee_type: road_maintenance_fee_1y
+  vehicle_class: passenger_6_9
+  calc: fixed_vnd
+  amount_vnd: 1560000
+  valid_from: '2026-01-01'
+- source_locator: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/364-ndcp.signed.pdf#page=15
+  source_quote: 'Phụ lục I, 1. Mức thu phí (nghìn đồng), cột 12 tháng: 2 ... xe tải, xe chuyên dùng có
+    khối lượng toàn bộ dưới 4.000 kg ...: 2.160'
+  from_image: true
+  fee_type: road_maintenance_fee_1y
+  vehicle_class: cargo_van
+  calc: fixed_vnd
+  amount_vnd: 2160000
+  valid_from: '2026-01-01'
+- source_locator: https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/01/364-ndcp.signed.pdf#page=15
+  source_quote: 'Phụ lục I, 1. Mức thu phí (nghìn đồng), cột 12 tháng: 2 ... xe tải, xe chuyên dùng có
+    khối lượng toàn bộ dưới 4.000 kg ...: 2.160'
+  from_image: true
+  fee_type: road_maintenance_fee_1y
+  vehicle_class: pickup
+  calc: fixed_vnd
+  amount_vnd: 2160000
+  valid_from: '2026-01-01'

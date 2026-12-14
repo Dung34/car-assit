@@ -10,9 +10,9 @@ from pathlib import Path
 import yaml
 
 from scripts.scape.common.catalog import SourceEntry, write_source_manifest
-from scripts.scape.common.paths import source_path
 from scripts.scape.sales.schema import SalesManifest, load_sales_manifest
 from src.core.config import get_settings
+from src.ingestion.source_paths import source_path
 
 from . import discovery, download
 

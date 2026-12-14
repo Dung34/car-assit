@@ -1,10 +1,10 @@
-"""Exception dùng chung cho toàn app. `code` khớp ErrorBody.code của API v1."""
+"""Exception dùng chung cho toàn app. `code` là `error.code` trong body lỗi của API v1."""
 
 from __future__ import annotations
 
 
 class AppError(Exception):
-    """Lỗi có mã theo DATA-CONTRACT mục 6; API map `code` sang HTTP status."""
+    """Lỗi có mã theo docs/DATA.md mục 9; API map `code` sang HTTP status."""
 
     code = "internal"
     status_code = 500
@@ -36,3 +36,15 @@ class RetrievalError(AppError):
 
     code = "retrieval_error"
     status_code = 502
+
+
+class NotFound(AppError):
+    code = "not_found"
+    status_code = 404
+
+
+class Conflict(AppError):
+    """Thao tác trùng hoặc trái trạng thái hiện tại (vd. upload file đã có ở phiên bản khác)."""
+
+    code = "conflict"
+    status_code = 409

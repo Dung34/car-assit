@@ -1,0 +1,63 @@
+Kiểm tra lực siết của các bu lông
+Vì sự an toàn của bạn, hãy kiểm tra lực siết
+của các bu lông bằng cờ lê hiệu chuẩn;
+các bu lông siết không đủ lực có thể gây
+nguy hiểm.
+2. Để bánh xe hỏng trong khoang hành lý phía sau.
+3. Kiểm tra áp suất lốp và điều chỉnh nếu cần.
+4. Khởi động lại hệ thống giám sát áp suất lốp
+→T.86
+5. Sửa chữa lốp hỏng càng sớm càng tốt.
+MH Lái xe với lốp dự phòng
+Lưu ý vận tốc khi lái xe với lốp dự phòng
+Lái xe cẩn thận và không vượt quá 80 km/h; nếu
+không, có thể làm giảm độ ổn định khi phanh,
+quãng đường phanh lớn hơn.
+Chỉ lắp một lốp dự phòng
+Chỉ có thể lắp một lốp dự phòng. Tiến
+hành sửa chữa và lắp bánh xe nguyên bản
+nhanh nhất có thể; nếu không, có nguy cơ
+mất an toàn.
+
+Sửa chữa nhanh lốp bị xì hơi
+Biện pháp an toàn
+Đỗ xe trên bề mặt bằng phẳng chắc chắn và
+xa các phương tiện giao thông khác.
+Bật đèn cảnh báo nguy hiểm.
+Kích hoạt phanh tay để xe không bị trôi đi.
+Khóa vô lăng thẳng về phía trước.
+Tất cả người ngồi trên xe ra khỏi khu vực
+nguy hiểm, ví dụ: phía sau hàng rào an toàn
+trên đường.
+» Nếu có thể, dựng biển cảnh báo ở khoảng
+cách phù hợp.
+Hệ thống sửa chữa nhanh
+HB Nguyên tắc
+Hệ thống sửa chữa nhanh có thể vá nhanh lốp hư
+hỏng nhẹ để xe tiếp tục hành trình. Keo dán lốp
+được bơm vào trong lốp, vá phần lốp hỏng từ bên
+trong. Có thể sử dụng bơm để kiểm soát áp suất lốp.
+Tổng quan
+Thực hiện theo hướng dẫn sử dụng hệ thống
+sửa chữa nhanh trên hộp bơm lốp và keo dán.
+» Hệ thống sửa chữa nhanh có thể không hiệu
+quả với các hư hỏng lốp rộng khoảng 4mm.
+» Liên hệ nhà phân phối, đại lý bảo dưỡng ủy
+
+[Trang sách 169 — Thay thế phụ tùng]
+quyền khác hoặc xưởng sửa chữa khi không sửa được lốp.
+- Nếu có thể, hãy để lại vật thể lạ trong lốp.
+- Bóc nhãn giới hạn tốc độ trên keo dán lốp và dán vào vô lăng.
+- Keo dán lốp có thể làm hư hại chi tiết điện trên bánh RDC. Trong trường hợp này, hãy thay thế các chi tiết điện sớm nhất có thể.
+Sử dụng bộ sửa chữa lốp xì hơi
+[Hình minh họa các bước 1–6: xem ảnh PDF gốc; không xem ký tự OCR rời trong hình là một câu hướng dẫn độc lập.]
+Khi thấy cảnh báo áp suất lốp xuất hiện trên màn hình cụm táp lô hoặc phát hiện ra dấu hiệu lốp bị xì hơi. Bạn cần đỗ xe vào lề đường và làm theo chỉ dẫn sau:
+1. Tại vị trí lốp bị xì hơi:
+- Tiến hành bơm lốp không quá 2 bar hoặc 4-6 phút. Sau đó, di chuyển xe để xoay lốp sao cho vị trí bị xì hơi được phát hiện tại vị trí 9h đến 15h.
+- Cài số P. Dùng dụng cụ để rút vật gây xì hơi ra khỏi lốp (đinh, vít,...)
+2. Kết nối đường cao áp của bơm vào đầu của bình keo vá lốp (hình 2). Sau đó, lắp đầu nối của bình keo vá lốp vào đầu van của lốp xe đang bị xì hơi.
+3. Bật khóa điện và khởi động động cơ. Kết nối bơm với ổ điện 12V trên xe. Nhấn nút khởi động bơm và bơm đến khi áp suất lốp đạt khoảng 2 bar hoặc trong khoảng từ 4-6 phút (hình 3).
+4. Tạm thời tháo bơm và keo vá lốp ra. Đặt tạm vào khoang để đồ phía sau (hình 4).
+5. Tiếp tục lái xe tiếp khoảng 3 km. Sau đó dừng lại kiểm tra áp suất lốp (hình 5).
+6. Sử dụng bơm để điều chỉnh áp suất lốp về áp suất tiêu chuẩn. Sau khi điều chỉnh áp suất lốp, thiết lập lại cảnh báo áp suất lốp ở màn hình cụm táp lô (→T.86). Lái xe đến đại lí hoặc trạm dịch vụ gần nhất để kiểm tra thay thế lốp hư hỏng (hình 6).
+Lưu ý: Bình keo vá lốp nên thay thế sau mỗi lần sử dụng

@@ -1,0 +1,14 @@
+Khu vực khoang lái
+Hệ thống điều khiển chiếu sáng
+1. Bật đèn sương mù phía sau
+2. Bật đèn sương mù phía trước
+3. Bật/Tắt đèn cốt tự động → T.82
+4. Tắt đèn
+5. Bật đèn báo đỗ xe
+6. Bật đèn cốt
+7. Điều chỉnh phạm vi chiếu sáng của đèn pha
+8. Mở cửa hậu
+9. Camera toàn cảnh
+10. HDC Hệ thống hỗ trợ xuống dốc
+11. Sưởi vô lăng(tính năng này chỉ áp dụng cho một số thị trường)
+12

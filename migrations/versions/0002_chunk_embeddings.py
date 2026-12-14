@@ -1,4 +1,4 @@
-"""Tạo bảng chunk_embeddings (pgvector) cho dense retrieval, theo DATA-CONTRACT mục 3.4.
+"""Tạo bảng chunk_embeddings (pgvector) cho dense retrieval, theo docs/DATA.md mục 5.
 
 Nối sau ingestion_v2_sections để chỉ có một head, không cần merge revision.
 Tuần 1 quét toàn bảng nên chưa tạo index HNSW.

@@ -1,0 +1,34 @@
+Màn hình
+Khu vực 4 có thể thể hiện các đèn hiển thị như
+sau:
+Chế độ ưu tiên lực kéo
+Hệ thống Khởi động - Dừng động cơ tự
+động
+Hệ thống nhắc cài dây đai an toàn
+Hệ thống kiểm soát hành trình
+Hệ thống hỗ trợ đổ đèo
+Hệ thống tự động kiểm tra
+Khái niệm
+Hệ thống tự động kiểm tra sẽ theo dõi các tính
+năng trong xe và cảnh báo cho lái xe tình trạng lỗi
+trong hệ thống được theo dõi
+Màn hình hiển thị thông báo lỗi kết hợp với đèn
+báo hoặc đèn cảnh báo và tin nhắn bằng chữ
+trong cụm đồng hồ.
+
+Ngoài ra, sẽ có thể phát tín hiệu âm thanh và
+thông báo bằng chữ trên màn hình điều khiển
+Đèn chỉ báo/Đèn cảnh báo
+Chỉ báo và đèn cảnh báo trong cụm đồng hồ có
+thể cùng sáng lên với màu sắc khác nhau.
+Khi khởi động động cơ hoặc bật khóa khởi động,
+một số đèn chức năng sẽ sáng lên và chỉ sáng tạm
+thời sau một thời gian nhất định
+Tổng quan: Đèn chỉ báo/Đèn cảnh báo
+Biểu tượng tính năng hoặc hệ thống
+Đèn báo rẽ
+Phanh tay
+Đèn sương mù phía sau
+Đèn sương mù phía trước
+Đèn pha
+72

@@ -125,8 +125,7 @@ def main() -> int:
         "working_tree_dirty": dirty,
         "retrieval_run_commit": None,
         "provenance_note": (
-            "RunRecord không lưu commit/model của lúc chạy; "
-            "không suy ra từ HEAD hiện tại."
+            "RunRecord không lưu commit/model của lúc chạy; " "không suy ra từ HEAD hiện tại."
         ),
         "dataset": str(args.questions),
         "dataset_sha256": digest(args.questions),

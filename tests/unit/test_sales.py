@@ -9,12 +9,12 @@ import pytest
 import yaml
 
 from scripts import collect_sales_policies, extract_sales_policy_validity
-from scripts.scape.common.paths import source_path
 from scripts.scape.inputs import load_manifest
 from scripts.scape.sales import cli as sales
 from scripts.scape.sales import discovery
 from scripts.scape.sales.schema import ROOT_URL, SalesManifest, load_sales_manifest
 from scripts.scrape import main
+from src.ingestion.source_paths import source_path
 
 URI = "https://static-cms-prod.vinfastauto.com/synthetic-policy.pdf"
 CAR_PAGE = ROOT_URL + "/cho-xe-oto/2026"

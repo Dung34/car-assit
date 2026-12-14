@@ -1,0 +1,64 @@
+[Đầu trang nguồn: Chăm sóc xe | 159]
+
+change) ( thay dầu) hiển thị trên
+Hệ thống trung tâm thông tin
+cho người lái ( DIC).
+Hãy thay dầu sớm nhất có thể
+trong vòng 1.000 km (600 dặm)
+tiếp theo.
+Nếu lái xe trong điều kiện tối ưu,
+hệ thống kiểm soát tuổi thọ dầu
+có thể hiển thị thời gian không
+cần thay dầu lên tới 1 năm. Phải
+thay dầu động cơ và bộ lọc ít
+nhất 1 lần mỗi năm và phải cài
+đặt lại hệ thống mỗi lần thay.
+Hãy để nhân viên dịch vụ được
+đào tạo của đại lý thực hiện
+công việc này và cài đặt lại hệ
+thống cho xe. Ngoài ra, thường
+xuyên kiểm tra để biết chính
+xác mực dầu động cơ trong
+khoảng thời gian chờ thay dầu.
+Nếu hệ thống vô tình bị cài đặt
+lại, phải thay dầu sau mỗi 5.000
+km (3.000 dặm) kể từ lần thay
+
+dầu gần nhất.
+Sau khi thay dầu, cài lại hệ
+thống theo dõi tuổi thọ dầu.
+Chúng tôi khuyến cáo người
+dùng liên hệ đại lý ủy quyền.
+Cách cài đặt lại hệ thống
+kiểm soát tuổi thọ dầu
+động cơ
+Cài đặt lại hệ thống mỗi lần thay
+dầu động cơ để hệ thống có thể
+tính toán thời điểm thay dầu
+tiếp theo.
+1. Xoay chìa khóa khởi động
+sang vị trí ON khi động cơ tắt.
+
+2. Dùng nút MENU và bánh
+xe điều khiển trên cần gạt
+đèn báo rẽ, cuộn cho tới
+mục Engine oil life ( tuổi thọ
+dầu động cơ) trên Hệ thống
+trung tâm thông tin cho
+người lái (DIC).
+3. Bấm nút SET/CLEAR để cài
+lại thời gian hữu dụng còn
+lại của dầu về 100%.
+4. Xoay chìa khóa về OFF.
+Lưu ý không cài đặt lại màn
+hình hiển thị tuổi thọ dầu
+trừ khi thay dầu. Hệ thống sẽ
+không thể cài đặt lại chính xác.
+Nếu xuất hiện mã thông báo xe
+82 (Thay dầu động cơ sớm) hoặc
+[biểu tượng dầu] (oil change) (thay dầu) trong
+Hệ thống trung tâm thông
+tin cho người lái (DIC) khi khởi
+động xe, hệ thống kiểm soát
+tuổi thọ dầu động cơ chưa được
+cài đặt lại. Lặp lại quy trình trên.

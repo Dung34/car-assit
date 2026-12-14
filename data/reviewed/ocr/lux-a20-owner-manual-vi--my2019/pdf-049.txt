@@ -1,0 +1,91 @@
+đường, có thể rơi vào điểm mù của cảm biến
+trước hoặc sau một hồi âm báo liên tiếp.
+Cảnh báo sai
+PDC có thể phát cảnh báo trong các trường hợp
+dưới đây cho dù không phát hiện chướng ngại vật
+nào trong phạm vi dò:
+>	Khi trời mưa to.
+Khi cảm biến bị bẩn hoặc bị đóng băng.
+Khi cảm biến bị phủ tuyết.
+Trên bề mặt đường gồ ghề.
+Trên các bề mặt không bằng phẳng như va
+chạm về tốc độ.
+Trong các tòa nhà lớn có tường vuông góc và
+phẳng như trong các ga-ra ngầm.
+Khi xả khí mạnh.
+»	Do các nguồn siêu âm khác như máy quét,
+máy lau bằng hơi nước cao áp hoặc đèn neon.
+Chế độ kéo
+Nếu xe có bộ phận kéo, khu vực dò và cảnh báo
+phía đuôi xe sẽ được đẩy xa hơn bằng chiều dài
+kéo moóc để điều chỉnh nguy cơ va phải chướng
+ngại vật bởi chính đầu kéo.
+Nếu bộ phận kéo dò được đầu kéo, chức năng hỗ
+trợ đỗ xe PDC sẽ ngừng hoạt động, đèn PDC sẽ
+
+nhấp nháy và khu vực phía sau của Cảnh báo sẽ
+hiện màu xám.
+Lỗi
+Hệ thống hiện thông báo Kiểm tra.
+Phạm vi cảm biến được thể hiện là khu vực bị bôi
+đen trên Màn hình hiển thị.
+PDC không hoạt động. Cần kiểm tra lại hệ thống.
+Để đảm bảo sự hoạt động của toàn bộ hệ thống:
+»	Giữ cho bộ phận cảm biến sạch sẽ và không
+bị đóng băng.
+» Không dán bất kỳ hình dán nào lên bộ cảm
+biến.
+»	Khi rửa xe bằng vòi cao áp, không xịt vào cảm
+biến quá lâu và giữ khoảng cách tối thiểu là
+30 cm.
+Hệ thống quan sát quanh xe
+Khái niệm
+Hệ thống quan sát quanh xe bao gồm hệ thống:
+camera phía sau, camera phía trước và 2 camera
+quan sát 2 bên hỗ trợ lái xe khi đỗ, di chuyển xe tại
+những khu vực ra vào hoặc nút giao phức tạp.
+Camera sau →T.97; Camera toàn cảnh →T.98
+
+Camera sau
+Khái niệm
+Camera sau hỗ trợ khi đỗ xe hoặc lùi xe. Khu vực
+phía sau xe hiện trên màn hình giống như hình
+ảnh được phản chiếu trong gương.
+Gợi ý
+Kiểm tra tình hình giao thông xung quanh
+xe bằng mắt thường. Nếu không, có thể
+xảy ra tai nạn do người tham gia giao
+thông hoặc những vật thể nằm ngoài khu
+vực quan sát của camera.
+Tổng quan
+Camera
+Thấu kính camera được đặt ở tay cầm của nắp cốp
+xe. Chất lượng hình ảnh có thể kém đi do bụi bẩn.
+Lau thấu kính →T.181.
+Bật/Tắt
+Bật tự động
+Khi động cơ đang hoạt động, vào số lùi (R)
+Hình ảnh thu được từ camera phía sau sẽ hiện
+lên nếu hệ thống quan sát quanh xe đã được bật
+trước đó.
+
+Hệ thống tự động tắt khi tiến xe
+Hệ thống sẽ tự động tắt màn hình quan sát phía
+sau khi tiến xe nếu khoảng cách đến vật cản phía
+sau trên 50 m, hoặc tốc độ vượt quá 15 km/h.
+Bật lại nếu cần thiết.
+Hệ thống tự động tắt khi lùi xe
+Hệ thống sẽ tự động tắt màn hình quan sát phía
+sau khi lùi xe nếu tốc độ xe vượt quá 15 km/h, và sẽ
+tự động bật lại nếu tốc độ dưới 10 km/h.
+Hiển thị trên màn hình điều khiển
+Các yêu cầu chức năng
+» Camera sau được bật lên.
+» Nắp cốp đã đóng hoàn toàn
+Lộ trình
+Được thể hiện trên hình ảnh của camera sau
+khi hiện khu vực phía sau.
+»	Giúp bạn ước chừng khoảng trống cần thiết
+để đỗ xe và điều khiển xe trên đường dốc.
+Độc lập với góc bẻ lái hiện tại và được điều
+chỉnh liên tục theo di chuyển của vô lăng.

@@ -1,0 +1,52 @@
+Nhiệt độ dung dịch nước làm mát
+» Động cơ nguội: kim chỉ ở mức nhiệt độ thấp:
+Lái xe được ở tốc độ xe và động cơ vừa phải
+Nhiệt độ hoạt động bình thường: kim chỉ ở
+giữa hoặc nửa trái của màn hình nhiệt độ
+Động cơ nóng: kim chỉ ở phần trên của mức
+nhiệt độ. Màn hình hiển thị thông báo kiểm tra.
+
+Nếu dung dịch nước làm mát và động cơ quá
+nóng, màn hình sẽ hiển thị thông báo kiểm tra
+mức dung dịch nước làm mát →T.156
+Phạm vi đi được còn lại
+Sau khi phạm vi đi được còn lại đến 1 giá trị xác định:
+1 tin nhắn nhắc nhở sẽ hiển thị.
+» Khoảng cách còn lại đi được của xe sẽ hiện
+trên màn hình.
+Thông báo nhắc nhở sẽ xuất hiện liên tục khi
+phạm vi đi được dưới khoảng 80 km.
+Nạp nhiên liệu ngay
+Bổ sung nhiên liệu ngay khi cảnh báo sắp
+hết nhiên liệu xuất hiện với phạm vi đi
+được còn lại (→T.72), nếu không sẽ không
+đảm bảo hoạt động của động cơ và có thể
+xảy ra hư hỏng.
+Hiển thị phạm vi hành trình
+Hiển thị phạm vi hành trình
+1. “Cài đặt”
+2. “ Màn hình thông tin”
+3. “ Hiển thị bổ sung”
+Phạm vi đi được còn lại được thể hiện trên cụm
+đồng hồ
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Mức tiêu thụ nhiên liệu hiện tại
+Thể hiện mức tiêu thụ nhiên liệu hiện tại. Bạn có
+thể kiểm tra xem có đang lái xe theo cách hiệu quả
+và thân thiện với môi trường hay không.
+Thể hiện mức tiêu thụ nhiên liệu hiện tại
+1. “Cài đặt”
+2. “ Màn hình thông tin”
+3. “ Hiển thị bổ sung”
+Màn hình thanh tiêu thụ nhiên liệu được thể hiện
+trên cụm đồng hồ.
+Hiển thị vị trí cần số
+Khái niệm
+Hệ thống sẽ khuyến nghị số phù hợp nhất và hiệu
+quả nhất với nhiên liệu cho tình trạng lái xe hiện
+tại. Tùy theo trang bị của xe và phiên bản xe của
+từng quốc gia, có thể bật thủ công bộ hiển thị số
+của hộp số tự động.
+Trên các xe không có bộ hiển thị số, số đang hoạt
+động sẽ được hiển thị.

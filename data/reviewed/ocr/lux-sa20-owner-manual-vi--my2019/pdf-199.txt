@@ -1,0 +1,16 @@
+Các cài đặt chung
+Chạm và di chuyển biểu tượng [biểu tượng trong hình cân bằng âm thanh] bằng cách lướt sang bất kỳ vị trí nào trong hình vuông. Di chuyển biểu tượng sang bên trái, loa bên trái sẽ to hơn so với loa bên phải. Di chuyển biểu tượng lên trên, loa sau sẽ giảm.
+Dùng cài đặt mặc định bằng cách chạm vào biểu tượng Mặc định.
+Dùng + và - để điều chỉnh âm cao, âm trung và âm trầm như hình vẽ bên dưới:
+[Hình minh họa: Bass 7; MID 0; TRE -1; đây là các giá trị hiển thị ví dụ]
+Dùng cài đặt nâng cao cho âm thanh bằng cách chạm [biểu tượng trong hình nút cài đặt nâng cao]. Màn hình hiện ra cửa sổ mới.
+[Hình minh họa bộ chỉnh âm:63Hz;400Hz;1000Hz;2500Hz;6300Hz]
+Có thể sử dụng cài đặt tùy chỉnh bằng cách điều chỉnh riêng từng âm, hoặc có thể sử dụng cấu hình cài đặt sẵn như Pop, Rock, Jazz, vv.
+Chạm biểu tượng quay lại để trở lại cài đặt, hoặc đóng cài đặt nâng cao bằng [biểu tượng X trong vòng tròn].
+Âm lượng
+CẢNH BÁO
+Âm lượng quá lớn có thể gây tổn thương thính giác. Có nguy cơ thương tích. Không điều chỉnh âm lượng quá cao.
+Âm lượng tổng
+Mức tốc độ – đây là cài đặt điều chỉnh âm lượng theo tốc độ để tăng âm lượng theo tốc độ lái, bù vào tiếng ồn lái xe.
+Bật giới hạn – là âm lượng tối đa mặc định sau khi
+199

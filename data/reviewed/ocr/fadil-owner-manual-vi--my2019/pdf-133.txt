@@ -1,0 +1,43 @@
+[Đầu trang nguồn: Hệ thống điều hòa không khí | 131]
+
+Tốc độ quạt
+Thay đổi lưu lượng gió bằng
+cách điều chỉnh quạt ở tốc độ
+mong muốn. Tốc độ quạt đã
+chọn được biểu thị bằng số trên
+màn hình hiển thị. Nếu tắt quạt,
+hệ thống điều hòa không khí
+cũng tắt.
+Để quay lại chế độ tự động, ấn
+AUTO
+
+Phân phối gió
+Ấn nút thích hợp để điều chỉnh
+theo ý muốn. Đèn LED báo kích
+hoạt.
+[Biểu tượng gió vùng đầu]: Tới vùng đầu, qua cửa gió có
+chớp chỉnh hướng
+[Biểu tượng gió vùng đầu và chân]: Tới vùng đầu và sàn để chân
+[Biểu tượng gió sàn]: Tới sàn để chân, với một
+lượng nhỏ gió hướng lên kính
+chắn gió, cửa sổ trước và các
+cửa gió bên cạnh.
+[Biểu tượng kính chắn gió và chân]: Tới kính chắn gió và sàn để
+chân, với một lượng nhỏ gió
+hướng lên cửa sổ trước và các
+cửa gió bên cạnh.
+
+[Biểu tượng khử băng kính trước]: Tới kính chắn gió và cửa sổ
+trước, với một lượng nhỏ gió
+hướng sang các cửa gió bên cạnh.
+Quay lại chế độ phân phối gió tự
+động: Ấn AUTO
+Chế độ làm mát
+Đèn LED báo kích hoạt. Chế độ
+làm mát chỉ hoạt động khi động
+cơ chạy và quạt điều hòa không
+khí bật.
+Ấn lại A/C để tắt chế độ làm
+mát. Hệ thống điều hòa không
+khí làm mát và khử ẩm (sấy khô)
+khi nhiệt độ bên ngoài cao hơn

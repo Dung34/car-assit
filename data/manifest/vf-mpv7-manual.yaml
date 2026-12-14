@@ -1,0 +1,15 @@
+# Hướng dẫn sử dụng VF MPV 7, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+sources:
+  - doc_id: vf-mpv7-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast VF MPV 7
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF%20MPV%207&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: VF MPV 7
+    model_year: 2026
+    vehicle_group: MPV
+    language: vi
+    checksum_sha256: ea098a0ca1d9f66ccfbf272ac36e961aa1af580f78196a6744f66a9cb45e76ac
+    retrieved_at: "2026-11-06T17:10:41+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

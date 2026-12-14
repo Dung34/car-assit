@@ -1,0 +1,20 @@
+Đảm bảo an toàn cho trẻ trên xe
+▸ Mặt ngồi của ghế phẳng.
+▸ Không thay đổi vị trí và độ cao ghế sau khi lắp.
+
+| Phân loại theo cân nặng | Nhóm kích thước | Cơ chế | Ghế phụ phía trước |
+|---|---|---|---|
+| Có dây đai: | | | |
+| Nhóm 0+ tới 13 kg | | Gabarit | x |
+| Nhóm I/II 9 kg tới 25 kg | | Gabarit | U, L FWD |
+| Nhóm II 15 kg tới 25 kg | | Gabarit | U, L FWD |
+| Nhóm III 22 kg tới 36 kg | | Gabarit | U, L FWD |
+| Kèm cũi trẻ em | F | ISO/L1 | x |
+| | G | ISO/L2 | x |
+| Hệ thống ghế trẻ em Isofix; Hệ thống ghế trẻ em i-Size-Kinder | E; D; C; B; B1; B2 | ISO/R1; ISO/R2; ISO/R3; ISO/F2; ISO/F2X; ISO/B2 | x |
+
+X= Vị trí ghế không phù hợp cho ghế trẻ em ở nhóm cân nặng này.
+U= Phù hợp với dây đai loại “phổ thông” dùng cho nhóm cân nặng này.
+L= Phù hợp với hệ thống dây đai bán phổ thông dùng cho nhóm cân nặng này.
+FWD= được phép dùng cho ghế trẻ em quay mặt về phía trước.
+46

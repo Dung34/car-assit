@@ -1,0 +1,68 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 84]
+
+Hệ thống dữ liệu radio
+(RDS) ( chỉ dành cho khu
+vực có dịch vụ RDS)
+Hệ thống dữ liệu radio (RDS) là
+một dịch vụ được các đài phát
+FM cung cấp nhằm giúp bạn dễ
+dàng tìm được những đài phát
+radio có tín hiệu sóng không
+bị lỗi.
+Đài phát RDS được hiển thị
+bằng tên dịch vụ chương trình
+thay vì tần số phát sóng.
+Thao tác cơ bản như dò đài/tìm
+kiếm và lưu/chọn thiết lập sẵn
+giống với AM hoặc FM. Vui lòng
+tham khảo phần AM hoặc FM
+để biết thêm thông tin.
+
+Đầu phát âm thanh
+Thiết bị phụ trợ
+Đầu phát USB
+Chú ý khi sử dụng thiết bị USB
+. Chúng tôi không đảm bảo nếu
+thiết bị lưu trữ USB có tích hợp
+HDD hoặc thẻ nhớ SD hoặc
+CF được kết nối bằng bộ chia
+USB. Sử dụng USB hay thiết bị
+lưu trữ loại thẻ nhớ flash.
+« Chú ý hiện tượng tĩnh điện
+khi cắm hoặc rút USB. Rút ra
+và cắm vào liên tục có thể gây
+trục trặc thiết bị.
+. Chúng tôi không đảm bảo
+hoạt động nếu đầu cắm của
+thiết bị USB không phải là kim
+loại.
+« Kết nối với các thiết bị lưu trữ
+USB dạng i-Stick có thể bị lỗi
+do rung chấn của xe, do đó
+chúng tôi không đảm bảo
+
+hoạt động của các thiết bị đó.
+Chú ý không để đầu cắm của
+thiết bị USB chạm vào bất kỳ
+vật hay phần nào trên cơ thể
+bạn.
+Thiết bị lưu trữ USB có thể
+chỉ được nhận dạng nếu
+được định dạng ở dạng tệp
+FAT16/32. Chỉ có thể sử dụng
+các thiết bị với dung lượng 512
+byte/sector hoặc 2,048 byte/
+sector. Có thể không nhận
+dạng được NTFS và các hệ
+thống tệp khác.
+Tùy theo loại và dung lượng
+của thiết bị lưu trữ USB và loại
+của tệp được lưu, thời gian
+nhận dạng tệp có thể khác
+nhau. Đây không phải là lỗi
+trong trường hợp này, vì vậy
+hãy vui lòng chờ trong lúc các
+tệp khác được xử lý.
+Tệp tin trong một số thiết bị
+lưu trữ USB có thể không nhận
+dạng được do không tương

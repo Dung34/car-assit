@@ -1,0 +1,78 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-gas-to-ev-conversion-2026-01-vi--v1
+checksum_sha256: 6396074e0b728f4031b95b30c23416e485078351157142c85a02ec581b0002fb
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-fef0541d4ced
+  section: '2. Điều kiện:'
+  valid_from: '2025-10-13'
+  valid_to: '2025-12-31'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: Khách hàng thường trú tại Tỉnh Thái Nguyên Từ ngày 13/10/2025 đến hết ngày 31/12/2025
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-08f8c7efed5e
+  section: '2. Điều kiện:'
+  valid_from: '2025-10-25'
+  valid_to: '2025-12-31'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: Khách hàng thường trú tại Tỉnh Hà Giang (theo địa giới hành chính cũ trước ngày 01/07/2025) Từ ngày 25/10/2025 đến hết ngày 31/12/2025
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-2c0f67cbc63e
+  section: '2. Điều kiện:'
+  valid_from: '2025-10-30'
+  valid_to: '2025-12-31'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: Khách hàng thường trú tại Thành phố Huế Từ ngày 30/10/2025 đến hết ngày 31/12/2025
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-8887019080ed
+  section: '2. Điều kiện:'
+  valid_from: '2025-11-03'
+  valid_to: '2025-12-31'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: Khách hàng thưởng trú tại Thành phố Đà Nẵng Từ ngày 03/11/2025 đến hết ngày 31/12/2025
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-798820367837
+  section: '2. Điều kiện:'
+  valid_from: '2025-11-22'
+  valid_to: '2025-12-31'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: Khách hàng thường trú tại tỉnh Bình Định, Khánh Hòa, Phú Yên (theo địa giới hành chính cũ trước Từ ngày 22/11/2025 đến hết ngày 31/12/2025
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-469b4e2a6d1c
+  section: '2. Điều kiện:'
+  valid_from: '2025-07-04'
+  valid_to: '2026-01-04'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: 'o Mức ưu đãi cho khách hàng thông thường: Từ ngày 04/07/2025 đến ngày 04/01/2026. Với các Khách hàng đã cọc trong năm 2025 nhưng xuất hóa đơn trước ngày'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.

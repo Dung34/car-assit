@@ -1,0 +1,52 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 60]
+
+Chế độ này cho biết lượng tiêu
+hao nhiên liệu trung bình của xe.
+Để thiết lập lại mức tiết kiệm
+nhiên liệu trung bình, ấn
+SET/CLR trong vài giây.
+Mức tiêu hao nhiên liệu trung
+bình được tích lũy trong khi
+động cơ đang chạy ngay cả khi
+không điều khiển ô tô.
+Đồng hồ hẹn giờ
+Chế độ này cho biết tổng thời
+gian lái xe.
+Thời gian lái xe được tích lũy từ
+lần cuối thiết lập lại thời gian lái.
+Để dừng hoặc bắt đầu thời gian
+
+lái xe, ấn SET/CLR.
+Để thiết lập lại thời gian lái xe,
+ấn SET/CLR trong vài giây.
+Lưu ý
+Tốc độ trung bình, quãng đường
+đi được tính trên lượng nhiên
+liệu còn lại, mức tiêu hao nhiên
+liệu trung bình có thể khác với
+khoảng cách thực tế, tùy theo
+các điều kiện lái xe, kiểu lái hay
+tốc độ xe.
+Menu xe
+Có thể chọn thứ tự sau:
+« Thời hạn sử dụng dầu động cơ
+- Thiết lập đơn vị
+Có thể chọn từng menu bằng
+cách xoay bánh xe điều chỉnh
+trong cần gạt đèn báo rẽ.
+
+Thời hạn sử dụng dầu
+động cơ
+Màn hình này hiển thị mức dự
+đoán về thời gian hữu dụng còn
+lại của dầu.
+Nếu màn hình hiển thị 98, thời
+gian hữu dụng còn lại của dầu
+hiện tại là 98%.
+Khi thời hạn sử dụng dầu còn lại
+thấp, hệ thống trung tâm thông
+tin cho người lái (DIC) hiển thị
+tin nhắn thông báo. Thay dầu
+động cơ càng sớm càng tốt.
+Sau khi thay dầu động cơ, phải
+thiết lập lại hệ thống thời hạn

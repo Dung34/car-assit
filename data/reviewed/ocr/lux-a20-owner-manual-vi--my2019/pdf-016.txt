@@ -1,0 +1,51 @@
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong series
+đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia... mà một số trang
+bị được mô tả có thể không có sẵn trên xe của
+bạn. Điều này cũng được áp dụng đối với các chức
+năng và hệ thống an toàn.
+Ngồi an toàn
+Vị trí ngồi lý tưởng có thể giúp bạn lái xe một cách
+thoải mái, không mệt mỏi. Vị trí ngồi kết hợp với
+những bộ phận dưới đây đóng vai trò quan trọng
+khi xảy ra sự cố tai nạn:
+» Dây đai an toàn →T.34
+» Tựa đầu →T.35
+» Túi khí →T.83
+Ghế ngồi
+Không điều chỉnh ghế khi đang lái xe
+Không điều chỉnh ghế lái trong khi đang lái
+xe, nếu không ghế có thể di chuyển đột ngột
+và gây mất kiểm soát, dẫn đến tai nạn.
+
+Không ngả tựa lưng quá xa về phía sau.
+Không ngả tựa lưng của ghế phụ trước
+quá xa về phía sau trong khi đang lái xe,
+nếu không sẽ có nguy cơ bị trượt khỏi dây
+đai an toàn trong trường hợp bị tai nạn,
+dẫn đến làm giảm tác dụng bảo vệ của
+dây đai an toàn.
+Ghế điều chỉnh bán tự động
+Tổng quan
+1. Điều chỉnh tiến/lùi
+2. Điều chỉnh độ cao ghế
+3. Điều chỉnh tựa lưng ghế
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Điều chỉnh tiến/lùi ghế
+Kéo cần gạt và trượt ghế theo hướng mong muốn.
+Sau khi nhả cần gạt, di chuyển ghế tiến hoặc lùi
+nhẹ nhàng để đảm bảo ăn khớp.
+Điều chỉnh độ cao
+Kéo/ấn nút và di chuyển ghế lên/xuống đến độ cao
+mong muốn.
+
+Điều chỉnh tựa lưng ghế
+Kéo/Gạt nút để điều chỉnh tựa lưng ghế gập/ngả.
+Ghế điều chỉnh bằng điện
+Tổng quan
+1. Tiến/lùi, độ cao ghế, nghiêng ghế
+2. Nghiêng tựa lưng ghế
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

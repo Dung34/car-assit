@@ -1,0 +1,17 @@
+# Hướng dẫn sử dụng VF 3, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+# HTML ghép để ingest: processed/manuals/html/vf3-owner-manual-vi--my2026.html
+# Phản hồi API gốc: raw/manuals/api/vf3-owner-manual-vi--my2026/
+sources:
+  - doc_id: vf3-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast VF 3
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF3&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: VF 3
+    model_year: 2026
+    vehicle_group: MINICAR
+    language: vi
+    checksum_sha256: ad4cb5173bebab3f89d8632a5a87c96881c8bb15971a3648d8e4b305d72a2655
+    retrieved_at: "2026-11-06T15:30:00+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

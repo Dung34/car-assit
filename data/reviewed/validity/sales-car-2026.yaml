@@ -1,0 +1,9 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-car-2026
+checksum_sha256: bb09a8b50c7d62f3a2b84bbeb49d9d603a382d20898cae0035ccbcf18de492f2
+review_status: reviewed
+reviewed_at: '2026-11-26T08:41:32+07:00'
+effective_periods:
+- period_id: period-1
+  valid_from: '2026-01-01'
+  evidence: Từ 01/01/2026

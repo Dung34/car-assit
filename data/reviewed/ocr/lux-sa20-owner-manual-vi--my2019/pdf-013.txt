@@ -1,0 +1,13 @@
+Khu vực khoang lái
+Khu vực trung tâm
+1. Màn hình điều khiển-Radio/CD/Đa phương tiện
+2. Cần số
+3. Các phím chức năng:
+    Công tắc động cơ(Engine Start/Stop)
+    Chức năng Khởi động/Dừng động cơ tự động
+    PDC-Hệ thống hỗ trợ đỗ xe → T.96
+    TC-Chế độ ưu tiên lực kéo
+    Phanh tay → T.61
+4. Cửa gió
+5. Hộp đựng găng tay
+13

@@ -1,0 +1,37 @@
+Đèn
+Thiết bị trên xe
+Tất cả các thiết bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các thiết bị tùy chọn có trong model
+sê-ri xe đều được mô tả trong chương này. Do tính
+chất tùy chọn hoặc tùy theo quốc gia mà một số
+thiết bị được mô tả có thể không có sẵn. Điều này
+cũng được áp dụng đối với các chức năng và hệ
+thống an toàn.
+Tổng quan
+1. Đèn sương mù phía sau
+2. Đèn sương mù phía trước
+3. Chế độ đèn tự động, các đèn báo, đèn ban ngày
+4. Tắt đèn, chỉ còn đèn ban ngày
+
+5. Đèn báo đỗ xe - Đèn vị trí, đèn ban ngày
+6. Đèn cốt, các đèn báo
+7. Điều chỉnh phạm vi chiếu sáng đèn pha
+8. Mở cửa hậu
+9. Camera toàn cảnh
+10. Hệ thống hỗ trợ xuống dốc HDC
+Đèn báo đỗ xe/đèn cốt, điều chỉnh cụm đèn
+pha
+Thông tin chung
+Vị trí công tắc: 0, [ký hiệu đèn cốt], [ký hiệu đèn tự động (A)]
+Đèn ngoài xe sẽ tự động tắt khi cửa bên lái mở và
+tắt khóa điện.
+Đèn vị trí
+Vị trí công tắc [ký hiệu đèn vị trí]: các đèn vị trí trên xe sẽ sáng.
+Không bật đèn vị trí trong thời gian dài, nếu
+không ắc quy của xe có thể hết điện và dẫn đến
+khó khởi động động cơ.
+Nên bật đèn báo đỗ một bên khi đỗ xe → T.83.
+Đèn cốt
+Vị trí công tắc [ký hiệu đèn cốt] khi khóa khởi động bật:
+On: đèn cốt sáng
+81

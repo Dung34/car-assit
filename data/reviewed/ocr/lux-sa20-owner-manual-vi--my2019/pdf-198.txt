@@ -1,0 +1,37 @@
+Các cài đặt chung
+Cài đặt
+Mở cài đặt
+Chạm [biểu tượng cài đặt] trên màn hình. Menu cài đặt hiện ra.
+Ngôn ngữ
+Trong menu cài đặt, có thể chọn ngay tiếng Anh
+hoặc tiếng Việt bằng cách chạm nút tương ứng.
+Chạm biểu tượng quay lại để trở lại cài đặt, hoặc
+đóng menu cài đặt bằng [biểu tượng X trong vòng tròn]
+Thời gian và ngày tháng
+Có thể chọn giữa định dạng 24 giờ và 12 giờ. Chọn
+định dạng 24 giờ nếu muốn hiển thị thời gian ở
+dạng: 23:59.
+Để cài đặt ngày tháng và thời gian, sử dụng màn
+hình cảm ứng và trượt cho tới khi thiết lập năm,
+tháng, ngày giờ và phút. Lựa chọn múi giờ.
+Cũng có thể lựa chọn Tự động. Nếu chọn Tự động,
+bạn không thể cài đặt thời gian thủ công, thời gian
+sẽ được thiết lập qua GPS.
+Chạm biểu tượng quay lại để trở lại cài đặt, hoặc
+đóng menu cài đặt bằng [biểu tượng X trong vòng tròn].
+
+Màn hình hiển thị
+Độ sáng
+Xe - thiết lập độ sáng cho đèn nội thất bằng +
+hoặc -.
+Màn hình cảm ứng - thiết lập độ sáng cho thiết bị
+đa phương tiện ở giữa. Đồng hồ- thiết lập độ sáng
+cho cụm đồng hồ.
+Để thiết lập cài đặt mặc định cho độ sáng, chạm
+biểu tượng Mặc định.
+Hình nền
+Chọn một trong 3 hình nền.
+Âm thanh
+Hình dưới đây cho biết chế độ xem tiêu chuẩn
+trong menu này.
+198

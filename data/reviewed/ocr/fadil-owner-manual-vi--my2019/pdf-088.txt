@@ -1,0 +1,42 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 86]
+
+Giới thiệu về tệp nhạc MP3
+(WMA)
+. Các tệp MP3 có thể được phát
+như sau:
+— Tốc độ bit: 8 kbps ~ 320
+kbps
+Tần số lấy mẫu:
+48 kHz, 44.1 kHz, 32 kHz (đối
+với MPEG-1)
+24 kHz, 22.05 kHz, 16 kHz
+(đối với MPEG-2)
+Sản phẩm này hiển thị các tệp
+MP3 (WMA), với phần mở rộng
+là các đuôi mp3, .wma ( chữ in
+thường) hoặc .MP3 hoặc .WMA
+(chữ in hoa).
+Sản phẩm này có thể hiển thị
+thông tin về ca sỹ, tên bài hát
+hoặc tên tệp đối với các tệp MP3.
+Sản phẩm này có thể phát
+các tệp MP3 sử dụng VBR. Khi
+phát một tệp MP3 loại VBR,
+thời gian còn lại được hiển thị
+có thể khác với thời gian còn
+lại trong thực tế.
+
+Trình tự phát các tệp nhạc
+[Hình cây thư mục: thứ tự phát được đánh số 1–8 tương ứng MP3 File 1, MP3 File 2, MP3 File 3, MP3 File 4, MP3 File 5, MP3 File 6, MP3 File 7, MP3 File 8. Các nhãn Root và Folder 1–5 nằm trong hình gốc; xem ảnh để xác định quan hệ thư mục.]
+
+Kết nối thiết bị lưu trữ USB
+Kết nối thiết bị lưu trữ USB chứa
+nhạc vào đầu cắm USB.
+Nhạc sẽ tự động phát sau khi
+sản phẩm hoàn tất việc đọc
+thông tin trên thiết bị lưu trữ
+USB.
+Nếu bạn cắm một thiết bị lưu
+trữ USB không đọc được, tin
+nhắn báo lỗi sẽ xuất hiện và sản
+phẩm sẽ tự động chuyển sang

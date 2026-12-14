@@ -1,0 +1,32 @@
+Hệ thống điều khiển điều hòa không khí tự động
+Điều hòa không khí - Chức năng “Cài đặt nhiệt
+độ”
+[Hình minh họa cài đặt nhiệt độ, giữ trong ảnh nguồn; giá trị26.5°C trong hình là ví dụ]
+Khái niệm
+Với điều hòa 2 vùng, khách hàng có thể điều chỉnh
+nhiệt độ phía bên lái và bên khách từ mức “THẤP”
+(=16°C) đến mức “CAO” (=32°C)
+Hành khách trong khoang sau không thể cài đặt
+nhiệt độ. Nhiệt độ và luồng gió luôn phụ thuộc vào
+cài đặt của người lái.
+Trong chế độ “TỰ ĐỘNG”, nhiệt độ sẽ được điều
+khiển tự động theo nhu cầu.
+Trong chế độ “THỦ CÔNG”, có thể cài đặt nhiệt độ
+khác nhau cho người lái và hành khách.
+
+Để cài đặt nhiệt độ, chạm biểu tượng “+/-” hiển thị
+để thay đổi nhiệt độ. 5 giây sau thao tác cuối cùng,
+màn hình thông báo sẽ biến mất.
+Chế độ “ ĐỒNG BỘ”:
+Nhiệt độ cài đặt cho bên lái sẽ được cài đặt cho cả
+bên khách.
+Cài đặt nhiệt độ riêng cho bên khách, chế độ
+“ĐỒNG BỘ” tự động tắt.
+Để cài đặt nhiệt độ khi đang không ở màn hình
+thao tác điều hòa không khí, chạm vào hiển thị
+nhiệt độ trên màn hình và màn hình điều chỉnh
+xuất hiện cùng biểu tượng “+/-“ để thay đổi nhiệt
+độ.
+5 giây sau thao tác cuối cùng, màn hình thông
+báo sẽ biến mất.
+112

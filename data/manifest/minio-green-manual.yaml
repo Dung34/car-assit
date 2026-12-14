@@ -1,0 +1,15 @@
+# Hướng dẫn sử dụng Minio Green, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+sources:
+  - doc_id: minio-green-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast Minio Green
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=Minio%20Green&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: Minio Green
+    model_year: 2026
+    vehicle_group: MINICAR
+    language: vi
+    checksum_sha256: b3b44dc452447596605af3d75e279f930b71b9fe33017ff61c3c19e07a7999cb
+    retrieved_at: "2026-11-06T17:02:40+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

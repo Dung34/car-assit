@@ -1,0 +1,24 @@
+# Case bố cục viết tay cho luồng brochure VLM (scripts.eval_brochure_ingest).
+# So khớp chuỗi con, không phân biệt hoa thường. Mỗi case một trong các dạng:
+#   {page, contains, type?}       có block (loại `type` nếu ghi) chứa chuỗi
+#   {page, contains, under}       block chứa `contains` có tổ tiên chứa `under` (quan hệ cha–con)
+#   {page, continues_previous}    giá trị cờ nối trang
+vf6-brochure-vi--2026-05:
+  # Sơ đồ hai nhánh nối bằng đường kẻ, ý con nằm cạnh ý cha theo hàng ngang.
+  - {page: 12, contains: "Bảo hành xe mới 7 năm", under: "Chính sách bảo hành"}
+  - {page: 12, contains: "Bảo hành pin 8 năm", under: "Chính sách bảo hành"}
+  - {page: 12, contains: "Sửa chữa lưu động", under: "Dịch vụ hậu mãi"}
+  - {page: 12, contains: "Cam kết cung cấp phụ tùng", under: "Dịch vụ hậu mãi"}
+vf8-brochure-vi--2026-02:
+  # Thông số nổi bật dạng icon trên ảnh lớn; v1 bỏ sót toàn bộ.
+  - {page: 8, type: highlight, contains: "562km"}
+  - {page: 8, type: highlight, contains: "300 kW"}
+  - {page: 8, type: highlight, contains: "620"}
+  - {page: 8, type: highlight, contains: "5,58"}
+  - {page: 8, type: footnote, contains: "Phiên bản VF 8 ECO"}
+  # Tiêu đề hai dòng là một heading; footer là page_furniture.
+  - {page: 9, type: heading, contains: "Các tính năng thông minh và Ứng dụng điện thoại"}
+  - {page: 9, type: page_furniture, contains: "Hình ảnh mang tính chất minh họa"}
+  # Trang không tiêu đề, tiếp chủ đề trang 9.
+  - {page: 10, continues_previous: true}
+  - {page: 10, contains: "Cập nhật phần mềm từ xa"}

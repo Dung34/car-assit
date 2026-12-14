@@ -1,13 +1,11 @@
-import logging
-
 import pytest
 
+from src.core.errors import RetrievalError
 from src.domain.documents import SearchFilter
 from src.domain.ports import Retriever
-from src.indexing.vector import VectorIndexer
-from src.indexing.vector_store import InMemoryVectorStore
 from src.retrieval.dense import DenseRetriever
-from tests.unit.fakes import FakeEmbedder, load_chunks
+from src.retrieval.indexer import VectorIndexer
+from tests.unit.fakes import FakeEmbedder, FakeVectorStore, load_chunks
 
 WARRANTY_DOC = "fx-vf6-warranty-vi"
 AUTO_HOLD = {"fx-vf6-2025-manual-vi#a1b2c3d4#00004", "fx-vf6-2025-manual-en#a1b2c3d4#00004"}
@@ -20,7 +18,7 @@ def embedder() -> FakeEmbedder:
 
 @pytest.fixture
 def retriever(embedder) -> DenseRetriever:
-    store = InMemoryVectorStore()
+    store = FakeVectorStore()
     VectorIndexer(embedder, store).index(load_chunks())
     embedder.calls.clear()
     return DenseRetriever(embedder, store)
@@ -85,12 +83,10 @@ def test_unknown_doc_id_returns_empty(retriever):
     assert retriever.search("pin", filters=SearchFilter(doc_ids=["fx-khong-ton-tai"])) == []
 
 
-def test_unsupported_filter_logs_warning_and_is_ignored(retriever, caplog):
-    with caplog.at_level(logging.WARNING, logger="src.retrieval.filters"):
-        filtered = retriever.search("pin cao áp", filters=SearchFilter(model="VF 8"))
-    assert filtered == retriever.search("pin cao áp")
-    assert "dense" in caplog.text and "model" in caplog.text
+def test_metadata_filter_without_catalog_raises(retriever):
+    with pytest.raises(RetrievalError):
+        retriever.search("pin cao áp", filters=SearchFilter(model="VF 8"))
 
 
 def test_empty_store_returns_empty():
-    assert DenseRetriever(FakeEmbedder(), InMemoryVectorStore()).search("pin") == []
+    assert DenseRetriever(FakeEmbedder(), FakeVectorStore()).search("pin") == []

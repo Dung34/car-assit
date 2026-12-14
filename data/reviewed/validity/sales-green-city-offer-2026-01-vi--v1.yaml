@@ -1,0 +1,42 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-green-city-offer-2026-01-vi--v1
+checksum_sha256: 09968ff5bbc2908a694cf6f22be8e2e1a43157b23e395b8d79c68308492b227d
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-c91d5a1134c3
+  section: '2. Thời gian áp dụng:'
+  valid_from: '2025-03-12'
+  valid_to: null
+  end_condition: source_date_malformed
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: o Dòng xe Green, áp dụng từ ngày 12/03/2025 đến hết tháng 10/02/2026.
+  review_notes: Nguồn PDF in mốc kết thúc sai định dạng 'tháng DD/MM/YYYY'; chỉ lưu ngày bắt đầu và không tự đoán ngày kết thúc.
+- period_id: period-cb81414886cc
+  section: '2. Thời gian áp dụng:'
+  valid_from: '2025-01-10'
+  valid_to: null
+  end_condition: source_date_malformed
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: o Dòng xe khác, áp dụng từ ngày 10/01/2025 đến hết tháng 10/02/2026.
+  review_notes: Nguồn PDF in mốc kết thúc sai định dạng 'tháng DD/MM/YYYY'; chỉ lưu ngày bắt đầu và không tự đoán ngày kết thúc.
+- period_id: period-15dc702fee3e
+  section: '2. Thời gian áp dụng:'
+  valid_from: '2025-04-18'
+  valid_to: null
+  end_condition: source_date_malformed
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: 'o Đối với khu vực Thành phố Hồ Chí Minh: Từ ngày 18/04/2025 đến hết tháng 10/02/2026.'
+  review_notes: Nguồn PDF in mốc kết thúc sai định dạng 'tháng DD/MM/YYYY'; chỉ lưu ngày bắt đầu và không tự đoán ngày kết thúc.

@@ -1,0 +1,32 @@
+Hệ thống kiểm soát ổn định lái
+Giảm tốc độ:
+Để giảm tốc độ xe khi hệ thống HDC đang hoạt
+động, hãy giảm tốc bằng bàn đạp phanh. Nhả bàn
+đạp phanh khi xe đạt đến tốc độ mong muốn.
+HDC tiếp tục hoạt động với tốc độ mới được cài
+đặt.
+Màn hình hiển thị trong cụm đồng hồ
+Đèn LED chỉ báo sáng: HDC được kích hoạt.
+Lỗi
+Màn hình cụm đồng hồ hiển thị thông báo. HDC
+không hoạt động do nhiệt độ phanh cao.
+Hệ thống kiểm soát chống lật xe ( ROM)
+Công nghệ kiểm soát chống lật xe ROM liên tục
+giám sát cách xử lý xe của bạn bằng cảm biến.
+Nếu phát hiện ra bất kỳ điều gì có thể gây lật xe,
+hệ thống sẽ kiểm soát lực phanh và lái trên từng
+bánh xe để kiểm soát tình hình và giúp xe ổn định.
+Hệ thống cảnh báo phanh khẩn cấp (ESS)
+ESS giúp cảnh báo các phương tiện xung quanh
+khi phanh khẩn cấp. Hệ thống sẽ nhấp nháy đèn
+phanh sau trong khi phanh, và tự động kích hoạt
+đèn cảnh báo nguy hiểm khi xe đã dừng.
+Hệ thống phân bổ lực phanh điện tử (EBD)
+Hệ thống phân bổ lực phanh điện tử (EBD) là công
+nghệ phanh tự động phân phối lực lên mỗi bánh
+xe dựa trên điều kiện đường xá, tốc độ, tải trọng,
+vv. Cùng với hệ thống chống bó cứng phanh ABS,
+EBD có thể phân phối lực phanh ít nhiều lên mỗi
+bánh để tối đa hóa khả năng dừng đồng thời duy
+trì kiểm soát xe.
+93

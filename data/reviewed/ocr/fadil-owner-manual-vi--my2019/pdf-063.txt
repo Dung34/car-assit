@@ -1,0 +1,57 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 61]
+
+sử dụng dầu động cơ. Để thiết
+lập lại, ấn SET/CLR hoặc núm
+điều khiển trong vài giây.
+Dầu động cơ ➜ T.157.
+Thiết lập đơn vị
+Ấn SET/CLR hoặc núm điều
+khiển vài giây.
+Vặn bánh xe điều chỉnh để chọn
+một trong các cài đặt.
+1. Hệ mét (km/h, °C)
+2. Hệ đo Anh (dặm/giờ, °C)
+3. Hệ đo Mỹ (dặm/giờ, °F)
+Khi thay đổi đơn vị, đơn vị đã
+chọn sẽ nháy sáng.
+Ấn SET/CLR hoặc núm điều
+khiển để xác nhận.
+
+Tin nhắn thông báo
+Tin nhắn thông báo
+Tin nhắn thông báo chủ yếu
+hiển thị trong hệ thống trung
+tâm thông tin cho người lái
+(DIC), trong một số trường hợp,
+thông báo sẽ đi kèm cảnh báo
+và còi báo.
+Ấn SET/CLR, MENU hoặc xoay
+bánh xe điều chỉnh để xác nhận
+thông báo.
+Tin nhắn thông báo hiển thị
+dưới dạng mã số.
+
+Số thông báo
+3.	Mực nước làm mát thấp,
+đổ thêm nước làm mát
+4.	Tắt điều hòa không khí do
+nhiệt độ động cơ cao
+5.	Trụ lái bị khóa
+6...	Nhấn phanh để nhả phanh
+tay
+7.	Xoay vô lăng, tắt sau đó
+bật khóa điện
+8.	Tắt sau đó bật khóa điện -
+lặp lại kiểm tra thông hơi
+9.	Xoay vô lăng, khởi động
+lại xe
+11. Mòn phanh
+12. Xe quá tải
+13.	Máy nén quá nhiệt
+15.	Kiểm tra đèn phanh gắn
+trên cao
+16.	Kiểm tra đèn phanh
+17.	Hỏng cân bằng đèn pha
+18.	Lỗi đèn cốt trái
+20. Kiểm tra đèn cốt phải
+21. Kiểm tra đèn vị trí bên trái

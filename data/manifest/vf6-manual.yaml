@@ -1,0 +1,17 @@
+# Hướng dẫn sử dụng VF 6, lấy từ API om.vinfastauto.com bằng scripts.fetch_om.
+# HTML ghép để ingest: processed/manuals/html/vf6-owner-manual-vi--my2026.html
+# Phản hồi API gốc: raw/manuals/api/vf6-owner-manual-vi--my2026/
+sources:
+  - doc_id: vf6-owner-manual-vi--my2026
+    title: Hướng dẫn sử dụng xe VinFast VF 6
+    source_uri: https://om.vinfastauto.com/vi_vn/detail?car=VF6&year=2026
+    format: html
+    doc_type: manual
+    brand: VinFast
+    model: VF 6
+    model_year: 2026
+    vehicle_group: SUV
+    language: vi
+    checksum_sha256: 6de9c6b64c6ab055424f452c4eec66292ee61ac875cf02eebb90be86b6448528
+    retrieved_at: "2026-11-06T16:30:00+07:00"
+    license_note: Tài liệu công khai trên website VinFast; chỉ dùng thử nghiệm nội bộ

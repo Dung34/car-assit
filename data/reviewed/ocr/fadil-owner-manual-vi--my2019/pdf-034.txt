@@ -1,0 +1,20 @@
+[Đầu trang nguồn: Ghế và hệ thống an toàn | 32]
+
+Các tùy chọn cho phép lắp hệ thống ghế trẻ em ISOFIX
+Phân loại theo cân nặng | Nhóm kích thước | Cơ chế | Trên ghế phụ phía trước | Trên ghế phụ phía sau bên ngoài | Trên ghế phụ phía sau ở giữa
+Nhóm 0: tới 10 kg | E | ISO/R1 | X | IL (1) | X
+Nhóm 0+: tới 13 kg | E | ISO/R1 | X | IL (1) | X
+Nhóm 0+: tới 13 kg | D | ISO/R2 | X | IL (1) | X
+Nhóm 0+: tới 13 kg | C | ISO/R3 | X | IL (1) | X
+Nhóm I: 9 tới 18 kg | D | ISO/R2 | X | IL (1) | X
+Nhóm I: 9 tới 18 kg | C | ISO/R3 | X | IL (1) | X
+Nhóm I: 9 tới 18 kg | B | ISO/F2 | X | IL, IUF | X
+Nhóm I: 9 tới 18 kg | B1 | ISO/F2X | X | IL, IUF | X
+Nhóm I: 9 tới 18 kg | A | ISO/F3 | X | IL, IUF | X
+
+IL: Phù hợp với một số hệ thống ghế trẻ em ISOFIX trong các loại ‘dành riêng cho xe’, ‘hạn chế’ hoặc ‘bán phổ thông’. Hệ thống ghế trẻ em ISOFIX phải được phê duyệt cho từng loại xe cụ thể.
+IUF: Phù hợp với một số hệ thống ghế trẻ em ISOFIX quay mặt về phía trước thuộc loại phổ thông và được phê duyệt sử dụng ở nhóm cân nặng này.
+X: Không được sử dụng hệ thống ghế trẻ em ISOFIX ở nhóm cân nặng này.
+Di chuyển ghế trước tới vị trí trên cùng hoặc di chuyển về phía trước cho tới khi hệ thống ghế trẻ em không chạm vào tựa lưng ghế phía trước.
+Lưu ý
+Di chuyển tấm tựa đầu đến vị trí cao nhất. Nếu tựa đầu làm ảnh hưởng tới việc lắp ghế trẻ em đúng cách, hãy tháo tựa đầu.

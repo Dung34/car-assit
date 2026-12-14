@@ -1,0 +1,74 @@
+[Đầu trang nguồn: Thông tin khách hàng | 208]
+
+Lưu trữ thông số xe và
+cài đặt riêng tư
+Lưu trữ thông số xe và cài
+đặt riêng tư
+Chiếc xe này được trang bị một
+số máy tính lưu trữ thông tin
+về hiệu năng và cách thức lái
+hoặc sử dụng xe. Ví dụ, chiếc xe
+này sử dụng các mô đun máy
+tính để giám sát và điều khiển
+hiệu suất động cơ và hộp số, để
+giám sát các điều kiện kích nổ
+túi khí khi có va chạm, và thực
+hiện chức năng chống bó cứng
+phanh, nếu được trang bị, để
+giúp lái xe điều khiển xe. Những
+mô đun này có thể lưu trữ dữ
+liệu giúp kỹ thuật viên của đại
+lý thực hiện bảo dưỡng xe hoặc
+giúp cải thiện mức độ an toàn
+hoặc các tính năng của xe. Một
+số mô đun cũng có thể lưu trữ
+
+dữ liệu về cách vận hành xe, như
+mức tiêu thụ nhiên liệu hoặc
+tốc độ trung bình của xe.
+Những mô đun này có thể chứa
+những cài đặt riêng như thiết
+lập sẵn radio, vị trí ghế ngồi và
+thiết lập nhiệt độ.
+An ninh mạng
+VINFAST thu thập thông tin về
+việc sử dụng xe của bạn bao
+gồm các thông tin về vận hành
+và an toàn của xe. Chúng tôi
+thu thập thông tin này để cung
+cấp, đánh giá, cải thiện và xử lý
+sự cố các sản phẩm và dịch vụ
+của chúng tôi cũng như để phát
+triển những sản phẩm và dịch
+vụ mới. Việc bảo vệ hệ thống
+điện tử trên xe và thông tin
+khách hàng khỏi các truy cập
+hoặc kiểm soát điện tử trái phép
+từ bên ngoài là rất quan trọng
+với VINFAST.
+
+VINFAST cam kết thực hiện các
+tiêu chuẩn, biện pháp, hướng
+dẫn và kiểm soát an ninh phù
+hợp nhằm bảo vệ xe và hệ sinh
+thái dịch vụ xe khỏi các truy cập
+điện tử trái phép, phát hiện các
+hoạt động mạng độc hại có thể
+xuất hiện trong các mạng lưới
+liên quan, và ứng phó với các sự
+cố an ninh mạng khả nghi một
+cách kịp thời, phối hợp và hiệu
+quả. Các sự cố bảo mật có thể
+ảnh hưởng đến sự an toàn hoặc
+các dữ liệu riêng tư của bạn. Để
+giảm thiểu các rủi ro về bảo mật,
+vui lòng không kết nối hệ thống
+điện tử trên xe của bạn với các
+thiết bị không được phép hoặc
+kết nối xe của bạn với bất kỳ
+một mạng lạ hoặc không tin cậy
+nào (như Bluetooth, WIFI hoặc
+các công nghệ tương tự). Trong
+trường hợp nghi ngờ có bất kỳ
+sự cố bảo mật nào ảnh hưởng
+đến dữ liệu của bạn hoặc sự vận

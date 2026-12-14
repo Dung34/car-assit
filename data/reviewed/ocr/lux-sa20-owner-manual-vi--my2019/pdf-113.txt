@@ -1,0 +1,16 @@
+Hệ thống điều khiển điều hòa không khí tự động
+Điều chỉnh cửa gió
+Cửa gió phía trước
+Hoạt động của cửa gió ra
+Gió có thể thổi sang bên trái hoặc phải, lên trên
+hoặc xuống dưới.
+Gạt cần sang hết hướng “X” để đóng cửa gió.
+
+Điều chỉnh luồng khí thổi
+» Luồng khí thổi để làm mát:
+Điều chỉnh cửa gió thổi trực tiếp về hướng bạn, ví
+dụ khi ánh nắng mặt trời làm nóng bên trong xe.
+» Luồng khí thổi tự do:
+Điều chỉnh cửa gió sao cho luồng gió đi qua
+người.
+113

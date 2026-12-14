@@ -1,0 +1,14 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 66]
+
+người lái hoặc toàn bộ các cửa
+khi đang mở khóa.
+Khóa từ xa các cửa đang mở:
+Bật hoặc tắt chức năng khóa
+tự động sau khi mở khóa mà
+không mở xe.
+- Chế độ nhận diện chủ xe: Nếu
+bật chế độ nhận diện chủ xe,
+(Valet mode), toàn bộ màn
+hình hiển thị sẽ khóa và không
+thể thực hiện thay đổi nào
+trong hệ thống.

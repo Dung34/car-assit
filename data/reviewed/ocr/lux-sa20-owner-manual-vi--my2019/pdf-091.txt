@@ -1,0 +1,46 @@
+Hệ thống kiểm soát ổn định lái
+Điều chỉnh phong cách lái theo tình
+huống.
+Người lái phải có trách nhiệm lái xe đúng
+cách để đảm bảo an toàn cho mình và
+hành khách
+Các nguyên lý vật lý là không thể thay đổi,
+kể cả với tính năng hỗ trợ ESC.
+Đèn LED chỉ báo/cảnh báo
+Đèn LED báo nháy: ESC kiểm soát lực kéo
+và lực phanh.
+Đèn LED báo sáng liên tục: ESC đang gặp
+lỗi.
+Chế độ ưu tiên lực kéo ( TC)
+Chế độ ưu tiên lực kéo (TC) là một phần của hệ
+thống ESC trong đó tối ưu hóa mô men kéo trên
+các bánh xe.
+Chế độ này đảm bảo mô men kéo tối đa trên các
+bánh xe khi xe di chuyển trên những điều kiện
+đường xá đặc biệt như đường tuyết...
+Hãy lái xe cẩn thận kể cả khi xe đã được trang bị
+chức năng này.
+Rất hữu ích khi kích hoạt nhanh chế độ TC trong
+các trường hợp đặc biệt dưới đây:
+» Khi lái xe trên đường bùn lầy, hoặc đường phủ
+tuyết...
+» Khi lái xe trên các bề mặt phủ tuyết dày hoặc
+bùn lầy.
+» Khi lái xe với lốp được trang bị xích mùa đông.
+Kích hoạt/Tắt chế độ ưu tiên lực kéo (TC)
+Kích hoạt chế độ ưu tiên lực kéo sẽ cung
+cấp lực kéo tối đa trên các bề mặt. Hệ thống bị
+hạn chế trong quá trình tăng tốc và khi vào cua.
+Kích hoạt chế độ ưu tiên lực kéo (TC)
+Ấn nút
+‘Bật Chế độ ưu tiên lực kéo' hiển thị trên
+cụm đồng hồ và đèn LED chỉ báo TC sáng.
+Tắt chế độ ưu tiên lực kéo (TC)
+Ấn nút lần nữa.
+‘Tắt Chế độ ưu tiên lực kéo' và đèn LED
+chỉ báo TC tắt.
+Đèn LED chỉ báo/cảnh báo
+Khi TC được kích hoạt, CHẾ ĐỘ ƯU TIÊN LỰC
+KÉO (TC) và đèn LED ESC-OFF sẽ hiển thị trên màn
+hình điều khiển.
+91

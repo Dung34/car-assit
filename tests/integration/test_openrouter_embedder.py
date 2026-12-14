@@ -8,11 +8,10 @@ import pytest
 
 from src.core.config import Settings
 from src.domain.documents import SearchFilter
-from src.indexing.vector import VectorIndexer
-from src.indexing.vector_store import InMemoryVectorStore
 from src.retrieval.dense import DenseRetriever
 from src.retrieval.embedder import OpenRouterEmbedder, make_embedder
-from tests.unit.fakes import load_chunks
+from src.retrieval.indexer import VectorIndexer
+from tests.unit.fakes import FakeVectorStore, load_chunks
 
 SETTINGS = Settings()
 # Copy .env.example mà chưa điền key thì giá trị là chuỗi rỗng, không phải None
@@ -36,7 +35,7 @@ def test_returns_configured_dimensions(embedder):
 def test_vietnamese_query_finds_english_chunk(embedder):
     # BM25 không làm được việc này (xem test_query_does_not_cross_languages)
     chunks = load_chunks()
-    store = InMemoryVectorStore()
+    store = FakeVectorStore()
     VectorIndexer(embedder, store).index(chunks)
     english_docs = sorted({c.doc_id for c in chunks if c.language == "en"})
 

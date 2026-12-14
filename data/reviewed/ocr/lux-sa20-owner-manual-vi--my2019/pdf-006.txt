@@ -1,0 +1,20 @@
+Lưu ý
+» Điều kiện xung quanh như nhiệt độ.
+Dữ liệu này về bản chất chính là thông số được sử
+dụng để phát hiện, sửa chữa lỗi và tối ưu hóa các
+chức năng của xe. Dữ liệu hành trình của xe trên các
+tuyến đường không có trong dữ liệu này. Khi tiến
+hành kiểm tra, chẩn đoán, sửa chữa... kĩ thuật viên
+có thể truy xuất từ bộ nhớ các thông số kĩ thuật và
+xác định mã lỗi dựa trên thiết bị chẩn đoán chuyên
+dụng. Bạn có thể biết thêm thông tin tại đó nếu cần.
+Sau khi lỗi được sửa, thông tin về lỗi trong bộ nhớ sẽ
+được xóa hoặc được viết đè lên liên tục. Trong quá
+trình sử dụng xe, một số trường hợp thông tin này
+có thể được đính kèm cùng với thông tin cá nhân
+trong trường hợp xảy ra tai nạn, xe hư hỏng nặng –
+Liên hệ với chuyên gia để hiểu rõ hơn.
+Các chức năng bổ sung theo hợp đồng với khách
+hàng, như xác định vị trí xe trong tình trạng khẩn
+cấp, cần sử dụng một số dữ liệu nhất định từ xe.
+6

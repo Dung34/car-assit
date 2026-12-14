@@ -1,0 +1,39 @@
+Máy tính tích hợp trên xe
+Hiển thị trong màn hình thông tin
+Thông tin từ máy tính được thể hiện trong màn
+hình thông tin trên bảng táp lô.
+Tìm thông tin trên màn hình thông tin
+Nhấn nút máy tính trên cần gạt bên trái.
+Thông tin được thể hiện trên màn hình thông tin
+của bảng táp lô.
+Thông tin tổng quát
+Nhấn liên tục nút trên cần gạt đèn báo rẽ sẽ hiện
+ra màn hình thông tin dưới đây:
+» Phạm vi đi được còn lại.
+» Mức tiêu thụ nhiên liệu trung bình
+» Số km hành trình
+Đối với màn hình điều khiển đa năng
+
+» Mức tiêu thụ nhiên liệu hiện tại
+Đối với màn hình điều khiển đa năng
+» Tốc độ trung bình
+» Ngày
+Không dành cho màn hình điều khiển đa năng
+» Thời gian đến
+Khi kích hoạt chế độ dẫn đường trong hệ thống
+định vị
+» Khoảng cách tới điểm đến
+Khi kích hoạt chế độ dẫn đường trong hệ thống
+định vị
+» Mũi tên của hệ thống định vị
+Khi kích hoạt chế độ dẫn đường trong hệ thống
+định vị
+Thông tin chi tiết
+Phạm vi đi được còn lại
+Hiển thị phạm vi đi được ước tính với mức nhiên
+liệu còn lại.
+Phạm vi đi được tính toán dựa trên cách lái xe
+trong vòng 30km gần nhất.
+Nếu chỉ còn đủ nhiên liệu cho dưới 80km, màn
+hình sẽ đổi màu.
+77

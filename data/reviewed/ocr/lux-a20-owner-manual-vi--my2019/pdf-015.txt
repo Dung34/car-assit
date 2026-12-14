@@ -1,0 +1,56 @@
+Nguy cơ bị kẹp ngay cả khi đã có hệ
+thống bảo vệ chống kẹp
+Ngay cả khi có hệ thống bảo vệ chống kẹp,
+đảm bảo khoảng không đóng cửa thông
+thoáng, nếu không có thể gây ảnh hưởng
+cho việc đóng cửa trong một số trường
+hợp đặc biệt, ví dụ khi có vật mỏng.
+Không lắp phụ kiện lên cửa sổ
+Không lắp phụ kiện trong khoảng không di
+chuyển của cửa sổ, nếu không có thể ảnh
+hưởng đến chức năng bảo vệ chống kẹp.
+Đóng cưỡng bức
+Giữ khoảng hành trình được thông thoáng
+Đảm bảo rằng khoảng không đóng cửa
+thông thoáng, nếu không có thể bị thương.
+Ví dụ: nguy hiểm từ bên ngoài hoặc cửa sổ bị đóng
+băng làm cản trở việc đóng cửa theo cách thông
+thường, có thể xử lý như sau:
+1. Kéo và giữ công tắc qua điểm giới hạn hành
+trình.
+Hệ thống bảo vệ chống kẹp bị hạn chế, cửa sổ
+
+sẽ hé mở lại nếu lực đóng cửa lớn hơn giá trị
+quy định.
+2. Kéo lại và giữ công tắc qua điểm giới hạn hành
+trình trong khoảng 4 giây.
+Cửa sổ đóng mà không có bảo vệ chống kẹp.
+Công tắc an toàn
+Có thể sử dụng công tắc an toàn ở cửa lái để ngăn
+trẻ em mở và đóng cửa kính sau bằng các công
+tắc ở phía sau.
+Bật và tắt
+Ấn nút.
+Đèn LED sáng nếu chức năng an toàn bật.
+Công tắc an toàn cho vận hành phía sau
+Nhấn công tắc an toàn khi chở trẻ nhỏ ở
+phía sau, nếu không có thể gây thương
+tích nếu đóng cửa sổ mà không có người
+giám sát.
+Tấm chắn nắng phía sau
+Thông tin chung
+Trong trường hợp không thể kéo rèm che kính
+chắn gió sau khi đã kích hoạt nhiều lần, hệ thống
+
+sẽ ngừng trong khoảng thời gian nhất định để
+tránh hiện tượng quá nhiệt. Hãy đợi cho đến khi
+hệ thống nguội đi.
+Bảng điều khiển của lái xe
+Kéo rèm cho kính chắn gió phía sau
+Ấn nút.
+Nhấn nút để kéo hoặc hạ rèm kính chắn gió phía
+sau, rèm được lắp trên tấm ốp khoang hành lý
+phía sau.
+Nhấn nút [biểu tượng lên] để kéo rèm lên, nhả ra để dừng.
+Nhấn nút [biểu tượng xuống] để kéo rèm xuống, nhả ra để dừng.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

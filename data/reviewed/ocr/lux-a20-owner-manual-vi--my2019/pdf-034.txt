@@ -1,0 +1,32 @@
+Cài số D, R và N
+Đẩy cần số về vị trí mong muốn, đẩy quá điểm giới
+hạn nếu cần.
+Sau khi nhả, cần số quay về vị trí chính giữa.
+Ấn nút mở khóa để:
+» Cài số R
+» Thoát khỏi số P
+
+■	Cài số P
+Ấn nút P
+Kích hoạt chế độ điều khiển bằng tay
+1. Đẩy cần số sang trái ra khỏi vị trí số D.
+2. Đẩy cần số về phía trước hoặc kéo về phía sau.
+Chế độ điều khiển bằng tay được kích hoạt và đổi số.
+Cụm đồng hồ sẽ hiển thị số được chọn, ví dụ M1.
+Một khi động cơ đạt tốc độ vòng quay tối đa, chế
+độ điều khiển bằng tay sẽ tự động sang số cao khi
+cần thiết.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]
+
+Chuyển sang chế độ điều khiển bằng tay
+Để sang số thấp: đẩy cần số về phía trước.
+» Để sang số cao: kéo cần số về phía sau.
+Chỉ có thể sang số khi động cơ và xe ở tốc độ phù
+hợp, ví dụ: không thể sang số thấp khi tốc độ vòng
+quay động cơ quá lớn.
+Cụm đồng hồ sẽ hiển thị số được chọn, theo sau
+là số hiện tại.
+Kết thúc chế độ điều khiển bằng tay
+Ấn cần số về phía bên phải. Số D sẽ hiển thị trên
+cụm đồng hồ táp lô.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

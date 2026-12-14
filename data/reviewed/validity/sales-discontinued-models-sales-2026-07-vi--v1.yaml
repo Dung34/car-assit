@@ -1,0 +1,6 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-discontinued-models-sales-2026-07-vi--v1
+checksum_sha256: 7471b5f963e08af5d106777b929011ab2dd11f393047581cb5cf2c1fa4ab2382
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods: []

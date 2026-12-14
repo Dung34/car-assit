@@ -1,0 +1,23 @@
+Bảo dưỡng
+khí xả, đặc biệt là bộ trung hòa khí xả.
+Chương này bao gồm các thông tin về bảo dưỡng và mục lục giúp bạn nhanh chóng tìm kiếm thông tin mong muốn.
+Hạng mục bảo dưỡng
+○ Kiểm tra
+● Thay thế
+Kilomet hoặc thời gian theo tháng, tùy điều kiện nào đến trước
+[Đầu bảng nguồn: x1.000km:8/16/24; thời gian(tháng):12/24/36. Các nhãn cột dưới đây biểu diễn lại hai dòng đầu bảng.]
+| Hạng mục | [8.000km hoặc12tháng] | [16.000km hoặc24tháng] | [24.000km hoặc36tháng] |
+|---|---|---|---|
+| ĐỘNG CƠ | | | |
+| Dầu động cơ & Lọc dầu động cơ | ● | ● | ● |
+| Hệ thống sưởi, làm mát | ○ | ○ | ○ |
+| Dung dịch nước làm mát động cơ | [Ô gộp3cột: Thay thế sau mỗi100.000km hoặc36tháng] | | |
+| Ống và đường nối dung dịch làm mát động cơ | ○ | ○ | ○ |
+| Đường dẫn & đường nối nhiên liệu | ○ | ○ | ○ |
+| Đai truyền động | [Ô gộp3cột: Kiểm tra sau mỗi8.000km hoặc12tháng; Thay thế sau mỗi56.000km hoặc36tháng] | | |
+| Xích cam | ○ | ○ | ○ |
+| HỆ THỐNG KHỞI ĐỘNG | | | |
+| Ắc quy | ○ | ○ | ○ |
+| Bugi | ○ | ○ | ● |
+| HỆ THỐNG KIỂM SOÁT KHÍ XẢ VÀ NHIÊN LIỆU | | | |
+163

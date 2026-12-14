@@ -1,0 +1,45 @@
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong series
+xe đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia mà một số trang
+bị được mô tả cũng có thể không có sẵn. Điều này
+cũng được áp dụng đối với các chức năng và hệ
+thống an toàn.
+Các vị trí quan trọng trong khoang động cơ
+
+1. Mã nhận dạng xe (VIN)
+2	Hệ thống hỗ trợ khởi động, cực dương
+3. Hệ thống hỗ trợ khởi động, cực âm
+4	Bình chứa nước rửa kính
+5	Vị trí đổ dầu động cơ.
+6	Bình dự trữ dung dịch nước làm mát
+7. Bình dầu trợ lực lái
+Nắp ca pô
+
+Mở nắp ca pô
+		Thao tác trong khoang động cơ
+Không thực hiện sửa chữa hoặc bảo trì xe khi
+			chưa được đào tạo kỹ thuật chuyên nghiệp.
+			Nếu không quen với hướng dẫn vận hành,
+hãy để nhà phân phối thực hiện cho bạn.
+Nếu không thực hiện đúng cách sẽ có
+		nguy cơ gây thêm thiệt hại và các nguy
+hiểm về an toàn có liên quan.
+
+Không được phép chạm vào khoang động cơ
+Không được phép chạm vào các khoảng
+giữa hoặc khe hở trong khoang động cơ.
+Làm vậy có thể gây thương tích, do các chi
+tiết đang quay hoặc còn nóng.
+1. Kéo cần gạt.
+2. Ấn tay nhả và mở nắp ca pô.
+
+3. Ấn đòn bẩy mở nắp ca pô sang một bên để mở
+nắp ca pô.
+Kéo nắp ca pô lên một chút cho tới khi thanh
+chống khí đẩy hết lên.
+Nguy cơ thương tích khi nắp ca pô mở
+Có nguy cơ thương tích từ các bộ phận
+nhô ra khi nắp ca pô mở.
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

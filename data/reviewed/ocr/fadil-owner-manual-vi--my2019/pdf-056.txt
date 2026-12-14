@@ -1,0 +1,67 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 54]
+
+Đèn báo lỗi
+[Biểu tượng động cơ] sáng hoặc nháy màu vàng.
+Sáng khi bật khóa khởi động và tắt
+ngay sau khi động cơ khởi động.
+Sáng khi động cơ đang chạy
+Lỗi trong hệ thống kiểm soát
+khí thải. Có thể vượt mức khí
+thải cho phép. Liên hệ ngay
+xưởng sửa chữa để được hỗ trợ.
+Nháy khi động cơ đang chạy
+Lỗi có thể dẫn tới hư hỏng bộ
+trung hòa khí xả. Nới lỏng chân
+ga cho đến khi dừng nháy sáng.
+Liên hệ ngay tới xưởng sửa chữa
+để được hỗ trợ.
+Đèn báo bảo dưỡng xe
+[Biểu tượng xe và cờ lê] sáng màu vàng.
+Màn hình hiển thị mã cảnh báo.
+Xe cần được bảo dưỡng.
+Liên hệ ngay xưởng sửa chữa để
+được hỗ trợ.
+Tin nhắn thông báo ➜ T.61.
+
+Đèn cảnh báo hệ thống
+phanh và ly hợp
+Đèn cảnh báo [biểu tượng cảnh báo phanh] phát sáng
+một thời gian ngắn khi khóa
+khởi động bật cho biết đèn
+đang hoạt động.
+Nếu đèn cảnh báo [biểu tượng cảnh báo phanh] không
+tắt hoặc sáng trong khi lái xe
+và nhả phanh tay, có vấn đề với
+phanh xe:
+- Dừng xe ngay khi có thể
+« Kiểm tra mức dầu phanh.
+Dầu phanh ➜ T.161.
+Phanh tay ➜ T.147.
+. Dừng cho đến khi nhận thấy
+có thể phanh xe hoặc đã khắc
+phục được sự cố.
+- Liên hệ với đại lý nếu cần.
+[Biểu tượng tam giác cảnh báo] CẢNH BÁO
+Không lái xe khi đèn cảnh báo
+hệ thống phanh sáng.
+
+Đèn cảnh báo hệ thống
+chống bó cứng phanh
+(ABS)
+[Biểu tượng ABS] sáng màu vàng
+Phát sáng trong vài giây sau khi
+bật khóa khởi động. Hệ thống sẵn
+sàng hoạt động khi đèn báo điều
+khiển tắt.
+Nếu đèn báo điều khiển không
+tắt sau vài giây hoặc phát sáng
+khi xe chạy, hệ thống ABS đang
+bị lỗi. Hệ thống phanh vẫn tiếp
+tục hoạt động nhưng không có
+chức năng chống bó cứng.
+Hệ thống chống bó cứng phanh
+(ABS) ➜ T.146.
+Đèn sang số
+[Biểu tượng mũi tên lên và SHIFT] với số cao hơn tiếp theo được
+chỉ định, khi được khuyến cáo
+lên số để tiết kiệm nhiên liệu.

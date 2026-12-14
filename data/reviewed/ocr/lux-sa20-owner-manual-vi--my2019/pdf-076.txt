@@ -1,0 +1,24 @@
+Màn hình
+3. “ Hiển thị bổ sung”
+Phạm vi đi được còn lại hiển thị trên cụm đồng hồ.
+Mức tiêu thụ nhiên liệu hiện tại
+Màn hình hiển thị lượng tiêu hao nhiên liệu hiện
+tại. Bạn có thể kiểm tra xem mình đang lái xe hiệu
+quả và thân thiện với môi trường hay không
+Màn hình hiển thị lượng tiêu hao nhiên liệu hiện
+tại.
+1. “Cài đặt”
+2. “ Màn hình thông tin”
+3. “ Hiển thị bổ sung”
+Màn hình vạch tiêu thụ nhiên liệu hiện tại thể hiện
+trên cụm đồng hồ
+Hiển thị vị trí cần số
+Khái niệm
+Hệ thống sẽ khuyến nghị số phù hợp nhất và hiệu
+quả nhất với nhiên liệu cho tình trạng lái xe hiện
+tại. Tùy theo trang bị của xe và phiên bản xe, có
+thể bật thủ công bộ hiển thị vị trí cần số của hộp
+số tự động.
+Trên các xe không có bộ hiển thị cần số, màn hình
+hiển thị số đang hoạt động.
+76

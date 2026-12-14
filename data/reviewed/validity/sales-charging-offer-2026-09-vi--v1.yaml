@@ -1,0 +1,140 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-charging-offer-2026-09-vi--v1
+checksum_sha256: 8c158dc02e70d587b8a2af7710e1c0fd42018d42dee8fb8e25cc23ade0db25d6
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-e378c6974652
+  section: '1. Đối tượng áp dụng: Các xe mua từ ngày 10/02/2026:'
+  valid_from: null
+  valid_to: '2029-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models:
+  - EC Van
+  date_precision: day
+  evidence:
+    page: 1
+    text: 'o EC Van: Tất cả Khách hàng được ưu đãi miễn phí 20 lần sạc đầu tiên/xe/tháng tại trụ sạc V-Green cho đến hết 10/02/2029, áp dụng từ kỳ tính cước'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-aaf53bc2f417
+  section: '1. Đối tượng áp dụng: Các xe mua từ ngày 10/02/2026:'
+  valid_from: null
+  valid_to: '2029-02-10'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '• Xe xuất hóa đơn trước ngày 01/09/2026: Ưu đãi miễn phí 20 lần sạc đầu tiên/ xe/ tháng tại trụ sạc V-Green cho đến hết ngày 10/02/2029, áp dụng'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-6ff17b668c9e
+  section: '1. Đối tượng áp dụng: Các xe mua từ ngày 10/02/2026:'
+  valid_from: '2026-09-01'
+  valid_to: null
+  end_condition: unspecified
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '• Xe xuất hóa đơn từ ngày 01/09/2026: Ưu đãi miễn phí 10 lần sạc đầu tiên/ xe/ tháng tại trụ sạc V-Green đến hết ngày 10/02/2029.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-d8ff1cde921c
+  section: '1. Đối tượng áp dụng: Các xe mua từ ngày 10/02/2026:'
+  valid_from: null
+  valid_to: '2029-02-10'
+  end_condition: fixed_date
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '• Xe xuất hóa đơn từ ngày 01/09/2026: Ưu đãi miễn phí 10 lần sạc đầu tiên/ xe/ tháng tại trụ sạc V-Green đến hết ngày 10/02/2029.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-5982a90788ab
+  section: '1. Đối tượng áp dụng: Các xe mua từ ngày 10/02/2026:'
+  valid_from: null
+  valid_to: '2029-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models:
+  - VF Wild
+  date_precision: day
+  evidence:
+    page: 1
+    text: 'o VF Wild: Ưu đãi miễn phí 10 lần sạc đầu tiên/ xe/ tháng tại trụ sạc V-Green cho đến hết ngày 10/02/2029.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-b4f3661843f3
+  section: '1. Đối tượng áp dụng: Các xe mua từ ngày 10/02/2026:'
+  valid_from: null
+  valid_to: '2029-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: 'o Các dòng xe khác: Tất cả Khách hàng được ưu đãi miễn phí 10 lần sạc đầu tiên/ xe/ tháng tại trụ sạc V-Green cho đến hết ngày 10/02/2029.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-6882d19ded2d
+  section: '1. Đối tượng áp dụng: Các xe mua từ ngày 10/02/2026:'
+  valid_from: '2026-04-20'
+  valid_to: null
+  end_condition: unspecified
+  date_basis: purchase_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '- Với Khách hàng xe biển vàng mua xe từ ngày 20/04/2026, ưu đãi sạc trên được áp dụng như sau: Khung giờ 23:00 – 06:00 và 14:00 – 16:00 Các khung giờ còn lại'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-3a63822ede43
+  section: '1. Đối tượng áp dụng: Các xe mua từ ngày 10/02/2026:'
+  valid_from: null
+  valid_to: '2027-06-30'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: o Từ ngày mua đến ngày 30/6/2027, ưu đãi sạc theo chính sách ưu đãi sạc xe mua trước ngày 10/02/2026 (không giới hạn số lần sạc).
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-b25e8b5e3381
+  section: '1. Đối tượng áp dụng: Các xe mua từ ngày 10/02/2026:'
+  valid_from: '2027-07-01'
+  valid_to: '2029-02-10'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: o Từ ngày 01/07/2027 đến hết ngày 10/02/2029, ưu đãi sạc theo chính sách ưu đãi sạc xe mua từ ngày 10/02/2026 (có giới hạn số lần sạc).
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-2403f9262de2
+  section: '1. Đối tượng áp dụng: Các xe mua từ ngày 10/02/2026:'
+  valid_from: '2026-02-10'
+  valid_to: null
+  end_condition: unspecified
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: o Từ ngày 01/07/2027 đến hết ngày 10/02/2029, ưu đãi sạc theo chính sách ưu đãi sạc xe mua từ ngày 10/02/2026 (có giới hạn số lần sạc).
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-a6bf75aa0bdf
+  section: '2. Đối tượng áp dụng: Với các xe mua trước ngày 10/02/2026:'
+  valid_from: null
+  valid_to: '2027-06-30'
+  end_condition: fixed_date
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: o Áp dụng tới hết ngày 30/06/2027 theo chính sách Ưu đãi sạc pin phát hành ngày 27/01/2026 (ưu đãi sạc không giới hạn số lần sạc/ tháng).
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.

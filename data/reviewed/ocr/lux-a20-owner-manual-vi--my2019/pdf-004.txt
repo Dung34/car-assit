@@ -1,0 +1,34 @@
+Tình trạng vận hành của các bộ phận hệ
+thống, ví dụ như mức nhiên liệu.
+Các thông báo tình trạng xe và các bộ phận
+như tốc độ quay của bánh xe/tốc độ xe, giảm
+tốc, tăng tốc.
+Lỗi chức năng hoặc lỗi của các bộ phận quan
+trọng như đèn, phanh vv
+Phản ứng của xe đối với các tình huống đặc
+biệt như kích nổ túi khí, kích hoạt hệ thống
+kiểm soát ổn định lái.
+» Các điều kiện kiện xung quanh như nhiệt độ.
+Các dữ liệu này về bản chất chính là thông số được
+sử dụng để phát hiện và sửa lỗi và để tối ưu hóa
+các chức năng của xe. Dữ liệu về chuyển động trên
+các tuyến đường không được ghi lại trong các dữ
+liệu này. Khi sử dụng dịch vụ sửa chữa, xử lý dịch
+vụ, yêu cầu bảo hành, đảm bảo chất lượng.. thì
+nhân viên dịch vụ, bao gồm cả nhà sản xuất có
+thể đọc các thông số kỹ thuật từ bộ nhớ các sự
+kiện và các lỗi khác bằng các dụng cụ chẩn đoán
+chuyên biệt. Bạn có thể biết thêm thông tin tại đó
+nếu cần. Sau khi lỗi được sửa, thông tin về lỗi trong
+bộ nhớ sẽ được xóa hoặc được viết đè lên liên tục.
+Khi xe đang được sử dụng, các tình huống có thể
+
+hiểu là liên quan đến thông số kỹ thuật này nếu nó
+được kết hợp với các thông tin khác như báo cáo
+tai nạn, hư hỏng xe, ghi nhận của nhân chứng - có
+thể cần đến sự hỗ trợ của chuyên gia.
+Các chức năng bổ sung theo hợp đồng với khách
+hàng, như xác định vị trí xe trong tình trạng khẩn
+cấp, cần truyền một số dữ liệu nhất định từ xe.
+
+LUX A2.0

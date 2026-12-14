@@ -8,8 +8,8 @@ import pytest
 from sqlalchemy.exc import SQLAlchemyError
 
 from scripts import ingest_locations
-from scripts.scape import locators
 from src.domain.locations import LocatorProvenance
+from src.ingestion import locations as locations_module
 from src.ingestion.locations import normalize_location, prepare_locations
 
 
@@ -209,26 +209,11 @@ def test_database_setup_failure_has_report_without_leaking_credentials(
     assert json.loads(reports[0].read_text())["status"] == "database_error"
 
 
-def test_scraper_caches_gzip_bytes_with_matching_sidecar(
-    monkeypatch, make_locator_snapshot, tmp_path, capfd
-):
-    path, _ = make_locator_snapshot(compressed=True)
-    raw = path.read_bytes()
-    responses = iter(
-        [json.dumps({"full": "fixture.json.gz", "count": 1, "generation": "fixture"}).encode(), raw]
-    )
-    monkeypatch.setattr(locators, "fetch", lambda url: next(responses))
-    monkeypatch.setattr(
-        locators, "get_settings", lambda: SimpleNamespace(data_dir=tmp_path / "data")
-    )
-    assert locators.main([]) == 0
-    cached = tmp_path / "data/raw/vinfast_locators/vinfast-locators-fixture.json.gz"
-    assert cached.read_bytes() == raw
-    assert (
-        len(
-            prepare_locations(
-                cached, cached.with_name("vinfast-locators-fixture.meta.json")
-            ).records
-        )
-        == 1
-    )
+def test_prepare_skips_escooter_only_points(make_locator_snapshot, monkeypatch):
+    path, meta = make_locator_snapshot()
+    prepared = prepare_locations(path, meta)
+    assert len(prepared.records) == 1 and prepared.out_of_scope == 0
+    codes = frozenset(prepared.records[0].type_codes)
+    monkeypatch.setattr(locations_module, "NOT_INGESTED_TYPES", codes)
+    skipped = prepare_locations(path, meta)
+    assert skipped.records == [] and skipped.out_of_scope == 1

@@ -1,0 +1,38 @@
+[Đầu trang nguồn: Đồng hồ và bảng điều khiển | 48]
+
+Đồng hồ đo số vòng quay
+động cơ
+Hiển thị tốc độ vòng quay động cơ.
+Nên lái xe ở tốc độ vòng quay
+động cơ thấp nhất có thể đối với
+mỗi số.
+Kim chỉ trên đồng hồ đo số vòng
+quay động cơ có thể rung nhẹ
+sau khi động cơ tắt. Đây không
+phải là dấu hiệu hỏng hóc mà là
+hoạt động bình thường để hiệu
+chỉnh vị trí kim chỉ trong đồng
+hồ đo tốc độ và đồng hồ đo số
+vòng quay động cơ.
+
+[Biểu tượng tam giác cảnh báo] CHÚ Ý
+Nếu kim chỉ vào vùng màu đỏ,
+động cơ đã vượt quá tốc độ tối
+đa cho phép. Động cơ có nguy
+cơ bị hỏng.
+Đồng hồ nhiên liệu
+
+Hiển thị mức nhiên liệu trong
+bình tùy theo chế độ vận hành.
+Đèn báo hiệu điều khiển [biểu tượng bơm nhiên liệu] phát
+sáng nếu nhiên liệu ở mức thấp.
+Đổ xăng ngay nếu đèn nhấp nháy.
+Khi xe chạy bằng gas hóa lỏng,
+hệ thống sẽ tự động chuyển
+sang vận hành bằng xăng nếu
+bình gas cạn. Không được để
+cạn sạch nhiên liệu.
+Do nhiên liệu có thể vẫn còn lại
+trong bình, lượng nhiên liệu đổ
+thêm có thể sẽ ít hơn dung tích
+của bình.

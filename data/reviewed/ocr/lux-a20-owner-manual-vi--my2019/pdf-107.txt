@@ -1,0 +1,30 @@
+Bộ dụng cụ trên xe	161
+Thay lưỡi gạt nước	161
+Thay thế đèn LED	162
+Thay thế bánh xe	165
+Lốp dự phòng(nếu có)	166
+Sửa chữa nhanh lốp xì hơi	168
+Ắc qui xe	170
+Cầu chì	170
+Trường hợp gặp sự cố	171
+Đèn cảnh báo nguy hiểm	171
+Tam giác cảnh báo	172
+Bộ sơ cứu	172
+Hỗ trợ khởi động	172
+Kéo để khởi động và kéo xe	174
+Thay vành và lốp xe	174
+Thông số kĩ thuật	186
+V
+Vô lăng	40
+Điều chỉnh vô lăng	40
+Chức năng sưởi	40
+Vành và lốp xe	142
+Áp suất lốp xe	142
+Các kí hiệu trên lốp	143
+Gai lốp	145
+Hỏng lốp	146
+
+[Hình nguồn — trang sách 213: Sơ đồ cầu chì]
+Ảnh sơ đồ trong PDF gốc chỉ có kích thước khoảng 131–133 × 154–189 pixel mỗi mảnh. Nhãn bên trong chưa đọc tin cậy; xem trực tiếp ảnh/PDF nguồn. Không dùng text OCR thô để suy định mức hoặc vị trí cầu chì.
+
+[Chữ OCR trong hình được giữ riêng trong figure-candidates.json; xem ảnh nguồn, không coi là văn bản đã xác minh.]

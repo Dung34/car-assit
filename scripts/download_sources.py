@@ -9,9 +9,9 @@ import yaml
 
 from scripts.scape.common.catalog import SourceEntry, write_source_manifest
 from scripts.scape.common.http import download_source, is_vinfast_url
-from scripts.scape.common.paths import source_path
 from src.core.config import get_settings
 from src.domain.documents import Document
+from src.ingestion.source_paths import source_path
 from src.ingestion.validate import SUPPORTED_SUFFIXES
 
 APP_DIR = Path(__file__).resolve().parents[1]

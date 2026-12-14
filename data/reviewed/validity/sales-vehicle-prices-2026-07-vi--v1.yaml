@@ -1,0 +1,30 @@
+# Khoảng hiệu lực đã duyệt; nạp vào DB: python -m scripts.registry validity
+doc_id: sales-vehicle-prices-2026-07-vi--v1
+checksum_sha256: b82e77f3f46a14cbd94a4cc26a63f2d448ab70d944cd683a13971becc6ebaa93
+review_status: reviewed
+reviewed_at: '2026-11-06T11:22:12+07:00'
+effective_periods:
+- period_id: period-e3c5550f51ce
+  section: '1. Thời gian áp dụng: Áp dụng từ ngày 15/07/2026.'
+  valid_from: '2026-07-15'
+  valid_to: null
+  end_condition: unspecified
+  date_basis: unspecified
+  models: []
+  date_precision: day
+  evidence:
+    page: 1
+    text: '1. Thời gian áp dụng: Áp dụng từ ngày 15/07/2026.2. Đối tượng áp dụng: Chính sách sau được áp dụng cho các xe ô tô điện VinFast được mua trực tiếp từ VinFast/GSM hoặc Đại lý phân phối của VinFast/GSM tại thị trường Việt Nam.'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.
+- period_id: period-6dff7a967d14
+  section: '3. Quy định chi tiết:'
+  valid_from: '2026-07-11'
+  valid_to: null
+  end_condition: unspecified
+  date_basis: invoice_date
+  models: []
+  date_precision: day
+  evidence:
+    page: 2
+    text: '• Thời gian áp dụng: Từ ngày 11/07/2026. • Các Khách hàng đã cọc trước ngày 05/07/2026 sẽ được lựa chọn Chính sách giá và Chính sách bán hàng tại thời điểm cọc hoặc thời điểm xuất hóa đơn nếu xuất hóa đơn'
+  review_notes: Ngày và loại điều kiện đã được đối chiếu với câu dẫn chứng trên trang PDF.

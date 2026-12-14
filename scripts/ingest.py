@@ -1,24 +1,30 @@
-"""Run from the app directory: python -m scripts.ingest --help."""
+"""Ingest phiên bản tài liệu đã import từ registry, hoặc export snapshot active cho eval.
+
+Chạy từ thư mục gốc repo: python -m scripts.ingest --help. Danh mục phiên bản nạp bằng
+`scripts.registry import`; file nguồn đọc từ DATA_DIR theo `src/ingestion/source_paths.py`
+(`scripts.registry download`, `scripts.fetch_om`, collector `scripts.scrape` ghi vào đó).
+"""
 
 import argparse
 import json
-import os
 import sys
-from datetime import UTC, datetime
 from pathlib import Path
 
-import yaml
-from dotenv import dotenv_values
 from sqlalchemy.exc import SQLAlchemyError
 
-from scripts.scape.inputs import load_local_inputs
-from src.domain.documents import Document
-from src.ingestion.chunkers.fixed import FixedSizeChunker
+from src.core.config import Settings, load_config
+from src.core.errors import AppError
+from src.ingestion.brochure.vlm import make_page_reader
 from src.ingestion.export import export_snapshot
-from src.ingestion.pipeline import IngestionPipeline
-from src.ingestion.validate import SUPPORTED_SUFFIXES, checksum_file
-from src.storage.db import make_engine, make_session_factory
+from src.ingestion.source_paths import source_path
+from src.ingestion.wiring import build_ingestion, make_chunker
+from src.retrieval.embedder import make_embedder
+from src.retrieval.indexer import VectorIndexer
+from src.storage.db import make_engine, make_session_factory, schema_error
 from src.storage.repositories.documents import PostgresDocumentStore
+from src.storage.repositories.registry import RegistryStore
+from src.storage.repositories.snapshots import SnapshotStore
+from src.storage.vector_store import PgVectorStore
 
 APP_DIR = Path(__file__).resolve().parents[1]
 
@@ -28,101 +34,85 @@ def _app_path(value: str | Path) -> Path:
     return path if path.is_absolute() else APP_DIR / path
 
 
-def _upload_document(path: Path, metadata_path: Path) -> Document:
-    metadata = yaml.safe_load(metadata_path.read_text(encoding="utf-8"))
-    if not isinstance(metadata, dict):
-        raise ValueError("Metadata file must contain an object")
-    suffix_format = {
-        suffix: fmt for fmt, suffixes in SUPPORTED_SUFFIXES.items() for suffix in suffixes
-    }
-    if path.suffix.lower() not in suffix_format:
-        raise ValueError("Week 1 supports PDF and Markdown only")
-    checksum = checksum_file(path)
-    defaults = {
-        "doc_id": f"upload-{checksum[:12]}",
-        "title": path.stem,
-        "source_uri": f"upload://{path.name}",
-        "format": suffix_format[path.suffix.lower()],
-        "checksum_sha256": checksum,
-        "retrieved_at": datetime.now(UTC),
-    }
-    return Document.model_validate(defaults | metadata)
-
-
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        description="Ingest PDF/Markdown; does not build retrieval indexes"
+        description="Ingest phiên bản đã import từ registry, hoặc export snapshot cho eval"
     )
     mode = parser.add_mutually_exclusive_group(required=True)
-    mode.add_argument("--manifest", type=Path, help="YAML manifest with complete Document entries")
-    mode.add_argument("--file", type=Path, help="Local PDF/Markdown, paired with --metadata")
-    mode.add_argument("--export-only", action="store_true", help="Export the existing DB corpus")
-    parser.add_argument("--metadata", type=Path, help="YAML/JSON Document metadata for --file")
-    parser.add_argument(
-        "--update-metadata",
+    mode.add_argument(
+        "--export-only", action="store_true", help="Export snapshot active ra processed/ (cho eval)"
+    )
+    mode.add_argument(
+        "--doc",
+        action="append",
+        help="Ingest (lại) phiên bản theo doc_id (lặp lại để chọn nhiều)",
+    )
+    mode.add_argument(
+        "--pending",
         action="store_true",
-        help="Apply metadata corrections to existing documents and all their chunk configs",
+        help="Ingest mọi phiên bản có file nguồn trên máy nhưng chưa có chunk theo config hiện tại",
+    )
+    parser.add_argument(
+        "--embed",
+        action="store_true",
+        help="Embed sau khi lưu (cần key embedding)",
+    )
+    parser.add_argument(
+        "--profile",
+        choices=["standard", "brochure_vlm"],
+        default="standard",
+        help="brochure_vlm: đọc PDF bằng Gemini (ingestion/brochure)",
     )
     parser.add_argument("--env-file", type=Path, default=APP_DIR / ".env")
     parser.add_argument("--config", type=Path)
     parser.add_argument("--data-dir", type=Path)
+    parser.add_argument(
+        "--reviewed-ocr",
+        action=argparse.BooleanOptionalAction,
+        default=None,
+        help="Use pinned reviewed OCR pages; also enabled by REVIEWED_OCR=1 in .env",
+    )
     return parser
 
 
 def run(args: argparse.Namespace) -> int:
-    if bool(args.file) != bool(args.metadata):
-        raise ValueError("--file and --metadata must be supplied together")
-    if args.update_metadata and args.export_only:
-        raise ValueError("--update-metadata requires --file or --manifest")
-    environment = dict(dotenv_values(_app_path(args.env_file))) | dict(os.environ)
-    database_url = environment.get("DATABASE_URL")
-    if not database_url:
-        raise ValueError("Set DATABASE_URL or add it to .env")
-    config_path = _app_path(args.config or environment.get("CONFIG_PATH") or "configs/base.yaml")
-    config = yaml.safe_load(config_path.read_text(encoding="utf-8"))
-    if not isinstance(config, dict) or not isinstance(config.get("ingestion"), dict):
-        raise ValueError("Config must contain an ingestion mapping")
-    ingestion = config["ingestion"]
-    if ingestion.get("chunker", "fixed") != "fixed":
-        raise ValueError("Week 1 supports the fixed chunker only")
-    chunker = FixedSizeChunker(
-        chunk_size=ingestion.get("chunk_size", 800),
-        chunk_overlap=ingestion.get("chunk_overlap", 100),
+    overrides = {
+        key: value
+        for key, value in {
+            "config_path": args.config,
+            "data_dir": args.data_dir,
+            "reviewed_ocr": getattr(args, "reviewed_ocr", None),
+        }.items()
+        if value is not None
+    }
+    settings = Settings(_env_file=_app_path(args.env_file), **overrides)
+    settings = settings.model_copy(
+        update={
+            "config_path": _app_path(settings.config_path),
+            "data_dir": _app_path(settings.data_dir),
+        }
     )
-    data_dir = _app_path(args.data_dir or environment.get("DATA_DIR") or "data")
-    if args.manifest:
-        inputs = load_local_inputs(_app_path(args.manifest), data_dir)
-        if not inputs:
-            raise ValueError(
-                "Manifest is empty or has no downloaded sources; "
-                "run the collector or use --file with --metadata"
-            )
-    elif args.file:
-        path = _app_path(args.file)
-        inputs = [(path, _upload_document(path, _app_path(args.metadata)))]
-    else:
-        inputs = []
-    engine = make_engine(database_url)
+    if not settings.database_url:
+        raise ValueError("Set DATABASE_URL in .env")
+    load_config(settings.config_path)  # Config sai thì dừng trước khi kết nối DB
+    data_dir = settings.data_dir
+    engine = make_engine(settings.database_url)
     try:
-        store = PostgresDocumentStore(make_session_factory(engine))
-        pipeline = IngestionPipeline(store, chunker)
-        for path, document in inputs:
-            result = pipeline.ingest(path, document, update_metadata=args.update_metadata)
-            print(
-                json.dumps(
-                    {
-                        "doc_id": result.document.doc_id,
-                        "status": result.status,
-                        "metadata_updated": result.metadata_updated,
-                        "num_pages": result.num_pages,
-                        "num_chunks": len(result.chunks),
-                        "warnings": result.warnings,
-                    },
-                    ensure_ascii=False,
-                )
-            )
-        documents, chunks = store.read_snapshot(chunk_config_hash=chunker.config_hash())
-        snapshot = export_snapshot(documents, chunks, chunker, data_dir / "processed")
+        if error := schema_error(engine):  # Mọi chế độ đều ghi DB (hoặc đọc theo schema)
+            print(f"Không chạy được: {error}", file=sys.stderr)
+            return 1
+        sessions = make_session_factory(engine)
+        if args.doc or args.pending:
+            return _ingest_versions(args, settings, sessions)
+        snapshots = SnapshotStore(sessions)
+        snapshot_id = snapshots.active_id()
+        if snapshot_id is None:
+            print("Chưa có snapshot active; chạy scripts.tool_data sync trước", file=sys.stderr)
+            return 1
+        documents, chunks, versions = snapshots.contents(snapshot_id)
+        snapshot = export_snapshot(
+            snapshot_id, documents, chunks, data_dir / "processed", versions=versions
+        )
         print(
             json.dumps(
                 {
@@ -139,6 +129,66 @@ def run(args: argparse.Namespace) -> int:
     return 0
 
 
+def _ingest_versions(args, settings: Settings, sessions) -> int:
+    """Chạy pipeline cho từng phiên bản; một phiên bản lỗi không dừng các phiên bản sau."""
+    store = PostgresDocumentStore(sessions)
+    raw_dir = settings.data_dir / "raw"
+    if args.pending:
+        registry = RegistryStore(sessions)
+        chunked = registry.chunked_documents(make_chunker(settings).config_hash())
+        ids = sorted(
+            row["doc_id"]
+            for row in registry.overview()
+            if row["status"] != "retired" and row["doc_id"] not in chunked
+        )
+    else:
+        ids = args.doc
+    indexer = (
+        VectorIndexer(make_embedder(settings), PgVectorStore(sessions)) if args.embed else None
+    )
+    pipeline = build_ingestion(
+        settings,
+        store,
+        indexer=indexer,
+        brochure_reader=make_page_reader(settings) if args.profile == "brochure_vlm" else None,
+    )
+    failed = 0
+    for doc_id in ids:
+        document = store.get_document(doc_id)
+        if document is None:
+            print(json.dumps({"doc_id": doc_id, "status": "unknown"}, ensure_ascii=False))
+            failed += 1
+            continue
+        path = source_path(raw_dir, document)
+        if not path.is_file():
+            if args.pending:  # --pending chỉ xử lý phiên bản đã có file trên máy này
+                continue
+            print(json.dumps({"doc_id": doc_id, "status": "missing_file", "path": str(path)}))
+            failed += 1
+            continue
+        try:
+            result = pipeline.ingest(path, document, embed=args.embed)
+        except SQLAlchemyError:
+            raise
+        except Exception as exc:  # Lỗi VLM/file/dữ liệu của một bản không dừng cả lô
+            print(json.dumps({"doc_id": doc_id, "status": "failed", "error": str(exc)[:500]}))
+            failed += 1
+            continue
+        print(
+            json.dumps(
+                {
+                    "doc_id": doc_id,
+                    "status": result.status,
+                    "num_pages": result.num_pages,
+                    "num_chunks": len(result.chunks),
+                    "warnings": result.warnings,
+                },
+                ensure_ascii=False,
+            )
+        )
+    return 1 if failed else 0
+
+
 def main(argv: list[str] | None = None) -> int:
     args = build_parser().parse_args(argv)
     try:
@@ -149,7 +199,7 @@ def main(argv: list[str] | None = None) -> int:
             "Database operation failed; check connectivity, migrations and server logs",
             file=sys.stderr,
         )
-    except (ValueError, OSError, yaml.YAMLError) as exc:
+    except (ValueError, OSError, AppError) as exc:
         print(f"Ingestion failed: {exc}", file=sys.stderr)
     return 1
 

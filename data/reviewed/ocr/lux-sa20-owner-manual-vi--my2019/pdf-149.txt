@@ -1,0 +1,37 @@
+Vành và lốp xe
+áp suất trong bảng áp suất lốp và điều chỉnh khi cần thiết.
+Các giá trị áp suất lốp này có thể được ghi trên nhãn áp suất lốp dán trên bệ cửa xe bên lái.
+Các chỉ số áp suất được đo bằng bar:
+Áp suất lốp cho xe hai cầu chủ động
+SUV AWD
+[Chú thích reviewer: bảng giữ nguyên các ô mũi tên trái/phải trong hai hình xe ở đầu bảng; chưa gán thêm tên cầu/trục hay ghép cấu hình ngoài nguồn. Mỗi cặp số là bar / kPa. Các mô tả hình tải trọng trong ngoặc vuông không phải chữ nguyên bản.]
+| Lốp ở khối trái | Ô mũi tên trái hình xe trái (bar / kPa) | Ô mũi tên phải hình xe trái (bar / kPa) | Hình tải trọng ở giữa | Lốp ở khối phải | Ô mũi tên trái hình xe phải (bar / kPa) | Ô mũi tên phải hình xe phải (bar / kPa) |
+|---|---|---|---|---|---|---|
+| 255/50 R18 109V XL M&S | 2,5 / 250 | 2,5 / 250 | [max và3người] | 285/45 R19 111W XL | | 2,4 / 240 |
+| 255/50 R18 109V XL M&S | 2,6 / 260 | 3,3 / 330 | [5người vàvali] | 285/45 R19 111W XL | | 3,3 / 330 |
+| 255/50 R19 107W XL; 275/40 R20 106Y XL | 2,3 / 230 | | [max và3người] | 315/35 R20 110Y XL | | 2,5 / 250 |
+| 255/50 R19 107W XL; 275/40 R20 106Y XL | 2,6 / 260 | | [5người vàvali] | 315/35 R20 110Y XL | | 3,2 / 320 |
+
+Áp suất lốp cho xe cầu sau chủ động
+SUV RWD
+| Lốp ở khối trái | Ô mũi tên trái hình xe trái (bar / kPa) | Ô mũi tên phải hình xe trái (bar / kPa) | Hình tải trọng ở giữa | Lốp ở khối phải | Ô mũi tên trái hình xe phải (bar / kPa) | Ô mũi tên phải hình xe phải (bar / kPa) |
+|---|---|---|---|---|---|---|
+| 255/50 R18 109V XL M&S | 2,5 / 250 | 2,5 / 250 | [max và3người] | 285/45 R19 111W XL | | 2,5 / 250 |
+| 255/50 R18 109V XL M&S | 2,6 / 260 | 3,3 / 330 | [5người vàvali] | 285/45 R19 111W XL | | 3,3 / 330 |
+| 255/50 R19 107W XL; 275/40 R20 106Y XL | 2,3 / 230 | | [max và3người] | 315/35 R20 110Y XL | | 2,5 / 250 |
+| 255/50 R19 107W XL; 275/40 R20 106Y XL | 2,6 / 260 | | [5người vàvali] | 315/35 R20 110Y XL | | 3,2 / 320 |
+
+Các ký hiệu trên lốp xe
+Kích thước lốp
+255/50 R 19 107 W XL
+255: chiều rộng lốp, mm
+50: tỷ lệ chiều cao/chiều rộng, %
+R: cấu trúc bố dạng Radial
+19: đường kính vành, inch
+107: chỉ số tải trọng giới hạn
+W: chỉ số tốc độ giới hạn
+XL: tải trọng thêm, loại lốp này có thể sử dụng áp suất lốp cao hơn để chở nhiều trọng lượng hơn lốp tiêu chuẩn
+M+S: lốp dùng cho mùa đông và tất cả các mùa
+Chỉ số tốc độ bằng chữ cái
+Q = tối đa 160 km/h
+149

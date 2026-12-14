@@ -1,0 +1,21 @@
+[Đầu trang nguồn: Bảo trì và bảo dưỡng | 194]
+
+Lịch bảo dưỡng
+○: Kiểm tra các mục sau và phụ tùng liên quan. Sửa chữa, vệ sinh, bổ sung, điều chỉnh hoặc thay thế nếu cần thiết.
+●: Thay thế hoặc thay mới.
+Kilomet (dặm) hoặc thời gian theo tháng, tùy điều kiện nào đến trước
+Hạng mục bảo dưỡng | X 1.000km (1): 15 | 30 | 45 | 60
+Năm (1) | 1 | 2 | 3 | 4
+HỆ THỐNG KIỂM SOÁT KHÍ XẢ
+Tấm lọc gió | ○ | ○ | ○ | ●
+Bugi | ○ | ○ | ○ | ●
+Bộ hấp thụ khí xả & đường ống hơi (4) | ○ | ○ | ○ | ○
+HỆ THỐNG ĐIỀU KHIỂN ĐỘNG CƠ
+Đai truyền động (2) | ○ | ○ | ○ | ○
+Dầu động cơ & bộ lọc dầu động cơ | Xem chú thích bên dưới (3)
+Ống & đường nối hệ thống làm mát | ○ | ○ | ○ | ○
+Dung dịch làm mát động cơ | Thay thế sau mỗi 240.000 km hoặc 5 năm
+Đường dẫn & đường nối nhiên liệu (4) | ○ | ○ | ○ | ○
+KHUNG GẦM VÀ THÂN XE
+Bộ lọc không khí (A/C) (5) | ● | ● | ● | ●
+Ống xả & giá đỡ | ○ | ○ | ○ | ○

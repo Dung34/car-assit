@@ -1,0 +1,76 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 110]
+
+Phát từ USB
+Thiết bị lưu trữ USB có thể được
+nối với cổng USB.
+USB hỗ trợ các định dạng âm
+thanh:
+- MP3
+« MP4
+s M4A
+« M4B
+« AAC
+« 3GP
+« WAV
+My Media Library (Thư viện đa
+phương tiện của tôi)
+MyMedia chỉ khả dụng khi có
+nhiều hơn một thiết bị được
+biểu thị kết nối. Tính năng này
+cho phép truy cập nội dung từ
+nguồn đa phương tiện.
+MyMedia sẽ hiển thị nguồn khả
+dụng ở trang Nguồn.
+Bộ phát USB MP3 và thiết bị
+USB
+Bộ phát USB MP3 và thiết bị
+
+USB kết nối phải tuân thủ thông
+số kỹ thuật lớp lưu trữ dung
+lượng lớn USB (USB MSC).
+Để phát thiết bị USB:
+1. Kết nối USB.
+2. Chạm vào Audio trên trang
+chủ.
+3. Chạm vào More và sau đó
+chạm vào thiết bị USB.
+Sử dụng các nút sau khi phát
+nguồn USB hoạt động:
+▶: Chạm để phát nguồn đa
+phương tiện hiện tại.
+Ⅱ: Chạm để tạm ngưng phát lại
+nguồn đa phương tiện hiện tại.
+⏮:
+. Chạm để tìm kiếm phần đầu
+của bài hát hiện tại hoặc trước
+đó.
+. Chạm và giữ để tua ngược
+nhanh trong khi phát lại. Thả
+tay ra để trở lại tốc độ phát
+bình thường. Thời gian đã phát
+sẽ hiển thị.
+
+⏭:
+« Chạm để tìm kiếm bài hát tiếp
+theo.
+. Chạm và giữ để tua nhanh
+trong khi phát lại. Thả tay ra để
+trở lại tốc độ phát bình thường.
+Thời gian đã phát sẽ hiển thị.
+Trộn: Chạm vào biểu tượng trộn
+để phát nhạc theo thứ tự ngẫu
+nhiên.
+Menu âm thanh USB
+Xem “Menu âm thanh hệ thống
+thông tin giải trí” bên dưới
+Radio AM-FM ➜ T.107.
+Menu trình duyệt USB
+Khi màn hình hiển thị danh
+sách các bài hát, album, nghệ
+sỹ hoặc các loại đa phương tiện
+khác, mũi tên lên và xuống và
+A-Z xuất hiện ở bên trái. Chọn
+A-Z để xem màn hình chữ cái
+alphabet và chọn kí tự muốn
+chuyển tới.
+Chạm vào mũi tên lên hoặc

@@ -1,0 +1,17 @@
+[Đầu trang nguồn: Thông số kỹ thuật | 205]
+
+Dung tích và thông số kỹ thuật
+Dầu động cơ | Động cơ 1.4
+Bao gồm bộ lọc [l] | 4,0 L
+Giữa mức MIN và mức MAX [l] | 1
+Bình nhiên liệu
+Xăng, dung tích danh nghĩa [l] | 32
+Lực siết tối đa cho đai ốc bánh xe | 140 Nm
+
+Áp suất lốp
+Áp suất khuyến nghị
+Kích thước lốp | Kích thước bánh xe | Tải trọng thông thường: lốp trước kPa/PSI | lốp sau kPa/PSI | Tải trọng Eco: lốp trước kPa/PSI | lốp sau kPa/PSI | Tải trọng tối đa: lốp trước kPa/PSI | lốp sau kPa/PSI | Lốp dự phòng kPa/PSI
+165/65 R14 SL 79T | 14 X 5.0 J | 220/32 | 210/30 | 270/39 | 250/36 | 260/38 | 300/44 | –/–
+185/55 R15 SL 82H | 15 X 6.0 J | 220/32 | 210/30 | 270/39 | 250/36 | 260/38 | 300/44 | –/–
+T105/70D14 SL 84M | [không ghi kích thước bánh xe riêng] | [các cột tải trọng gộp: –] | | | | | | 420/60
+[Ghi chú biên tập: các giá trị áp suất được in trong ô gộp chung cho hai dòng lốp chính; lặp lại rõ theo từng dòng ở đây. Giữ nguyên cặp đơn vị kPa/PSI, không tính đổi.]

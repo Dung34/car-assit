@@ -1,0 +1,28 @@
+[Đầu trang nguồn: Đèn | 68]
+
+Đèn ngoài xe
+Bộ điều khiển đèn ngoài
+Công tắc đèn
+Bộ điều khiển đèn ngoài nằm phía ngoài trụ lái trên bảng táp lô.
+Công tắc đèn báo rẽ:
+O: Tắt các đèn
+[Biểu tượng đèn vị trí]: Đèn đỗ xe
+[Biểu tượng đèn cốt]: Đèn cốt
+Đèn báo điều khiển [biểu tượng đèn vị trí].
+Khi bật đèn cốt, [biểu tượng đèn vị trí] sáng. Đèn báo điều khiển [biểu tượng đèn vị trí].
+Đèn hậu
+Đèn hậu bật sáng cùng với đèn cốt và đèn đỗ xe.
+
+Thiết bị chuyển đèn pha/Cốt
+Đẩy cần gạt để chuyển đèn pha từ chế độ chiếu gần sang chiếu xa.
+Để chuyển về chế độ chiếu gần, đẩy cần gạt một lần nữa hoặc kéo cần gạt.
+Nháy đèn pha
+Để nháy đèn pha, kéo cần gạt.
+
+Điều chỉnh phạm vi chiếu sáng của đèn pha
+Điều chỉnh thủ công phạm vi chiếu sáng của đèn pha
+Để điều chỉnh phạm vi chiếu sáng của đèn pha theo tải của xe nhằm tránh làm lóa mắt: xoay núm điều chỉnh vặn tay [biểu tượng điều chỉnh độ cao đèn pha] về vị trí yêu cầu.
+0: Có người ngồi trên ghế trước.
+1: Có người ngồi trên tất cả các ghế.
+2: Có người ngồi trên tất cả các ghế và khoang chứa đồ được chất đầy.
+3: Có người ngồi trên ghế lái và khoang chứa đồ được chất đầy.

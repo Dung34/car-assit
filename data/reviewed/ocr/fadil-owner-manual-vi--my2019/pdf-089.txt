@@ -1,0 +1,76 @@
+[Đầu trang nguồn: Hệ thống thông tin giải trí | 87]
+
+chức năng đã sử dụng trước đó
+hoặc phát radio FM.
+Bấm nhiều lần MEDIA để chọn
+đầu phát USB sau khi kết nối
+thiết bị lưu trữ USB.
+- Hệ thống tự động phát từ
+điểm đang phát trước đó.
+« Nếu không có thiết bị nào
+được kết nối, thông báo “No
+Media Available” ( không có đa
+phương tiện nào khả dụng) sẽ
+hiển thị với tùy chọn DISMISS
+(Loại bỏ) và PAIR (ghép đôi)
+trên màn hình hiển thị.
+- Thông tin hiển thị bao gồm tên
+tệp, tên thư mục và thông tin
+thẻ ID3 được lưu cùng bài hát.
+Nếu thêm thông tin thẻ ID3
+(ví dụ như tên ca sỹ, tên bài
+hát) không chính xác vào các
+tệp MP3 (WMA) trước khi được
+đưa vào đĩa, hệ thống thông
+tin giải trí sẽ hiển thị thông tin
+này.
+
+Không thể sửa hoặc thay đổi
+các thông tin không chính xác
+này trên Hệ thống thông tin
+giải trí (Chỉ có thể sửa thẻ ID3
+trên máy tính).
+Thông tin về các bài hát được
+thể hiện bằng các kí hiệu đặc
+biệt hoặc các ngôn ngữ không
+khả dụng có thể xuất hiện
+dưới dạng “***” hoặc không
+được hiển thị.
+Kết thúc phát lại các tệp nhạc
+trên USB
+Bấm RADIO hoặc MEDIA để
+chọn các chức năng khác.
+Chọn tệp phát
+Trong khi phát, bấm ⏮ hoặc ⏭
+để chọn tệp trước hoặc tệp tiếp
+theo.
+Bạn có thể dễ dàng thay đổi
+tệp bằng cách bấm ⏮ hoặc ⏭
+trong bộ điều khiển âm thanh
+từ xa trên vô lăng.
+Xoay MENU để chuyển tới tệp
+
+mong muốn trong danh sách
+các tệp, sau đó bấm MENU để
+đổi ngay mục đó.
+Tua đi và tua lại tệp
+Trong khi phát, bấm và giữ ⏮
+hoặc ⏭ để tua đi hoặc tua lại
+nhanh trong bài hát cho tới khi
+thả tay ra.
+Sau khi thả tay ra, tệp sẽ phát ở
+tốc độ bình thường.
+Sử dụng menu USB
+Trong khi phát tệp, bấm MENU
+để vào menu USB.
+Xoay MENU để chuyển tới mục
+menu mong muốn, sau đó bấm
+MENU để chọn mục thích hợp
+hoặc để vào menu chi tiết của
+mục đó.
+« Xem thư mục ( Folder view):
+Truy nhập vào chế độ Xem
+thư mục, và chuyển sang thư
+mục trước hoặc tiếp theo.
+« Trộn (Shuffle): Xoay để bật
+hoặc tắt tính năng xáo trộn bài.

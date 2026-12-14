@@ -1,0 +1,63 @@
+kéo được kích hoạt
+ESC-Off-LED sẽ phát tín hiệu khi phát hiện
+giảm độ ổn định khi sử dụng chế độ kiểm soát
+lực kéo.
+Hệ thống kiểm soát chống lật xe (ROM)
+Công nghệ kiểm soát chống lật xe ROM liên tục
+giám sát cách xử lý xe của bạn bằng cảm biến.
+Nếu phát hiện ra bất kỳ điều gì có thể gây lật xe,
+hệ thống sẽ kiểm soát lực phanh và lái trên từng
+bánh xe để kiểm soát tình hình và giúp xe ổn định.
+Hệ thống cảnh báo phanh khẩn cấp (ESS)
+ESS giúp cảnh báo các phương tiện xung quanh
+khi phanh khẩn cấp. Hệ thống sẽ nhấp nháy đèn
+phanh sau trong khi phanh, và tự động kích hoạt
+đèn cảnh báo nguy hiểm khi xe đã dừng.
+Hệ thống phân bổ lực phanh điện tử (EBD)
+Hệ thống phân bổ lực phanh điện tử (EBD) là công
+nghệ phanh tự động phân phối lực lên mỗi bánh
+xe dựa trên điều kiện đường xá, tốc độ, tải trọng,
+v.v. Cùng với hệ thống chống bó cứng phanh ABS,
+EBD có thể phân phối lực phanh ít nhiều lên mỗi
+bánh để tối đa hóa khả năng dừng đồng thời duy
+trì kiểm soát xe.
+
+Trang bị trên xe
+Tất cả các trang bị tiêu chuẩn, đặc trưng của từng
+quốc gia và các trang bị tùy chọn có trong series
+xe đều được mô tả trong chương này. Do tính chất
+tùy chọn hoặc tùy theo quốc gia... mà một số trang
+bị được mô tả cũng có thể không có sẵn trên xe
+của bạn. Điều này cũng được áp dụng đối với các
+chức năng và hệ thống an toàn.
+Hệ thống kiểm soát hành trình
+Khái niệm
+Hệ thống này hoạt động khi tốc độ đạt từ 30 km/h
+đến 160 km/h.
+Hệ thống duy trì tốc độ đã cài đặt bằng cách sử
+dụng các nút điều khiển trên vô lăng.
+Điều kiện bất lợi
+Không sử dụng hệ thống nếu gặp những
+điều kiện bất lợi cản trở tốc độ lái xe, ví
+dụ như:
+» Trên đường cong.
+» Giao thông đông đúc.
+
+» Trên những đoạn đường trơn trượt, có
+sương mù, tuyết hoặc mưa hoặc trên
+mặt đường lầy lội.
+Nếu không, bạn có thể mất kiểm soát
+xe và gây tai nạn.
+Hướng dẫn
+Tổng quan
+Ấn nút	Chức năng
+Bật/tắt hệ thống kiểm soát
+hành trình.
+Kéo công tắc xuống: Lưu/giữ
+tốc độ.
+Kéo công tắc lên: Khôi phục
+lại tốc độ.
+Nhấn công tắc: Cài đặt hệ
+thống ở chế độ chờ.
+Tùy theo trang bị của xe và đặc tính của từng quốc
+gia, vị trí các nút có thể khác nhau.
